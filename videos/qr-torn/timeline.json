@@ -1,0 +1,477 @@
+{
+ "slug": "qr-torn",
+ "fps": 30,
+ "duration": 27.82,
+ "beats": {
+  "drop": 0.492,
+  "hit": 21.372
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Rip a chunk off this code. Why does it still scan?",
+   "start": 0.2,
+   "end": 3.021,
+   "words": [
+    {
+     "text": "Rip",
+     "start": 0.2,
+     "end": 0.392
+    },
+    {
+     "text": "a",
+     "start": 0.392,
+     "end": 0.492
+    },
+    {
+     "text": "chunk",
+     "start": 0.492,
+     "end": 0.775
+    },
+    {
+     "text": "off",
+     "start": 0.775,
+     "end": 0.967
+    },
+    {
+     "text": "this",
+     "start": 0.967,
+     "end": 1.204
+    },
+    {
+     "text": "code.",
+     "start": 1.204,
+     "end": 1.579
+    },
+    {
+     "text": "Why",
+     "start": 1.759,
+     "end": 1.955
+    },
+    {
+     "text": "does",
+     "start": 1.955,
+     "end": 2.198
+    },
+    {
+     "text": "it",
+     "start": 2.198,
+     "end": 2.348
+    },
+    {
+     "text": "still",
+     "start": 2.348,
+     "end": 2.638
+    },
+    {
+     "text": "scan?",
+     "start": 2.638,
+     "end": 3.021
+    }
+   ]
+  },
+  {
+   "id": "meter",
+   "text": "Keep ripping. This one can lose up to thirty percent.",
+   "start": 3.471,
+   "end": 6.462,
+   "words": [
+    {
+     "text": "Keep",
+     "start": 3.471,
+     "end": 3.713
+    },
+    {
+     "text": "ripping.",
+     "start": 3.713,
+     "end": 4.235
+    },
+    {
+     "text": "This",
+     "start": 4.385,
+     "end": 4.633
+    },
+    {
+     "text": "one",
+     "start": 4.633,
+     "end": 4.833
+    },
+    {
+     "text": "can",
+     "start": 4.833,
+     "end": 5.033
+    },
+    {
+     "text": "lose",
+     "start": 5.033,
+     "end": 5.281
+    },
+    {
+     "text": "up",
+     "start": 5.281,
+     "end": 5.433
+    },
+    {
+     "text": "to",
+     "start": 5.433,
+     "end": 5.586
+    },
+    {
+     "text": "thirty",
+     "start": 5.586,
+     "end": 5.929
+    },
+    {
+     "text": "percent.",
+     "start": 5.929,
+     "end": 6.462
+    }
+   ]
+  },
+  {
+   "id": "fail",
+   "text": "One bite past that line, and the scan fails.",
+   "start": 6.812,
+   "end": 9.425,
+   "words": [
+    {
+     "text": "One",
+     "start": 6.812,
+     "end": 7.017
+    },
+    {
+     "text": "bite",
+     "start": 7.017,
+     "end": 7.272
+    },
+    {
+     "text": "past",
+     "start": 7.272,
+     "end": 7.526
+    },
+    {
+     "text": "that",
+     "start": 7.526,
+     "end": 7.781
+    },
+    {
+     "text": "line,",
+     "start": 7.781,
+     "end": 8.182
+    },
+    {
+     "text": "and",
+     "start": 8.302,
+     "end": 8.509
+    },
+    {
+     "text": "the",
+     "start": 8.509,
+     "end": 8.716
+    },
+    {
+     "text": "scan",
+     "start": 8.716,
+     "end": 8.972
+    },
+    {
+     "text": "fails.",
+     "start": 8.972,
+     "end": 9.425
+    }
+   ]
+  },
+  {
+   "id": "check",
+   "text": "Because the code doesn't just store your link. It adds extra check blocks, built from it.",
+   "start": 9.825,
+   "end": 13.993,
+   "words": [
+    {
+     "text": "Because",
+     "start": 9.825,
+     "end": 10.111
+    },
+    {
+     "text": "the",
+     "start": 10.111,
+     "end": 10.257
+    },
+    {
+     "text": "code",
+     "start": 10.257,
+     "end": 10.438
+    },
+    {
+     "text": "doesn't",
+     "start": 10.438,
+     "end": 10.724
+    },
+    {
+     "text": "just",
+     "start": 10.724,
+     "end": 10.906
+    },
+    {
+     "text": "store",
+     "start": 10.906,
+     "end": 11.122
+    },
+    {
+     "text": "your",
+     "start": 11.122,
+     "end": 11.304
+    },
+    {
+     "text": "link.",
+     "start": 11.304,
+     "end": 11.59
+    },
+    {
+     "text": "It",
+     "start": 11.74,
+     "end": 11.888
+    },
+    {
+     "text": "adds",
+     "start": 11.888,
+     "end": 12.129
+    },
+    {
+     "text": "extra",
+     "start": 12.129,
+     "end": 12.416
+    },
+    {
+     "text": "check",
+     "start": 12.416,
+     "end": 12.704
+    },
+    {
+     "text": "blocks,",
+     "start": 12.704,
+     "end": 13.177
+    },
+    {
+     "text": "built",
+     "start": 13.177,
+     "end": 13.464
+    },
+    {
+     "text": "from",
+     "start": 13.464,
+     "end": 13.705
+    },
+    {
+     "text": "it.",
+     "start": 13.705,
+     "end": 13.993
+    }
+   ]
+  },
+  {
+   "id": "model",
+   "text": "Like keeping two numbers and their sum. Lose one, and the sum rebuilds it.",
+   "start": 14.343,
+   "end": 18.217,
+   "words": [
+    {
+     "text": "Like",
+     "start": 14.343,
+     "end": 14.556
+    },
+    {
+     "text": "keeping",
+     "start": 14.556,
+     "end": 14.892
+    },
+    {
+     "text": "two",
+     "start": 14.892,
+     "end": 15.064
+    },
+    {
+     "text": "numbers",
+     "start": 15.064,
+     "end": 15.4
+    },
+    {
+     "text": "and",
+     "start": 15.4,
+     "end": 15.573
+    },
+    {
+     "text": "their",
+     "start": 15.573,
+     "end": 15.827
+    },
+    {
+     "text": "sum.",
+     "start": 15.827,
+     "end": 16.122
+    },
+    {
+     "text": "Lose",
+     "start": 16.272,
+     "end": 16.522
+    },
+    {
+     "text": "one,",
+     "start": 16.522,
+     "end": 16.869
+    },
+    {
+     "text": "and",
+     "start": 16.869,
+     "end": 17.071
+    },
+    {
+     "text": "the",
+     "start": 17.071,
+     "end": 17.273
+    },
+    {
+     "text": "sum",
+     "start": 17.273,
+     "end": 17.476
+    },
+    {
+     "text": "rebuilds",
+     "start": 17.476,
+     "end": 17.919
+    },
+    {
+     "text": "it.",
+     "start": 17.919,
+     "end": 18.217
+    }
+   ]
+  },
+  {
+   "id": "climax",
+   "text": "So the scanner solves for every missing block, and the whole link comes back.",
+   "start": 18.617,
+   "end": 22.512,
+   "words": [
+    {
+     "text": "So",
+     "start": 18.617,
+     "end": 18.76
+    },
+    {
+     "text": "the",
+     "start": 18.76,
+     "end": 18.948
+    },
+    {
+     "text": "scanner",
+     "start": 18.948,
+     "end": 19.315
+    },
+    {
+     "text": "solves",
+     "start": 19.315,
+     "end": 19.637
+    },
+    {
+     "text": "for",
+     "start": 19.637,
+     "end": 19.825
+    },
+    {
+     "text": "every",
+     "start": 19.825,
+     "end": 20.103
+    },
+    {
+     "text": "missing",
+     "start": 20.103,
+     "end": 20.47
+    },
+    {
+     "text": "block,",
+     "start": 20.47,
+     "end": 20.881
+    },
+    {
+     "text": "and",
+     "start": 21.001,
+     "end": 21.187
+    },
+    {
+     "text": "the",
+     "start": 21.187,
+     "end": 21.372
+    },
+    {
+     "text": "whole",
+     "start": 21.372,
+     "end": 21.646
+    },
+    {
+     "text": "link",
+     "start": 21.646,
+     "end": 21.876
+    },
+    {
+     "text": "comes",
+     "start": 21.876,
+     "end": 22.15
+    },
+    {
+     "text": "back.",
+     "start": 22.15,
+     "end": 22.512
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "It never needed every square. Just enough clues.",
+   "start": 22.962,
+   "end": 26.02,
+   "words": [
+    {
+     "text": "It",
+     "start": 22.962,
+     "end": 23.117
+    },
+    {
+     "text": "never",
+     "start": 23.117,
+     "end": 23.415
+    },
+    {
+     "text": "needed",
+     "start": 23.415,
+     "end": 23.762
+    },
+    {
+     "text": "every",
+     "start": 23.762,
+     "end": 24.061
+    },
+    {
+     "text": "square.",
+     "start": 24.061,
+     "end": 24.553
+    },
+    {
+     "text": "Just",
+     "start": 24.753,
+     "end": 25.058
+    },
+    {
+     "text": "enough",
+     "start": 25.058,
+     "end": 25.48
+    },
+    {
+     "text": "clues.",
+     "start": 25.48,
+     "end": 26.02
+    }
+   ]
+  }
+ ]
+}

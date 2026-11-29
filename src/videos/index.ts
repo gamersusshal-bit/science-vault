@@ -84,6 +84,12 @@ import noiseCancelScript from "../../videos/noise-cancel/script.json";
 import { InterestOnInterest } from "./interestOnInterest/InterestOnInterest";
 import interestOnInterestTimeline from "../../videos/interest-on-interest/timeline.json";
 import interestOnInterestScript from "../../videos/interest-on-interest/script.json";
+import { QrTorn } from "./qrTorn/QrTorn";
+import qrTornTimeline from "../../videos/qr-torn/timeline.json";
+import qrTornScript from "../../videos/qr-torn/script.json";
+import { PriceJump } from "./priceJump/PriceJump";
+import priceJumpTimeline from "../../videos/price-jump/timeline.json";
+import priceJumpScript from "../../videos/price-jump/script.json";
 import { GpsListeningLong } from "./gpsListeningLong/GpsListeningLong";
 import gpsListeningLongTimeline from "../../videos/gps-listening-long/timeline.json";
 import gpsListeningLongScript from "../../videos/gps-listening-long/script.json";
@@ -127,4 +133,6 @@ export const VIDEOS: { id: string; component: React.FC; duration: number; timeli
   { id: "noise-cancel", component: NoiseCancel, duration: noiseCancelTimeline.duration, thumb: noiseCancelScript.thumb },
   { id: "interest-on-interest", component: InterestOnInterest, duration: interestOnInterestTimeline.duration, thumb: interestOnInterestScript.thumb },
   { id: "gps-listening-long", component: GpsListeningLong, duration: gpsListeningLongTimeline.duration, thumb: gpsListeningLongScript.thumb, width: 1920, height: 1080 },
+  { id: "qr-torn", component: QrTorn, duration: qrTornTimeline.duration, thumb: qrTornScript.thumb },
+  { id: "price-jump", component: PriceJump, duration: priceJumpTimeline.duration, thumb: priceJumpScript.thumb },
 ];

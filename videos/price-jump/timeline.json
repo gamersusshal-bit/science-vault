@@ -1,0 +1,452 @@
+{
+ "slug": "price-jump",
+ "fps": 30,
+ "duration": 26.895,
+ "beats": {
+  "drop": 0.378,
+  "hit": 18.415
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "No news today. So why did this price just jump?",
+   "start": 0.2,
+   "end": 3.124,
+   "words": [
+    {
+     "text": "No",
+     "start": 0.2,
+     "end": 0.378
+    },
+    {
+     "text": "news",
+     "start": 0.378,
+     "end": 0.668
+    },
+    {
+     "text": "today.",
+     "start": 0.668,
+     "end": 1.181
+    },
+    {
+     "text": "So",
+     "start": 1.381,
+     "end": 1.534
+    },
+    {
+     "text": "why",
+     "start": 1.534,
+     "end": 1.735
+    },
+    {
+     "text": "did",
+     "start": 1.735,
+     "end": 1.936
+    },
+    {
+     "text": "this",
+     "start": 1.936,
+     "end": 2.185
+    },
+    {
+     "text": "price",
+     "start": 2.185,
+     "end": 2.482
+    },
+    {
+     "text": "just",
+     "start": 2.482,
+     "end": 2.731
+    },
+    {
+     "text": "jump?",
+     "start": 2.731,
+     "end": 3.124
+    }
+   ]
+  },
+  {
+   "id": "meter",
+   "text": "Watch one order push it to one hundred and four.",
+   "start": 3.574,
+   "end": 6.223,
+   "words": [
+    {
+     "text": "Watch",
+     "start": 3.574,
+     "end": 3.88
+    },
+    {
+     "text": "one",
+     "start": 3.88,
+     "end": 4.088
+    },
+    {
+     "text": "order",
+     "start": 4.088,
+     "end": 4.395
+    },
+    {
+     "text": "push",
+     "start": 4.395,
+     "end": 4.652
+    },
+    {
+     "text": "it",
+     "start": 4.652,
+     "end": 4.81
+    },
+    {
+     "text": "to",
+     "start": 4.89,
+     "end": 5.042
+    },
+    {
+     "text": "one",
+     "start": 5.042,
+     "end": 5.242
+    },
+    {
+     "text": "hundred",
+     "start": 5.242,
+     "end": 5.633
+    },
+    {
+     "text": "and",
+     "start": 5.633,
+     "end": 5.833
+    },
+    {
+     "text": "four.",
+     "start": 5.833,
+     "end": 6.223
+    }
+   ]
+  },
+  {
+   "id": "book",
+   "text": "The price you see is just the last trade. Sellers wait in line, cheapest first.",
+   "start": 6.573,
+   "end": 10.835,
+   "words": [
+    {
+     "text": "The",
+     "start": 6.573,
+     "end": 6.759
+    },
+    {
+     "text": "price",
+     "start": 6.759,
+     "end": 7.032
+    },
+    {
+     "text": "you",
+     "start": 7.032,
+     "end": 7.218
+    },
+    {
+     "text": "see",
+     "start": 7.218,
+     "end": 7.403
+    },
+    {
+     "text": "is",
+     "start": 7.403,
+     "end": 7.545
+    },
+    {
+     "text": "just",
+     "start": 7.545,
+     "end": 7.774
+    },
+    {
+     "text": "the",
+     "start": 7.774,
+     "end": 7.96
+    },
+    {
+     "text": "last",
+     "start": 7.96,
+     "end": 8.189
+    },
+    {
+     "text": "trade.",
+     "start": 8.189,
+     "end": 8.595
+    },
+    {
+     "text": "Sellers",
+     "start": 8.745,
+     "end": 9.142
+    },
+    {
+     "text": "wait",
+     "start": 9.142,
+     "end": 9.394
+    },
+    {
+     "text": "in",
+     "start": 9.394,
+     "end": 9.548
+    },
+    {
+     "text": "line,",
+     "start": 9.548,
+     "end": 9.945
+    },
+    {
+     "text": "cheapest",
+     "start": 9.945,
+     "end": 10.39
+    },
+    {
+     "text": "first.",
+     "start": 10.39,
+     "end": 10.835
+    }
+   ]
+  },
+  {
+   "id": "small",
+   "text": "A small order buys from the cheapest seller. The price stays put.",
+   "start": 11.185,
+   "end": 14.496,
+   "words": [
+    {
+     "text": "A",
+     "start": 11.185,
+     "end": 11.276
+    },
+    {
+     "text": "small",
+     "start": 11.276,
+     "end": 11.534
+    },
+    {
+     "text": "order",
+     "start": 11.534,
+     "end": 11.791
+    },
+    {
+     "text": "buys",
+     "start": 11.791,
+     "end": 12.007
+    },
+    {
+     "text": "from",
+     "start": 12.007,
+     "end": 12.223
+    },
+    {
+     "text": "the",
+     "start": 12.223,
+     "end": 12.398
+    },
+    {
+     "text": "cheapest",
+     "start": 12.398,
+     "end": 12.78
+    },
+    {
+     "text": "seller.",
+     "start": 12.78,
+     "end": 13.204
+    },
+    {
+     "text": "The",
+     "start": 13.324,
+     "end": 13.53
+    },
+    {
+     "text": "price",
+     "start": 13.53,
+     "end": 13.836
+    },
+    {
+     "text": "stays",
+     "start": 13.836,
+     "end": 14.141
+    },
+    {
+     "text": "put.",
+     "start": 14.141,
+     "end": 14.496
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "text": "But this order wants more shares than that seller has.",
+   "start": 14.896,
+   "end": 17.778,
+   "words": [
+    {
+     "text": "But",
+     "start": 14.896,
+     "end": 15.096
+    },
+    {
+     "text": "this",
+     "start": 15.096,
+     "end": 15.343
+    },
+    {
+     "text": "order",
+     "start": 15.343,
+     "end": 15.638
+    },
+    {
+     "text": "wants",
+     "start": 15.638,
+     "end": 15.933
+    },
+    {
+     "text": "more",
+     "start": 15.933,
+     "end": 16.181
+    },
+    {
+     "text": "shares",
+     "start": 16.181,
+     "end": 16.523
+    },
+    {
+     "text": "than",
+     "start": 16.603,
+     "end": 16.85
+    },
+    {
+     "text": "that",
+     "start": 16.85,
+     "end": 17.096
+    },
+    {
+     "text": "seller",
+     "start": 17.096,
+     "end": 17.437
+    },
+    {
+     "text": "has.",
+     "start": 17.437,
+     "end": 17.778
+    }
+   ]
+  },
+  {
+   "id": "climax",
+   "text": "So it climbs the line, paying each pricier seller, until it's filled.",
+   "start": 18.128,
+   "end": 21.824,
+   "words": [
+    {
+     "text": "So",
+     "start": 18.128,
+     "end": 18.271
+    },
+    {
+     "text": "it",
+     "start": 18.271,
+     "end": 18.415
+    },
+    {
+     "text": "climbs",
+     "start": 18.415,
+     "end": 18.737
+    },
+    {
+     "text": "the",
+     "start": 18.737,
+     "end": 18.925
+    },
+    {
+     "text": "line,",
+     "start": 18.925,
+     "end": 19.292
+    },
+    {
+     "text": "paying",
+     "start": 19.412,
+     "end": 19.743
+    },
+    {
+     "text": "each",
+     "start": 19.743,
+     "end": 19.982
+    },
+    {
+     "text": "pricier",
+     "start": 19.982,
+     "end": 20.36
+    },
+    {
+     "text": "seller,",
+     "start": 20.36,
+     "end": 20.829
+    },
+    {
+     "text": "until",
+     "start": 20.829,
+     "end": 21.115
+    },
+    {
+     "text": "it's",
+     "start": 21.115,
+     "end": 21.354
+    },
+    {
+     "text": "filled.",
+     "start": 21.354,
+     "end": 21.824
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "No news. The cheap shares just ran out.",
+   "start": 22.274,
+   "end": 25.095,
+   "words": [
+    {
+     "text": "No",
+     "start": 22.274,
+     "end": 22.505
+    },
+    {
+     "text": "news.",
+     "start": 22.505,
+     "end": 23.098
+    },
+    {
+     "text": "The",
+     "start": 23.348,
+     "end": 23.563
+    },
+    {
+     "text": "cheap",
+     "start": 23.563,
+     "end": 23.88
+    },
+    {
+     "text": "shares",
+     "start": 23.88,
+     "end": 24.247
+    },
+    {
+     "text": "just",
+     "start": 24.247,
+     "end": 24.513
+    },
+    {
+     "text": "ran",
+     "start": 24.513,
+     "end": 24.727
+    },
+    {
+     "text": "out.",
+     "start": 24.727,
+     "end": 25.095
+    }
+   ]
+  }
+ ]
+}
