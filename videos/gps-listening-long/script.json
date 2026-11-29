@@ -1,0 +1,717 @@
+{
+  "slug": "gps-listening-long",
+  "title": "How GPS Really Finds You: Four Clocks, Einstein and Your Phone",
+  "format": "long",
+  "voice": "af_heart",
+  "series": "How It Works",
+  "field": "tech: internet and phones",
+  "related_shorts": [
+    "gps-listening",
+    "card-tap"
+  ],
+  "pick_reason": "Tech/finance Shorts of the last 7 days: gps-listening, card-tap, noise-cancel, interest-on-interest. None has public view data (none was scheduled: vidIQ posting tools were unavailable), so picked by most to add: GPS goes deeper into the fourth-satellite clock trick, relativity, multipath and assisted GPS, other GNSS incl. India's NavIC, and GPS as the world's timing source (which ties back to card-tap's payments world).",
+  "simplified": "Simplified model: drawn in 2D (circles for spheres), satellites, orbits and distances not to scale, signal travel slowed down; the relativity clocks exaggerate the drift; city multipath shown as one bounce; the error circle meter is illustrative.",
+  "hook_candidates": [
+    {
+      "text": "Four clocks in space just found you. Your phone never said a word.",
+      "scores": {
+        "under_12_words": 1,
+        "visible_event": 2,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 11,
+      "chosen": true
+    },
+    {
+      "text": "Your blue dot just jumped across the street. Here's why.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 1,
+        "true_as_worded": 2
+      },
+      "total": 10
+    },
+    {
+      "text": "Watch this clock. A millionth of a second off, and you're lost.",
+      "scores": {
+        "under_12_words": 1,
+        "visible_event": 2,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 1,
+        "true_as_worded": 1
+      },
+      "total": 8
+    },
+    {
+      "text": "Two dozen satellites are shouting the time. Your phone only listens.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 1,
+        "question_open": 1,
+        "about_this": 1,
+        "concrete_start": 1,
+        "true_as_worded": 2
+      },
+      "total": 8
+    },
+    {
+      "text": "This map works only because Einstein was right. Watch.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 1,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 1,
+        "true_as_worded": 2
+      },
+      "total": 10
+    }
+  ],
+  "hook_note": "Top scorer is 13 words over two sentences (11 + ... read as two beats); the question 'how?' stays open until chapter 2. Spoken length checked in the timeline.",
+  "beats": {
+    "drop": {
+      "line": "hook",
+      "word": "found"
+    },
+    "hit": {
+      "line": "climax",
+      "word": "meet"
+    }
+  },
+  "chapters": [
+    {
+      "title": "Intro",
+      "line": "hook"
+    },
+    {
+      "title": "What the satellites actually send",
+      "line": "q1"
+    },
+    {
+      "title": "Why your phone needs four",
+      "line": "q2"
+    },
+    {
+      "title": "Why GPS needs Einstein",
+      "line": "q3"
+    },
+    {
+      "title": "Why your dot jumps, and how it finds you fast",
+      "line": "q4"
+    },
+    {
+      "title": "GPS is also the world's clock",
+      "line": "q5"
+    },
+    {
+      "title": "Putting it all together",
+      "line": "climax"
+    }
+  ],
+  "lines": [
+    {
+      "id": "hook",
+      "parts": [
+        {
+          "text": "Four clocks in space just found you.",
+          "speed": 1.0,
+          "pause": 0.2
+        },
+        {
+          "text": "Your phone never said a word.",
+          "speed": 0.92,
+          "pause": 0.5
+        }
+      ]
+    },
+    {
+      "id": "meter",
+      "parts": [
+        {
+          "text": "Watch this circle.",
+          "speed": 1.0,
+          "pause": 0.15
+        },
+        {
+          "text": "Right now it covers the whole planet.",
+          "speed": 1.0,
+          "pause": 0.2
+        },
+        {
+          "text": "By the end, it has to shrink to within about five metres of you.",
+          "speed": 0.97,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "promise",
+      "parts": [
+        {
+          "text": "And on the way, you'll see why these satellites only work because of Einstein,",
+          "speed": 1.0,
+          "pause": 0.15
+        },
+        {
+          "text": "and why your bank, your mobile network and the power grid all quietly lean on them.",
+          "speed": 0.98,
+          "pause": 0.6
+        }
+      ]
+    },
+    {
+      "id": "q1",
+      "parts": [
+        {
+          "text": "So what are these satellites actually sending?",
+          "speed": 0.96,
+          "pause": 0.45
+        }
+      ]
+    },
+    {
+      "id": "orbit",
+      "parts": [
+        {
+          "text": "Two dozen or more of them circle the Earth, twice a day, about twenty thousand kilometres up.",
+          "speed": 1.0,
+          "pause": 0.3
+        }
+      ]
+    },
+    {
+      "id": "broadcast",
+      "parts": [
+        {
+          "text": "Each one carries atomic clocks, and over and over, it broadcasts just two things.",
+          "speed": 1.0,
+          "pause": 0.2
+        },
+        {
+          "text": "The exact time, and where it is.",
+          "speed": 0.95,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "nomap",
+      "parts": [
+        {
+          "text": "No maps. No pictures. Nothing about you.",
+          "speed": 0.96,
+          "pause": 0.25
+        },
+        {
+          "text": "Just a clock reading, sent at the speed of light.",
+          "speed": 0.98,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "travel",
+      "parts": [
+        {
+          "text": "From that height, the signal takes about a fifteenth of a second to arrive.",
+          "speed": 1.0,
+          "pause": 0.2
+        },
+        {
+          "text": "So it lands a little late.",
+          "speed": 0.94,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "distance",
+      "parts": [
+        {
+          "text": "Your phone compares that time stamp with its own clock.",
+          "speed": 1.0,
+          "pause": 0.2
+        },
+        {
+          "text": "The delay, times the speed of light, is your distance from that satellite.",
+          "speed": 0.98,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "sphere",
+      "parts": [
+        {
+          "text": "So you're somewhere on a giant shell around it.",
+          "speed": 1.0,
+          "pause": 0.2
+        },
+        {
+          "text": "One satellite can't narrow it down any further.",
+          "speed": 0.96,
+          "pause": 0.5
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "parts": [
+        {
+          "text": "So why does your phone need four satellites, and not one?",
+          "speed": 0.96,
+          "pause": 0.45
+        }
+      ]
+    },
+    {
+      "id": "cross",
+      "parts": [
+        {
+          "text": "Add a second satellite, and the two shells cross in a ring.",
+          "speed": 1.0,
+          "pause": 0.2
+        },
+        {
+          "text": "A third cuts that ring down to two points, and one of them is far out in space.",
+          "speed": 1.0,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "catch",
+      "parts": [
+        {
+          "text": "That should be enough.",
+          "speed": 0.98,
+          "pause": 0.2
+        },
+        {
+          "text": "But here's the catch.",
+          "speed": 0.9,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "quartz",
+      "parts": [
+        {
+          "text": "Your phone's clock is cheap quartz, not atomic.",
+          "speed": 1.0,
+          "pause": 0.2
+        },
+        {
+          "text": "If it's off by just one millionth of a second, every distance is wrong by three hundred metres.",
+          "speed": 0.97,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "miss",
+      "parts": [
+        {
+          "text": "Watch the rings swell, and miss each other.",
+          "speed": 0.96,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "unknown",
+      "parts": [
+        {
+          "text": "So the phone treats its own clock error as one more unknown.",
+          "speed": 1.0,
+          "pause": 0.2
+        },
+        {
+          "text": "Three for where you are, one for the time.",
+          "speed": 0.97,
+          "pause": 0.2
+        },
+        {
+          "text": "Four unknowns, four satellites.",
+          "speed": 0.95,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "snap",
+      "parts": [
+        {
+          "text": "Solve them together, and the rings snap to one point.",
+          "speed": 0.97,
+          "pause": 0.2
+        },
+        {
+          "text": "Your phone just corrected its clock, and found you, in the same step.",
+          "speed": 0.96,
+          "pause": 0.5
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "parts": [
+        {
+          "text": "But the clocks up in the sky have a problem of their own.",
+          "speed": 0.96,
+          "pause": 0.45
+        }
+      ]
+    },
+    {
+      "id": "gravity",
+      "parts": [
+        {
+          "text": "Up there, gravity is weaker, and Einstein showed that weaker gravity makes time run faster.",
+          "speed": 1.0,
+          "pause": 0.2
+        },
+        {
+          "text": "About forty-five millionths of a second faster, every day.",
+          "speed": 0.96,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "speed",
+      "parts": [
+        {
+          "text": "But the satellites also race along at almost four kilometres every second,",
+          "speed": 1.0,
+          "pause": 0.15
+        },
+        {
+          "text": "and speed makes time run slower, by about seven.",
+          "speed": 0.96,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "net",
+      "parts": [
+        {
+          "text": "Add them up, and the clocks in orbit gain about thirty-eight millionths of a second a day.",
+          "speed": 0.98,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "drift",
+      "parts": [
+        {
+          "text": "Left alone, that would push your position off by more than eleven kilometres, in a single day.",
+          "speed": 0.97,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "tune",
+      "parts": [
+        {
+          "text": "So before launch, each clock is tuned to tick very slightly slow,",
+          "speed": 1.0,
+          "pause": 0.15
+        },
+        {
+          "text": "so that in orbit, it keeps exactly the right time.",
+          "speed": 0.96,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "relativity",
+      "parts": [
+        {
+          "text": "Every time you check a map, you're using relativity.",
+          "speed": 0.94,
+          "pause": 0.5
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "parts": [
+        {
+          "text": "So why does your blue dot sometimes jump across the street?",
+          "speed": 0.96,
+          "pause": 0.45
+        }
+      ]
+    },
+    {
+      "id": "open",
+      "parts": [
+        {
+          "text": "Under open sky, a phone is typically accurate to about five metres.",
+          "speed": 1.0,
+          "pause": 0.3
+        }
+      ]
+    },
+    {
+      "id": "bounce",
+      "parts": [
+        {
+          "text": "But in a city, signals bounce off glass and concrete before they reach you.",
+          "speed": 1.0,
+          "pause": 0.2
+        },
+        {
+          "text": "A bounced signal takes the long way, so that satellite seems farther away.",
+          "speed": 0.97,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "air",
+      "parts": [
+        {
+          "text": "Buildings block some satellites completely, and the air high above slows every signal a little.",
+          "speed": 1.0,
+          "pause": 0.2
+        },
+        {
+          "text": "Each error stretches a ring.",
+          "speed": 0.95,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "dual",
+      "parts": [
+        {
+          "text": "Better receivers listen on two frequencies.",
+          "speed": 1.0,
+          "pause": 0.2
+        },
+        {
+          "text": "The atmosphere bends them differently, so comparing the two corrects much of that delay.",
+          "speed": 0.98,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "slow",
+      "parts": [
+        {
+          "text": "There's a slow part, too.",
+          "speed": 0.98,
+          "pause": 0.2
+        },
+        {
+          "text": "The satellites send their data at just fifty bits per second.",
+          "speed": 0.98,
+          "pause": 0.2
+        },
+        {
+          "text": "Collecting the full almanac takes twelve and a half minutes.",
+          "speed": 0.96,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "assist",
+      "parts": [
+        {
+          "text": "Your phone skips most of that wait.",
+          "speed": 1.0,
+          "pause": 0.2
+        },
+        {
+          "text": "It gets the satellite data another way, ahead of time.",
+          "speed": 0.98,
+          "pause": 0.2
+        },
+        {
+          "text": "That's assisted GPS, and it's why your dot appears in seconds.",
+          "speed": 0.97,
+          "pause": 0.5
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "parts": [
+        {
+          "text": "And today, GPS isn't the only system up there.",
+          "speed": 0.97,
+          "pause": 0.3
+        }
+      ]
+    },
+    {
+      "id": "systems",
+      "parts": [
+        {
+          "text": "Europe runs Galileo, Russia runs GLONASS, and China runs BeiDou.",
+          "speed": 1.0,
+          "pause": 0.2
+        },
+        {
+          "text": "India has its own regional system, NavIC, and Japan has one too.",
+          "speed": 0.98,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "strange",
+      "parts": [
+        {
+          "text": "But here's the strange part.",
+          "speed": 0.9,
+          "pause": 0.25
+        },
+        {
+          "text": "GPS is also the world's clock.",
+          "speed": 0.92,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "hundred",
+      "parts": [
+        {
+          "text": "With it, anyone can know the time to within a hundred billionths of a second,",
+          "speed": 0.98,
+          "pause": 0.15
+        },
+        {
+          "text": "without owning an atomic clock.",
+          "speed": 0.96,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "uses",
+      "parts": [
+        {
+          "text": "Mobile networks use it to keep their towers in sync.",
+          "speed": 1.0,
+          "pause": 0.2
+        },
+        {
+          "text": "Power companies put it in substations.",
+          "speed": 1.0,
+          "pause": 0.2
+        },
+        {
+          "text": "Major banks use it to time-stamp transactions.",
+          "speed": 0.98,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "tap",
+      "parts": [
+        {
+          "text": "So the moment you tap your card could be stamped with a time that came from space.",
+          "speed": 0.97,
+          "pause": 0.5
+        }
+      ]
+    },
+    {
+      "id": "climax",
+      "parts": [
+        {
+          "text": "Now put it all together.",
+          "speed": 0.95,
+          "pause": 0.25
+        },
+        {
+          "text": "Four clocks, each one tuned for Einstein, each signal arriving a little late.",
+          "speed": 0.98,
+          "pause": 0.2
+        },
+        {
+          "text": "Your phone listens, solves for the time,",
+          "speed": 0.95,
+          "pause": 0.2
+        },
+        {
+          "text": "and the rings meet.",
+          "speed": 0.88,
+          "pause": 0.6,
+          "tts": "and the rings... meet!"
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "parts": [
+        {
+          "text": "Four clocks in space found you.",
+          "speed": 0.92,
+          "pause": 0.2
+        },
+        {
+          "text": "And you never said a word.",
+          "speed": 0.86,
+          "pause": 0.5
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "parts": [
+        {
+          "text": "For the thirty-second version of more ideas like this, follow How It Works.",
+          "speed": 1.0,
+          "pause": 0.0
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "Receive-only: GPS 'was to be a passive system, which ruled out any transmissions from the users'. Penn State GEOG 862, NAVSTAR GPS, https://courses.ems.psu.edu/geog862/node/1768 (verified for the gps-listening Short, 2026-11-27).",
+    "Constellation: 'a 24-slot arrangement ensures users can view at least four satellites from virtually any point on the planet'; 'approximately 20,200 km'; 'Each satellite circles the Earth twice a day'; six orbital planes. GPS.gov Space Segment, https://www.gps.gov/systems/gps/space (spoken as 'two dozen or more', 'about twenty thousand kilometres').",
+    "Satellites broadcast time and position, carry atomic clocks, receiver uses travel time: NASA SCaN, What is GPS?, https://www.nasa.gov/general/what-is-gps/ ; 'Each GPS satellite contains multiple atomic clocks', GPS.gov Timing, https://www.gps.gov/applications/timing",
+    "Travel time 'about a fifteenth of a second': 20,200 km / 299,792 km/s = 0.067 s for a satellite overhead (longer for one near the horizon). Computed from GPS.gov altitude and the SI speed of light.",
+    "Distance = speed of light x time difference; four ranges needed for a 3D fix, receiver clock error eliminated by solving with an extra satellite: Penn State, Nature of Geographic Information, 17. Satellite Ranging, https://courses.ems.psu.edu/natureofgeoinfo/web/node/1796 and 19. User Equivalent Range Errors, https://courses.ems.psu.edu/natureofgeoinfo/web/node/1798",
+    "One microsecond = about 300 m: 299,792,458 m/s x 1e-6 s = 299.8 m.",
+    "Relativity: satellite clocks run faster 'by about 45 microseconds a day' (gravity), slower 'by about 7 microseconds a day' (speed), net 'faster by about 38 microseconds a day'; 'their frequencies are set to 10.22999999543 MHz before they are launched'. Penn State GEOG 862, The Satellite Clock, https://courses.ems.psu.edu/geog862/node/1714",
+    "Uncorrected: 'satellite clock errors building up in just one day would cause navigational errors of more than 11 km'. N. Ashby, Relativity and the Global Positioning System, Physics Today 55(5), 2002, https://physicstoday.aip.org/features/relativity-and-the-global-positioning-system",
+    "Orbital speed 'almost four kilometres every second': circumference 2 x pi x (6,371 + 20,200) km in 11 h 58 min (period, Ashby 2002) = 3.87 km/s.",
+    "Smartphone accuracy and errors: 'GPS-enabled smartphones are typically accurate to within a 4.9 m (16 ft.) radius under open sky'; 'accuracy worsens near buildings, bridges, and trees'; 'Signals reflected off buildings or walls (\"multipath\")'; blockage; atmospheric conditions; 'Using two GPS frequencies improves accuracy by correcting signal distortions caused by Earth's atmosphere'; 'High-end users boost GPS accuracy with dual-frequency receivers'. GPS.gov, GPS Accuracy, https://www.gps.gov/gps-accuracy (node/70).",
+    "Data rate and almanac: LNAV message 'at 50 bps'; 'the transmission of the full navigation message takes 25 x 30 seconds = 12.5 minutes'. ESA Navipedia, GPS Navigation Message, https://gssc.esa.int/navipedia/index.php/GPS_Navigation_Message ; 'The period needed to receive the full information is 12.5 minutes'; hot start 'from 1/2 to 20 seconds'. Penn State GEOG 862, https://courses.ems.psu.edu/geog862/node/1739",
+    "Assisted GPS: almanac 'obtained via other means, e.g. through Assisted GNSS'. ESA Navipedia, TTFF, https://gssc.esa.int/navipedia/index.php/TTFF",
+    "Other systems: 'four global systems viz., GPS from USA, GLONASS from Russia, Galileo from European Union and BeiDou from China' and 'two regional systems viz., NavIC from India and QZSS from Japan'. ISRO, NavIC, https://www.isro.gov.in/Navic.html",
+    "Timing: 'determine the time to within 100 billionths of a second, without the cost of owning and operating atomic clocks'; 'wireless telephone and data networks use GPS time to keep all of their base stations in perfect synchronization'; GPS time synchronization devices 'in power plants and substations'; 'Major financial institutions use GPS to obtain precise time for setting internal clocks used to create financial transaction timestamps'. GPS.gov Timing, https://www.gps.gov/applications/timing (card-tap line hedged with 'could')."
+  ],
+  "description_extra": "",
+  "comment_question": "Where has your map put you in completely the wrong place?",
+  "thumb": {
+    "at": 239.5,
+    "text": [
+      "4 CLOCKS",
+      "FOUND YOU"
+    ],
+    "accent": "#c6ff4f"
+  }
+}

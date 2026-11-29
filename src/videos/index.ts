@@ -84,6 +84,9 @@ import noiseCancelScript from "../../videos/noise-cancel/script.json";
 import { InterestOnInterest } from "./interestOnInterest/InterestOnInterest";
 import interestOnInterestTimeline from "../../videos/interest-on-interest/timeline.json";
 import interestOnInterestScript from "../../videos/interest-on-interest/script.json";
+import { GpsListeningLong } from "./gpsListeningLong/GpsListeningLong";
+import gpsListeningLongTimeline from "../../videos/gps-listening-long/timeline.json";
+import gpsListeningLongScript from "../../videos/gps-listening-long/script.json";
 import type { ThumbSpec } from "../primitives/Thumbnail";
 
 /**
@@ -123,4 +126,5 @@ export const VIDEOS: { id: string; component: React.FC; duration: number; timeli
   { id: "card-tap", component: CardTap, duration: cardTapTimeline.duration, thumb: cardTapScript.thumb },
   { id: "noise-cancel", component: NoiseCancel, duration: noiseCancelTimeline.duration, thumb: noiseCancelScript.thumb },
   { id: "interest-on-interest", component: InterestOnInterest, duration: interestOnInterestTimeline.duration, thumb: interestOnInterestScript.thumb },
+  { id: "gps-listening-long", component: GpsListeningLong, duration: gpsListeningLongTimeline.duration, thumb: gpsListeningLongScript.thumb, width: 1920, height: 1080 },
 ];
