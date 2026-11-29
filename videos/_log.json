@@ -527,6 +527,31 @@
    "url": null,
    "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/interest-on-interest.mp4",
    "note": "Rendered and passed all gates on 2026-11-28, but NOT scheduled: in this scheduled run the vidIQ server again exposed none of the upload/draft/schedule tools (only vidiq_media_upscale, vidiq_compose_update, vidiq_x_trending_post_search). Public MP4 on the renders branch; thumbnail on main."
+  },
+  {
+   "date": "2026-11-29",
+   "slug": "gps-listening-long",
+   "title": "How GPS Really Finds You: Four Clocks, Einstein and Your Phone",
+   "field": "tech: internet and phones",
+   "series": "How It Works",
+   "format": "long",
+   "related_shorts": [
+    "gps-listening",
+    "card-tap"
+   ],
+   "voice": "af_heart",
+   "fizz": false,
+   "duration_s": 248.4,
+   "category_id": 27,
+   "hero_visual": "16:9 strip of seven worlds the camera pans across: orbit cold open with error-circle meter (whole planet -> 5 m), one satellite broadcasting time packets with travel stopwatch, violet ring map (two shells -> edge-on ring, swelling rings that miss, X/Y/Z/CLOCK unknowns, snap), relativity bars (+45/-7/+38 us/day) with 11 km drift ring and 10.22999999543 MHz tuning, dusk city with multipath bounce, ionosphere band, dual-frequency waves, 50 bps almanac vs assisted GPS bars, globe of GNSS orbits with NavIC/QZSS, world clock feeding towers/substations/banks and a card tap receipt, finale rings meeting",
+   "status": "not_scheduled",
+   "publish_at": null,
+   "postId": null,
+   "revision": null,
+   "url": null,
+   "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders-long/gps-listening-long.mp4",
+   "thumbnail_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/main/thumbs/gps-listening-long.jpg",
+   "note": "Rendered and passed all gates on 2026-11-29 (check PASS 248.4 s, -14.1 LUFS; one fix round for low motion in the ring-map and city chapters), but NOT scheduled: in this scheduled run the vidIQ server again exposed none of the upload/draft/schedule tools (only vidiq_compose_update, vidiq_media_upscale, vidiq_x_trending_post_search). Public MP4 on renders-long; thumbnail on main."
   }
  ]
 }
