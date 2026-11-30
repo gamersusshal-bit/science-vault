@@ -1,0 +1,482 @@
+{
+ "slug": "glove-touch",
+ "fps": 30,
+ "duration": 30.176,
+ "beats": {
+  "drop": 0.506,
+  "hit": 23.685
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Same press, same spot. Why does your glove do nothing?",
+   "start": 0.2,
+   "end": 3.551,
+   "words": [
+    {
+     "text": "Same",
+     "start": 0.2,
+     "end": 0.506
+    },
+    {
+     "text": "press,",
+     "start": 0.506,
+     "end": 1.049
+    },
+    {
+     "text": "same",
+     "start": 1.049,
+     "end": 1.355
+    },
+    {
+     "text": "spot.",
+     "start": 1.355,
+     "end": 1.838
+    },
+    {
+     "text": "Why",
+     "start": 2.038,
+     "end": 2.219
+    },
+    {
+     "text": "does",
+     "start": 2.219,
+     "end": 2.442
+    },
+    {
+     "text": "your",
+     "start": 2.442,
+     "end": 2.666
+    },
+    {
+     "text": "glove",
+     "start": 2.666,
+     "end": 2.932
+    },
+    {
+     "text": "do",
+     "start": 2.932,
+     "end": 3.07
+    },
+    {
+     "text": "nothing?",
+     "start": 3.07,
+     "end": 3.551
+    }
+   ]
+  },
+  {
+   "id": "meter",
+   "text": "Watch this bar. A touch counts only past the line.",
+   "start": 4.001,
+   "end": 6.908,
+   "words": [
+    {
+     "text": "Watch",
+     "start": 4.001,
+     "end": 4.325
+    },
+    {
+     "text": "this",
+     "start": 4.325,
+     "end": 4.596
+    },
+    {
+     "text": "bar.",
+     "start": 4.596,
+     "end": 4.971
+    },
+    {
+     "text": "A",
+     "start": 5.091,
+     "end": 5.195
+    },
+    {
+     "text": "touch",
+     "start": 5.195,
+     "end": 5.489
+    },
+    {
+     "text": "counts",
+     "start": 5.489,
+     "end": 5.83
+    },
+    {
+     "text": "only",
+     "start": 5.83,
+     "end": 6.076
+    },
+    {
+     "text": "past",
+     "start": 6.076,
+     "end": 6.322
+    },
+    {
+     "text": "the",
+     "start": 6.322,
+     "end": 6.52
+    },
+    {
+     "text": "line.",
+     "start": 6.52,
+     "end": 6.908
+    }
+   ]
+  },
+  {
+   "id": "test",
+   "text": "Bare finger: it jumps past. Glove: barely moves.",
+   "start": 7.258,
+   "end": 10.606,
+   "words": [
+    {
+     "text": "Bare",
+     "start": 7.258,
+     "end": 7.526
+    },
+    {
+     "text": "finger:",
+     "start": 7.526,
+     "end": 8.052
+    },
+    {
+     "text": "it",
+     "start": 8.052,
+     "end": 8.217
+    },
+    {
+     "text": "jumps",
+     "start": 8.217,
+     "end": 8.536
+    },
+    {
+     "text": "past.",
+     "start": 8.536,
+     "end": 8.958
+    },
+    {
+     "text": "Glove:",
+     "start": 9.208,
+     "end": 9.711
+    },
+    {
+     "text": "barely",
+     "start": 9.711,
+     "end": 10.104
+    },
+    {
+     "text": "moves.",
+     "start": 10.104,
+     "end": 10.606
+    }
+   ]
+  },
+  {
+   "id": "grid",
+   "text": "Under the glass, a grid of wires holds a field at every crossing.",
+   "start": 11.006,
+   "end": 14.626,
+   "words": [
+    {
+     "text": "Under",
+     "start": 11.006,
+     "end": 11.319
+    },
+    {
+     "text": "the",
+     "start": 11.319,
+     "end": 11.53
+    },
+    {
+     "text": "glass,",
+     "start": 11.53,
+     "end": 11.994
+    },
+    {
+     "text": "a",
+     "start": 11.994,
+     "end": 12.105
+    },
+    {
+     "text": "grid",
+     "start": 12.105,
+     "end": 12.367
+    },
+    {
+     "text": "of",
+     "start": 12.367,
+     "end": 12.528
+    },
+    {
+     "text": "wires",
+     "start": 12.528,
+     "end": 12.841
+    },
+    {
+     "text": "holds",
+     "start": 12.901,
+     "end": 13.196
+    },
+    {
+     "text": "a",
+     "start": 13.196,
+     "end": 13.301
+    },
+    {
+     "text": "field",
+     "start": 13.301,
+     "end": 13.597
+    },
+    {
+     "text": "at",
+     "start": 13.597,
+     "end": 13.749
+    },
+    {
+     "text": "every",
+     "start": 13.749,
+     "end": 14.045
+    },
+    {
+     "text": "crossing.",
+     "start": 14.045,
+     "end": 14.626
+    }
+   ]
+  },
+  {
+   "id": "finger",
+   "text": "Your finger conducts, linked to the ground. It steals part of that field, and the chip feels the dip.",
+   "start": 14.976,
+   "end": 20.05,
+   "words": [
+    {
+     "text": "Your",
+     "start": 14.976,
+     "end": 15.197
+    },
+    {
+     "text": "finger",
+     "start": 15.197,
+     "end": 15.503
+    },
+    {
+     "text": "conducts,",
+     "start": 15.503,
+     "end": 16.021
+    },
+    {
+     "text": "linked",
+     "start": 16.021,
+     "end": 16.326
+    },
+    {
+     "text": "to",
+     "start": 16.326,
+     "end": 16.462
+    },
+    {
+     "text": "the",
+     "start": 16.462,
+     "end": 16.641
+    },
+    {
+     "text": "ground.",
+     "start": 16.641,
+     "end": 17.074
+    },
+    {
+     "text": "It",
+     "start": 17.194,
+     "end": 17.336
+    },
+    {
+     "text": "steals",
+     "start": 17.336,
+     "end": 17.655
+    },
+    {
+     "text": "part",
+     "start": 17.655,
+     "end": 17.885
+    },
+    {
+     "text": "of",
+     "start": 17.885,
+     "end": 18.027
+    },
+    {
+     "text": "that",
+     "start": 18.027,
+     "end": 18.258
+    },
+    {
+     "text": "field,",
+     "start": 18.258,
+     "end": 18.666
+    },
+    {
+     "text": "and",
+     "start": 18.666,
+     "end": 18.852
+    },
+    {
+     "text": "the",
+     "start": 18.852,
+     "end": 19.038
+    },
+    {
+     "text": "chip",
+     "start": 19.038,
+     "end": 19.269
+    },
+    {
+     "text": "feels",
+     "start": 19.269,
+     "end": 19.544
+    },
+    {
+     "text": "the",
+     "start": 19.544,
+     "end": 19.73
+    },
+    {
+     "text": "dip.",
+     "start": 19.73,
+     "end": 20.05
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "text": "A glove can't conduct, so nothing changes. Conductive thread in the tip fixes it.",
+   "start": 20.45,
+   "end": 25.104,
+   "words": [
+    {
+     "text": "A",
+     "start": 20.45,
+     "end": 20.564
+    },
+    {
+     "text": "glove",
+     "start": 20.564,
+     "end": 20.888
+    },
+    {
+     "text": "can't",
+     "start": 20.888,
+     "end": 21.211
+    },
+    {
+     "text": "conduct,",
+     "start": 21.211,
+     "end": 21.796
+    },
+    {
+     "text": "so",
+     "start": 21.796,
+     "end": 21.963
+    },
+    {
+     "text": "nothing",
+     "start": 21.963,
+     "end": 22.391
+    },
+    {
+     "text": "changes.",
+     "start": 22.391,
+     "end": 22.975
+    },
+    {
+     "text": "Conductive",
+     "start": 23.175,
+     "end": 23.685
+    },
+    {
+     "text": "thread",
+     "start": 23.685,
+     "end": 24.012
+    },
+    {
+     "text": "in",
+     "start": 24.012,
+     "end": 24.158
+    },
+    {
+     "text": "the",
+     "start": 24.158,
+     "end": 24.349
+    },
+    {
+     "text": "tip",
+     "start": 24.349,
+     "end": 24.54
+    },
+    {
+     "text": "fixes",
+     "start": 24.54,
+     "end": 24.822
+    },
+    {
+     "text": "it.",
+     "start": 24.822,
+     "end": 25.104
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "The screen never felt your push. It felt you.",
+   "start": 25.554,
+   "end": 28.376,
+   "words": [
+    {
+     "text": "The",
+     "start": 25.554,
+     "end": 25.751
+    },
+    {
+     "text": "screen",
+     "start": 25.751,
+     "end": 26.088
+    },
+    {
+     "text": "never",
+     "start": 26.088,
+     "end": 26.379
+    },
+    {
+     "text": "felt",
+     "start": 26.379,
+     "end": 26.622
+    },
+    {
+     "text": "your",
+     "start": 26.622,
+     "end": 26.866
+    },
+    {
+     "text": "push.",
+     "start": 26.866,
+     "end": 27.25
+    },
+    {
+     "text": "It",
+     "start": 27.5,
+     "end": 27.68
+    },
+    {
+     "text": "felt",
+     "start": 27.68,
+     "end": 27.972
+    },
+    {
+     "text": "you.",
+     "start": 27.972,
+     "end": 28.376
+    }
+   ]
+  }
+ ]
+}

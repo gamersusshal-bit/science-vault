@@ -90,6 +90,12 @@ import qrTornScript from "../../videos/qr-torn/script.json";
 import { PriceJump } from "./priceJump/PriceJump";
 import priceJumpTimeline from "../../videos/price-jump/timeline.json";
 import priceJumpScript from "../../videos/price-jump/script.json";
+import { GloveTouch } from "./gloveTouch/GloveTouch";
+import gloveTouchTimeline from "../../videos/glove-touch/timeline.json";
+import gloveTouchScript from "../../videos/glove-touch/script.json";
+import { MoneyDoubled } from "./moneyDoubled/MoneyDoubled";
+import moneyDoubledTimeline from "../../videos/money-doubled/timeline.json";
+import moneyDoubledScript from "../../videos/money-doubled/script.json";
 import { GpsListeningLong } from "./gpsListeningLong/GpsListeningLong";
 import gpsListeningLongTimeline from "../../videos/gps-listening-long/timeline.json";
 import gpsListeningLongScript from "../../videos/gps-listening-long/script.json";
@@ -135,4 +141,6 @@ export const VIDEOS: { id: string; component: React.FC; duration: number; timeli
   { id: "gps-listening-long", component: GpsListeningLong, duration: gpsListeningLongTimeline.duration, thumb: gpsListeningLongScript.thumb, width: 1920, height: 1080 },
   { id: "qr-torn", component: QrTorn, duration: qrTornTimeline.duration, thumb: qrTornScript.thumb },
   { id: "price-jump", component: PriceJump, duration: priceJumpTimeline.duration, thumb: priceJumpScript.thumb },
+  { id: "glove-touch", component: GloveTouch, duration: gloveTouchTimeline.duration, thumb: gloveTouchScript.thumb },
+  { id: "money-doubled", component: MoneyDoubled, duration: moneyDoubledTimeline.duration, thumb: moneyDoubledScript.thumb },
 ];

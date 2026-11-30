@@ -1,0 +1,492 @@
+{
+ "slug": "money-doubled",
+ "fps": 30,
+ "duration": 31.454,
+ "beats": {
+  "drop": 1.04,
+  "hit": 16.245
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Everyone's money doubled. So why is nobody richer?",
+   "start": 0.2,
+   "end": 3.381,
+   "words": [
+    {
+     "text": "Everyone's",
+     "start": 0.2,
+     "end": 0.741
+    },
+    {
+     "text": "money",
+     "start": 0.741,
+     "end": 1.04
+    },
+    {
+     "text": "doubled.",
+     "start": 1.04,
+     "end": 1.581
+    },
+    {
+     "text": "So",
+     "start": 1.781,
+     "end": 1.964
+    },
+    {
+     "text": "why",
+     "start": 1.964,
+     "end": 2.204
+    },
+    {
+     "text": "is",
+     "start": 2.204,
+     "end": 2.387
+    },
+    {
+     "text": "nobody",
+     "start": 2.387,
+     "end": 2.798
+    },
+    {
+     "text": "richer?",
+     "start": 2.798,
+     "end": 3.381
+    }
+   ]
+  },
+  {
+   "id": "meter",
+   "text": "Watch this price tag. It's going to chase your money up.",
+   "start": 3.831,
+   "end": 6.896,
+   "words": [
+    {
+     "text": "Watch",
+     "start": 3.831,
+     "end": 4.149
+    },
+    {
+     "text": "this",
+     "start": 4.149,
+     "end": 4.415
+    },
+    {
+     "text": "price",
+     "start": 4.415,
+     "end": 4.732
+    },
+    {
+     "text": "tag.",
+     "start": 4.732,
+     "end": 5.1
+    },
+    {
+     "text": "It's",
+     "start": 5.2,
+     "end": 5.43
+    },
+    {
+     "text": "going",
+     "start": 5.43,
+     "end": 5.704
+    },
+    {
+     "text": "to",
+     "start": 5.704,
+     "end": 5.845
+    },
+    {
+     "text": "chase",
+     "start": 5.845,
+     "end": 6.119
+    },
+    {
+     "text": "your",
+     "start": 6.119,
+     "end": 6.349
+    },
+    {
+     "text": "money",
+     "start": 6.349,
+     "end": 6.623
+    },
+    {
+     "text": "up.",
+     "start": 6.623,
+     "end": 6.896
+    }
+   ]
+  },
+  {
+   "id": "island",
+   "text": "Picture a tiny island market: a shelf of bread, and everyone's cash.",
+   "start": 7.246,
+   "end": 11.193,
+   "words": [
+    {
+     "text": "Picture",
+     "start": 7.246,
+     "end": 7.675
+    },
+    {
+     "text": "a",
+     "start": 7.675,
+     "end": 7.791
+    },
+    {
+     "text": "tiny",
+     "start": 7.791,
+     "end": 8.063
+    },
+    {
+     "text": "island",
+     "start": 8.063,
+     "end": 8.439
+    },
+    {
+     "text": "market:",
+     "start": 8.439,
+     "end": 8.973
+    },
+    {
+     "text": "a",
+     "start": 9.073,
+     "end": 9.178
+    },
+    {
+     "text": "shelf",
+     "start": 9.178,
+     "end": 9.474
+    },
+    {
+     "text": "of",
+     "start": 9.474,
+     "end": 9.627
+    },
+    {
+     "text": "bread,",
+     "start": 9.627,
+     "end": 10.066
+    },
+    {
+     "text": "and",
+     "start": 10.066,
+     "end": 10.267
+    },
+    {
+     "text": "everyone's",
+     "start": 10.267,
+     "end": 10.802
+    },
+    {
+     "text": "cash.",
+     "start": 10.802,
+     "end": 11.193
+    }
+   ]
+  },
+  {
+   "id": "bid",
+   "text": "Double the cash, but not the bread. Now more money bids for the same loaves, so sellers raise prices.",
+   "start": 11.543,
+   "end": 17.058,
+   "words": [
+    {
+     "text": "Double",
+     "start": 11.543,
+     "end": 11.843
+    },
+    {
+     "text": "the",
+     "start": 11.843,
+     "end": 12.018
+    },
+    {
+     "text": "cash,",
+     "start": 12.018,
+     "end": 12.36
+    },
+    {
+     "text": "but",
+     "start": 12.36,
+     "end": 12.535
+    },
+    {
+     "text": "not",
+     "start": 12.535,
+     "end": 12.71
+    },
+    {
+     "text": "the",
+     "start": 12.71,
+     "end": 12.885
+    },
+    {
+     "text": "bread.",
+     "start": 12.885,
+     "end": 13.268
+    },
+    {
+     "text": "Now",
+     "start": 13.468,
+     "end": 13.676
+    },
+    {
+     "text": "more",
+     "start": 13.676,
+     "end": 13.934
+    },
+    {
+     "text": "money",
+     "start": 13.934,
+     "end": 14.241
+    },
+    {
+     "text": "bids",
+     "start": 14.241,
+     "end": 14.499
+    },
+    {
+     "text": "for",
+     "start": 14.499,
+     "end": 14.707
+    },
+    {
+     "text": "the",
+     "start": 14.707,
+     "end": 14.916
+    },
+    {
+     "text": "same",
+     "start": 14.916,
+     "end": 15.174
+    },
+    {
+     "text": "loaves,",
+     "start": 15.174,
+     "end": 15.679
+    },
+    {
+     "text": "so",
+     "start": 15.679,
+     "end": 15.838
+    },
+    {
+     "text": "sellers",
+     "start": 15.838,
+     "end": 16.245
+    },
+    {
+     "text": "raise",
+     "start": 16.245,
+     "end": 16.552
+    },
+    {
+     "text": "prices.",
+     "start": 16.552,
+     "end": 17.058
+    }
+   ]
+  },
+  {
+   "id": "break",
+   "text": "Now double the bread too. The price tag stays put.",
+   "start": 17.458,
+   "end": 20.386,
+   "words": [
+    {
+     "text": "Now",
+     "start": 17.458,
+     "end": 17.64
+    },
+    {
+     "text": "double",
+     "start": 17.64,
+     "end": 17.952
+    },
+    {
+     "text": "the",
+     "start": 17.952,
+     "end": 18.134
+    },
+    {
+     "text": "bread",
+     "start": 18.134,
+     "end": 18.403
+    },
+    {
+     "text": "too.",
+     "start": 18.403,
+     "end": 18.715
+    },
+    {
+     "text": "The",
+     "start": 18.915,
+     "end": 19.136
+    },
+    {
+     "text": "price",
+     "start": 19.136,
+     "end": 19.461
+    },
+    {
+     "text": "tag",
+     "start": 19.461,
+     "end": 19.682
+    },
+    {
+     "text": "stays",
+     "start": 19.682,
+     "end": 20.008
+    },
+    {
+     "text": "put.",
+     "start": 20.008,
+     "end": 20.386
+    }
+   ]
+  },
+  {
+   "id": "rule",
+   "text": "So here's the rule. When money grows faster than what it can buy, each note buys less. That's inflation.",
+   "start": 20.786,
+   "end": 26.776,
+   "words": [
+    {
+     "text": "So",
+     "start": 20.786,
+     "end": 20.931
+    },
+    {
+     "text": "here's",
+     "start": 20.931,
+     "end": 21.256
+    },
+    {
+     "text": "the",
+     "start": 21.256,
+     "end": 21.446
+    },
+    {
+     "text": "rule.",
+     "start": 21.446,
+     "end": 21.817
+    },
+    {
+     "text": "When",
+     "start": 21.967,
+     "end": 22.233
+    },
+    {
+     "text": "money",
+     "start": 22.233,
+     "end": 22.55
+    },
+    {
+     "text": "grows",
+     "start": 22.55,
+     "end": 22.867
+    },
+    {
+     "text": "faster",
+     "start": 22.867,
+     "end": 23.235
+    },
+    {
+     "text": "than",
+     "start": 23.235,
+     "end": 23.502
+    },
+    {
+     "text": "what",
+     "start": 23.502,
+     "end": 23.768
+    },
+    {
+     "text": "it",
+     "start": 23.768,
+     "end": 23.931
+    },
+    {
+     "text": "can",
+     "start": 23.931,
+     "end": 24.146
+    },
+    {
+     "text": "buy,",
+     "start": 24.146,
+     "end": 24.515
+    },
+    {
+     "text": "each",
+     "start": 24.515,
+     "end": 24.781
+    },
+    {
+     "text": "note",
+     "start": 24.781,
+     "end": 25.047
+    },
+    {
+     "text": "buys",
+     "start": 25.047,
+     "end": 25.313
+    },
+    {
+     "text": "less.",
+     "start": 25.313,
+     "end": 25.732
+    },
+    {
+     "text": "That's",
+     "start": 25.732,
+     "end": 26.101
+    },
+    {
+     "text": "inflation.",
+     "start": 26.101,
+     "end": 26.776
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "Your money doubled. The bread didn't.",
+   "start": 27.226,
+   "end": 29.654,
+   "words": [
+    {
+     "text": "Your",
+     "start": 27.226,
+     "end": 27.472
+    },
+    {
+     "text": "money",
+     "start": 27.472,
+     "end": 27.764
+    },
+    {
+     "text": "doubled.",
+     "start": 27.764,
+     "end": 28.293
+    },
+    {
+     "text": "The",
+     "start": 28.543,
+     "end": 28.769
+    },
+    {
+     "text": "bread",
+     "start": 28.769,
+     "end": 29.104
+    },
+    {
+     "text": "didn't.",
+     "start": 29.104,
+     "end": 29.654
+    }
+   ]
+  }
+ ]
+}
