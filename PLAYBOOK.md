@@ -11,52 +11,37 @@ and say so. Fewer good videos beats the full count.
 
 Chrome for rendering is expected at `google-chrome`. Run everything from the repo root.
 
-## 1-NICHE. Channel niche: education in technology and finance (owner's decision, 2026-11-26)
+## 1-NICHE. Channel niche: science and technology (owner's decision, 2026-12-01)
 
-This overrides the science fields in 1b, 1c and 1e and rule 4 of 2e, from the run of
-2026-11-27 onward. Everything else in this playbook (hook process, seven beats, sourcing,
-render gates, scheduling with a veto window) still applies.
+Replaces the tech-and-finance niche of 2026-11-26. The owner found that the finance Shorts
+did not pull views and did not feel hooked enough, so **finance is paused**: no new
+Money Explained Shorts and no finance long videos unless the owner asks again. Finance
+entries already in the log stay as history.
 
-- **Every day: one technology Short and one finance Short.** Both are animated explainers that
-  teach how something works; the channel stays educational (LearnIT), not news or hype.
+- **Every day: one science Short and one technology Short.** Both are animated explainers
+  with the hook process of 2c and the seven beats of 2a.
+- **Science fields:** space, physics, earth and weather, biology, chemistry, the human body,
+  mathematics of nature, deep time. Series: **Why It Happens**, or **What If** for a labelled
+  thought experiment (sun-vanishes, coconut-water, red-fish-dark and moon-bullet are the
+  channel's best average-view Shorts; they are all science).
 - **Technology fields:** computing and AI, internet and phones, everyday gadgets, learning
-  technology (edtech: how apps, AI tutors, e-readers, smart boards etc. work), engineering of
-  everyday tech. Series: **How It Works** (the "one in four" pause of 2e rule 4 is lifted).
-- **Finance fields:** personal finance basics (interest, compounding, inflation, credit scores,
-  loans and EMIs, taxes as a mechanism), banking and payments (how a bank, a card swipe, UPI or
-  ACH actually move money), markets (what a share is, why prices move, what an index is),
-  economics (supply and demand, central banks, why money has value). Series: **Money Explained**
-  (new, starts at #1). A labelled thought experiment in either niche can use **What If**
-  ("What if everyone withdrew their money at once?").
-- Don't use the same sub-field (as listed above) twice in a row; log `"field"` as e.g.
-  "finance: banking and payments" or "tech: computing and AI".
-- **Finance safety rules (a gate: a script that breaks one is dropped):**
-  1. Explain mechanisms only. No investment, trading, tax or loan advice; no "you should buy /
-     sell / invest"; no named stocks, coins, funds or brokers as recommendations; no price
-     predictions; no get-rich, guaranteed-return or "secret" framing.
-  2. Sources must be authoritative: central banks (RBI, Federal Reserve, ECB, BIS), regulators
-     and investor-education sites (SEBI, SEC Investor.gov, CFPB, FINRA), NPCI, IMF/World Bank,
-     government statistics, standard economics/finance textbooks, peer-reviewed papers. A viral
-     video or finance influencer is never a source.
-  3. Figures that change (rates, inflation, prices) need the date and source in the script,
-     and on screen if shown ("RBI repo rate, Nov 2026"). Worked examples use round illustrative
-     numbers and are labelled "EXAMPLE".
-  4. Audience is mostly US then India: give money examples in both $ and ₹ where it matters, or
-     keep them currency-neutral.
-  5. Every finance description ends (before the comment question) with: "Educational only,
-     not financial advice."
-- **Technology rules:** claims about a named product only from its maker's documentation or a
-  first-hand technical source; no brand logos, UI screenshots or look-alike designs in the
-  video or thumbnail; AI claims must be things the source states, not hype.
-- **Viral research (1b):** the cached candidates are science ideas; mark them as from the old
-  niche and do not use them. Refresh with `vidiq_outliers` (contentType "short", minViews
-  500000) using keywords like "how money works animated", "personal finance explained",
-  "how technology works animated", "how it works tech explainer", and record new candidates
-  with a `"niche": "tech"` or `"niche": "finance"` field. If vidIQ is unavailable, pick by the
-  field rotation above and say so in the owner message.
-- **YouTube category:** 27 (Education) instead of 28 for new videos.
-- **Look:** keep the channel's animated style, captions and series chips, but give finance its
-  own palette (for example deep green and gold) so the two daily Shorts don't share a look.
+  technology, engineering of everyday tech, computing and games. Series: **How It Works**
+  (the "one in four" pause of 2e rule 4 stays lifted), or What If.
+- Don't use the same field twice in a row; log `"field"` as e.g. "science: space" or
+  "tech: everyday gadgets".
+- **Sources:** 1c rule 3 for science (journal papers, NASA/ESA/NOAA/USGS, universities,
+  textbooks). For technology, claims about a named product only from its maker's
+  documentation or a first-hand technical source; general mechanisms from textbooks,
+  universities, standards bodies or established science outlets. No brand logos, UI
+  screenshots or look-alike designs; AI claims only what the source states.
+- **Viral research (1b):** use the cached science candidates in `research/viral_topics.json`
+  again (unused ones are valid), and refresh with `vidiq_outliers` (contentType "short",
+  minViews 500000) using keywords like "what if science animated", "how it works animated",
+  "why does science explained". Record new candidates with `"niche": "science"` or
+  `"niche": "tech"`. If vidIQ is unavailable, pick by the field rotation and say so.
+- **YouTube category:** 28 (Science & Technology).
+- **Look:** keep the channel's animated style, captions and series chips; the two daily
+  Shorts must not share a palette.
 
 ## 1. Choose topics (owner's direction, 2026-11-16: proven viral animated topics, made our own way)
 
@@ -434,7 +419,7 @@ For each link:
 1. `vidiq_video_upload` with `url` = the link. Keep the `uploadId`.
 2. `vidiq_social_post_draft_create` with one YOUTUBE destination:
    platformAccountId `UClwsg9mIPTVoHTFwMblg9GA`, `privacyStatus` "public",
-   `categoryId` 28, `publishAt` = the 18:00 India time above as ISO 8601 with
+   `categoryId` 28 (1-NICHE), `publishAt` = the 18:00 India time above as ISO 8601 with
    `+05:30`, a title under 70 characters that states the surprise without
    clickbait, 5 to 8 tags, media = the uploadId, and a description of 2 or 3 plain
    sentences, then the comment question from 2d, then `#shorts` and three topic hashtags.
