@@ -1,5 +1,11 @@
 import React from "react";
 import { FizzCue } from "../primitives/Fizz";
+import { MoonVanishes } from "./moonVanishes/MoonVanishes";
+import moonVanishesTimeline from "../../videos/moon-vanishes/timeline.json";
+import moonVanishesScript from "../../videos/moon-vanishes/script.json";
+import { InductionPot } from "./inductionPot/InductionPot";
+import inductionPotTimeline from "../../videos/induction-pot/timeline.json";
+import inductionPotScript from "../../videos/induction-pot/script.json";
 import { SunVanishes } from "./sunVanishes/SunVanishes";
 import { LightningThunder } from "./lightningThunder/LightningThunder";
 import { TreeFromAir } from "./treeFromAir/TreeFromAir";
@@ -143,4 +149,6 @@ export const VIDEOS: { id: string; component: React.FC; duration: number; timeli
   { id: "price-jump", component: PriceJump, duration: priceJumpTimeline.duration, thumb: priceJumpScript.thumb },
   { id: "glove-touch", component: GloveTouch, duration: gloveTouchTimeline.duration, thumb: gloveTouchScript.thumb },
   { id: "money-doubled", component: MoneyDoubled, duration: moneyDoubledTimeline.duration, thumb: moneyDoubledScript.thumb },
+  { id: "induction-pot", component: InductionPot, duration: inductionPotTimeline.duration, thumb: inductionPotScript.thumb },
+  { id: "moon-vanishes", component: MoonVanishes, duration: moonVanishesTimeline.duration, thumb: moonVanishesScript.thumb },
 ];
