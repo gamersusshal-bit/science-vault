@@ -1,0 +1,467 @@
+{
+ "slug": "ice-floats",
+ "fps": 30,
+ "duration": 30.098,
+ "beats": {
+  "drop": 0.2,
+  "hit": 22.972
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Drop this ice in water. Why doesn't it sink?",
+   "start": 0.2,
+   "end": 2.904,
+   "words": [
+    {
+     "text": "Drop",
+     "start": 0.2,
+     "end": 0.463
+    },
+    {
+     "text": "this",
+     "start": 0.463,
+     "end": 0.726
+    },
+    {
+     "text": "ice",
+     "start": 0.726,
+     "end": 0.938
+    },
+    {
+     "text": "in",
+     "start": 0.938,
+     "end": 1.1
+    },
+    {
+     "text": "water.",
+     "start": 1.1,
+     "end": 1.565
+    },
+    {
+     "text": "Why",
+     "start": 1.765,
+     "end": 1.966
+    },
+    {
+     "text": "doesn't",
+     "start": 1.966,
+     "end": 2.358
+    },
+    {
+     "text": "it",
+     "start": 2.358,
+     "end": 2.512
+    },
+    {
+     "text": "sink?",
+     "start": 2.512,
+     "end": 2.904
+    }
+   ]
+  },
+  {
+   "id": "meter",
+   "text": "This lake's floor stays at four degrees, all winter.",
+   "start": 3.354,
+   "end": 6.152,
+   "words": [
+    {
+     "text": "This",
+     "start": 3.354,
+     "end": 3.577
+    },
+    {
+     "text": "lake's",
+     "start": 3.577,
+     "end": 3.886
+    },
+    {
+     "text": "floor",
+     "start": 3.886,
+     "end": 4.151
+    },
+    {
+     "text": "stays",
+     "start": 4.151,
+     "end": 4.417
+    },
+    {
+     "text": "at",
+     "start": 4.417,
+     "end": 4.554
+    },
+    {
+     "text": "four",
+     "start": 4.554,
+     "end": 4.777
+    },
+    {
+     "text": "degrees,",
+     "start": 4.777,
+     "end": 5.257
+    },
+    {
+     "text": "all",
+     "start": 5.357,
+     "end": 5.589
+    },
+    {
+     "text": "winter.",
+     "start": 5.589,
+     "end": 6.152
+    }
+   ]
+  },
+  {
+   "id": "break",
+   "text": "Let ice sink instead, and shallow lakes freeze solid, from the floor up.",
+   "start": 6.552,
+   "end": 10.605,
+   "words": [
+    {
+     "text": "Let",
+     "start": 6.552,
+     "end": 6.775
+    },
+    {
+     "text": "ice",
+     "start": 6.775,
+     "end": 6.998
+    },
+    {
+     "text": "sink",
+     "start": 6.998,
+     "end": 7.275
+    },
+    {
+     "text": "instead,",
+     "start": 7.275,
+     "end": 7.87
+    },
+    {
+     "text": "and",
+     "start": 8.12,
+     "end": 8.304
+    },
+    {
+     "text": "shallow",
+     "start": 8.304,
+     "end": 8.663
+    },
+    {
+     "text": "lakes",
+     "start": 8.663,
+     "end": 8.934
+    },
+    {
+     "text": "freeze",
+     "start": 8.934,
+     "end": 9.249
+    },
+    {
+     "text": "solid,",
+     "start": 9.249,
+     "end": 9.651
+    },
+    {
+     "text": "from",
+     "start": 9.651,
+     "end": 9.879
+    },
+    {
+     "text": "the",
+     "start": 9.879,
+     "end": 10.063
+    },
+    {
+     "text": "floor",
+     "start": 10.063,
+     "end": 10.334
+    },
+    {
+     "text": "up.",
+     "start": 10.334,
+     "end": 10.605
+    }
+   ]
+  },
+  {
+   "id": "bonds",
+   "text": "When water freezes, hydrogen bonds lock its molecules into open hexagons.",
+   "start": 11.055,
+   "end": 15.709,
+   "words": [
+    {
+     "text": "When",
+     "start": 11.055,
+     "end": 11.337
+    },
+    {
+     "text": "water",
+     "start": 11.337,
+     "end": 11.673
+    },
+    {
+     "text": "freezes,",
+     "start": 11.673,
+     "end": 12.281
+    },
+    {
+     "text": "hydrogen",
+     "start": 12.281,
+     "end": 12.779
+    },
+    {
+     "text": "bonds",
+     "start": 12.779,
+     "end": 13.116
+    },
+    {
+     "text": "lock",
+     "start": 13.216,
+     "end": 13.523
+    },
+    {
+     "text": "its",
+     "start": 13.523,
+     "end": 13.771
+    },
+    {
+     "text": "molecules",
+     "start": 13.771,
+     "end": 14.374
+    },
+    {
+     "text": "into",
+     "start": 14.374,
+     "end": 14.681
+    },
+    {
+     "text": "open",
+     "start": 14.681,
+     "end": 14.988
+    },
+    {
+     "text": "hexagons.",
+     "start": 14.988,
+     "end": 15.709
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "text": "But here's the strange part. Those gaps make ice about nine percent lighter for its size.",
+   "start": 16.109,
+   "end": 20.969,
+   "words": [
+    {
+     "text": "But",
+     "start": 16.109,
+     "end": 16.299
+    },
+    {
+     "text": "here's",
+     "start": 16.299,
+     "end": 16.623
+    },
+    {
+     "text": "the",
+     "start": 16.623,
+     "end": 16.813
+    },
+    {
+     "text": "strange",
+     "start": 16.813,
+     "end": 17.183
+    },
+    {
+     "text": "part.",
+     "start": 17.183,
+     "end": 17.553
+    },
+    {
+     "text": "Those",
+     "start": 17.853,
+     "end": 18.149
+    },
+    {
+     "text": "gaps",
+     "start": 18.149,
+     "end": 18.398
+    },
+    {
+     "text": "make",
+     "start": 18.398,
+     "end": 18.646
+    },
+    {
+     "text": "ice",
+     "start": 18.646,
+     "end": 18.847
+    },
+    {
+     "text": "about",
+     "start": 18.847,
+     "end": 19.143
+    },
+    {
+     "text": "nine",
+     "start": 19.143,
+     "end": 19.392
+    },
+    {
+     "text": "percent",
+     "start": 19.392,
+     "end": 19.784
+    },
+    {
+     "text": "lighter",
+     "start": 19.784,
+     "end": 20.176
+    },
+    {
+     "text": "for",
+     "start": 20.176,
+     "end": 20.376
+    },
+    {
+     "text": "its",
+     "start": 20.376,
+     "end": 20.577
+    },
+    {
+     "text": "size.",
+     "start": 20.577,
+     "end": 20.969
+    }
+   ]
+  },
+  {
+   "id": "climax",
+   "text": "So ice builds on top, like a lid, and the deep water stays liquid.",
+   "start": 21.369,
+   "end": 25.135,
+   "words": [
+    {
+     "text": "So",
+     "start": 21.369,
+     "end": 21.527
+    },
+    {
+     "text": "ice",
+     "start": 21.527,
+     "end": 21.735
+    },
+    {
+     "text": "builds",
+     "start": 21.735,
+     "end": 22.091
+    },
+    {
+     "text": "on",
+     "start": 22.091,
+     "end": 22.249
+    },
+    {
+     "text": "top,",
+     "start": 22.249,
+     "end": 22.606
+    },
+    {
+     "text": "like",
+     "start": 22.606,
+     "end": 22.863
+    },
+    {
+     "text": "a",
+     "start": 22.863,
+     "end": 22.972
+    },
+    {
+     "text": "lid,",
+     "start": 22.972,
+     "end": 23.328
+    },
+    {
+     "text": "and",
+     "start": 23.528,
+     "end": 23.714
+    },
+    {
+     "text": "the",
+     "start": 23.714,
+     "end": 23.901
+    },
+    {
+     "text": "deep",
+     "start": 23.901,
+     "end": 24.132
+    },
+    {
+     "text": "water",
+     "start": 24.132,
+     "end": 24.407
+    },
+    {
+     "text": "stays",
+     "start": 24.407,
+     "end": 24.682
+    },
+    {
+     "text": "liquid.",
+     "start": 24.682,
+     "end": 25.135
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "The ice floats, so the lake below lives.",
+   "start": 25.585,
+   "end": 28.298,
+   "words": [
+    {
+     "text": "The",
+     "start": 25.585,
+     "end": 25.809
+    },
+    {
+     "text": "ice",
+     "start": 25.809,
+     "end": 26.032
+    },
+    {
+     "text": "floats,",
+     "start": 26.032,
+     "end": 26.576
+    },
+    {
+     "text": "so",
+     "start": 26.776,
+     "end": 26.949
+    },
+    {
+     "text": "the",
+     "start": 26.949,
+     "end": 27.178
+    },
+    {
+     "text": "lake",
+     "start": 27.178,
+     "end": 27.461
+    },
+    {
+     "text": "below",
+     "start": 27.461,
+     "end": 27.798
+    },
+    {
+     "text": "lives.",
+     "start": 27.798,
+     "end": 28.298
+    }
+   ]
+  }
+ ]
+}

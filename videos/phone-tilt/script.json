@@ -1,0 +1,216 @@
+{
+  "slug": "phone-tilt",
+  "title": "How Your Phone Knows Which Way Is Down | How It Works #12",
+  "voice": "af_heart",
+  "series": "How It Works",
+  "series_no": 12,
+  "format": "short",
+  "field": "tech: engineering of everyday tech",
+  "simplified": "SIMPLIFIED MODEL: a generic capacitive MEMS accelerometer, one axis drawn, hugely enlarged; real chips sense three axes and many phones also combine a gyroscope. No specific phone or chip is shown.",
+  "hook_candidates": [
+    {
+      "text": "Turn your phone sideways. How did the screen know?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 12,
+      "chosen": true,
+      "note": "the phone rotates and the screen flips while it is spoken"
+    },
+    {
+      "text": "Drop your phone. For a moment, it can't tell which way is down.",
+      "scores": {
+        "under_12_words": 1,
+        "visible_event": 2,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 10,
+      "note": "12 words; break-it demo better in line 3"
+    },
+    {
+      "text": "Your phone has a tiny weight inside. Watch it sag.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 1,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 10
+    },
+    {
+      "text": "Watch this gauge. It reads one g, until the phone falls.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 11
+    },
+    {
+      "text": "No camera, no compass. So how does it find the floor?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 0,
+        "question_open": 2,
+        "about_this": 1,
+        "concrete_start": 2,
+        "true_as_worded": 1
+      },
+      "total": 8,
+      "note": "phones do have compasses; not true as worded"
+    }
+  ],
+  "beats": {
+    "drop": {
+      "line": "hook",
+      "word": "sideways"
+    },
+    "hit": {
+      "line": "climax",
+      "word": "rotates"
+    }
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "parts": [
+        {
+          "text": "Turn your phone sideways.",
+          "speed": 1.0,
+          "pause": 0.2
+        },
+        {
+          "text": "How did the screen know?",
+          "speed": 0.88,
+          "pause": 0.45
+        }
+      ]
+    },
+    {
+      "id": "meter",
+      "parts": [
+        {
+          "text": "Inside, this gauge reads one g.",
+          "tts": "Inside, this gauge reads one g!",
+          "speed": 1.0,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "break",
+      "parts": [
+        {
+          "text": "Drop the phone,",
+          "tts": "Drop the phone...",
+          "speed": 0.95,
+          "pause": 0.2
+        },
+        {
+          "text": "and that reading crashes to zero.",
+          "speed": 1.0,
+          "pause": 0.2
+        },
+        {
+          "text": "It can't tell down.",
+          "speed": 0.9,
+          "pause": 0.45
+        }
+      ]
+    },
+    {
+      "id": "sag",
+      "parts": [
+        {
+          "text": "It's a speck of silicon on springs,",
+          "speed": 1.0,
+          "pause": 0.1
+        },
+        {
+          "text": "sagging toward the floor between tiny fingers.",
+          "speed": 1.0,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "trick",
+      "parts": [
+        {
+          "text": "Here's the trick.",
+          "speed": 0.95,
+          "pause": 0.25
+        },
+        {
+          "text": "Closer fingers store more charge,",
+          "speed": 1.0,
+          "pause": 0.1
+        },
+        {
+          "text": "so the chip measures which way it sagged.",
+          "speed": 1.0,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "climax",
+      "parts": [
+        {
+          "text": "Turn the phone, the sag swings sideways,",
+          "speed": 1.0,
+          "pause": 0.15
+        },
+        {
+          "text": "and the screen rotates with it.",
+          "speed": 0.95,
+          "pause": 0.45
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "parts": [
+        {
+          "text": "It doesn't see down.",
+          "speed": 0.92,
+          "pause": 0.2
+        },
+        {
+          "text": "It feels it.",
+          "speed": 0.84,
+          "pause": 0
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "Phones use the accelerometer to switch between portrait and landscape: Analog Devices, 'Accelerometer and Gyroscopes Sensors: Operation, Sensing, and Applications' https://www.analog.com/en/resources/technical-articles/accelerometer-and-gyroscopes-sensors-operation-sensing-and-applications.html lists 'switching between portrait and landscape modes' among mobile applications; MEMS structures are 'in the micrometer scale' ('a speck of silicon').",
+    "A silicon proof mass on springs between fixed electrodes ('speck of silicon on springs', 'rows of tiny fingers'): Analog Devices, Analog Dialogue 'Dual Axis, Low g, Fully Integrated Accelerometers' (ADXL202) https://www.analog.com/en/analog-dialogue/articles/dual-axis-low-g-fully-integrated-accelerometers.html : 'The beam is made up of many interdigitated fingers', 'polysilicon springs holding the beam', a 'differential capacitor whose output is proportional to acceleration'. UCSB ME141B lecture 11 https://sites.engineering.ucsb.edu/~sumita/courses/Courses/ME141B/ME141B_lecture_11_F10.pdf : 'a proof-mass is held by elastic support to rigid frame'; 'Each cantilever is positioned between two fixed electrodes'; 'One capacitor increases while the other decreases.'",
+    "At rest it reads one g; in free fall the reading tends to zero ('feels one g', 'crashes to zero'): Analog Devices, Analog Dialogue 'Detecting Human Falls with a 3-Axis Digital Accelerometer' https://www.analog.com/en/resources/analog-dialogue/articles/detecting-falls-3-axis-digital-accelerometer.html : vector sum '1 g at equilibrium'; 'weightlessness will always occur at the start of a fall' and 'the vector sum of acceleration will tend toward 0 g'.",
+    "Closer plates hold more charge: parallel-plate capacitance is inversely proportional to the gap, C = k e0 A / d (HyperPhysics, Georgia State Univ. https://hyperphysics.gsu.edu/hbase/electric/pplate.html ), and Q = CV at the chip's fixed drive voltage. The movement of the proof mass changes the two capacitances and their difference gives displacement and direction (Analog Devices technical article above; All About Circuits 'Introduction to Capacitive Accelerometer' https://www.allaboutcircuits.com/technical-articles/introduction-to-capacitive-accelerometer-measure-acceleration-capacitive-sensing/ ).",
+    "Turning the phone moves the gravity reading to another axis ('the sag swings sideways'): Analog Devices fall-detection article: 'static acceleration has changed from -1 g on the Y axis to +1 g on the Z-axis' when orientation changes. Simplified model: real phones may also fuse gyroscope data."
+  ],
+  "comment_question": "Does your phone's auto-rotate help you or drive you crazy?",
+  "thumb": {
+    "at": 17.5,
+    "text": [
+      "HOW PHONES",
+      "FIND DOWN"
+    ],
+    "accent": "#c6ff3d"
+  }
+}

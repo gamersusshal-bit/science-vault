@@ -1,4 +1,10 @@
 import React from "react";
+import { PhoneTilt } from "./phoneTilt/PhoneTilt";
+import phoneTiltTimeline from "../../videos/phone-tilt/timeline.json";
+import phoneTiltScript from "../../videos/phone-tilt/script.json";
+import { IceFloats } from "./iceFloats/IceFloats";
+import iceFloatsTimeline from "../../videos/ice-floats/timeline.json";
+import iceFloatsScript from "../../videos/ice-floats/script.json";
 import { FizzCue } from "../primitives/Fizz";
 import { MoonVanishes } from "./moonVanishes/MoonVanishes";
 import moonVanishesTimeline from "../../videos/moon-vanishes/timeline.json";
@@ -151,4 +157,6 @@ export const VIDEOS: { id: string; component: React.FC; duration: number; timeli
   { id: "money-doubled", component: MoneyDoubled, duration: moneyDoubledTimeline.duration, thumb: moneyDoubledScript.thumb },
   { id: "induction-pot", component: InductionPot, duration: inductionPotTimeline.duration, thumb: inductionPotScript.thumb },
   { id: "moon-vanishes", component: MoonVanishes, duration: moonVanishesTimeline.duration, thumb: moonVanishesScript.thumb },
+  { id: "phone-tilt", component: PhoneTilt, duration: phoneTiltTimeline.duration, thumb: phoneTiltScript.thumb },
+  { id: "ice-floats", component: IceFloats, duration: iceFloatsTimeline.duration, thumb: iceFloatsScript.thumb },
 ];

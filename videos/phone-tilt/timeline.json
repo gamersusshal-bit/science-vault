@@ -1,0 +1,457 @@
+{
+ "slug": "phone-tilt",
+ "fps": 30,
+ "duration": 28.806,
+ "beats": {
+  "drop": 0.978,
+  "hit": 23.546
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Turn your phone sideways. How did the screen know?",
+   "start": 0.2,
+   "end": 2.991,
+   "words": [
+    {
+     "text": "Turn",
+     "start": 0.2,
+     "end": 0.444
+    },
+    {
+     "text": "your",
+     "start": 0.444,
+     "end": 0.687
+    },
+    {
+     "text": "phone",
+     "start": 0.687,
+     "end": 0.978
+    },
+    {
+     "text": "sideways.",
+     "start": 0.978,
+     "end": 1.55
+    },
+    {
+     "text": "How",
+     "start": 1.75,
+     "end": 1.936
+    },
+    {
+     "text": "did",
+     "start": 1.936,
+     "end": 2.122
+    },
+    {
+     "text": "the",
+     "start": 2.122,
+     "end": 2.308
+    },
+    {
+     "text": "screen",
+     "start": 2.308,
+     "end": 2.628
+    },
+    {
+     "text": "know?",
+     "start": 2.628,
+     "end": 2.991
+    }
+   ]
+  },
+  {
+   "id": "meter",
+   "text": "Inside, this gauge reads one g.",
+   "start": 3.441,
+   "end": 5.422,
+   "words": [
+    {
+     "text": "Inside,",
+     "start": 3.441,
+     "end": 3.985
+    },
+    {
+     "text": "this",
+     "start": 3.985,
+     "end": 4.261
+    },
+    {
+     "text": "gauge",
+     "start": 4.261,
+     "end": 4.592
+    },
+    {
+     "text": "reads",
+     "start": 4.592,
+     "end": 4.922
+    },
+    {
+     "text": "one",
+     "start": 4.922,
+     "end": 5.145
+    },
+    {
+     "text": "g.",
+     "start": 5.145,
+     "end": 5.422
+    }
+   ]
+  },
+  {
+   "id": "break",
+   "text": "Drop the phone, and that reading crashes to zero. It can't tell down.",
+   "start": 5.822,
+   "end": 10.028,
+   "words": [
+    {
+     "text": "Drop",
+     "start": 5.822,
+     "end": 6.103
+    },
+    {
+     "text": "the",
+     "start": 6.103,
+     "end": 6.329
+    },
+    {
+     "text": "phone,",
+     "start": 6.329,
+     "end": 6.825
+    },
+    {
+     "text": "and",
+     "start": 7.025,
+     "end": 7.216
+    },
+    {
+     "text": "that",
+     "start": 7.216,
+     "end": 7.453
+    },
+    {
+     "text": "reading",
+     "start": 7.453,
+     "end": 7.826
+    },
+    {
+     "text": "crashes",
+     "start": 7.826,
+     "end": 8.199
+    },
+    {
+     "text": "to",
+     "start": 8.199,
+     "end": 8.345
+    },
+    {
+     "text": "zero.",
+     "start": 8.345,
+     "end": 8.718
+    },
+    {
+     "text": "It",
+     "start": 8.918,
+     "end": 9.074
+    },
+    {
+     "text": "can't",
+     "start": 9.074,
+     "end": 9.376
+    },
+    {
+     "text": "tell",
+     "start": 9.376,
+     "end": 9.629
+    },
+    {
+     "text": "down.",
+     "start": 9.629,
+     "end": 10.028
+    }
+   ]
+  },
+  {
+   "id": "sag",
+   "text": "It's a speck of silicon on springs, sagging toward the floor between tiny fingers.",
+   "start": 10.478,
+   "end": 14.786,
+   "words": [
+    {
+     "text": "It's",
+     "start": 10.478,
+     "end": 10.716
+    },
+    {
+     "text": "a",
+     "start": 10.716,
+     "end": 10.817
+    },
+    {
+     "text": "speck",
+     "start": 10.817,
+     "end": 11.101
+    },
+    {
+     "text": "of",
+     "start": 11.101,
+     "end": 11.248
+    },
+    {
+     "text": "silicon",
+     "start": 11.248,
+     "end": 11.624
+    },
+    {
+     "text": "on",
+     "start": 11.624,
+     "end": 11.771
+    },
+    {
+     "text": "springs,",
+     "start": 11.771,
+     "end": 12.284
+    },
+    {
+     "text": "sagging",
+     "start": 12.384,
+     "end": 12.775
+    },
+    {
+     "text": "toward",
+     "start": 12.775,
+     "end": 13.118
+    },
+    {
+     "text": "the",
+     "start": 13.118,
+     "end": 13.318
+    },
+    {
+     "text": "floor",
+     "start": 13.318,
+     "end": 13.613
+    },
+    {
+     "text": "between",
+     "start": 13.613,
+     "end": 14.004
+    },
+    {
+     "text": "tiny",
+     "start": 14.004,
+     "end": 14.252
+    },
+    {
+     "text": "fingers.",
+     "start": 14.252,
+     "end": 14.786
+    }
+   ]
+  },
+  {
+   "id": "trick",
+   "text": "Here's the trick. Closer fingers store more charge, so the chip measures which way it sagged.",
+   "start": 15.186,
+   "end": 20.046,
+   "words": [
+    {
+     "text": "Here's",
+     "start": 15.186,
+     "end": 15.498
+    },
+    {
+     "text": "the",
+     "start": 15.498,
+     "end": 15.68
+    },
+    {
+     "text": "trick.",
+     "start": 15.68,
+     "end": 16.079
+    },
+    {
+     "text": "Closer",
+     "start": 16.329,
+     "end": 16.659
+    },
+    {
+     "text": "fingers",
+     "start": 16.659,
+     "end": 17.035
+    },
+    {
+     "text": "store",
+     "start": 17.035,
+     "end": 17.32
+    },
+    {
+     "text": "more",
+     "start": 17.32,
+     "end": 17.558
+    },
+    {
+     "text": "charge,",
+     "start": 17.558,
+     "end": 18.026
+    },
+    {
+     "text": "so",
+     "start": 18.126,
+     "end": 18.261
+    },
+    {
+     "text": "the",
+     "start": 18.261,
+     "end": 18.438
+    },
+    {
+     "text": "chip",
+     "start": 18.438,
+     "end": 18.657
+    },
+    {
+     "text": "measures",
+     "start": 18.657,
+     "end": 19.044
+    },
+    {
+     "text": "which",
+     "start": 19.044,
+     "end": 19.305
+    },
+    {
+     "text": "way",
+     "start": 19.305,
+     "end": 19.482
+    },
+    {
+     "text": "it",
+     "start": 19.482,
+     "end": 19.617
+    },
+    {
+     "text": "sagged.",
+     "start": 19.617,
+     "end": 20.046
+    }
+   ]
+  },
+  {
+   "id": "climax",
+   "text": "Turn the phone, the sag swings sideways, and the screen rotates with it.",
+   "start": 20.446,
+   "end": 24.394,
+   "words": [
+    {
+     "text": "Turn",
+     "start": 20.446,
+     "end": 20.701
+    },
+    {
+     "text": "the",
+     "start": 20.701,
+     "end": 20.907
+    },
+    {
+     "text": "phone,",
+     "start": 20.907,
+     "end": 21.359
+    },
+    {
+     "text": "the",
+     "start": 21.359,
+     "end": 21.564
+    },
+    {
+     "text": "sag",
+     "start": 21.564,
+     "end": 21.77
+    },
+    {
+     "text": "swings",
+     "start": 21.77,
+     "end": 22.123
+    },
+    {
+     "text": "sideways,",
+     "start": 22.123,
+     "end": 22.722
+    },
+    {
+     "text": "and",
+     "start": 22.872,
+     "end": 23.053
+    },
+    {
+     "text": "the",
+     "start": 23.053,
+     "end": 23.235
+    },
+    {
+     "text": "screen",
+     "start": 23.235,
+     "end": 23.546
+    },
+    {
+     "text": "rotates",
+     "start": 23.546,
+     "end": 23.901
+    },
+    {
+     "text": "with",
+     "start": 23.901,
+     "end": 24.126
+    },
+    {
+     "text": "it.",
+     "start": 24.126,
+     "end": 24.394
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "It doesn't see down. It feels it.",
+   "start": 24.844,
+   "end": 27.006,
+   "words": [
+    {
+     "text": "It",
+     "start": 24.844,
+     "end": 24.987
+    },
+    {
+     "text": "doesn't",
+     "start": 24.987,
+     "end": 25.353
+    },
+    {
+     "text": "see",
+     "start": 25.353,
+     "end": 25.54
+    },
+    {
+     "text": "down.",
+     "start": 25.54,
+     "end": 25.907
+    },
+    {
+     "text": "It",
+     "start": 26.107,
+     "end": 26.291
+    },
+    {
+     "text": "feels",
+     "start": 26.291,
+     "end": 26.648
+    },
+    {
+     "text": "it.",
+     "start": 26.648,
+     "end": 27.006
+    }
+   ]
+  }
+ ]
+}

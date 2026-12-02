@@ -1,21 +1,21 @@
 {
- "note": "Channel audience from vidiq_channel_analytics (audience_demographics). Refresh weekly; see PLAYBOOK section 1a.",
- "checked": "2026-11-24",
+ "note": "Channel audience. Refresh weekly with Composio YOUTUBE_QUERY_ANALYTICS; see PLAYBOOK section 1a.",
+ "checked": "2026-12-02",
  "demographics_rows": [
   [
    "age13-17",
    "female",
-   2.8
+   2.1
   ],
   [
    "age13-17",
    "male",
-   15.1
+   14.2
   ],
   [
    "age18-24",
    "female",
-   1.5
+   1.6
   ],
   [
    "age18-24",
@@ -25,22 +25,22 @@
   [
    "age25-34",
    "female",
-   4.9
+   4.8
   ],
   [
    "age25-34",
    "male",
-   26.8
+   27.5
   ],
   [
    "age35-44",
    "female",
-   6.8
+   7
   ],
   [
    "age35-44",
    "male",
-   14.2
+   14.5
   ],
   [
    "age45-54",
@@ -50,22 +50,27 @@
   [
    "age45-54",
    "male",
-   7.6
+   7.7
   ],
   [
    "age55-64",
-   "male",
-   2.5
-  ],
-  [
-   "age65-",
    "female",
    0.3
   ],
   [
+   "age55-64",
+   "male",
+   2.4
+  ],
+  [
+   "age65-",
+   "female",
+   0.2
+  ],
+  [
    "age65-",
    "male",
-   0.7
+   0.8
   ]
  ],
  "geography_rows": [
@@ -111,5 +116,47 @@
   ]
  ],
  "finding": "Largest group 25-34 (32%), then 13-17 and 35-44 (about 18-21% each); 82% male. US is 55% of views, then India, Philippines, Indonesia. Use plain everyday English, and give metric units with an everyday comparison US viewers know.",
- "source": "Composio YouTube Analytics, 28 days to 2026-11-23"
+ "source": "composio YOUTUBE_QUERY_ANALYTICS 2026-11-04..2026-12-01",
+ "country_rows": [
+  [
+   "US",
+   16462
+  ],
+  [
+   "IN",
+   5390
+  ],
+  [
+   "PH",
+   2429
+  ],
+  [
+   "ID",
+   1769
+  ],
+  [
+   "GB",
+   762
+  ],
+  [
+   "DE",
+   615
+  ],
+  [
+   "CA",
+   449
+  ],
+  [
+   "BD",
+   401
+  ],
+  [
+   "PL",
+   376
+  ],
+  [
+   "AU",
+   370
+  ]
+ ]
 }
