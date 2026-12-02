@@ -102,7 +102,7 @@
    "series_no": 4,
    "format": "short",
    "note": "Studio export of 2026-11-19 lists this Short as L0TDYoAHhh0; the earlier id fD_tuDMX1BM shows Video unavailable.",
-   "title_live": "Why You Still Feel Like You’re Spinning After You Stop?  #ear #humanbody #humanity #biology #science"
+   "title_live": "Why You Still Feel Like You\u2019re Spinning After You Stop?  #ear #humanbody #humanity #biology #science"
   },
   {
    "date": "2026-11-18",
@@ -629,7 +629,7 @@
    "duration_s": 31.5,
    "hero_visual": "night-lagoon teal: a sand island market stall with a striped awning, a shelf of loaves and a hanging LOAF PRICE tag (EXAMPLE 1.00 -> 2.00); four buyers holding green cash stacks that double; flying bills bidding; second row of loaves for the 'double the bread too' case; rule panel with MONEY line outgrowing WHAT IT BUYS, 1 NOTE = 1/2 LOAF, INFLATION stamp",
    "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/money-doubled.mp4",
-   "note": "Rendered and passed the gates on 2026-11-30, but NOT scheduled: in this scheduled run the vidIQ server again exposed none of the upload/draft/schedule tools (only vidiq_media_upscale, vidiq_compose_update, vidiq_x_trending_post_search). Public MP4 on the renders branch; thumbnail on main. Two fix rounds used (island and rule-panel motion). Known small flaw left after the round limit: during 4-7 s the 'EXAMPLE · $ OR ₹' label under the price tag wraps, and the ₹ sits on the dashed arrow.",
+   "note": "Rendered and passed the gates on 2026-11-30, but NOT scheduled: in this scheduled run the vidIQ server again exposed none of the upload/draft/schedule tools (only vidiq_media_upscale, vidiq_compose_update, vidiq_x_trending_post_search). Public MP4 on the renders branch; thumbnail on main. Two fix rounds used (island and rule-panel motion). Known small flaw left after the round limit: during 4-7 s the 'EXAMPLE \u00b7 $ OR \u20b9' label under the price tag wraps, and the \u20b9 sits on the dashed arrow.",
    "date": "2026-11-30",
    "voice": "af_heart",
    "fizz": false,
@@ -686,6 +686,50 @@
    "revision": null,
    "url": null,
    "viral_evidence": "none: vidiq_outliers not exposed in this run; picked by field rotation (science topic chosen after the owner's 2026-12-01 switch to science + tech)"
+  },
+  {
+   "slug": "ice-floats",
+   "field": "science: chemistry",
+   "series": "Why It Happens",
+   "series_no": 11,
+   "title": "Why Doesn't Ice Sink? The Reason Lakes Survive Winter | Why It Happens #11",
+   "duration_s": 30.2,
+   "hero_visual": "winter-dawn lake cross-section (plum/coral sky, slate-green water): ice cube dropped in and bobbing, FLOOR gauge locked at 4 C, red-tinted 'what if ice sank' pile freezing the lake floor up and a fish, zoom lens of water molecules snapping into open hydrogen-bonded hexagons with glowing gaps, WATER vs ICE same-size boxes on a balance, ice lid thickening over 4 C water",
+   "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/ice-floats.mp4",
+   "note": "Rendered and passed the gates on 2026-12-02, but NOT scheduled: the vidIQ connection again exposed none of the upload/draft/schedule tools (vidiq_video_upload, vidiq_upload_image, vidiq_social_post_draft_create/publish/status, vidiq_social_account_list) in this run, even after two tool refreshes. Public MP4 on the renders branch; thumbnail on main. Rendered at concurrency 1 (concurrency 2 produced half-painted frames). Two fix rounds used. Residual: the yellow 'empty space' glows are not exactly centred in the hexagon holes (some sit near molecules).",
+   "date": "2026-12-02",
+   "voice": "af_heart",
+   "fizz": false,
+   "status": "not_scheduled",
+   "format": "short",
+   "category_id": 28,
+   "publish_at": null,
+   "postId": null,
+   "revision": null,
+   "url": null,
+   "viral_evidence": "none: vidiq_outliers not exposed in this run and the viral cache had only one unused candidate; picked by field rotation and the channel's audience (largest group men 25-34, top country US)"
+  },
+  {
+   "slug": "phone-tilt",
+   "field": "tech: engineering of everyday tech",
+   "series": "How It Works",
+   "series_no": 12,
+   "title": "How Your Phone Knows Which Way Is Down | How It Works #12",
+   "duration_s": 28.9,
+   "hero_visual": "graphite lab with lime/magenta: invented phone rotating and screen photo flipping, x-ray to a glowing chip, enlarged square MEMS proof mass on four corner springs with interdigitated fingers on all sides, GAUGE readout 1.00 g crashing to 0.00 g in free fall (speed streaks), magenta charge dots crowding the closer gaps, chip rotating with the phone so the sag swings sideways",
+   "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/phone-tilt.mp4",
+   "note": "Rendered and passed the gates on 2026-12-02, but NOT scheduled: the vidIQ connection again exposed none of the upload/draft/schedule tools (vidiq_video_upload, vidiq_upload_image, vidiq_social_post_draft_create/publish/status, vidiq_social_account_list) in this run, even after two tool refreshes. Public MP4 on the renders branch; thumbnail on main. Rendered at concurrency 1 (concurrency 2 produced half-painted frames). Two fix rounds used. Residual: motion check warns of slow stretches at 6.2-9.8 s (free fall: streaks and tumble only), 12.5-15 s and 21-23.5 s.",
+   "date": "2026-12-02",
+   "voice": "af_heart",
+   "fizz": false,
+   "status": "not_scheduled",
+   "format": "short",
+   "category_id": 28,
+   "publish_at": null,
+   "postId": null,
+   "revision": null,
+   "url": null,
+   "viral_evidence": "none: vidiq_outliers not exposed in this run and the viral cache had only one unused candidate; picked by field rotation and the channel's audience (largest group men 25-34, top country US)"
   }
  ]
 }
