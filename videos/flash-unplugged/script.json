@@ -1,0 +1,213 @@
+{
+  "slug": "flash-unplugged",
+  "title": "Unplug It. Why Are Your Photos Still There? | How It Works #13",
+  "voice": "af_heart",
+  "series": "How It Works",
+  "series_no": 13,
+  "format": "short",
+  "field": "tech: computing and AI",
+  "simplified": "SIMPLIFIED MODEL: one generic flash cell drawn as a floating-gate transistor, hugely enlarged; many modern 3D NAND chips use a charge-trap layer instead, which also holds electrons behind insulating oxide. No real drive, brand or chip is shown.",
+  "hook_candidates": [
+    {
+      "text": "Unplug this drive. So why are your photos still there?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 12,
+      "chosen": true,
+      "note": "the plug pulls out, the power light dies, the photo grid stays lit"
+    },
+    {
+      "text": "Pull the power. This memory forgets. This one doesn't.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 11,
+      "note": "new format (two-sided demo), answer comes in line 3"
+    },
+    {
+      "text": "Your photos are sitting in tiny electron prisons.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 0,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 1,
+        "true_as_worded": 1
+      },
+      "total": 7,
+      "note": "states the answer; figurative"
+    },
+    {
+      "text": "Watch this clock. Your RAM forgets before it hits zero.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 1
+      },
+      "total": 10,
+      "note": "dare format; RAM retention varies, so 'before zero' is not strictly true"
+    },
+    {
+      "text": "No battery, no power. How does a USB stick remember?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 1,
+        "question_open": 2,
+        "about_this": 1,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 10,
+      "note": "less on-screen event"
+    }
+  ],
+  "beats": {
+    "drop": {
+      "line": "hook",
+      "word": "unplug"
+    },
+    "hit": {
+      "line": "catch",
+      "word": "spreads"
+    }
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "parts": [
+        {
+          "text": "Unplug this drive.",
+          "speed": 1.0,
+          "pause": 0.25,
+          "tts": "Unplug this drive!"
+        },
+        {
+          "text": "So why are your photos still there?",
+          "speed": 0.88,
+          "pause": 0.45
+        }
+      ]
+    },
+    {
+      "id": "meter",
+      "parts": [
+        {
+          "text": "Your computer's main memory must be refreshed every sixty-four milliseconds,",
+          "speed": 1.06,
+          "pause": 0.12
+        },
+        {
+          "text": "or it starts to forget.",
+          "speed": 0.95,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "break",
+      "parts": [
+        {
+          "text": "Cut its power,",
+          "speed": 0.95,
+          "pause": 0.15,
+          "tts": "Cut its power..."
+        },
+        {
+          "text": "and the tiny charges leak away.",
+          "speed": 0.95,
+          "pause": 0.45
+        }
+      ]
+    },
+    {
+      "id": "flash",
+      "parts": [
+        {
+          "text": "Flash stores each bit as electrons,",
+          "speed": 1.0,
+          "pause": 0.1,
+          "tts": "Flash stores each bit as electrons,"
+        },
+        {
+          "text": "sealed behind an insulating wall.",
+          "speed": 0.95,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "write",
+      "parts": [
+        {
+          "text": "A strong voltage pushes them through the wall.",
+          "speed": 1.0,
+          "pause": 0.25
+        },
+        {
+          "text": "Then the wall holds them in, for years.",
+          "speed": 0.92,
+          "pause": 0.45
+        }
+      ]
+    },
+    {
+      "id": "catch",
+      "parts": [
+        {
+          "text": "But here's the catch.",
+          "speed": 0.95,
+          "pause": 0.3
+        },
+        {
+          "text": "Each write wears the wall,",
+          "speed": 0.98,
+          "pause": 0.12
+        },
+        {
+          "text": "so the drive spreads writes around.",
+          "speed": 0.98,
+          "pause": 0.45
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "parts": [
+        {
+          "text": "Your photos are trapped electrons.",
+          "speed": 0.84,
+          "pause": 0
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "Main memory (DRAM) stores bits as charge on capacitors that leak, so cells must be refreshed; 'all DRAM cells are required to have a retention time greater than 64 ms': Liu, Jaiyen, Kim, Wilkerson, Mutlu, 'An Experimental Study of Data Retention Behavior in Modern DRAM Devices', ISCA 2013 https://www.pdl.cmu.edu/ftp/NVM/dram-retention_isca13.pdf ('DRAM cells store data in the form of charge on a capacitor. This charge leaks off over time, eventually causing data to be lost').",
+    "Cut the power and the charges leak away: Halderman et al., 'Lest We Remember: Cold Boot Attacks on Encryption Keys', USENIX Security 2008 https://jhalderm.com/pub/papers/coldboot-sec08.pdf ('A DRAM cell is essentially a capacitor... Over time, charge will leak out'; DRAMs 'lose their contents gradually over a period of seconds').",
+    "Flash stores bits as electrons on a floating gate insulated by oxide; programming moves electrons through the tunnel oxide by Fowler-Nordheim tunneling; P/E cycling traps charge in and damages the tunnel oxide; the SSD controller does wear leveling 'to ensure that all of the blocks within the SSD are evenly worn out': Cai, Ghose, Haratsch, Luo, Mutlu, 'Error Characterization, Mitigation, and Recovery in Flash Memory Based Solid-State Drives', Proceedings of the IEEE, Sept 2017 https://arxiv.org/pdf/1706.08642 .",
+    "'For years': JEDEC retention requirement summarised in Viking Technology AN0011 'Flash Data Retention' https://www.vikingtechnology.com/wp-content/uploads/2021/03/AN0011_Flash-Data-Retention_RevB.pdf : 10 years for P/E cycles under 10% of rated, 1 year at the rated maximum; 'Repeated P/E operations cause damage to the tunnel oxide'. KIOXIA NAND Flash Data Retention Technical Brief: retention decreases as P/E cycles accumulate."
+  ],
+  "comment_question": "What's the oldest USB stick or memory card you still have, and does it still work?",
+  "thumb": {
+    "at": 15.2,
+    "text": [
+      "UNPLUGGED.",
+      "STILL THERE"
+    ],
+    "accent": "#ffd23f"
+  }
+}

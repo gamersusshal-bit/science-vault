@@ -1,0 +1,219 @@
+{
+  "slug": "earth-stops",
+  "title": "What If Earth Stopped Spinning? You'd Keep Moving | What If #10",
+  "voice": "af_heart",
+  "series": "What If",
+  "series_no": 10,
+  "format": "short",
+  "field": "science: physics",
+  "thought_experiment": true,
+  "simplified": "THOUGHT EXPERIMENT and SIMPLIFIED MODEL: no natural force can stop Earth's spin. The sudden stop (lines 1-3) and the gradual stop of Fraczek's ocean model (lines 4-5) are different scenarios and are labelled on screen. Ocean bulge and land belt drawn exaggerated. Day/night split shown for the equator; axial tilt ignored.",
+  "hook_candidates": [
+    {
+      "text": "Earth just stopped spinning. So why are you still moving?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 12,
+      "chosen": true,
+      "note": "the globe's spin halts with a jolt while the figure on the equator keeps sliding east"
+    },
+    {
+      "text": "You're doing a thousand miles an hour right now. Watch it stop.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 1
+      },
+      "total": 10,
+      "note": "'a thousand' is only true at the equator"
+    },
+    {
+      "text": "The ground just stopped. The air didn't.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 1,
+        "about_this": 1,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 10,
+      "note": "new format (something happening now); less about 'you'"
+    },
+    {
+      "text": "Stop Earth's spin, and the oceans run to the poles.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 1,
+        "question_open": 0,
+        "about_this": 1,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 8,
+      "note": "states the answer"
+    },
+    {
+      "text": "What if Earth stopped spinning? Watch this person.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 1,
+        "true_as_worded": 2
+      },
+      "total": 10,
+      "note": "dare format; 'What if' is abstract-ish as first words"
+    }
+  ],
+  "beats": {
+    "drop": {
+      "line": "hook",
+      "word": "stopped"
+    },
+    "hit": {
+      "line": "seas",
+      "word": "continent"
+    }
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "parts": [
+        {
+          "text": "Earth just stopped spinning.",
+          "speed": 1.0,
+          "pause": 0.25,
+          "tts": "Earth just stopped spinning!"
+        },
+        {
+          "text": "So why are you still moving?",
+          "speed": 0.88,
+          "pause": 0.45
+        }
+      ]
+    },
+    {
+      "id": "speed",
+      "parts": [
+        {
+          "text": "At the equator, you were moving over a thousand miles an hour.",
+          "speed": 1.05,
+          "pause": 0.3
+        },
+        {
+          "text": "You still are.",
+          "speed": 0.9,
+          "pause": 0.45
+        }
+      ]
+    },
+    {
+      "id": "pole",
+      "parts": [
+        {
+          "text": "On the pole, you'd barely notice.",
+          "speed": 1.0,
+          "pause": 0.15
+        },
+        {
+          "text": "That ground hardly moved.",
+          "speed": 0.95,
+          "pause": 0.45
+        }
+      ]
+    },
+    {
+      "id": "rehook",
+      "parts": [
+        {
+          "text": "But here's the strange part.",
+          "speed": 0.95,
+          "pause": 0.35
+        },
+        {
+          "text": "Even a slow stop moves the oceans.",
+          "speed": 0.95,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "seas",
+      "parts": [
+        {
+          "text": "Spin piles water at the equator.",
+          "speed": 1.0,
+          "pause": 0.25
+        },
+        {
+          "text": "Now the seas drain to the poles,",
+          "speed": 1.0,
+          "pause": 0.12,
+          "tts": "Now the seas drain to the poles..."
+        },
+        {
+          "text": "and a giant continent appears.",
+          "speed": 0.92,
+          "pause": 0.45
+        }
+      ]
+    },
+    {
+      "id": "sun",
+      "parts": [
+        {
+          "text": "One day lasts a year:",
+          "speed": 0.95,
+          "pause": 0.3,
+          "tts": "One day lasts a year."
+        },
+        {
+          "text": "six months light, six months dark.",
+          "speed": 0.92,
+          "pause": 0.5
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "parts": [
+        {
+          "text": "You were never standing still.",
+          "speed": 0.9,
+          "pause": 0.25
+        },
+        {
+          "text": "Neither was the sea.",
+          "speed": 0.84,
+          "pause": 0
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "Thought experiment: 'There is no natural force that would stop the Earth from spinning' (James Zimbelman, Smithsonian National Air and Space Museum, in Space.com 'What would happen if Earth suddenly stopped spinning?' https://www.space.com/what-if-earth-stopped-spinning.html ).",
+    "'Over a thousand miles an hour' at the equator, zero at the poles: equatorial circumference 40,075 km / sidereal day 23.934 h = 1,674 km/h = 1,040 mph (WGS84 radius 6,378.137 km). Space.com (above): ground at the equator moves at about 1,100 mph and speed drops to zero at the poles; on a sudden stop, loose objects, air and water near the equator would keep moving at that speed.",
+    "Spin piles water at the equator; without spin the oceans migrate toward the poles, leaving 'a huge equatorial megacontinent and two large polar oceans'; the current oceanic bulge is about 8 km at the equator. Assumes a gradual stop over decades. Witold Fraczek, Esri ArcUser 'Why the Earth would be... What would happen if the Earth stopped spinning' https://www.esri.com/news/arcuser/0610/nospin.html .",
+    "One day lasts a year: Fraczek (Esri, above) 'a day would last as long as a year'. Six months light, six dark: Jacco van Loon, astronomer, Keele University, 'a day would last half a year, and so would the night' https://www.keele.ac.uk/about/news/2022/january/keele-comment/earth-stop-spinning.php ."
+  ],
+  "comment_question": "Where would you want to be standing when Earth stopped: the equator or a pole?",
+  "thumb": {
+    "at": 21.3,
+    "text": [
+      "IF EARTH",
+      "STOPPED"
+    ],
+    "accent": "#ff9f43"
+  }
+}

@@ -1,4 +1,10 @@
 import React from "react";
+import { EarthStops } from "./earthStops/EarthStops";
+import earthStopsTimeline from "../../videos/earth-stops/timeline.json";
+import earthStopsScript from "../../videos/earth-stops/script.json";
+import { FlashUnplugged } from "./flashUnplugged/FlashUnplugged";
+import flashUnpluggedTimeline from "../../videos/flash-unplugged/timeline.json";
+import flashUnpluggedScript from "../../videos/flash-unplugged/script.json";
 import { PhoneTilt } from "./phoneTilt/PhoneTilt";
 import phoneTiltTimeline from "../../videos/phone-tilt/timeline.json";
 import phoneTiltScript from "../../videos/phone-tilt/script.json";
@@ -159,4 +165,6 @@ export const VIDEOS: { id: string; component: React.FC; duration: number; timeli
   { id: "moon-vanishes", component: MoonVanishes, duration: moonVanishesTimeline.duration, thumb: moonVanishesScript.thumb },
   { id: "phone-tilt", component: PhoneTilt, duration: phoneTiltTimeline.duration, thumb: phoneTiltScript.thumb },
   { id: "ice-floats", component: IceFloats, duration: iceFloatsTimeline.duration, thumb: iceFloatsScript.thumb },
+  { id: "earth-stops", component: EarthStops, duration: earthStopsTimeline.duration, thumb: earthStopsScript.thumb },
+  { id: "flash-unplugged", component: FlashUnplugged, duration: flashUnpluggedTimeline.duration, thumb: flashUnpluggedScript.thumb },
 ];
