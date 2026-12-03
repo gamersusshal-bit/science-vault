@@ -762,18 +762,19 @@
    "duration_s": 31.8,
    "hero_visual": "plum circuit dark, electric yellow/coral/lavender: invented USB stick yanked from a port while six invented photos stay lit; RAM vs flash 8x8 heart grids with a 64 ms refresh bar, RAM heart fading on power cut; enlarged floating-gate cell with electrons pushed through the lavender wall under a HIGH VOLTAGE gate, POWER OFF counter to 10 YEARS, wear specks on the wall; 9x9 wear-leveling grid flashing",
    "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/flash-unplugged.mp4",
-   "note": "Rendered and passed the gates on 2026-12-03 (31.8 s, -14.2 LUFS, PASS; one fix round; residual motion warns 4-7 s RAM refresh cycling and 23.2-25.8 s write cycling, both animated), but NOT scheduled: the vidIQ connection again exposed none of the upload/draft/schedule tools (vidiq_video_upload, vidiq_upload_image, vidiq_social_post_draft_create/publish/status, vidiq_social_account_list) after two tool refreshes. Public MP4 on the renders branch; thumbnail on main.",
+   "note": "Rendered and passed the gates on 2026-12-03 (31.8 s, -14.2 LUFS, PASS; one fix round; residual motion warns 4-7 s RAM refresh cycling and 23.2-25.8 s write cycling, both animated), but NOT scheduled: the vidIQ connection again exposed none of the upload/draft/schedule tools (vidiq_video_upload, vidiq_upload_image, vidiq_social_post_draft_create/publish/status, vidiq_social_account_list) after two tool refreshes. Public MP4 on the renders branch; thumbnail on main. UPDATE 2026-12-04 (owner asked for automatic uploads): uploaded with Composio YOUTUBE_MULTIPART_UPLOAD_VIDEO as private (id f1PeHSXm4DI), publishAt set to 2026-12-04T12:30:00Z (18:00 IST) via the YouTube API (confirmed in the PUT response). Custom thumbnail not set: Data API quota exhausted right after.",
    "date": "2026-12-03",
    "voice": "af_heart",
    "fizz": false,
-   "status": "not_scheduled",
+   "status": "scheduled",
    "format": "short",
    "category_id": 28,
-   "publish_at": null,
-   "postId": null,
+   "publish_at": "2026-12-04T18:00:00+05:30",
+   "postId": "f1PeHSXm4DI",
    "revision": null,
-   "url": null,
-   "viral_evidence": "none: vidiq_outliers not exposed; picked by field rotation (computing, not used in the last two) and the audience (largest group men 25-34, top country US)"
+   "url": "https://www.youtube.com/shorts/f1PeHSXm4DI",
+   "viral_evidence": "none: vidiq_outliers not exposed; picked by field rotation (computing, not used in the last two) and the audience (largest group men 25-34, top country US)",
+   "upload_via": "composio"
   }
  ]
 }

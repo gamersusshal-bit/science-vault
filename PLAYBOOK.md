@@ -457,6 +457,40 @@ Then:
 - The notification at the end of the run always names the videos scheduled and the time.
   If nothing passed, say so and why.
 
+### 5b. Automatic upload through Composio (owner's decision, 2026-12-04)
+
+The owner asked for automatic uploads. vidIQ exposed no upload or scheduling tools from
+2026-11-29 to 2026-12-03, so **when `vidiq_video_upload` and the `vidiq_social_post_*` tools are
+not available in a run, upload with the Composio YouTube connection instead** (still auto with
+veto: only videos that passed every gate, going public at 18:00 India time as in section 5).
+Composio session: `COMPOSIO_SEARCH_TOOLS` first, then for each passing video:
+1. Stage the MP4: in `COMPOSIO_REMOTE_WORKBENCH`, download the public render link from
+   `scripts/publish_renders.sh` with `requests`, save it, and call `upload_local_file(path)`;
+   keep the returned `s3key`.
+2. `YOUTUBE_MULTIPART_UPLOAD_VIDEO` with title, description (as section 5), tags, `categoryId`
+   "28", **`privacyStatus` "private"**, and `videoFile` {name, mimetype "video/mp4", s3key}.
+   Keep the returned video id.
+3. Schedule it: in the workbench, `proxy_execute("PUT", "/videos", "youtube",
+   query_params={"part": "status"}, body={"id": <id>, "status": {"privacyStatus": "private",
+   "publishAt": "<YYYY-MM-DD>T12:30:00Z", "selfDeclaredMadeForKids": False, "embeddable": True,
+   "license": "youtube", "publicStatsViewable": True}})`. The endpoint is relative ("/videos",
+   not "/youtube/v3/videos"). The response must echo `publishAt`; if it doesn't, report it and
+   leave the video private.
+4. Thumbnail: `YOUTUBE_UPDATE_THUMBNAIL` with the thumbnail's raw.githubusercontent link. It
+   may be refused (Shorts thumbnails, unverified channel or quota); that does not fail the upload.
+5. Log `"status": "scheduled"`, `"publish_at"`, `"postId"` = the YouTube video id,
+   `"upload_via": "composio"`, `"url"` = https://www.youtube.com/shorts/<id>.
+- **Veto / "drop <slug>":** `proxy_execute("PUT", "/videos", "youtube", query_params={"part":
+  "status"}, body={"id": <id>, "status": {"privacyStatus": "private", "selfDeclaredMadeForKids":
+  False}})` (no publishAt removes the schedule; the video stays private). Log "dropped".
+- **Start-of-run check** for Composio uploads: after publish time, the video should be public;
+  record "published" with its URL (read with `YOUTUBE_GET_VIDEO_DETAILS_BATCH` part status
+  when quota allows, otherwise trust the confirmed publishAt and say it is unverified).
+- **Quota:** the YouTube Data API quota resets at midnight Pacific (13:30 India time). An upload
+  uses most of what is left; on 2026-12-03 the quota was exhausted right after one upload and a
+  schedule call. Do uploads first, before any optional Data API reads. If an upload fails with
+  quotaExceeded, say so, keep the video for the next run and never schedule it unchecked.
+
 ## 6. Weekly long video (owner's decision, 2026-11-18: build watch hours)
 
 Shorts views never count toward the Partner Program's watch-hour target, so one long video
