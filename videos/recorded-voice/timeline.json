@@ -1,0 +1,482 @@
+{
+ "slug": "recorded-voice",
+ "fps": 30,
+ "duration": 31.432,
+ "beats": {
+  "drop": 1.243,
+  "hit": 23.724
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "That's your voice on a recording. So why does it sound wrong?",
+   "start": 0.2,
+   "end": 3.452,
+   "words": [
+    {
+     "text": "That's",
+     "start": 0.2,
+     "end": 0.513
+    },
+    {
+     "text": "your",
+     "start": 0.513,
+     "end": 0.739
+    },
+    {
+     "text": "voice",
+     "start": 0.739,
+     "end": 1.008
+    },
+    {
+     "text": "on",
+     "start": 1.008,
+     "end": 1.147
+    },
+    {
+     "text": "a",
+     "start": 1.147,
+     "end": 1.243
+    },
+    {
+     "text": "recording.",
+     "start": 1.243,
+     "end": 1.817
+    },
+    {
+     "text": "So",
+     "start": 2.037,
+     "end": 2.182
+    },
+    {
+     "text": "why",
+     "start": 2.182,
+     "end": 2.373
+    },
+    {
+     "text": "does",
+     "start": 2.373,
+     "end": 2.608
+    },
+    {
+     "text": "it",
+     "start": 2.608,
+     "end": 2.754
+    },
+    {
+     "text": "sound",
+     "start": 2.754,
+     "end": 3.035
+    },
+    {
+     "text": "wrong?",
+     "start": 3.035,
+     "end": 3.452
+    }
+   ]
+  },
+  {
+   "id": "paths",
+   "text": "Your voice reaches your ears by two paths. A microphone catches only one.",
+   "start": 3.902,
+   "end": 8.062,
+   "words": [
+    {
+     "text": "Your",
+     "start": 3.902,
+     "end": 4.147
+    },
+    {
+     "text": "voice",
+     "start": 4.147,
+     "end": 4.438
+    },
+    {
+     "text": "reaches",
+     "start": 4.438,
+     "end": 4.823
+    },
+    {
+     "text": "your",
+     "start": 4.823,
+     "end": 5.068
+    },
+    {
+     "text": "ears",
+     "start": 5.068,
+     "end": 5.312
+    },
+    {
+     "text": "by",
+     "start": 5.312,
+     "end": 5.462
+    },
+    {
+     "text": "two",
+     "start": 5.462,
+     "end": 5.66
+    },
+    {
+     "text": "paths.",
+     "start": 5.66,
+     "end": 6.092
+    },
+    {
+     "text": "A",
+     "start": 6.242,
+     "end": 6.36
+    },
+    {
+     "text": "microphone",
+     "start": 6.36,
+     "end": 6.959
+    },
+    {
+     "text": "catches",
+     "start": 6.959,
+     "end": 7.398
+    },
+    {
+     "text": "only",
+     "start": 7.398,
+     "end": 7.677
+    },
+    {
+     "text": "one.",
+     "start": 7.677,
+     "end": 8.062
+    }
+   ]
+  },
+  {
+   "id": "plug",
+   "text": "Plug your ears and hum. It gets louder, not quieter.",
+   "start": 8.462,
+   "end": 11.732,
+   "words": [
+    {
+     "text": "Plug",
+     "start": 8.462,
+     "end": 8.697
+    },
+    {
+     "text": "your",
+     "start": 8.697,
+     "end": 8.932
+    },
+    {
+     "text": "ears",
+     "start": 8.932,
+     "end": 9.166
+    },
+    {
+     "text": "and",
+     "start": 9.166,
+     "end": 9.356
+    },
+    {
+     "text": "hum.",
+     "start": 9.356,
+     "end": 9.681
+    },
+    {
+     "text": "It",
+     "start": 9.881,
+     "end": 10.055
+    },
+    {
+     "text": "gets",
+     "start": 10.055,
+     "end": 10.338
+    },
+    {
+     "text": "louder,",
+     "start": 10.338,
+     "end": 10.894
+    },
+    {
+     "text": "not",
+     "start": 10.894,
+     "end": 11.122
+    },
+    {
+     "text": "quieter.",
+     "start": 11.122,
+     "end": 11.732
+    }
+   ]
+  },
+  {
+   "id": "skull",
+   "text": "That's path two: vibrations through your skull, straight to your inner ear.",
+   "start": 12.132,
+   "end": 16.097,
+   "words": [
+    {
+     "text": "That's",
+     "start": 12.132,
+     "end": 12.485
+    },
+    {
+     "text": "path",
+     "start": 12.485,
+     "end": 12.74
+    },
+    {
+     "text": "two:",
+     "start": 12.74,
+     "end": 13.094
+    },
+    {
+     "text": "vibrations",
+     "start": 13.244,
+     "end": 13.737
+    },
+    {
+     "text": "through",
+     "start": 13.737,
+     "end": 14.098
+    },
+    {
+     "text": "your",
+     "start": 14.098,
+     "end": 14.327
+    },
+    {
+     "text": "skull,",
+     "start": 14.327,
+     "end": 14.732
+    },
+    {
+     "text": "straight",
+     "start": 14.732,
+     "end": 15.137
+    },
+    {
+     "text": "to",
+     "start": 15.137,
+     "end": 15.278
+    },
+    {
+     "text": "your",
+     "start": 15.278,
+     "end": 15.507
+    },
+    {
+     "text": "inner",
+     "start": 15.507,
+     "end": 15.78
+    },
+    {
+     "text": "ear.",
+     "start": 15.78,
+     "end": 16.097
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "text": "But here's the strange part. Bone muffles the high tones, so inside your head, you sound deeper.",
+   "start": 16.497,
+   "end": 21.919,
+   "words": [
+    {
+     "text": "But",
+     "start": 16.497,
+     "end": 16.687
+    },
+    {
+     "text": "here's",
+     "start": 16.687,
+     "end": 17.012
+    },
+    {
+     "text": "the",
+     "start": 17.012,
+     "end": 17.201
+    },
+    {
+     "text": "strange",
+     "start": 17.201,
+     "end": 17.571
+    },
+    {
+     "text": "part.",
+     "start": 17.571,
+     "end": 17.941
+    },
+    {
+     "text": "Bone",
+     "start": 18.241,
+     "end": 18.49
+    },
+    {
+     "text": "muffles",
+     "start": 18.49,
+     "end": 18.882
+    },
+    {
+     "text": "the",
+     "start": 18.882,
+     "end": 19.082
+    },
+    {
+     "text": "high",
+     "start": 19.082,
+     "end": 19.331
+    },
+    {
+     "text": "tones,",
+     "start": 19.331,
+     "end": 19.771
+    },
+    {
+     "text": "so",
+     "start": 19.891,
+     "end": 20.037
+    },
+    {
+     "text": "inside",
+     "start": 20.037,
+     "end": 20.366
+    },
+    {
+     "text": "your",
+     "start": 20.366,
+     "end": 20.603
+    },
+    {
+     "text": "head,",
+     "start": 20.603,
+     "end": 20.978
+    },
+    {
+     "text": "you",
+     "start": 20.978,
+     "end": 21.17
+    },
+    {
+     "text": "sound",
+     "start": 21.17,
+     "end": 21.453
+    },
+    {
+     "text": "deeper.",
+     "start": 21.453,
+     "end": 21.919
+    }
+   ]
+  },
+  {
+   "id": "mic",
+   "text": "The microphone hears only the air, the voice everyone else hears.",
+   "start": 22.319,
+   "end": 25.815,
+   "words": [
+    {
+     "text": "The",
+     "start": 22.319,
+     "end": 22.51
+    },
+    {
+     "text": "microphone",
+     "start": 22.51,
+     "end": 23.017
+    },
+    {
+     "text": "hears",
+     "start": 23.017,
+     "end": 23.298
+    },
+    {
+     "text": "only",
+     "start": 23.298,
+     "end": 23.534
+    },
+    {
+     "text": "the",
+     "start": 23.534,
+     "end": 23.724
+    },
+    {
+     "text": "air,",
+     "start": 23.724,
+     "end": 24.05
+    },
+    {
+     "text": "the",
+     "start": 24.2,
+     "end": 24.4
+    },
+    {
+     "text": "voice",
+     "start": 24.4,
+     "end": 24.694
+    },
+    {
+     "text": "everyone",
+     "start": 24.694,
+     "end": 25.131
+    },
+    {
+     "text": "else",
+     "start": 25.131,
+     "end": 25.378
+    },
+    {
+     "text": "hears.",
+     "start": 25.378,
+     "end": 25.815
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "The recording isn't wrong. It's missing your skull.",
+   "start": 26.265,
+   "end": 29.632,
+   "words": [
+    {
+     "text": "The",
+     "start": 26.265,
+     "end": 26.46
+    },
+    {
+     "text": "recording",
+     "start": 26.46,
+     "end": 26.932
+    },
+    {
+     "text": "isn't",
+     "start": 26.932,
+     "end": 27.22
+    },
+    {
+     "text": "wrong.",
+     "start": 27.22,
+     "end": 27.646
+    },
+    {
+     "text": "It's",
+     "start": 27.896,
+     "end": 28.221
+    },
+    {
+     "text": "missing",
+     "start": 28.221,
+     "end": 28.733
+    },
+    {
+     "text": "your",
+     "start": 28.733,
+     "end": 29.058
+    },
+    {
+     "text": "skull.",
+     "start": 29.058,
+     "end": 29.632
+    }
+   ]
+  }
+ ]
+}

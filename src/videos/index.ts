@@ -1,4 +1,10 @@
 import React from "react";
+import { RecordedVoice } from "./recordedVoice/RecordedVoice";
+import recordedVoiceTimeline from "../../videos/recorded-voice/timeline.json";
+import recordedVoiceScript from "../../videos/recorded-voice/script.json";
+import { FridgeHeat } from "./fridgeHeat/FridgeHeat";
+import fridgeHeatTimeline from "../../videos/fridge-heat/timeline.json";
+import fridgeHeatScript from "../../videos/fridge-heat/script.json";
 import { EarthStops } from "./earthStops/EarthStops";
 import earthStopsTimeline from "../../videos/earth-stops/timeline.json";
 import earthStopsScript from "../../videos/earth-stops/script.json";
@@ -167,4 +173,6 @@ export const VIDEOS: { id: string; component: React.FC; duration: number; timeli
   { id: "ice-floats", component: IceFloats, duration: iceFloatsTimeline.duration, thumb: iceFloatsScript.thumb },
   { id: "earth-stops", component: EarthStops, duration: earthStopsTimeline.duration, thumb: earthStopsScript.thumb },
   { id: "flash-unplugged", component: FlashUnplugged, duration: flashUnpluggedTimeline.duration, thumb: flashUnpluggedScript.thumb },
+  { id: "recorded-voice", component: RecordedVoice, duration: recordedVoiceTimeline.duration, thumb: recordedVoiceScript.thumb },
+  { id: "fridge-heat", component: FridgeHeat, duration: fridgeHeatTimeline.duration, thumb: fridgeHeatScript.thumb },
 ];

@@ -1,0 +1,58 @@
+{
+  "slug": "fridge-heat",
+  "title": "Why Is the Back of Your Fridge Warm? | How It Works #14",
+  "voice": "af_heart",
+  "series": "How It Works",
+  "series_no": 14,
+  "format": "short",
+  "field": "tech: everyday gadgets",
+  "simplified": "SIMPLIFIED MODEL: an invented generic fridge in cut-away with one refrigerant loop (cold coil inside, pump, hot coil on the back, narrow valve). Real fridges hide the coils in the walls or under the floor and vary in layout. No brand or real product is shown.",
+  "hook_candidates": [
+    {"text": "Touch the back of this fridge. Why is it warm?", "scores": {"under_12_words": 2, "visible_event": 2, "question_open": 2, "about_this": 2, "concrete_start": 2, "true_as_worded": 2}, "total": 12, "chosen": true, "note": "a hand reaches behind the fridge and the back coils glow red in the first second"},
+    {"text": "Leave your fridge open. Your kitchen gets warmer.", "scores": {"under_12_words": 2, "visible_event": 2, "question_open": 2, "about_this": 2, "concrete_start": 2, "true_as_worded": 2}, "total": 12, "note": "new format (contradiction you can see); tie, but this is the climax, so the chosen hook's answer comes later and this is kept for line 6"},
+    {"text": "Nothing inside a fridge makes cold. So what's cooling your milk?", "scores": {"under_12_words": 1, "visible_event": 1, "question_open": 2, "about_this": 2, "concrete_start": 1, "true_as_worded": 2}, "total": 9, "note": "12 words, slow start"},
+    {"text": "Watch this thermometer. It has to reach four degrees.", "scores": {"under_12_words": 2, "visible_event": 2, "question_open": 1, "about_this": 2, "concrete_start": 2, "true_as_worded": 2}, "total": 11, "note": "new format (dare/meter); less of a puzzle"},
+    {"text": "Your fridge is a heater. It just points the wrong way.", "scores": {"under_12_words": 2, "visible_event": 0, "question_open": 1, "about_this": 2, "concrete_start": 1, "true_as_worded": 1}, "total": 7, "note": "figurative, states the answer"}
+  ],
+  "beats": {"drop": {"line": "hook", "word": "touch"}, "hit": {"line": "door", "word": "warmer"}},
+  "lines": [
+    {"id": "hook", "parts": [
+      {"text": "Touch the back of this fridge.", "speed": 1.0, "pause": 0.2},
+      {"text": "Why is it warm?", "speed": 0.88, "pause": 0.45}
+    ]},
+    {"id": "meter", "parts": [
+      {"text": "Inside, it has to stay under four degrees Celsius,", "speed": 1.04, "pause": 0.12},
+      {"text": "about forty Fahrenheit.", "speed": 0.98, "pause": 0.4}
+    ]},
+    {"id": "break", "parts": [
+      {"text": "Nothing in there makes cold.", "speed": 0.98, "pause": 0.2},
+      {"text": "Stop the pump, and heat creeps back in.", "speed": 0.98, "pause": 0.4}
+    ]},
+    {"id": "boil", "parts": [
+      {"text": "A liquid in these pipes boils inside the fridge,", "speed": 1.02, "pause": 0.12},
+      {"text": "soaking up your food's heat.", "speed": 0.97, "pause": 0.35}
+    ]},
+    {"id": "dump", "parts": [
+      {"text": "A pump squeezes the gas hot,", "speed": 1.0, "pause": 0.12},
+      {"text": "and the back coils dump that heat into your kitchen.", "speed": 1.0, "pause": 0.4}
+    ]},
+    {"id": "door", "parts": [
+      {"text": "So here's the twist.", "speed": 0.95, "pause": 0.3},
+      {"text": "Leave the door open,", "speed": 1.0, "pause": 0.15},
+      {"text": "and your kitchen gets warmer.", "tts": "and your kitchen gets warmer!", "speed": 0.95, "pause": 0.45}
+    ]},
+    {"id": "payoff", "parts": [
+      {"text": "A fridge doesn't make cold.", "speed": 0.9, "pause": 0.25},
+      {"text": "It moves heat.", "tts": "It moves... heat.", "speed": 0.84, "pause": 0}
+    ]}
+  ],
+  "sources": [
+    "Keep the refrigerator at or below 40 F (4 C): US FDA, 'Are You Storing Food Safely?' https://www.fda.gov/consumers/consumer-updates/are-you-storing-food-safely",
+    "Nothing makes cold; a refrigerator is a heat mover: refrigerant expands through a valve, boils in the evaporator inside 'steal[ing] that energy as heat from the air and food inside the fridge'; the compressor squeezes the gas, 'increasing its pressure and temperature dramatically'; in the condenser coils 'heat naturally flows out of the coils and into the room'. Penn State EGEE 102, 6.4 Refrigerators https://courses.ems.psu.edu/egee102/node/2402",
+    "Heat dumped at the back = heat taken from the food plus the compressor's energy (so the back is warm): Penn State EGEE 102 6.4 ('the heat originally taken from your food, plus the energy used by the compressor').",
+    "Door left open in a closed kitchen warms it: University of Illinois Physics Van, 'Open Refrigerator' https://van.physics.illinois.edu/ask/listing/1790 ('more heat gets dumped outside the fridge than gets pumped out').",
+    "Stop the pump and heat leaks back in: heat flows from warm to cold through the walls (Penn State 6.4); food stays cold only for a limited time when power is off (USDA/FDA power-outage guidance: about 4 hours unopened) https://www.fda.gov/food/buy-store-serve-safe-food/food-and-water-safety-during-power-outages-and-floods"
+  ],
+  "comment_question": "Have you ever felt the warm air coming off the back or bottom of your fridge?",
+  "thumb": {"at": 19.8, "text": ["FRIDGES MAKE", "NO COLD"], "accent": "#5fd8ff"}
+}

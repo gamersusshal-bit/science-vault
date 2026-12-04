@@ -1,0 +1,58 @@
+{
+  "slug": "recorded-voice",
+  "title": "Why Does Your Recorded Voice Sound Wrong? | Why It Happens #12",
+  "voice": "af_heart",
+  "series": "Why It Happens",
+  "series_no": 12,
+  "format": "short",
+  "field": "science: the human body",
+  "simplified": "SIMPLIFIED MODEL: an invented side-view head with two drawn sound paths (air around the cheek into the ear canal; vibration through the skull to the inner ear). Bone conduction is shown as passing deep tones and muffling high ones, the simplification used by Orepic et al. 2023; real bone-conducted transmission varies with frequency and with the sound being spoken (Reinfeldt et al. 2010). No real person is shown.",
+  "hook_candidates": [
+    {"text": "That's your voice on a recording. So why does it sound wrong?", "scores": {"under_12_words": 2, "visible_event": 2, "question_open": 2, "about_this": 2, "concrete_start": 2, "true_as_worded": 2}, "total": 12, "chosen": true, "note": "a phone plays back and a waveform bursts out of it in the first second; the question stays open until line 6"},
+    {"text": "You've never heard your own voice. Everyone else has.", "scores": {"under_12_words": 2, "visible_event": 1, "question_open": 2, "about_this": 2, "concrete_start": 1, "true_as_worded": 1}, "total": 9, "note": "new format (contradiction); 'never heard' is too strong: you do hear the air path"},
+    {"text": "Plug your ears and talk. Why does your voice get louder?", "scores": {"under_12_words": 2, "visible_event": 2, "question_open": 2, "about_this": 2, "concrete_start": 2, "true_as_worded": 2}, "total": 12, "note": "new format (dare); tie with the chosen hook, but its answer comes earlier (line 4), so the recording hook wins the tie-break"},
+    {"text": "Two voices come out of you. A microphone only catches one.", "scores": {"under_12_words": 2, "visible_event": 1, "question_open": 1, "about_this": 2, "concrete_start": 1, "true_as_worded": 1}, "total": 8, "note": "half-states the answer; 'two voices' is loose"},
+    {"text": "Your phone says this is you. Your skull disagrees.", "scores": {"under_12_words": 2, "visible_event": 1, "question_open": 1, "about_this": 2, "concrete_start": 2, "true_as_worded": 1}, "total": 9, "note": "names the skull, so the answer is half given"}
+  ],
+  "beats": {"drop": {"line": "hook", "word": "recording"}, "hit": {"line": "mic", "word": "air"}},
+  "lines": [
+    {"id": "hook", "parts": [
+      {"text": "That's your voice on a recording.", "speed": 1.0, "pause": 0.22},
+      {"text": "So why does it sound wrong?", "speed": 0.88, "pause": 0.45}
+    ]},
+    {"id": "paths", "parts": [
+      {"text": "Your voice reaches your ears by two paths.", "speed": 1.02, "pause": 0.15},
+      {"text": "A microphone catches only one.", "speed": 0.95, "pause": 0.4}
+    ]},
+    {"id": "plug", "parts": [
+      {"text": "Plug your ears and hum.", "speed": 1.0, "pause": 0.2},
+      {"text": "It gets louder, not quieter.", "tts": "It gets louder... not quieter.", "speed": 0.95, "pause": 0.4}
+    ]},
+    {"id": "skull", "parts": [
+      {"text": "That's path two:", "tts": "That's path two.", "speed": 0.95, "pause": 0.15},
+      {"text": "vibrations through your skull, straight to your inner ear.", "speed": 1.02, "pause": 0.4}
+    ]},
+    {"id": "twist", "parts": [
+      {"text": "But here's the strange part.", "speed": 0.95, "pause": 0.3},
+      {"text": "Bone muffles the high tones,", "speed": 1.0, "pause": 0.12},
+      {"text": "so inside your head, you sound deeper.", "speed": 0.95, "pause": 0.4}
+    ]},
+    {"id": "mic", "parts": [
+      {"text": "The microphone hears only the air,", "tts": "The microphone hears only the air!", "speed": 0.98, "pause": 0.15},
+      {"text": "the voice everyone else hears.", "speed": 0.93, "pause": 0.45}
+    ]},
+    {"id": "payoff", "parts": [
+      {"text": "The recording isn't wrong.", "speed": 0.9, "pause": 0.25},
+      {"text": "It's missing your skull.", "tts": "It's missing... your skull.", "speed": 0.84, "pause": 0}
+    ]}
+  ],
+  "sources": [
+    "You hear your own voice by two paths, air and bone (skull) conduction: 'Under natural conditions, one's spoken voice is transmitted not only through the air, but also, unfailingly through the skull.' Orepic, Kannape, Faivre, Blanke, 'Bone conduction facilitates self-other voice discrimination', Royal Society Open Science 10:221561 (2023) https://pmc.ncbi.nlm.nih.gov/articles/PMC9929504/ ; also von Bekesy, J. Acoust. Soc. Am. 21:217 (1949) and Reinfeldt, Ostli, Hakansson, Stenfelt, 'Hearing one's own voice during phoneme vocalization: transmission by air and bone conduction', J. Acoust. Soc. Am. 128(2):751-762 (2010) https://research.chalmers.se/en/publication/125312 (both components measured; BC dominates around 1-2 kHz for most phonemes).",
+    "A microphone/recording catches only the air path; the missing bone conduction is why a recording of your voice sounds strange: Orepic et al. 2023 ('the lack of bone conduction that is inevitably present when hearing one's own voice'; it 'is perceived as strange when played back in a recording').",
+    "Bone muffles the high tones, so you hear yourself deeper: Orepic et al. 2023: bone conduction 'is assumed to instantiate a low-pass filter'; 'Because of the low-frequency emphasis, we hear our voice as lower.'",
+    "Plug your ears and your own voice/hum gets louder (the occlusion effect: blocking the ear canal raises the bone-conducted sound, mostly at low frequencies): Reinfeldt & Stenfelt, 'A model of the occlusion effect with bone-conducted stimulation', International Journal of Audiology 46(10):595-608 (2007) https://research.chalmers.se/en/publication/77419 ; ETS Montreal (university) explainer: block your ears and speak and 'your voice sounds more booming than usual'; 'especially significant at low frequencies' https://etsmtl.ca/en/news/when-earplugs-become-annoying-occlusion-effect",
+    "Bone-conducted vibration reaches the inner ear (cochlea) directly: Stenfelt, 'Acoustic and physiologic aspects of bone conduction hearing', Advances in Oto-Rhino-Laryngology 71:10-21 (2011), cited in Orepic et al. 2023."
+  ],
+  "comment_question": "Do you cringe when you hear your own voice on a recording, or have you got used to it?",
+  "thumb": {"at": 20.0, "text": ["YOUR VOICE", "SOUNDS WRONG"], "accent": "#ff9a62"}
+}
