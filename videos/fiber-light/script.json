@@ -1,0 +1,215 @@
+{
+  "slug": "fiber-light",
+  "title": "Light Goes Straight. How Does It Follow a Cable? | How It Works #15",
+  "voice": "af_heart",
+  "series": "How It Works",
+  "series_no": 15,
+  "format": "short",
+  "field": "tech: internet and phones",
+  "simplified": "SIMPLIFIED RAY MODEL: one glass fibre drawn hugely thicker than real (a real one is about as thick as a hair), light drawn as a ray bouncing at the core edge. Real long-distance fibre is single-mode and guides light as a wave; the bouncing ray is the textbook picture. Generic invented cable and seabed boxes; no real cable or brand is shown.",
+  "hook_candidates": [
+    {
+      "text": "Light goes straight. So how does it follow this cable?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 1,
+        "true_as_worded": 2
+      },
+      "total": 11,
+      "chosen": true,
+      "note": "a green flash is fired into a looping glass cable and lights the far end in the first second; 'light only goes straight' holds in uniform glass or air"
+    },
+    {
+      "text": "This video reached you as flashes inside glass.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 1,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 1,
+        "true_as_worded": 1
+      },
+      "total": 8,
+      "note": "true for most routes, not all (wifi and phone hops); not open enough"
+    },
+    {
+      "text": "Bend this cable too far and the light spills out. Why?",
+      "scores": {
+        "under_12_words": 1,
+        "visible_event": 2,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 1,
+        "true_as_worded": 2
+      },
+      "total": 10,
+      "note": "new format (break it first); answer comes earlier than the chosen hook's"
+    },
+    {
+      "text": "Watch this flash. It has to cross an ocean.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 11,
+      "note": "new format (dare/meter); tie, but its question is answered later as line 2, so the chosen hook leaves the mechanism open longer"
+    },
+    {
+      "text": "Your internet is a glass thread under the sea.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 0,
+        "question_open": 0,
+        "about_this": 1,
+        "concrete_start": 1,
+        "true_as_worded": 1
+      },
+      "total": 5,
+      "note": "states an answer, partly true"
+    }
+  ],
+  "beats": {
+    "drop": {
+      "line": "hook",
+      "word": "light"
+    },
+    "hit": {
+      "line": "boost",
+      "word": "across"
+    }
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "parts": [
+        {
+          "text": "Light goes straight.",
+          "speed": 1.0,
+          "pause": 0.2
+        },
+        {
+          "text": "So how does it follow this cable?",
+          "speed": 0.9,
+          "pause": 0.45
+        }
+      ]
+    },
+    {
+      "id": "meter",
+      "parts": [
+        {
+          "text": "It has to cross an ocean,",
+          "speed": 1.03,
+          "pause": 0.12
+        },
+        {
+          "text": "about six thousand kilometres.",
+          "speed": 0.98,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "break",
+      "parts": [
+        {
+          "text": "Bend it too tight,",
+          "speed": 1.0,
+          "pause": 0.12
+        },
+        {
+          "text": "and the light leaks out the side.",
+          "speed": 0.95,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "trap",
+      "parts": [
+        {
+          "text": "Its core is wrapped in slightly different glass,",
+          "speed": 1.03,
+          "pause": 0.12
+        },
+        {
+          "text": "so light skimming the edge bounces back in. Every time.",
+          "tts": "so light skimming the edge bounces back in. Every. Time.",
+          "speed": 0.98,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "dim",
+      "parts": [
+        {
+          "text": "But here's the catch.",
+          "speed": 0.95,
+          "pause": 0.3
+        },
+        {
+          "text": "Even perfect glass slowly dims it.",
+          "speed": 0.95,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "boost",
+      "parts": [
+        {
+          "text": "So boxes on the seabed boost the light,",
+          "speed": 1.0,
+          "pause": 0.12
+        },
+        {
+          "text": "again and again, all the way across.",
+          "tts": "again and again, all the way across!",
+          "speed": 0.98,
+          "pause": 0.45
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "parts": [
+        {
+          "text": "It doesn't bend light.",
+          "speed": 0.9,
+          "pause": 0.25
+        },
+        {
+          "text": "It traps it.",
+          "tts": "It traps... it.",
+          "speed": 0.84,
+          "pause": 0
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "Total internal reflection keeps light in the core; the core has a higher refractive index than the cladding, 'usually higher by only 1%'; light is confined if it strikes the core-cladding interface at a shallow angle (about 8 degrees or less to the surface). University of Toronto Physics, First-Year Lab 'Optical Fibres' https://faraday.physics.utoronto.ca/IYearLab/optical_fibres.pdf",
+    "Bending leaks light: 'Light can leak out of a fiber when the fiber is bent; as the bend becomes more acute, more light leaks out.' Corning white paper WP1212 (bend-insensitive fibre) https://www.corning.com/media/worldwide/coc/documents/Fiber/white-paper/WP1212.pdf",
+    "Even good fibre dims light: attenuation of a low-loss single-mode fibre is at most about 0.16-0.17 dB per km at 1550 nm (maker specification). Corning SMF-28 ULL product information https://www.corning.com/media/worldwide/coc/documents/Fiber/SMF-28%20ULL.pdf",
+    "Ocean crossings: 'from roughly 6,000km transatlantic to roughly 10,000km transpacific, there's no choice but to use repeaters'; 'optical amplifiers are spaced at regular intervals along the cable' to amplify the signal. Ciena, 'To repeat or not repeat: that is the question' https://www.ciena.com/insights/articles/to-repeat-or-not-repeat-that-is-the-question.html",
+    "For the description: submarine cables carry over 99% of intercontinental data traffic ('We can confirm that this is true', with the caveat that satellite data is old). TeleGeography, '2023 Mythbusting Part 3' https://resources.telegeography.com/2023-mythbusting-part-3",
+    "Light only travels in straight lines in a uniform material (law of reflection and refraction); the fibre guides it by reflection at the boundary. University of Toronto 'Optical Fibres' (above)."
+  ],
+  "comment_question": "Have you ever seen a fibre optic lamp, or a fibre cable being laid in your street?",
+  "thumb": {
+    "at": 16.0,
+    "text": [
+      "GLASS TRAPS",
+      "LIGHT"
+    ],
+    "accent": "#7dff6a"
+  }
+}

@@ -766,7 +766,7 @@
    "date": "2026-12-03",
    "voice": "af_heart",
    "fizz": false,
-   "status": "scheduled",
+   "status": "published",
    "format": "short",
    "category_id": 28,
    "publish_at": "2026-12-04T18:00:00+05:30",
@@ -774,7 +774,8 @@
    "revision": null,
    "url": "https://www.youtube.com/shorts/f1PeHSXm4DI",
    "viral_evidence": "none: vidiq_outliers not exposed; picked by field rotation (computing, not used in the last two) and the audience (largest group men 25-34, top country US)",
-   "upload_via": "composio"
+   "upload_via": "composio",
+   "published_check": "2026-12-05: YouTube status public, published 2026-12-04 ~12:30 UTC (YOUTUBE_GET_VIDEO_DETAILS_BATCH)"
   },
   {
    "slug": "recorded-voice",
@@ -791,13 +792,14 @@
    "date": "2026-12-04",
    "voice": "af_heart",
    "fizz": false,
-   "status": "scheduled",
+   "status": "published",
    "format": "short",
    "category_id": 28,
    "publish_at": "2026-12-04T18:00:00+05:30",
    "revision": null,
    "upload_via": "composio",
-   "viral_evidence": "none: vidiq_outliers is not exposed in this run (only vidIQ analytics/compose tools) and the viral cache had one unused candidate (mosquitoes, contested); picked by field rotation and the audience (largest group men 25-34, top country US)"
+   "viral_evidence": "none: vidiq_outliers is not exposed in this run (only vidIQ analytics/compose tools) and the viral cache had one unused candidate (mosquitoes, contested); picked by field rotation and the audience (largest group men 25-34, top country US)",
+   "published_check": "2026-12-05: YouTube status public, published 2026-12-04 ~12:30 UTC (YOUTUBE_GET_VIDEO_DETAILS_BATCH)"
   },
   {
    "slug": "fridge-heat",
@@ -814,13 +816,60 @@
    "date": "2026-12-04",
    "voice": "af_heart",
    "fizz": false,
-   "status": "scheduled",
+   "status": "published",
    "format": "short",
    "category_id": 28,
    "publish_at": "2026-12-04T18:00:00+05:30",
    "revision": null,
    "upload_via": "composio",
-   "viral_evidence": "none: vidiq_outliers is not exposed in this run (only vidIQ analytics/compose tools) and the viral cache had one unused candidate (mosquitoes, contested); picked by field rotation and the audience (largest group men 25-34, top country US)"
+   "viral_evidence": "none: vidiq_outliers is not exposed in this run (only vidIQ analytics/compose tools) and the viral cache had one unused candidate (mosquitoes, contested); picked by field rotation and the audience (largest group men 25-34, top country US)",
+   "published_check": "2026-12-05: YouTube status public, published 2026-12-04 ~12:30 UTC (YOUTUBE_GET_VIDEO_DETAILS_BATCH)"
+  },
+  {
+   "slug": "blue-sky",
+   "field": "science: earth and weather",
+   "series": "Why It Happens",
+   "series_no": 13,
+   "title": "Sunlight Is White. So Why Is the Sky Blue? | Why It Happens #13",
+   "duration_s": 29.5,
+   "hero_visual": "open grassy hill under a big sky, sunset gold accent: a generic figure ('YOU') with a white sunbeam from the Sun; sky floods blue at 'white'; SUN ABOVE THE HORIZON meter 60 deg -> 0 deg with AIR CROSSED x1.2 -> x33 (Kasten-Young); ghost sun preview with red horizon glow; air removed -> black starry sky at noon; magnifier of air molecules with coloured photon rays (blue bounces, red sails on) and BLUE vs RED scatter bars (about 6x); blue arrows converging from everywhere; Sun sinks, beam colour computed from Rayleigh transmission turns red, blue sparks peel off; sunset sky",
+   "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/blue-sky.mp4",
+   "note": "Passed the gates on 2026-12-05 (29.5 s, -14.1 LUFS, PASS; two fix rounds: colour-mixing bug that drew the sky black, then title/HUD panels for contrast, smooth red preview gradient, tree removed so the setting Sun is visible, labels moved off the Sun). Residuals: motion warn 4.8-7.2 s (ghost sun gliding) and 11.0-14.8 s (magnifier photons moving); one letter of NO AIR = BLACK SKY touches the thin beam.",
+   "postId": null,
+   "url": null,
+   "date": "2026-12-05",
+   "voice": "af_heart",
+   "fizz": false,
+   "status": "passed",
+   "format": "short",
+   "category_id": 28,
+   "publish_at": null,
+   "revision": null,
+   "upload_via": null,
+   "viral_evidence": "none: vidiq_outliers and the vidIQ posting tools are not exposed in this run (only analytics/compose tools); viral cache has one unused candidate (mosquitoes, contested). Picked by field rotation and the channel data (Why It Happens/What If science Shorts hold best; audience men 25-34, US first)."
+  },
+  {
+   "slug": "fiber-light",
+   "field": "tech: internet and phones",
+   "series": "How It Works",
+   "series_no": 15,
+   "title": "Light Goes Straight. How Does It Follow a Cable? | How It Works #15",
+   "duration_s": 29.5,
+   "hero_visual": "deep violet night, laser green / lavender glass / coral loss: laser box firing pulses through a looping glass cable with a dashed STRAIGHT LINE ghost; ACROSS THE OCEAN km counter to 6,000 and a LIGHT LEFT bar; cable pinched into a hairpin with a coral warning ring and green light spraying out (LIGHT LEFT 25%); zoomed fibre section with core and cladding, a steep coral ray escaping vs a shallow green ray bouncing with flash rings and a BOUNCES counter; pull-out with the ray fading (GLASS ABSORBS A LITTLE); ocean cross-section with amber seabed boosters re-brightening the light (sawtooth); payoff back on the curl with zigzag dots",
+   "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/fiber-light.mp4",
+   "note": "Passed the gates on 2026-12-05 (29.5 s, -14.1 LUFS, PASS; one fix round: steep-ray contrast and slow push-in added to the 11-17 s zoom, CORE label moved off the ray). Residuals: motion warn 13.0-15.5 s (ray bouncing in a fixed frame); TOO TIGHT label crosses the far leg of the cable.",
+   "postId": null,
+   "url": null,
+   "date": "2026-12-05",
+   "voice": "af_heart",
+   "fizz": false,
+   "status": "passed",
+   "format": "short",
+   "category_id": 28,
+   "publish_at": null,
+   "revision": null,
+   "upload_via": null,
+   "viral_evidence": "none: vidiq_outliers and the vidIQ posting tools are not exposed in this run (only analytics/compose tools); viral cache has one unused candidate (mosquitoes, contested). Picked by field rotation and the channel data (Why It Happens/What If science Shorts hold best; audience men 25-34, US first)."
   }
  ]
 }

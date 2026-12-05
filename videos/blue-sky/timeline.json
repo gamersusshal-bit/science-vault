@@ -1,0 +1,492 @@
+{
+ "slug": "blue-sky",
+ "fps": 30,
+ "duration": 29.422,
+ "beats": {
+  "drop": 0.827,
+  "hit": 22.383
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Sunlight is white. So why is this sky blue?",
+   "start": 0.2,
+   "end": 3.058,
+   "words": [
+    {
+     "text": "Sunlight",
+     "start": 0.2,
+     "end": 0.666
+    },
+    {
+     "text": "is",
+     "start": 0.666,
+     "end": 0.827
+    },
+    {
+     "text": "white.",
+     "start": 0.827,
+     "end": 1.293
+    },
+    {
+     "text": "So",
+     "start": 1.543,
+     "end": 1.715
+    },
+    {
+     "text": "why",
+     "start": 1.715,
+     "end": 1.941
+    },
+    {
+     "text": "is",
+     "start": 1.941,
+     "end": 2.113
+    },
+    {
+     "text": "this",
+     "start": 2.113,
+     "end": 2.392
+    },
+    {
+     "text": "sky",
+     "start": 2.392,
+     "end": 2.618
+    },
+    {
+     "text": "blue?",
+     "start": 2.618,
+     "end": 3.058
+    }
+   ]
+  },
+  {
+   "id": "meter",
+   "text": "Watch the Sun sink. At the horizon, this sky turns red.",
+   "start": 3.508,
+   "end": 6.745,
+   "words": [
+    {
+     "text": "Watch",
+     "start": 3.508,
+     "end": 3.789
+    },
+    {
+     "text": "the",
+     "start": 3.789,
+     "end": 3.979
+    },
+    {
+     "text": "Sun",
+     "start": 3.979,
+     "end": 4.169
+    },
+    {
+     "text": "sink.",
+     "start": 4.169,
+     "end": 4.54
+    },
+    {
+     "text": "At",
+     "start": 4.64,
+     "end": 4.803
+    },
+    {
+     "text": "the",
+     "start": 4.803,
+     "end": 5.017
+    },
+    {
+     "text": "horizon,",
+     "start": 5.017,
+     "end": 5.586
+    },
+    {
+     "text": "this",
+     "start": 5.586,
+     "end": 5.85
+    },
+    {
+     "text": "sky",
+     "start": 5.85,
+     "end": 6.064
+    },
+    {
+     "text": "turns",
+     "start": 6.064,
+     "end": 6.379
+    },
+    {
+     "text": "red.",
+     "start": 6.379,
+     "end": 6.745
+    }
+   ]
+  },
+  {
+   "id": "noair",
+   "text": "Remove the air, and the sky goes black, even at noon.",
+   "start": 7.145,
+   "end": 10.285,
+   "words": [
+    {
+     "text": "Remove",
+     "start": 7.145,
+     "end": 7.485
+    },
+    {
+     "text": "the",
+     "start": 7.485,
+     "end": 7.684
+    },
+    {
+     "text": "air,",
+     "start": 7.684,
+     "end": 8.024
+    },
+    {
+     "text": "and",
+     "start": 8.174,
+     "end": 8.377
+    },
+    {
+     "text": "the",
+     "start": 8.377,
+     "end": 8.581
+    },
+    {
+     "text": "sky",
+     "start": 8.581,
+     "end": 8.784
+    },
+    {
+     "text": "goes",
+     "start": 8.784,
+     "end": 9.036
+    },
+    {
+     "text": "black,",
+     "start": 9.036,
+     "end": 9.481
+    },
+    {
+     "text": "even",
+     "start": 9.481,
+     "end": 9.733
+    },
+    {
+     "text": "at",
+     "start": 9.733,
+     "end": 9.888
+    },
+    {
+     "text": "noon.",
+     "start": 9.888,
+     "end": 10.285
+    }
+   ]
+  },
+  {
+   "id": "scatter",
+   "text": "Air knocks short blue waves around far more than long red ones, so blue comes at you from everywhere.",
+   "start": 10.685,
+   "end": 15.832,
+   "words": [
+    {
+     "text": "Air",
+     "start": 10.685,
+     "end": 10.89
+    },
+    {
+     "text": "knocks",
+     "start": 10.89,
+     "end": 11.241
+    },
+    {
+     "text": "short",
+     "start": 11.241,
+     "end": 11.544
+    },
+    {
+     "text": "blue",
+     "start": 11.544,
+     "end": 11.798
+    },
+    {
+     "text": "waves",
+     "start": 11.798,
+     "end": 12.1
+    },
+    {
+     "text": "around",
+     "start": 12.1,
+     "end": 12.452
+    },
+    {
+     "text": "far",
+     "start": 12.452,
+     "end": 12.657
+    },
+    {
+     "text": "more",
+     "start": 12.657,
+     "end": 12.911
+    },
+    {
+     "text": "than",
+     "start": 12.911,
+     "end": 13.165
+    },
+    {
+     "text": "long",
+     "start": 13.165,
+     "end": 13.418
+    },
+    {
+     "text": "red",
+     "start": 13.418,
+     "end": 13.623
+    },
+    {
+     "text": "ones,",
+     "start": 13.623,
+     "end": 14.024
+    },
+    {
+     "text": "so",
+     "start": 14.144,
+     "end": 14.274
+    },
+    {
+     "text": "blue",
+     "start": 14.274,
+     "end": 14.486
+    },
+    {
+     "text": "comes",
+     "start": 14.486,
+     "end": 14.739
+    },
+    {
+     "text": "at",
+     "start": 14.739,
+     "end": 14.869
+    },
+    {
+     "text": "you",
+     "start": 14.869,
+     "end": 15.041
+    },
+    {
+     "text": "from",
+     "start": 15.041,
+     "end": 15.253
+    },
+    {
+     "text": "everywhere.",
+     "start": 15.253,
+     "end": 15.832
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "text": "But as the Sun drops, its light crosses many times more air.",
+   "start": 16.232,
+   "end": 19.634,
+   "words": [
+    {
+     "text": "But",
+     "start": 16.232,
+     "end": 16.438
+    },
+    {
+     "text": "as",
+     "start": 16.438,
+     "end": 16.596
+    },
+    {
+     "text": "the",
+     "start": 16.596,
+     "end": 16.802
+    },
+    {
+     "text": "Sun",
+     "start": 16.802,
+     "end": 17.009
+    },
+    {
+     "text": "drops,",
+     "start": 17.009,
+     "end": 17.462
+    },
+    {
+     "text": "its",
+     "start": 17.612,
+     "end": 17.812
+    },
+    {
+     "text": "light",
+     "start": 17.812,
+     "end": 18.108
+    },
+    {
+     "text": "crosses",
+     "start": 18.108,
+     "end": 18.499
+    },
+    {
+     "text": "many",
+     "start": 18.499,
+     "end": 18.747
+    },
+    {
+     "text": "times",
+     "start": 18.747,
+     "end": 19.043
+    },
+    {
+     "text": "more",
+     "start": 19.043,
+     "end": 19.291
+    },
+    {
+     "text": "air.",
+     "start": 19.291,
+     "end": 19.634
+    }
+   ]
+  },
+  {
+   "id": "red",
+   "text": "The blue gets scattered away along the path. Only reds and oranges make it through.",
+   "start": 19.984,
+   "end": 24.222,
+   "words": [
+    {
+     "text": "The",
+     "start": 19.984,
+     "end": 20.156
+    },
+    {
+     "text": "blue",
+     "start": 20.156,
+     "end": 20.369
+    },
+    {
+     "text": "gets",
+     "start": 20.369,
+     "end": 20.582
+    },
+    {
+     "text": "scattered",
+     "start": 20.582,
+     "end": 21.0
+    },
+    {
+     "text": "away",
+     "start": 21.0,
+     "end": 21.213
+    },
+    {
+     "text": "along",
+     "start": 21.213,
+     "end": 21.467
+    },
+    {
+     "text": "the",
+     "start": 21.467,
+     "end": 21.639
+    },
+    {
+     "text": "path.",
+     "start": 21.639,
+     "end": 21.975
+    },
+    {
+     "text": "Only",
+     "start": 22.125,
+     "end": 22.383
+    },
+    {
+     "text": "reds",
+     "start": 22.383,
+     "end": 22.64
+    },
+    {
+     "text": "and",
+     "start": 22.64,
+     "end": 22.847
+    },
+    {
+     "text": "oranges",
+     "start": 22.847,
+     "end": 23.253
+    },
+    {
+     "text": "make",
+     "start": 23.253,
+     "end": 23.51
+    },
+    {
+     "text": "it",
+     "start": 23.51,
+     "end": 23.669
+    },
+    {
+     "text": "through.",
+     "start": 23.669,
+     "end": 24.222
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "The sky is sunlight, bounced off the air.",
+   "start": 24.672,
+   "end": 27.622,
+   "words": [
+    {
+     "text": "The",
+     "start": 24.672,
+     "end": 24.891
+    },
+    {
+     "text": "sky",
+     "start": 24.891,
+     "end": 25.109
+    },
+    {
+     "text": "is",
+     "start": 25.109,
+     "end": 25.275
+    },
+    {
+     "text": "sunlight,",
+     "start": 25.275,
+     "end": 25.909
+    },
+    {
+     "text": "bounced",
+     "start": 26.109,
+     "end": 26.63
+    },
+    {
+     "text": "off",
+     "start": 26.63,
+     "end": 26.897
+    },
+    {
+     "text": "the",
+     "start": 26.897,
+     "end": 27.164
+    },
+    {
+     "text": "air.",
+     "start": 27.164,
+     "end": 27.622
+    }
+   ]
+  }
+ ]
+}

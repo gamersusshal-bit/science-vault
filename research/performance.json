@@ -142,7 +142,7 @@
     },
     {
      "id": "L0TDYoAHhh0",
-     "title": "Why You Still Feel Like You\u2019re Spinning After You Stop?  #ear #humanbody #humanity #biology #science",
+     "title": "Why You Still Feel Like You’re Spinning After You Stop?  #ear #humanbody #humanity #biology #science",
      "published": "Nov 17, 2026",
      "duration_s": 35,
      "views": 1205,
@@ -2415,6 +2415,272 @@
     "_79RDNx5MIg": "375 -> 449, 62.8%"
    },
    "notes": "Since last snapshot (+1 day of data): +2,188 views and +2 net subscribers over Nov 1-Dec 3. Four new unlogged ids, probably the owner's hand-uploads of the 2026-11-26..12-02 renders (titles not read, to save Data API quota). Data lags 1-2 days."
+  },
+  {
+   "date": "2026-12-05",
+   "source": "composio: YOUTUBE_LIST_CHANNELS (statistics), YOUTUBE_GET_VIDEO_DETAILS_BATCH (3 videos of 12-04), YOUTUBE_QUERY_ANALYTICS (channel 2026-11-01..12-04; video 2026-11-07..12-04). vidiq_user_channels not exposed.",
+   "channel_statistics": {
+    "subscribers": 21,
+    "views": 45076,
+    "videos": 41
+   },
+   "channel_totals_analytics_2026-11-01_to_12-04": {
+    "views": 44157,
+    "subscribersGained": 31,
+    "subscribersLost": 10,
+    "net_subscribers": 21
+   },
+   "videos_published_2026-12-04": {
+    "f1PeHSXm4DI flash-unplugged": {
+     "views": 5,
+     "likes": 0
+    },
+    "OcfAzDjynIs recorded-voice": {
+     "views": 973,
+     "likes": 10
+    },
+    "S-Wmc0ODPHo fridge-heat": {
+     "views": 5,
+     "likes": 0
+    },
+    "read_at": "2026-12-05 06:10 UTC, about 17.5 h after publishing"
+   },
+   "last_28_days_by_video_columns": [
+    "video",
+    "views",
+    "averageViewPercentage",
+    "subscribersGained"
+   ],
+   "last_28_days_by_video": [
+    [
+     "fZrz85zqi18",
+     3782,
+     85.27,
+     1
+    ],
+    [
+     "mR_LtSKPdU8",
+     2632,
+     108.53,
+     0
+    ],
+    [
+     "TUp_Qd6skF8",
+     1848,
+     79.69,
+     0
+    ],
+    [
+     "c03-_i_MhaE",
+     1746,
+     145.33,
+     2
+    ],
+    [
+     "5AjOT6voTjo",
+     1455,
+     66.47,
+     0
+    ],
+    [
+     "FSV48dVBVW0",
+     1430,
+     83.16,
+     2
+    ],
+    [
+     "uZ4NC02xQXs",
+     1426,
+     65.49,
+     1
+    ],
+    [
+     "yK1ATBs8elQ",
+     1418,
+     64.02,
+     0
+    ],
+    [
+     "vmrXFa_1H10",
+     1381,
+     83.52,
+     0
+    ],
+    [
+     "tMUK2xHeC4M",
+     1375,
+     134.52,
+     2
+    ],
+    [
+     "uYeRz_yoc4M",
+     1369,
+     46.38,
+     1
+    ],
+    [
+     "MRxXyvPJZ2A",
+     1326,
+     56.82,
+     0
+    ],
+    [
+     "sW7fD11mzJY",
+     1325,
+     84.55,
+     0
+    ],
+    [
+     "EGsiDw65CIE",
+     1319,
+     160.45,
+     1
+    ],
+    [
+     "Ou8gKnw0mA0",
+     1301,
+     99.32,
+     3
+    ],
+    [
+     "LlaAZ0bccS4",
+     1252,
+     71.09,
+     1
+    ],
+    [
+     "a6QwGxjO5HU",
+     1251,
+     69.71,
+     0
+    ],
+    [
+     "L0TDYoAHhh0",
+     1212,
+     52.01,
+     2
+    ],
+    [
+     "Qs_gEh5CEIk",
+     1209,
+     71.91,
+     0
+    ],
+    [
+     "WGlpPoYP8wM",
+     1203,
+     72.96,
+     0
+    ],
+    [
+     "hiYYgYA81a4",
+     1161,
+     252.34,
+     0
+    ],
+    [
+     "v4GzLN4pQVc",
+     1150,
+     75.48,
+     2
+    ],
+    [
+     "g_-EQ1Xd12A",
+     1131,
+     42.63,
+     1
+    ],
+    [
+     "fj9nvt5Tfps",
+     1128,
+     55.04,
+     0
+    ],
+    [
+     "rNi9wLfC2sE",
+     1104,
+     44.26,
+     0
+    ],
+    [
+     "4cqHHdfBsK4",
+     1099,
+     70.78,
+     2
+    ],
+    [
+     "jbZEenD29vo",
+     1058,
+     63.15,
+     0
+    ],
+    [
+     "upOy089nbDg",
+     1029,
+     81.69,
+     0
+    ],
+    [
+     "QPT_ZyxfIXE",
+     958,
+     65.08,
+     2
+    ],
+    [
+     "bFFR6v8Pn9c",
+     691,
+     58.79,
+     1
+    ],
+    [
+     "D19BKbpjmGI",
+     622,
+     57.48,
+     1
+    ],
+    [
+     "ZoDe02ePVhg",
+     454,
+     65.37,
+     1
+    ],
+    [
+     "_79RDNx5MIg",
+     450,
+     62.99,
+     0
+    ],
+    [
+     "h92Tcoh0Sk4",
+     338,
+     50.69,
+     0
+    ],
+    [
+     "r_JWI_KBfNo",
+     317,
+     60.5,
+     0
+    ],
+    [
+     "O1SHPQ5mtrQ",
+     47,
+     16.85,
+     0
+    ],
+    [
+     "mxF88ci-v4E",
+     1,
+     27.27,
+     0
+    ]
+   ],
+   "new_since_last": {
+    "a6QwGxjO5HU": "44 -> 1,251 views, 69.7%",
+    "g_-EQ1Xd12A": "255 -> 1,131, 42.6%, +1 sub",
+    "D19BKbpjmGI": "405 -> 622, 57.5%"
+   },
+   "notes": "+2,332 views and +1 net subscriber since the 12-04 snapshot. All three Shorts of 12-04 went public at 12:30 UTC; recorded-voice (Why It Happens) took its usual first batch (973 views in 17.5 h) but both How It Works Shorts (flash-unplugged, fridge-heat) show only 5 views each, so they were apparently not pushed to the Shorts feed (possible causes: three uploads at once, or YouTube holding them; not diagnosable from the API). Analytics for 12-04 uploads not yet in the per-video report (1-2 day lag)."
   }
  ]
 }

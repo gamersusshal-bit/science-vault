@@ -1,0 +1,472 @@
+{
+ "slug": "fiber-light",
+ "fps": 30,
+ "duration": 29.443,
+ "beats": {
+  "drop": 0.2,
+  "hit": 23.8
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Light goes straight. So how does it follow this cable?",
+   "start": 0.2,
+   "end": 3.096,
+   "words": [
+    {
+     "text": "Light",
+     "start": 0.2,
+     "end": 0.482
+    },
+    {
+     "text": "goes",
+     "start": 0.482,
+     "end": 0.718
+    },
+    {
+     "text": "straight.",
+     "start": 0.718,
+     "end": 1.272
+    },
+    {
+     "text": "So",
+     "start": 1.472,
+     "end": 1.611
+    },
+    {
+     "text": "how",
+     "start": 1.611,
+     "end": 1.794
+    },
+    {
+     "text": "does",
+     "start": 1.794,
+     "end": 2.019
+    },
+    {
+     "text": "it",
+     "start": 2.019,
+     "end": 2.158
+    },
+    {
+     "text": "follow",
+     "start": 2.158,
+     "end": 2.471
+    },
+    {
+     "text": "this",
+     "start": 2.471,
+     "end": 2.697
+    },
+    {
+     "text": "cable?",
+     "start": 2.697,
+     "end": 3.096
+    }
+   ]
+  },
+  {
+   "id": "meter",
+   "text": "It has to cross an ocean, about six thousand kilometres.",
+   "start": 3.546,
+   "end": 6.659,
+   "words": [
+    {
+     "text": "It",
+     "start": 3.546,
+     "end": 3.687
+    },
+    {
+     "text": "has",
+     "start": 3.687,
+     "end": 3.872
+    },
+    {
+     "text": "to",
+     "start": 3.872,
+     "end": 4.013
+    },
+    {
+     "text": "cross",
+     "start": 4.013,
+     "end": 4.286
+    },
+    {
+     "text": "an",
+     "start": 4.286,
+     "end": 4.426
+    },
+    {
+     "text": "ocean,",
+     "start": 4.426,
+     "end": 4.832
+    },
+    {
+     "text": "about",
+     "start": 4.951,
+     "end": 5.265
+    },
+    {
+     "text": "six",
+     "start": 5.265,
+     "end": 5.477
+    },
+    {
+     "text": "thousand",
+     "start": 5.477,
+     "end": 5.941
+    },
+    {
+     "text": "kilometres.",
+     "start": 5.941,
+     "end": 6.659
+    }
+   ]
+  },
+  {
+   "id": "break",
+   "text": "Bend it too tight, and the light leaks out the side.",
+   "start": 7.059,
+   "end": 9.755,
+   "words": [
+    {
+     "text": "Bend",
+     "start": 7.059,
+     "end": 7.319
+    },
+    {
+     "text": "it",
+     "start": 7.319,
+     "end": 7.479
+    },
+    {
+     "text": "too",
+     "start": 7.479,
+     "end": 7.689
+    },
+    {
+     "text": "tight,",
+     "start": 7.689,
+     "end": 8.149
+    },
+    {
+     "text": "and",
+     "start": 8.269,
+     "end": 8.436
+    },
+    {
+     "text": "the",
+     "start": 8.436,
+     "end": 8.603
+    },
+    {
+     "text": "light",
+     "start": 8.603,
+     "end": 8.849
+    },
+    {
+     "text": "leaks",
+     "start": 8.849,
+     "end": 9.095
+    },
+    {
+     "text": "out",
+     "start": 9.095,
+     "end": 9.262
+    },
+    {
+     "text": "the",
+     "start": 9.262,
+     "end": 9.429
+    },
+    {
+     "text": "side.",
+     "start": 9.429,
+     "end": 9.755
+    }
+   ]
+  },
+  {
+   "id": "trap",
+   "text": "Its core is wrapped in slightly different glass, so light skimming the edge bounces back in. Every time.",
+   "start": 10.155,
+   "end": 15.902,
+   "words": [
+    {
+     "text": "Its",
+     "start": 10.155,
+     "end": 10.338
+    },
+    {
+     "text": "core",
+     "start": 10.338,
+     "end": 10.565
+    },
+    {
+     "text": "is",
+     "start": 10.565,
+     "end": 10.705
+    },
+    {
+     "text": "wrapped",
+     "start": 10.705,
+     "end": 11.063
+    },
+    {
+     "text": "in",
+     "start": 11.063,
+     "end": 11.203
+    },
+    {
+     "text": "slightly",
+     "start": 11.203,
+     "end": 11.605
+    },
+    {
+     "text": "different",
+     "start": 11.605,
+     "end": 12.05
+    },
+    {
+     "text": "glass,",
+     "start": 12.05,
+     "end": 12.452
+    },
+    {
+     "text": "so",
+     "start": 12.572,
+     "end": 12.744
+    },
+    {
+     "text": "light",
+     "start": 12.744,
+     "end": 13.077
+    },
+    {
+     "text": "skimming",
+     "start": 13.077,
+     "end": 13.571
+    },
+    {
+     "text": "the",
+     "start": 13.571,
+     "end": 13.797
+    },
+    {
+     "text": "edge",
+     "start": 13.797,
+     "end": 14.076
+    },
+    {
+     "text": "bounces",
+     "start": 14.076,
+     "end": 14.516
+    },
+    {
+     "text": "back",
+     "start": 14.516,
+     "end": 14.796
+    },
+    {
+     "text": "in.",
+     "start": 14.796,
+     "end": 15.129
+    },
+    {
+     "text": "Every",
+     "start": 15.129,
+     "end": 15.462
+    },
+    {
+     "text": "time.",
+     "start": 15.462,
+     "end": 15.902
+    }
+   ]
+  },
+  {
+   "id": "dim",
+   "text": "But here's the catch. Even perfect glass slowly dims it.",
+   "start": 16.302,
+   "end": 19.689,
+   "words": [
+    {
+     "text": "But",
+     "start": 16.302,
+     "end": 16.479
+    },
+    {
+     "text": "here's",
+     "start": 16.479,
+     "end": 16.782
+    },
+    {
+     "text": "the",
+     "start": 16.782,
+     "end": 16.959
+    },
+    {
+     "text": "catch.",
+     "start": 16.959,
+     "end": 17.346
+    },
+    {
+     "text": "Even",
+     "start": 17.646,
+     "end": 17.924
+    },
+    {
+     "text": "perfect",
+     "start": 17.924,
+     "end": 18.363
+    },
+    {
+     "text": "glass",
+     "start": 18.363,
+     "end": 18.695
+    },
+    {
+     "text": "slowly",
+     "start": 18.695,
+     "end": 19.08
+    },
+    {
+     "text": "dims",
+     "start": 19.08,
+     "end": 19.358
+    },
+    {
+     "text": "it.",
+     "start": 19.358,
+     "end": 19.689
+    }
+   ]
+  },
+  {
+   "id": "boost",
+   "text": "So boxes on the seabed boost the light, again and again, all the way across.",
+   "start": 20.039,
+   "end": 24.276,
+   "words": [
+    {
+     "text": "So",
+     "start": 20.039,
+     "end": 20.196
+    },
+    {
+     "text": "boxes",
+     "start": 20.196,
+     "end": 20.5
+    },
+    {
+     "text": "on",
+     "start": 20.5,
+     "end": 20.657
+    },
+    {
+     "text": "the",
+     "start": 20.657,
+     "end": 20.863
+    },
+    {
+     "text": "seabed",
+     "start": 20.863,
+     "end": 21.215
+    },
+    {
+     "text": "boost",
+     "start": 21.215,
+     "end": 21.519
+    },
+    {
+     "text": "the",
+     "start": 21.519,
+     "end": 21.725
+    },
+    {
+     "text": "light,",
+     "start": 21.725,
+     "end": 22.176
+    },
+    {
+     "text": "again",
+     "start": 22.296,
+     "end": 22.586
+    },
+    {
+     "text": "and",
+     "start": 22.586,
+     "end": 22.782
+    },
+    {
+     "text": "again,",
+     "start": 22.782,
+     "end": 23.211
+    },
+    {
+     "text": "all",
+     "start": 23.211,
+     "end": 23.408
+    },
+    {
+     "text": "the",
+     "start": 23.408,
+     "end": 23.604
+    },
+    {
+     "text": "way",
+     "start": 23.604,
+     "end": 23.8
+    },
+    {
+     "text": "across.",
+     "start": 23.8,
+     "end": 24.276
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "It doesn't bend light. It traps it.",
+   "start": 24.726,
+   "end": 27.643,
+   "words": [
+    {
+     "text": "It",
+     "start": 24.726,
+     "end": 24.875
+    },
+    {
+     "text": "doesn't",
+     "start": 24.875,
+     "end": 25.254
+    },
+    {
+     "text": "bend",
+     "start": 25.254,
+     "end": 25.495
+    },
+    {
+     "text": "light.",
+     "start": 25.495,
+     "end": 25.921
+    },
+    {
+     "text": "It",
+     "start": 26.171,
+     "end": 26.473
+    },
+    {
+     "text": "traps",
+     "start": 26.473,
+     "end": 27.058
+    },
+    {
+     "text": "it.",
+     "start": 27.058,
+     "end": 27.643
+    }
+   ]
+  }
+ ]
+}
