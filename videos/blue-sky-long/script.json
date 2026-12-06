@@ -1,0 +1,782 @@
+{
+  "slug": "blue-sky-long",
+  "title": "Why Is the Sky Blue? And Why Mars Has Blue Sunsets",
+  "format": "long",
+  "voice": "af_heart",
+  "series": "Why It Happens",
+  "field": "science: earth and weather",
+  "related_shorts": [
+    "blue-sky"
+  ],
+  "pick_reason": "Science/tech Shorts of the last 7 days (finance excluded): qr-torn, glove-touch, induction-pot, moon-vanishes, ice-floats, phone-tilt, flash-unplugged, recorded-voice, fridge-heat, blue-sky, fiber-light. No cheap per-video view data in this run (vidIQ video tools not exposed, and the YouTube Data API quota is kept for the upload), so picked by most to add: the blue-sky Short covers only noon and sunset; the long version adds what white light is, why air scatters short waves, why the sky is not violet, why the horizon is pale, why clouds are white and their bases grey, the black sky on the Moon, and the blue sunset on Mars. Evergreen search topic; science (Why It Happens) Shorts hold viewers best on this channel.",
+  "simplified": "SIMPLIFIED MODEL: light drawn as a few coloured rays and waves; molecules, droplets and dust grains drawn far larger than real and not to scale; the Earth's air drawn as a thick shell; sunset colours and the Mars sky are illustrative, not measured.",
+  "hook_candidates": [
+    {
+      "text": "One white Sun. Four different skies. So what's painting them?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 12,
+      "chosen": true,
+      "note": "new format for the channel (count + contradiction): a white Sun flares and four sky panels (blue noon, white cloud, red sunset, blue Mars sunset) slam in around it in the first second; promises a count of four, which the SKIES SOLVED 0/4 meter tracks"
+    },
+    {
+      "text": "Sunlight is white. So why is this sky blue?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 12,
+      "note": "the Short's hook; tie broken in favour of the four-skies hook, whose answer (Mars) comes latest, and so the long video does not reopen with the Short's exact line"
+    },
+    {
+      "text": "On Mars, the sunset is blue. Here, it's red. Why?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 1,
+        "question_open": 2,
+        "about_this": 1,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 10,
+      "note": "contradiction with two pictures; gives away the climax"
+    },
+    {
+      "text": "Take away the air, and noon goes black. Watch.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 1,
+        "about_this": 1,
+        "concrete_start": 1,
+        "true_as_worded": 2
+      },
+      "total": 9,
+      "note": "dare format; kept as chapter 1's break-it demonstration"
+    },
+    {
+      "text": "You've looked up at this sky every day. Who coloured it?",
+      "scores": {
+        "under_12_words": 1,
+        "visible_event": 0,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 1,
+        "true_as_worded": 1
+      },
+      "total": 7,
+      "note": "you + experience; nothing happens on screen, 'who' is misleading"
+    }
+  ],
+  "beats": {
+    "drop": {
+      "line": "hook",
+      "word": "white"
+    },
+    "hit": {
+      "line": "mars3",
+      "word": "blue"
+    }
+  },
+  "chapters": [
+    {
+      "title": "Intro",
+      "line": "hook"
+    },
+    {
+      "title": "What white light really is",
+      "line": "q1"
+    },
+    {
+      "title": "How air turns white light blue",
+      "line": "q2"
+    },
+    {
+      "title": "Why the sky isn't violet",
+      "line": "q3"
+    },
+    {
+      "title": "Why clouds are white",
+      "line": "q4"
+    },
+    {
+      "title": "Why sunsets are red",
+      "line": "q5"
+    },
+    {
+      "title": "Why sunsets on Mars are blue",
+      "line": "q6"
+    },
+    {
+      "title": "One rule, four skies",
+      "line": "climax"
+    }
+  ],
+  "lines": [
+    {
+      "id": "hook",
+      "parts": [
+        {
+          "text": "One white Sun.",
+          "speed": 0.97,
+          "pause": 0.25
+        },
+        {
+          "text": "Four different skies.",
+          "speed": 0.95,
+          "pause": 0.3
+        },
+        {
+          "text": "So what's painting them?",
+          "speed": 0.85,
+          "pause": 0.6
+        }
+      ]
+    },
+    {
+      "id": "meter",
+      "parts": [
+        {
+          "text": "Blue at noon.",
+          "speed": 0.97,
+          "pause": 0.22
+        },
+        {
+          "text": "White in the clouds.",
+          "speed": 0.97,
+          "pause": 0.22
+        },
+        {
+          "text": "Red at sunset.",
+          "speed": 0.97,
+          "pause": 0.25
+        },
+        {
+          "text": "And on Mars, a sunset that glows blue.",
+          "speed": 0.92,
+          "pause": 0.5
+        }
+      ]
+    },
+    {
+      "id": "promise",
+      "parts": [
+        {
+          "text": "Watch this counter.",
+          "speed": 0.97,
+          "pause": 0.2
+        },
+        {
+          "text": "By the end, you'll see how one simple rule paints all four skies,",
+          "speed": 0.97,
+          "pause": 0.2
+        },
+        {
+          "text": "and why the Moon gets none of them.",
+          "speed": 0.92,
+          "pause": 0.6
+        }
+      ]
+    },
+    {
+      "id": "q1",
+      "parts": [
+        {
+          "text": "First, what is white light, really?",
+          "speed": 0.92,
+          "pause": 0.5
+        }
+      ]
+    },
+    {
+      "id": "prism",
+      "parts": [
+        {
+          "text": "Send a beam of sunlight through a prism,",
+          "speed": 0.97,
+          "pause": 0.2
+        },
+        {
+          "text": "and it fans out into every colour of the rainbow.",
+          "speed": 0.97,
+          "pause": 0.35
+        },
+        {
+          "text": "Each colour is a wave of a different length.",
+          "speed": 0.97,
+          "pause": 0.2
+        },
+        {
+          "text": "Red waves are the longest. Violet waves are the shortest.",
+          "speed": 0.95,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "parts": [
+        {
+          "text": "White isn't a colour of its own.",
+          "speed": 0.95,
+          "pause": 0.2
+        },
+        {
+          "text": "It's all of these waves arriving at your eye together.",
+          "speed": 0.95,
+          "pause": 0.5
+        }
+      ]
+    },
+    {
+      "id": "moon",
+      "parts": [
+        {
+          "text": "So here's a test.",
+          "speed": 0.97,
+          "pause": 0.2
+        },
+        {
+          "text": "Take the air away.",
+          "speed": 0.89,
+          "pause": 0.4
+        },
+        {
+          "text": "On the Moon, the Sun can blaze overhead,",
+          "speed": 0.97,
+          "pause": 0.2
+        },
+        {
+          "text": "and the sky is still black.",
+          "speed": 0.87,
+          "pause": 0.4
+        },
+        {
+          "text": "Neil Armstrong described it as a deep black.",
+          "speed": 0.97,
+          "pause": 0.5
+        }
+      ]
+    },
+    {
+      "id": "moon2",
+      "parts": [
+        {
+          "text": "Same sunlight. No air. No blue.",
+          "speed": 0.89,
+          "pause": 0.3
+        },
+        {
+          "text": "So the blue isn't coming from space.",
+          "speed": 0.97,
+          "pause": 0.2
+        },
+        {
+          "text": "It's being made right here, in the air above you.",
+          "speed": 0.92,
+          "pause": 0.6
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "parts": [
+        {
+          "text": "So how does air turn white light blue?",
+          "speed": 0.92,
+          "pause": 0.5
+        }
+      ]
+    },
+    {
+      "id": "molecules",
+      "parts": [
+        {
+          "text": "Air is mostly nitrogen and oxygen molecules,",
+          "speed": 0.97,
+          "pause": 0.2
+        },
+        {
+          "text": "far, far smaller than a wave of light.",
+          "speed": 0.95,
+          "pause": 0.4
+        },
+        {
+          "text": "When a light wave rolls past, it shakes the electric charges inside each molecule,",
+          "speed": 0.99,
+          "pause": 0.2
+        },
+        {
+          "text": "and the molecule sends a little of that light off in a brand new direction.",
+          "speed": 0.97,
+          "pause": 0.3
+        },
+        {
+          "text": "That's called scattering.",
+          "speed": 0.92,
+          "pause": 0.5
+        }
+      ]
+    },
+    {
+      "id": "rule",
+      "parts": [
+        {
+          "text": "And here's the rule that paints the sky.",
+          "speed": 0.92,
+          "pause": 0.3
+        },
+        {
+          "text": "The shorter the wave, the more it gets scattered.",
+          "speed": 0.95,
+          "pause": 0.3
+        },
+        {
+          "text": "Blue light is scattered around six times more than red.",
+          "speed": 0.95,
+          "pause": 0.5
+        }
+      ]
+    },
+    {
+      "id": "everywhere",
+      "parts": [
+        {
+          "text": "So red light mostly sails straight on,",
+          "speed": 0.97,
+          "pause": 0.2
+        },
+        {
+          "text": "while blue light gets bounced sideways, all across the sky.",
+          "speed": 0.97,
+          "pause": 0.3
+        },
+        {
+          "text": "Wherever you look, away from the Sun, blue is coming at you.",
+          "speed": 0.95,
+          "pause": 0.4
+        },
+        {
+          "text": "That's the blue sky.",
+          "speed": 0.89,
+          "pause": 0.2
+        },
+        {
+          "text": "Sunlight, knocked sideways.",
+          "speed": 0.85,
+          "pause": 0.6
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "parts": [
+        {
+          "text": "But wait. Violet waves are even shorter than blue.",
+          "speed": 0.95,
+          "pause": 0.25
+        },
+        {
+          "text": "So why isn't the sky violet?",
+          "speed": 0.89,
+          "pause": 0.5
+        }
+      ]
+    },
+    {
+      "id": "violet",
+      "parts": [
+        {
+          "text": "Violet really is scattered the most.",
+          "speed": 0.97,
+          "pause": 0.3
+        },
+        {
+          "text": "But there are three catches.",
+          "speed": 0.95,
+          "pause": 0.35
+        },
+        {
+          "text": "The Sun sends out less violet than blue.",
+          "speed": 0.97,
+          "pause": 0.25
+        },
+        {
+          "text": "Some violet is absorbed high in the atmosphere.",
+          "speed": 0.97,
+          "pause": 0.25
+        },
+        {
+          "text": "And your eyes are far less sensitive to violet.",
+          "speed": 0.95,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "eye",
+      "parts": [
+        {
+          "text": "Your eye takes the whole mix of scattered light,",
+          "speed": 0.97,
+          "pause": 0.2
+        },
+        {
+          "text": "and reads it as a pale sky blue.",
+          "speed": 0.92,
+          "pause": 0.5
+        }
+      ]
+    },
+    {
+      "id": "horizon",
+      "parts": [
+        {
+          "text": "Look low, toward the horizon, and the blue fades to almost white.",
+          "speed": 0.97,
+          "pause": 0.3
+        },
+        {
+          "text": "That light has crossed so much air that its blue gets scattered away again before it reaches you.",
+          "speed": 0.99,
+          "pause": 0.3
+        },
+        {
+          "text": "Remember that. It comes back at sunset.",
+          "speed": 0.92,
+          "pause": 0.6
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "parts": [
+        {
+          "text": "Now, the clouds.",
+          "speed": 0.92,
+          "pause": 0.25
+        },
+        {
+          "text": "If air scatters blue, why are clouds white?",
+          "speed": 0.92,
+          "pause": 0.5
+        }
+      ]
+    },
+    {
+      "id": "droplets",
+      "parts": [
+        {
+          "text": "A cloud is made of water droplets,",
+          "speed": 0.97,
+          "pause": 0.2
+        },
+        {
+          "text": "and a droplet is huge next to an air molecule.",
+          "speed": 0.97,
+          "pause": 0.2
+        },
+        {
+          "text": "It's bigger than the light waves themselves.",
+          "speed": 0.95,
+          "pause": 0.4
+        },
+        {
+          "text": "Something that big scatters every colour about equally.",
+          "speed": 0.95,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "cloudwhite",
+      "parts": [
+        {
+          "text": "So red, green and blue all bounce out of the cloud together,",
+          "speed": 0.97,
+          "pause": 0.25
+        },
+        {
+          "text": "and all the colours together look white.",
+          "speed": 0.92,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "grey",
+      "parts": [
+        {
+          "text": "Stack the cloud thicker,",
+          "speed": 0.97,
+          "pause": 0.2
+        },
+        {
+          "text": "and more light is bounced back up and out of the sides,",
+          "speed": 0.97,
+          "pause": 0.2
+        },
+        {
+          "text": "so less reaches the bottom.",
+          "speed": 0.95,
+          "pause": 0.25
+        },
+        {
+          "text": "That's why a rain cloud's base turns grey.",
+          "speed": 0.92,
+          "pause": 0.6
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "parts": [
+        {
+          "text": "So what turns the evening red?",
+          "speed": 0.92,
+          "pause": 0.5
+        }
+      ]
+    },
+    {
+      "id": "path",
+      "parts": [
+        {
+          "text": "Watch the Sun sink.",
+          "speed": 0.95,
+          "pause": 0.25
+        },
+        {
+          "text": "At noon, its light cuts through a thin slice of air.",
+          "speed": 0.97,
+          "pause": 0.3
+        },
+        {
+          "text": "Right at the horizon, it slants through roughly thirty eight times as much.",
+          "speed": 0.95,
+          "pause": 0.5
+        }
+      ]
+    },
+    {
+      "id": "strip",
+      "parts": [
+        {
+          "text": "Along that long path, the same rule works again and again.",
+          "speed": 0.97,
+          "pause": 0.25
+        },
+        {
+          "text": "Blue is scattered out of the beam, then green.",
+          "speed": 0.95,
+          "pause": 0.3
+        },
+        {
+          "text": "By the time the sunlight reaches you,",
+          "speed": 0.95,
+          "pause": 0.2
+        },
+        {
+          "text": "mostly yellow, orange and red are left.",
+          "speed": 0.89,
+          "pause": 0.5
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "parts": [
+        {
+          "text": "The sunset isn't new colour added to the sky.",
+          "speed": 0.95,
+          "pause": 0.2
+        },
+        {
+          "text": "It's what survives after the blue has been taken out.",
+          "speed": 0.92,
+          "pause": 0.6
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "parts": [
+        {
+          "text": "But here's the strange part.",
+          "speed": 0.89,
+          "pause": 0.3
+        },
+        {
+          "text": "On Mars, it flips.",
+          "speed": 0.87,
+          "pause": 0.5
+        }
+      ]
+    },
+    {
+      "id": "mars1",
+      "parts": [
+        {
+          "text": "Mars has a thin atmosphere, with fine dust hanging in it.",
+          "speed": 0.97,
+          "pause": 0.3
+        },
+        {
+          "text": "That dust absorbs blue light, so the daytime sky there is tinted red.",
+          "speed": 0.97,
+          "pause": 0.5
+        }
+      ]
+    },
+    {
+      "id": "mars2",
+      "parts": [
+        {
+          "text": "But in twenty fifteen, NASA's Curiosity rover watched the Sun set,",
+          "speed": 0.97,
+          "pause": 0.25
+        },
+        {
+          "text": "and the glow around the Sun was blue.",
+          "speed": 0.89,
+          "pause": 0.5
+        }
+      ]
+    },
+    {
+      "id": "mars3",
+      "parts": [
+        {
+          "text": "The dust grains are the right size to let blue light through more easily than red,",
+          "speed": 0.97,
+          "pause": 0.25
+        },
+        {
+          "text": "and to scatter some of that blue into the patch of sky right around the Sun.",
+          "speed": 0.95,
+          "pause": 0.3
+        },
+        {
+          "text": "Different stuff in the air. Opposite sunset.",
+          "speed": 0.87,
+          "pause": 0.6
+        }
+      ]
+    },
+    {
+      "id": "climax",
+      "parts": [
+        {
+          "text": "So here are all four skies, and one rule behind them.",
+          "speed": 0.92,
+          "pause": 0.4
+        },
+        {
+          "text": "Tiny air molecules scatter short waves.",
+          "speed": 0.95,
+          "pause": 0.2
+        },
+        {
+          "text": "Blue noon.",
+          "speed": 0.87,
+          "pause": 0.3
+        },
+        {
+          "text": "Big droplets scatter every colour.",
+          "speed": 0.95,
+          "pause": 0.2
+        },
+        {
+          "text": "White clouds.",
+          "speed": 0.87,
+          "pause": 0.3
+        },
+        {
+          "text": "A long path strips the blue out.",
+          "speed": 0.95,
+          "pause": 0.2
+        },
+        {
+          "text": "Red sunset.",
+          "speed": 0.87,
+          "pause": 0.3
+        },
+        {
+          "text": "And dust of just the right size flips it.",
+          "speed": 0.95,
+          "pause": 0.2
+        },
+        {
+          "text": "A blue sunset on Mars.",
+          "speed": 0.85,
+          "pause": 0.6
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "parts": [
+        {
+          "text": "One white Sun.",
+          "speed": 0.89,
+          "pause": 0.3
+        },
+        {
+          "text": "The sky is just sunlight,",
+          "speed": 0.87,
+          "pause": 0.25
+        },
+        {
+          "text": "sorted by whatever is in its way.",
+          "tts": "sorted... by whatever is in its way.",
+          "speed": 0.84,
+          "pause": 0.6
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "parts": [
+        {
+          "text": "For the thirty second version of more ideas like this, follow Why It Happens.",
+          "speed": 0.97,
+          "pause": 0
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "Sunlight looks white but contains all the colours, which a prism spreads into a rainbow; each colour is a different wavelength, red longest and violet shortest. NASA Space Place, 'Why Is the Sky Blue?' https://spaceplace.nasa.gov/blue-sky/ ; UCAR Center for Science Education, 'The Appearance of the Sky' https://scied.ucar.edu/learning-zone/atmosphere/appearance-sky ('longest wavelengths (red) at the top, and the shortest wavelengths (violet) at the bottom')",
+    "No atmosphere, black sky: Neil Armstrong, 'The sky is a deep black when viewed from the Moon'; 'the bluish sunlight scattered by the Earth's atmosphere makes a bright background' that without an atmosphere 'would be gone'. University of Illinois Physics Van, 'Viewing sky from Moon' https://van.physics.illinois.edu/ask/listing/17063",
+    "Air molecules scatter light because 'the electromagnetic field of the light waves induces electric dipole moments in the molecules'; scattering is 'inversely proportional to the fourth power of wavelength for sufficiently small particles'. Physics FAQ (UC Riverside, J. Baez), 'Why is the sky blue?' https://math.ucr.edu/home/baez/physics/General/BlueSky/blue_sky.html ; HyperPhysics (Georgia State University), 'Blue Sky' https://hyperphysics.gsu.edu/hbase/atmos/blusky.html",
+    "'Around six times more than red': (700 nm / 450 nm)^4 = 5.9 under the fourth-power law above (blue 450 nm vs red 700 nm).",
+    "Blue is scattered more than other colours 'because of its shorter, smaller waves', so blue reaches you from all over the sky. UCAR 'The Appearance of the Sky' (above); NASA Space Place (above).",
+    "Why not violet: violet and blue are scattered most, but 'the sun also emits more energy as blue light than as violet' and 'our eyes are more sensitive to blue light' (NOAA National Weather Service Flagstaff, 'Why is the sky blue?' https://www.weather.gov/fgz/SkyBlue); the Sun's spectrum is not constant, 'the upper atmosphere absorbs' some violet, and 'our eyes are less sensitive to violet'; the mix of scattered light is perceived as pale blue (Physics FAQ, UC Riverside, above).",
+    "Horizon paler: 'The color of the sky near the horizon appears paler or even whitish' because 'the scattered blue light must pass through more air' and is scattered away again. NOAA NWS Flagstaff (above).",
+    "Clouds white: cloud droplets are much larger than the molecules that make the sky blue and scatter all colours about equally (UK Met Office, 'Why are clouds white?' https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/why-are-clouds-white); droplet scattering is 'almost independent of wavelength in the visible range' (HyperPhysics, above).",
+    "Grey cloud bases: light is scattered back up and out of the sides so less reaches the base; thicker rain clouds look darker. UK Met Office (above).",
+    "Path length at sunset: relative air mass is 1 at the zenith and 'at the horizon, it's about 38, at sea level'. A. T. Young, San Diego State University, 'Air mass' https://aty.sdsu.edu/explain/extinction/airmass/intro.html",
+    "Sunset red: at sunrise and sunset sunlight passes through more atmosphere; 'all the blue and violet light gets redirected out of your line of sight' and 'pink, orange, and red colors continue' (NOAA NWS Flagstaff, above); 'as the Sun gets lower ... its light is passing through more of the atmosphere', leaving reds and yellows (NASA Space Place, above).",
+    "Mars daytime sky: Martian dust absorbs blue light, 'giving the sky its red color'; the blue near the Sun at sunset is caused 'by the martian dust itself', which 'scatters some of the blue light into the area just around the Sun because of its size'. NASA/JPL PIA00917, 'Color Variations in the Sky at Sunset' https://www.jpl.nasa.gov/images/pia00917-color-variations-in-the-sky-at-sunset/",
+    "Curiosity's blue sunset, 15 April 2015: 'Martian dust particles permit blue light to penetrate the atmosphere more efficiently than light that is red in color'. NASA Scientific Visualization Studio, 'NASA's Curiosity Sees Blue Sunset On Mars' https://svs.gsfc.nasa.gov/11875 ; NASA JPL news, 'NASA's Curiosity Rover Views Serene Sundown on Mars' (2015) https://www.jpl.nasa.gov/news/nasas-curiosity-rover-views-serene-sundown-on-mars/"
+  ],
+  "comment_question": "Have you ever seen a sunset that looked green, purple or blue? Where were you?",
+  "thumb": {
+    "at": 3.0,
+    "text": [
+      "ONE SUN",
+      "FOUR SKIES"
+    ],
+    "accent": "#ffb347"
+  }
+}

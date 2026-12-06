@@ -1,0 +1,3934 @@
+{
+ "slug": "blue-sky-long",
+ "fps": 30,
+ "duration": 249.712,
+ "beats": {
+  "drop": 0.423,
+  "hit": 209.36
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "One white Sun. Four different skies. So what's painting them?",
+   "start": 0.2,
+   "end": 4.228,
+   "words": [
+    {
+     "text": "One",
+     "start": 0.2,
+     "end": 0.423
+    },
+    {
+     "text": "white",
+     "start": 0.423,
+     "end": 0.753
+    },
+    {
+     "text": "Sun.",
+     "start": 0.753,
+     "end": 1.135
+    },
+    {
+     "text": "Four",
+     "start": 1.385,
+     "end": 1.642
+    },
+    {
+     "text": "different",
+     "start": 1.642,
+     "end": 2.144
+    },
+    {
+     "text": "skies.",
+     "start": 2.144,
+     "end": 2.598
+    },
+    {
+     "text": "So",
+     "start": 2.898,
+     "end": 3.051
+    },
+    {
+     "text": "what's",
+     "start": 3.051,
+     "end": 3.395
+    },
+    {
+     "text": "painting",
+     "start": 3.395,
+     "end": 3.835
+    },
+    {
+     "text": "them?",
+     "start": 3.835,
+     "end": 4.228
+    }
+   ]
+  },
+  {
+   "id": "meter",
+   "text": "Blue at noon. White in the clouds. Red at sunset. And on Mars, a sunset that glows blue.",
+   "start": 4.828,
+   "end": 10.787,
+   "words": [
+    {
+     "text": "Blue",
+     "start": 4.828,
+     "end": 5.054
+    },
+    {
+     "text": "at",
+     "start": 5.054,
+     "end": 5.194
+    },
+    {
+     "text": "noon.",
+     "start": 5.194,
+     "end": 5.551
+    },
+    {
+     "text": "White",
+     "start": 5.771,
+     "end": 6.066
+    },
+    {
+     "text": "in",
+     "start": 6.066,
+     "end": 6.218
+    },
+    {
+     "text": "the",
+     "start": 6.218,
+     "end": 6.418
+    },
+    {
+     "text": "clouds.",
+     "start": 6.418,
+     "end": 6.904
+    },
+    {
+     "text": "Red",
+     "start": 7.124,
+     "end": 7.364
+    },
+    {
+     "text": "at",
+     "start": 7.364,
+     "end": 7.548
+    },
+    {
+     "text": "sunset.",
+     "start": 7.548,
+     "end": 8.132
+    },
+    {
+     "text": "And",
+     "start": 8.382,
+     "end": 8.608
+    },
+    {
+     "text": "on",
+     "start": 8.608,
+     "end": 8.781
+    },
+    {
+     "text": "Mars,",
+     "start": 8.781,
+     "end": 9.223
+    },
+    {
+     "text": "a",
+     "start": 9.223,
+     "end": 9.342
+    },
+    {
+     "text": "sunset",
+     "start": 9.342,
+     "end": 9.73
+    },
+    {
+     "text": "that",
+     "start": 9.73,
+     "end": 10.01
+    },
+    {
+     "text": "glows",
+     "start": 10.01,
+     "end": 10.345
+    },
+    {
+     "text": "blue.",
+     "start": 10.345,
+     "end": 10.787
+    }
+   ]
+  },
+  {
+   "id": "promise",
+   "text": "Watch this counter. By the end, you'll see how one simple rule paints all four skies, and why the Moon gets none of them.",
+   "start": 11.287,
+   "end": 18.204,
+   "words": [
+    {
+     "text": "Watch",
+     "start": 11.287,
+     "end": 11.596
+    },
+    {
+     "text": "this",
+     "start": 11.596,
+     "end": 11.854
+    },
+    {
+     "text": "counter.",
+     "start": 11.854,
+     "end": 12.412
+    },
+    {
+     "text": "By",
+     "start": 12.612,
+     "end": 12.777
+    },
+    {
+     "text": "the",
+     "start": 12.777,
+     "end": 12.994
+    },
+    {
+     "text": "end,",
+     "start": 12.994,
+     "end": 13.366
+    },
+    {
+     "text": "you'll",
+     "start": 13.366,
+     "end": 13.737
+    },
+    {
+     "text": "see",
+     "start": 13.737,
+     "end": 13.954
+    },
+    {
+     "text": "how",
+     "start": 13.954,
+     "end": 14.171
+    },
+    {
+     "text": "one",
+     "start": 14.171,
+     "end": 14.388
+    },
+    {
+     "text": "simple",
+     "start": 14.388,
+     "end": 14.76
+    },
+    {
+     "text": "rule",
+     "start": 14.76,
+     "end": 15.028
+    },
+    {
+     "text": "paints",
+     "start": 15.028,
+     "end": 15.4
+    },
+    {
+     "text": "all",
+     "start": 15.4,
+     "end": 15.617
+    },
+    {
+     "text": "four",
+     "start": 15.617,
+     "end": 15.885
+    },
+    {
+     "text": "skies,",
+     "start": 15.885,
+     "end": 16.36
+    },
+    {
+     "text": "and",
+     "start": 16.56,
+     "end": 16.735
+    },
+    {
+     "text": "why",
+     "start": 16.735,
+     "end": 16.909
+    },
+    {
+     "text": "the",
+     "start": 16.909,
+     "end": 17.083
+    },
+    {
+     "text": "Moon",
+     "start": 17.083,
+     "end": 17.299
+    },
+    {
+     "text": "gets",
+     "start": 17.299,
+     "end": 17.515
+    },
+    {
+     "text": "none",
+     "start": 17.515,
+     "end": 17.731
+    },
+    {
+     "text": "of",
+     "start": 17.731,
+     "end": 17.864
+    },
+    {
+     "text": "them.",
+     "start": 17.864,
+     "end": 18.204
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "text": "First, what is white light, really?",
+   "start": 18.804,
+   "end": 20.594,
+   "words": [
+    {
+     "text": "First,",
+     "start": 18.804,
+     "end": 19.185
+    },
+    {
+     "text": "what",
+     "start": 19.185,
+     "end": 19.401
+    },
+    {
+     "text": "is",
+     "start": 19.401,
+     "end": 19.533
+    },
+    {
+     "text": "white",
+     "start": 19.533,
+     "end": 19.79
+    },
+    {
+     "text": "light,",
+     "start": 19.79,
+     "end": 20.171
+    },
+    {
+     "text": "really?",
+     "start": 20.171,
+     "end": 20.594
+    }
+   ]
+  },
+  {
+   "id": "prism",
+   "text": "Send a beam of sunlight through a prism, and it fans out into every colour of the rainbow. Each colour is a wave of a different length. Red waves are the longest. Violet waves are the shortest.",
+   "start": 21.094,
+   "end": 31.951,
+   "words": [
+    {
+     "text": "Send",
+     "start": 21.094,
+     "end": 21.318
+    },
+    {
+     "text": "a",
+     "start": 21.318,
+     "end": 21.412
+    },
+    {
+     "text": "beam",
+     "start": 21.412,
+     "end": 21.636
+    },
+    {
+     "text": "of",
+     "start": 21.636,
+     "end": 21.773
+    },
+    {
+     "text": "sunlight",
+     "start": 21.773,
+     "end": 22.169
+    },
+    {
+     "text": "through",
+     "start": 22.169,
+     "end": 22.521
+    },
+    {
+     "text": "a",
+     "start": 22.521,
+     "end": 22.616
+    },
+    {
+     "text": "prism,",
+     "start": 22.616,
+     "end": 23.012
+    },
+    {
+     "text": "and",
+     "start": 23.212,
+     "end": 23.402
+    },
+    {
+     "text": "it",
+     "start": 23.402,
+     "end": 23.548
+    },
+    {
+     "text": "fans",
+     "start": 23.548,
+     "end": 23.784
+    },
+    {
+     "text": "out",
+     "start": 23.784,
+     "end": 23.974
+    },
+    {
+     "text": "into",
+     "start": 23.974,
+     "end": 24.211
+    },
+    {
+     "text": "every",
+     "start": 24.211,
+     "end": 24.492
+    },
+    {
+     "text": "colour",
+     "start": 24.492,
+     "end": 24.819
+    },
+    {
+     "text": "of",
+     "start": 24.819,
+     "end": 24.964
+    },
+    {
+     "text": "the",
+     "start": 24.964,
+     "end": 25.155
+    },
+    {
+     "text": "rainbow.",
+     "start": 25.155,
+     "end": 25.664
+    },
+    {
+     "text": "Each",
+     "start": 26.014,
+     "end": 26.245
+    },
+    {
+     "text": "colour",
+     "start": 26.245,
+     "end": 26.567
+    },
+    {
+     "text": "is",
+     "start": 26.567,
+     "end": 26.709
+    },
+    {
+     "text": "a",
+     "start": 26.709,
+     "end": 26.807
+    },
+    {
+     "text": "wave",
+     "start": 26.807,
+     "end": 27.039
+    },
+    {
+     "text": "of",
+     "start": 27.039,
+     "end": 27.182
+    },
+    {
+     "text": "a",
+     "start": 27.182,
+     "end": 27.28
+    },
+    {
+     "text": "different",
+     "start": 27.28,
+     "end": 27.735
+    },
+    {
+     "text": "length.",
+     "start": 27.735,
+     "end": 28.19
+    },
+    {
+     "text": "Red",
+     "start": 28.39,
+     "end": 28.624
+    },
+    {
+     "text": "waves",
+     "start": 28.624,
+     "end": 28.969
+    },
+    {
+     "text": "are",
+     "start": 28.969,
+     "end": 29.202
+    },
+    {
+     "text": "the",
+     "start": 29.202,
+     "end": 29.436
+    },
+    {
+     "text": "longest.",
+     "start": 29.436,
+     "end": 30.059
+    },
+    {
+     "text": "Violet",
+     "start": 30.059,
+     "end": 30.46
+    },
+    {
+     "text": "waves",
+     "start": 30.46,
+     "end": 30.805
+    },
+    {
+     "text": "are",
+     "start": 30.805,
+     "end": 31.038
+    },
+    {
+     "text": "the",
+     "start": 31.038,
+     "end": 31.272
+    },
+    {
+     "text": "shortest.",
+     "start": 31.272,
+     "end": 31.951
+    }
+   ]
+  },
+  {
+   "id": "white",
+   "text": "White isn't a colour of its own. It's all of these waves arriving at your eye together.",
+   "start": 32.351,
+   "end": 37.025,
+   "words": [
+    {
+     "text": "White",
+     "start": 32.351,
+     "end": 32.631
+    },
+    {
+     "text": "isn't",
+     "start": 32.631,
+     "end": 32.911
+    },
+    {
+     "text": "a",
+     "start": 32.911,
+     "end": 33.011
+    },
+    {
+     "text": "colour",
+     "start": 33.011,
+     "end": 33.337
+    },
+    {
+     "text": "of",
+     "start": 33.337,
+     "end": 33.481
+    },
+    {
+     "text": "its",
+     "start": 33.481,
+     "end": 33.671
+    },
+    {
+     "text": "own.",
+     "start": 33.671,
+     "end": 33.997
+    },
+    {
+     "text": "It's",
+     "start": 34.197,
+     "end": 34.446
+    },
+    {
+     "text": "all",
+     "start": 34.446,
+     "end": 34.648
+    },
+    {
+     "text": "of",
+     "start": 34.648,
+     "end": 34.801
+    },
+    {
+     "text": "these",
+     "start": 34.801,
+     "end": 35.098
+    },
+    {
+     "text": "waves",
+     "start": 35.098,
+     "end": 35.395
+    },
+    {
+     "text": "arriving",
+     "start": 35.395,
+     "end": 35.836
+    },
+    {
+     "text": "at",
+     "start": 35.836,
+     "end": 35.99
+    },
+    {
+     "text": "your",
+     "start": 35.99,
+     "end": 36.239
+    },
+    {
+     "text": "eye",
+     "start": 36.239,
+     "end": 36.44
+    },
+    {
+     "text": "together.",
+     "start": 36.44,
+     "end": 37.025
+    }
+   ]
+  },
+  {
+   "id": "moon",
+   "text": "So here's a test. Take the air away. On the Moon, the Sun can blaze overhead, and the sky is still black. Neil Armstrong described it as a deep black.",
+   "start": 37.525,
+   "end": 47.112,
+   "words": [
+    {
+     "text": "So",
+     "start": 37.525,
+     "end": 37.686
+    },
+    {
+     "text": "here's",
+     "start": 37.686,
+     "end": 38.048
+    },
+    {
+     "text": "a",
+     "start": 38.048,
+     "end": 38.158
+    },
+    {
+     "text": "test.",
+     "start": 38.158,
+     "end": 38.57
+    },
+    {
+     "text": "Take",
+     "start": 38.77,
+     "end": 39.035
+    },
+    {
+     "text": "the",
+     "start": 39.035,
+     "end": 39.248
+    },
+    {
+     "text": "air",
+     "start": 39.248,
+     "end": 39.462
+    },
+    {
+     "text": "away.",
+     "start": 39.462,
+     "end": 39.878
+    },
+    {
+     "text": "On",
+     "start": 40.278,
+     "end": 40.426
+    },
+    {
+     "text": "the",
+     "start": 40.426,
+     "end": 40.62
+    },
+    {
+     "text": "Moon,",
+     "start": 40.62,
+     "end": 40.999
+    },
+    {
+     "text": "the",
+     "start": 40.999,
+     "end": 41.193
+    },
+    {
+     "text": "Sun",
+     "start": 41.193,
+     "end": 41.387
+    },
+    {
+     "text": "can",
+     "start": 41.387,
+     "end": 41.582
+    },
+    {
+     "text": "blaze",
+     "start": 41.582,
+     "end": 41.868
+    },
+    {
+     "text": "overhead,",
+     "start": 41.868,
+     "end": 42.432
+    },
+    {
+     "text": "and",
+     "start": 42.632,
+     "end": 42.829
+    },
+    {
+     "text": "the",
+     "start": 42.829,
+     "end": 43.026
+    },
+    {
+     "text": "sky",
+     "start": 43.026,
+     "end": 43.223
+    },
+    {
+     "text": "is",
+     "start": 43.223,
+     "end": 43.374
+    },
+    {
+     "text": "still",
+     "start": 43.374,
+     "end": 43.665
+    },
+    {
+     "text": "black.",
+     "start": 43.665,
+     "end": 44.097
+    },
+    {
+     "text": "Neil",
+     "start": 44.497,
+     "end": 44.776
+    },
+    {
+     "text": "Armstrong",
+     "start": 44.776,
+     "end": 45.325
+    },
+    {
+     "text": "described",
+     "start": 45.325,
+     "end": 45.874
+    },
+    {
+     "text": "it",
+     "start": 45.874,
+     "end": 46.046
+    },
+    {
+     "text": "as",
+     "start": 46.046,
+     "end": 46.218
+    },
+    {
+     "text": "a",
+     "start": 46.218,
+     "end": 46.337
+    },
+    {
+     "text": "deep",
+     "start": 46.337,
+     "end": 46.617
+    },
+    {
+     "text": "black.",
+     "start": 46.617,
+     "end": 47.112
+    }
+   ]
+  },
+  {
+   "id": "moon2",
+   "text": "Same sunlight. No air. No blue. So the blue isn't coming from space. It's being made right here, in the air above you.",
+   "start": 47.612,
+   "end": 54.642,
+   "words": [
+    {
+     "text": "Same",
+     "start": 47.612,
+     "end": 47.924
+    },
+    {
+     "text": "sunlight.",
+     "start": 47.924,
+     "end": 48.656
+    },
+    {
+     "text": "No",
+     "start": 48.656,
+     "end": 48.848
+    },
+    {
+     "text": "air.",
+     "start": 48.848,
+     "end": 49.28
+    },
+    {
+     "text": "No",
+     "start": 49.28,
+     "end": 49.472
+    },
+    {
+     "text": "blue.",
+     "start": 49.472,
+     "end": 49.964
+    },
+    {
+     "text": "So",
+     "start": 50.264,
+     "end": 50.403
+    },
+    {
+     "text": "the",
+     "start": 50.403,
+     "end": 50.586
+    },
+    {
+     "text": "blue",
+     "start": 50.586,
+     "end": 50.813
+    },
+    {
+     "text": "isn't",
+     "start": 50.813,
+     "end": 51.083
+    },
+    {
+     "text": "coming",
+     "start": 51.083,
+     "end": 51.396
+    },
+    {
+     "text": "from",
+     "start": 51.396,
+     "end": 51.623
+    },
+    {
+     "text": "space.",
+     "start": 51.623,
+     "end": 52.023
+    },
+    {
+     "text": "It's",
+     "start": 52.223,
+     "end": 52.448
+    },
+    {
+     "text": "being",
+     "start": 52.448,
+     "end": 52.716
+    },
+    {
+     "text": "made",
+     "start": 52.716,
+     "end": 52.94
+    },
+    {
+     "text": "right",
+     "start": 52.94,
+     "end": 53.208
+    },
+    {
+     "text": "here,",
+     "start": 53.208,
+     "end": 53.562
+    },
+    {
+     "text": "in",
+     "start": 53.562,
+     "end": 53.7
+    },
+    {
+     "text": "the",
+     "start": 53.7,
+     "end": 53.882
+    },
+    {
+     "text": "air",
+     "start": 53.882,
+     "end": 54.063
+    },
+    {
+     "text": "above",
+     "start": 54.063,
+     "end": 54.331
+    },
+    {
+     "text": "you.",
+     "start": 54.331,
+     "end": 54.642
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "So how does air turn white light blue?",
+   "start": 55.242,
+   "end": 57.265,
+   "words": [
+    {
+     "text": "So",
+     "start": 55.242,
+     "end": 55.394
+    },
+    {
+     "text": "how",
+     "start": 55.394,
+     "end": 55.593
+    },
+    {
+     "text": "does",
+     "start": 55.593,
+     "end": 55.84
+    },
+    {
+     "text": "air",
+     "start": 55.84,
+     "end": 56.04
+    },
+    {
+     "text": "turn",
+     "start": 56.04,
+     "end": 56.287
+    },
+    {
+     "text": "white",
+     "start": 56.287,
+     "end": 56.581
+    },
+    {
+     "text": "light",
+     "start": 56.581,
+     "end": 56.876
+    },
+    {
+     "text": "blue?",
+     "start": 56.876,
+     "end": 57.265
+    }
+   ]
+  },
+  {
+   "id": "molecules",
+   "text": "Air is mostly nitrogen and oxygen molecules, far, far smaller than a wave of light. When a light wave rolls past, it shakes the electric charges inside each molecule, and the molecule sends a little of that light off in a brand new direction. That's called scattering.",
+   "start": 57.765,
+   "end": 74.108,
+   "words": [
+    {
+     "text": "Air",
+     "start": 57.765,
+     "end": 58.035
+    },
+    {
+     "text": "is",
+     "start": 58.035,
+     "end": 58.241
+    },
+    {
+     "text": "mostly",
+     "start": 58.241,
+     "end": 58.705
+    },
+    {
+     "text": "nitrogen",
+     "start": 58.705,
+     "end": 59.297
+    },
+    {
+     "text": "and",
+     "start": 59.297,
+     "end": 59.567
+    },
+    {
+     "text": "oxygen",
+     "start": 59.567,
+     "end": 60.03
+    },
+    {
+     "text": "molecules,",
+     "start": 60.03,
+     "end": 60.88
+    },
+    {
+     "text": "far,",
+     "start": 61.08,
+     "end": 61.438
+    },
+    {
+     "text": "far",
+     "start": 61.438,
+     "end": 61.646
+    },
+    {
+     "text": "smaller",
+     "start": 61.646,
+     "end": 62.054
+    },
+    {
+     "text": "than",
+     "start": 62.054,
+     "end": 62.313
+    },
+    {
+     "text": "a",
+     "start": 62.313,
+     "end": 62.422
+    },
+    {
+     "text": "wave",
+     "start": 62.422,
+     "end": 62.681
+    },
+    {
+     "text": "of",
+     "start": 62.681,
+     "end": 62.84
+    },
+    {
+     "text": "light.",
+     "start": 62.84,
+     "end": 63.297
+    },
+    {
+     "text": "When",
+     "start": 63.697,
+     "end": 63.986
+    },
+    {
+     "text": "a",
+     "start": 63.986,
+     "end": 64.109
+    },
+    {
+     "text": "light",
+     "start": 64.109,
+     "end": 64.453
+    },
+    {
+     "text": "wave",
+     "start": 64.453,
+     "end": 64.742
+    },
+    {
+     "text": "rolls",
+     "start": 64.742,
+     "end": 65.086
+    },
+    {
+     "text": "past,",
+     "start": 65.086,
+     "end": 65.542
+    },
+    {
+     "text": "it",
+     "start": 65.542,
+     "end": 65.719
+    },
+    {
+     "text": "shakes",
+     "start": 65.719,
+     "end": 66.119
+    },
+    {
+     "text": "the",
+     "start": 66.119,
+     "end": 66.353
+    },
+    {
+     "text": "electric",
+     "start": 66.353,
+     "end": 66.864
+    },
+    {
+     "text": "charges",
+     "start": 66.864,
+     "end": 67.319
+    },
+    {
+     "text": "inside",
+     "start": 67.319,
+     "end": 67.719
+    },
+    {
+     "text": "each",
+     "start": 67.719,
+     "end": 68.008
+    },
+    {
+     "text": "molecule,",
+     "start": 68.008,
+     "end": 68.686
+    },
+    {
+     "text": "and",
+     "start": 68.886,
+     "end": 69.08
+    },
+    {
+     "text": "the",
+     "start": 69.08,
+     "end": 69.274
+    },
+    {
+     "text": "molecule",
+     "start": 69.274,
+     "end": 69.7
+    },
+    {
+     "text": "sends",
+     "start": 69.7,
+     "end": 69.987
+    },
+    {
+     "text": "a",
+     "start": 69.987,
+     "end": 70.089
+    },
+    {
+     "text": "little",
+     "start": 70.089,
+     "end": 70.422
+    },
+    {
+     "text": "of",
+     "start": 70.422,
+     "end": 70.571
+    },
+    {
+     "text": "that",
+     "start": 70.571,
+     "end": 70.811
+    },
+    {
+     "text": "light",
+     "start": 70.811,
+     "end": 71.098
+    },
+    {
+     "text": "off",
+     "start": 71.098,
+     "end": 71.293
+    },
+    {
+     "text": "in",
+     "start": 71.293,
+     "end": 71.441
+    },
+    {
+     "text": "a",
+     "start": 71.441,
+     "end": 71.543
+    },
+    {
+     "text": "brand",
+     "start": 71.543,
+     "end": 71.83
+    },
+    {
+     "text": "new",
+     "start": 71.83,
+     "end": 72.024
+    },
+    {
+     "text": "direction.",
+     "start": 72.024,
+     "end": 72.635
+    },
+    {
+     "text": "That's",
+     "start": 72.935,
+     "end": 73.23
+    },
+    {
+     "text": "called",
+     "start": 73.23,
+     "end": 73.526
+    },
+    {
+     "text": "scattering.",
+     "start": 73.526,
+     "end": 74.108
+    }
+   ]
+  },
+  {
+   "id": "rule",
+   "text": "And here's the rule that paints the sky. The shorter the wave, the more it gets scattered. Blue light is scattered around six times more than red.",
+   "start": 74.608,
+   "end": 82.353,
+   "words": [
+    {
+     "text": "And",
+     "start": 74.608,
+     "end": 74.792
+    },
+    {
+     "text": "here's",
+     "start": 74.792,
+     "end": 75.107
+    },
+    {
+     "text": "the",
+     "start": 75.107,
+     "end": 75.291
+    },
+    {
+     "text": "rule",
+     "start": 75.291,
+     "end": 75.518
+    },
+    {
+     "text": "that",
+     "start": 75.518,
+     "end": 75.746
+    },
+    {
+     "text": "paints",
+     "start": 75.746,
+     "end": 76.061
+    },
+    {
+     "text": "the",
+     "start": 76.061,
+     "end": 76.245
+    },
+    {
+     "text": "sky.",
+     "start": 76.245,
+     "end": 76.56
+    },
+    {
+     "text": "The",
+     "start": 76.86,
+     "end": 77.04
+    },
+    {
+     "text": "shorter",
+     "start": 77.04,
+     "end": 77.392
+    },
+    {
+     "text": "the",
+     "start": 77.392,
+     "end": 77.572
+    },
+    {
+     "text": "wave,",
+     "start": 77.572,
+     "end": 77.923
+    },
+    {
+     "text": "the",
+     "start": 77.923,
+     "end": 78.103
+    },
+    {
+     "text": "more",
+     "start": 78.103,
+     "end": 78.326
+    },
+    {
+     "text": "it",
+     "start": 78.326,
+     "end": 78.464
+    },
+    {
+     "text": "gets",
+     "start": 78.464,
+     "end": 78.687
+    },
+    {
+     "text": "scattered.",
+     "start": 78.687,
+     "end": 79.252
+    },
+    {
+     "text": "Blue",
+     "start": 79.552,
+     "end": 79.795
+    },
+    {
+     "text": "light",
+     "start": 79.795,
+     "end": 80.085
+    },
+    {
+     "text": "is",
+     "start": 80.085,
+     "end": 80.234
+    },
+    {
+     "text": "scattered",
+     "start": 80.234,
+     "end": 80.71
+    },
+    {
+     "text": "around",
+     "start": 80.71,
+     "end": 81.046
+    },
+    {
+     "text": "six",
+     "start": 81.046,
+     "end": 81.242
+    },
+    {
+     "text": "times",
+     "start": 81.242,
+     "end": 81.532
+    },
+    {
+     "text": "more",
+     "start": 81.532,
+     "end": 81.774
+    },
+    {
+     "text": "than",
+     "start": 81.774,
+     "end": 82.017
+    },
+    {
+     "text": "red.",
+     "start": 82.017,
+     "end": 82.353
+    }
+   ]
+  },
+  {
+   "id": "everywhere",
+   "text": "So red light mostly sails straight on, while blue light gets bounced sideways, all across the sky. Wherever you look, away from the Sun, blue is coming at you. That's the blue sky. Sunlight, knocked sideways.",
+   "start": 82.853,
+   "end": 95.195,
+   "words": [
+    {
+     "text": "So",
+     "start": 82.853,
+     "end": 83.003
+    },
+    {
+     "text": "red",
+     "start": 83.003,
+     "end": 83.2
+    },
+    {
+     "text": "light",
+     "start": 83.2,
+     "end": 83.491
+    },
+    {
+     "text": "mostly",
+     "start": 83.491,
+     "end": 83.829
+    },
+    {
+     "text": "sails",
+     "start": 83.829,
+     "end": 84.12
+    },
+    {
+     "text": "straight",
+     "start": 84.12,
+     "end": 84.551
+    },
+    {
+     "text": "on,",
+     "start": 84.551,
+     "end": 84.842
+    },
+    {
+     "text": "while",
+     "start": 85.042,
+     "end": 85.347
+    },
+    {
+     "text": "blue",
+     "start": 85.347,
+     "end": 85.604
+    },
+    {
+     "text": "light",
+     "start": 85.604,
+     "end": 85.909
+    },
+    {
+     "text": "gets",
+     "start": 85.909,
+     "end": 86.165
+    },
+    {
+     "text": "bounced",
+     "start": 86.165,
+     "end": 86.569
+    },
+    {
+     "text": "sideways,",
+     "start": 86.569,
+     "end": 87.17
+    },
+    {
+     "text": "all",
+     "start": 87.17,
+     "end": 87.377
+    },
+    {
+     "text": "across",
+     "start": 87.377,
+     "end": 87.732
+    },
+    {
+     "text": "the",
+     "start": 87.732,
+     "end": 87.939
+    },
+    {
+     "text": "sky.",
+     "start": 87.939,
+     "end": 88.293
+    },
+    {
+     "text": "Wherever",
+     "start": 88.593,
+     "end": 89.013
+    },
+    {
+     "text": "you",
+     "start": 89.013,
+     "end": 89.205
+    },
+    {
+     "text": "look,",
+     "start": 89.205,
+     "end": 89.579
+    },
+    {
+     "text": "away",
+     "start": 89.579,
+     "end": 89.816
+    },
+    {
+     "text": "from",
+     "start": 89.816,
+     "end": 90.053
+    },
+    {
+     "text": "the",
+     "start": 90.053,
+     "end": 90.245
+    },
+    {
+     "text": "Sun,",
+     "start": 90.245,
+     "end": 90.573
+    },
+    {
+     "text": "blue",
+     "start": 90.573,
+     "end": 90.81
+    },
+    {
+     "text": "is",
+     "start": 90.81,
+     "end": 90.956
+    },
+    {
+     "text": "coming",
+     "start": 90.956,
+     "end": 91.285
+    },
+    {
+     "text": "at",
+     "start": 91.285,
+     "end": 91.431
+    },
+    {
+     "text": "you.",
+     "start": 91.431,
+     "end": 91.759
+    },
+    {
+     "text": "That's",
+     "start": 92.159,
+     "end": 92.51
+    },
+    {
+     "text": "the",
+     "start": 92.51,
+     "end": 92.715
+    },
+    {
+     "text": "blue",
+     "start": 92.715,
+     "end": 92.968
+    },
+    {
+     "text": "sky.",
+     "start": 92.968,
+     "end": 93.319
+    },
+    {
+     "text": "Sunlight,",
+     "start": 93.519,
+     "end": 94.146
+    },
+    {
+     "text": "knocked",
+     "start": 94.146,
+     "end": 94.568
+    },
+    {
+     "text": "sideways.",
+     "start": 94.568,
+     "end": 95.195
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "But wait. Violet waves are even shorter than blue. So why isn't the sky violet?",
+   "start": 95.795,
+   "end": 100.848,
+   "words": [
+    {
+     "text": "But",
+     "start": 95.795,
+     "end": 96.02
+    },
+    {
+     "text": "wait.",
+     "start": 96.02,
+     "end": 96.458
+    },
+    {
+     "text": "Violet",
+     "start": 96.458,
+     "end": 96.844
+    },
+    {
+     "text": "waves",
+     "start": 96.844,
+     "end": 97.175
+    },
+    {
+     "text": "are",
+     "start": 97.175,
+     "end": 97.4
+    },
+    {
+     "text": "even",
+     "start": 97.4,
+     "end": 97.678
+    },
+    {
+     "text": "shorter",
+     "start": 97.678,
+     "end": 98.117
+    },
+    {
+     "text": "than",
+     "start": 98.117,
+     "end": 98.395
+    },
+    {
+     "text": "blue.",
+     "start": 98.395,
+     "end": 98.834
+    },
+    {
+     "text": "So",
+     "start": 99.084,
+     "end": 99.259
+    },
+    {
+     "text": "why",
+     "start": 99.259,
+     "end": 99.489
+    },
+    {
+     "text": "isn't",
+     "start": 99.489,
+     "end": 99.829
+    },
+    {
+     "text": "the",
+     "start": 99.829,
+     "end": 100.059
+    },
+    {
+     "text": "sky",
+     "start": 100.059,
+     "end": 100.289
+    },
+    {
+     "text": "violet?",
+     "start": 100.289,
+     "end": 100.848
+    }
+   ]
+  },
+  {
+   "id": "violet",
+   "text": "Violet really is scattered the most. But there are three catches. The Sun sends out less violet than blue. Some violet is absorbed high in the atmosphere. And your eyes are far less sensitive to violet.",
+   "start": 101.348,
+   "end": 113.257,
+   "words": [
+    {
+     "text": "Violet",
+     "start": 101.348,
+     "end": 101.684
+    },
+    {
+     "text": "really",
+     "start": 101.684,
+     "end": 102.019
+    },
+    {
+     "text": "is",
+     "start": 102.019,
+     "end": 102.168
+    },
+    {
+     "text": "scattered",
+     "start": 102.168,
+     "end": 102.644
+    },
+    {
+     "text": "the",
+     "start": 102.644,
+     "end": 102.84
+    },
+    {
+     "text": "most.",
+     "start": 102.84,
+     "end": 103.222
+    },
+    {
+     "text": "But",
+     "start": 103.522,
+     "end": 103.696
+    },
+    {
+     "text": "there",
+     "start": 103.696,
+     "end": 103.953
+    },
+    {
+     "text": "are",
+     "start": 103.953,
+     "end": 104.127
+    },
+    {
+     "text": "three",
+     "start": 104.127,
+     "end": 104.384
+    },
+    {
+     "text": "catches.",
+     "start": 104.384,
+     "end": 104.848
+    },
+    {
+     "text": "The",
+     "start": 105.198,
+     "end": 105.397
+    },
+    {
+     "text": "Sun",
+     "start": 105.397,
+     "end": 105.595
+    },
+    {
+     "text": "sends",
+     "start": 105.595,
+     "end": 105.887
+    },
+    {
+     "text": "out",
+     "start": 105.887,
+     "end": 106.085
+    },
+    {
+     "text": "less",
+     "start": 106.085,
+     "end": 106.33
+    },
+    {
+     "text": "violet",
+     "start": 106.33,
+     "end": 106.67
+    },
+    {
+     "text": "than",
+     "start": 106.67,
+     "end": 106.915
+    },
+    {
+     "text": "blue.",
+     "start": 106.915,
+     "end": 107.302
+    },
+    {
+     "text": "Some",
+     "start": 107.552,
+     "end": 107.829
+    },
+    {
+     "text": "violet",
+     "start": 107.829,
+     "end": 108.213
+    },
+    {
+     "text": "is",
+     "start": 108.213,
+     "end": 108.384
+    },
+    {
+     "text": "absorbed",
+     "start": 108.384,
+     "end": 108.875
+    },
+    {
+     "text": "high",
+     "start": 108.875,
+     "end": 109.152
+    },
+    {
+     "text": "in",
+     "start": 109.152,
+     "end": 109.323
+    },
+    {
+     "text": "the",
+     "start": 109.323,
+     "end": 109.547
+    },
+    {
+     "text": "atmosphere.",
+     "start": 109.547,
+     "end": 110.304
+    },
+    {
+     "text": "And",
+     "start": 110.554,
+     "end": 110.773
+    },
+    {
+     "text": "your",
+     "start": 110.773,
+     "end": 111.045
+    },
+    {
+     "text": "eyes",
+     "start": 111.045,
+     "end": 111.316
+    },
+    {
+     "text": "are",
+     "start": 111.316,
+     "end": 111.535
+    },
+    {
+     "text": "far",
+     "start": 111.535,
+     "end": 111.754
+    },
+    {
+     "text": "less",
+     "start": 111.754,
+     "end": 112.026
+    },
+    {
+     "text": "sensitive",
+     "start": 112.026,
+     "end": 112.558
+    },
+    {
+     "text": "to",
+     "start": 112.558,
+     "end": 112.725
+    },
+    {
+     "text": "violet.",
+     "start": 112.725,
+     "end": 113.257
+    }
+   ]
+  },
+  {
+   "id": "eye",
+   "text": "Your eye takes the whole mix of scattered light, and reads it as a pale sky blue.",
+   "start": 113.657,
+   "end": 118.032,
+   "words": [
+    {
+     "text": "Your",
+     "start": 113.657,
+     "end": 113.882
+    },
+    {
+     "text": "eye",
+     "start": 113.882,
+     "end": 114.063
+    },
+    {
+     "text": "takes",
+     "start": 114.063,
+     "end": 114.33
+    },
+    {
+     "text": "the",
+     "start": 114.33,
+     "end": 114.511
+    },
+    {
+     "text": "whole",
+     "start": 114.511,
+     "end": 114.779
+    },
+    {
+     "text": "mix",
+     "start": 114.779,
+     "end": 114.96
+    },
+    {
+     "text": "of",
+     "start": 114.96,
+     "end": 115.098
+    },
+    {
+     "text": "scattered",
+     "start": 115.098,
+     "end": 115.538
+    },
+    {
+     "text": "light,",
+     "start": 115.538,
+     "end": 115.935
+    },
+    {
+     "text": "and",
+     "start": 116.135,
+     "end": 116.353
+    },
+    {
+     "text": "reads",
+     "start": 116.353,
+     "end": 116.674
+    },
+    {
+     "text": "it",
+     "start": 116.674,
+     "end": 116.84
+    },
+    {
+     "text": "as",
+     "start": 116.84,
+     "end": 117.006
+    },
+    {
+     "text": "a",
+     "start": 117.006,
+     "end": 117.12
+    },
+    {
+     "text": "pale",
+     "start": 117.12,
+     "end": 117.389
+    },
+    {
+     "text": "sky",
+     "start": 117.389,
+     "end": 117.607
+    },
+    {
+     "text": "blue.",
+     "start": 117.607,
+     "end": 118.032
+    }
+   ]
+  },
+  {
+   "id": "horizon",
+   "text": "Look low, toward the horizon, and the blue fades to almost white. That light has crossed so much air that its blue gets scattered away again before it reaches you. Remember that. It comes back at sunset.",
+   "start": 118.532,
+   "end": 130.438,
+   "words": [
+    {
+     "text": "Look",
+     "start": 118.532,
+     "end": 118.802
+    },
+    {
+     "text": "low,",
+     "start": 118.802,
+     "end": 119.176
+    },
+    {
+     "text": "toward",
+     "start": 119.176,
+     "end": 119.551
+    },
+    {
+     "text": "the",
+     "start": 119.551,
+     "end": 119.769
+    },
+    {
+     "text": "horizon,",
+     "start": 119.769,
+     "end": 120.351
+    },
+    {
+     "text": "and",
+     "start": 120.351,
+     "end": 120.569
+    },
+    {
+     "text": "the",
+     "start": 120.569,
+     "end": 120.787
+    },
+    {
+     "text": "blue",
+     "start": 120.787,
+     "end": 121.057
+    },
+    {
+     "text": "fades",
+     "start": 121.057,
+     "end": 121.379
+    },
+    {
+     "text": "to",
+     "start": 121.379,
+     "end": 121.546
+    },
+    {
+     "text": "almost",
+     "start": 121.546,
+     "end": 121.92
+    },
+    {
+     "text": "white.",
+     "start": 121.92,
+     "end": 122.398
+    },
+    {
+     "text": "That",
+     "start": 122.698,
+     "end": 122.957
+    },
+    {
+     "text": "light",
+     "start": 122.957,
+     "end": 123.267
+    },
+    {
+     "text": "has",
+     "start": 123.267,
+     "end": 123.476
+    },
+    {
+     "text": "crossed",
+     "start": 123.476,
+     "end": 123.886
+    },
+    {
+     "text": "so",
+     "start": 123.886,
+     "end": 124.045
+    },
+    {
+     "text": "much",
+     "start": 124.045,
+     "end": 124.305
+    },
+    {
+     "text": "air",
+     "start": 124.305,
+     "end": 124.514
+    },
+    {
+     "text": "that",
+     "start": 124.514,
+     "end": 124.774
+    },
+    {
+     "text": "its",
+     "start": 124.774,
+     "end": 124.984
+    },
+    {
+     "text": "blue",
+     "start": 124.984,
+     "end": 125.243
+    },
+    {
+     "text": "gets",
+     "start": 125.243,
+     "end": 125.503
+    },
+    {
+     "text": "scattered",
+     "start": 125.503,
+     "end": 126.012
+    },
+    {
+     "text": "away",
+     "start": 126.012,
+     "end": 126.271
+    },
+    {
+     "text": "again",
+     "start": 126.271,
+     "end": 126.581
+    },
+    {
+     "text": "before",
+     "start": 126.581,
+     "end": 126.94
+    },
+    {
+     "text": "it",
+     "start": 126.94,
+     "end": 127.1
+    },
+    {
+     "text": "reaches",
+     "start": 127.1,
+     "end": 127.509
+    },
+    {
+     "text": "you.",
+     "start": 127.509,
+     "end": 127.868
+    },
+    {
+     "text": "Remember",
+     "start": 128.168,
+     "end": 128.628
+    },
+    {
+     "text": "that.",
+     "start": 128.628,
+     "end": 129.038
+    },
+    {
+     "text": "It",
+     "start": 129.038,
+     "end": 129.198
+    },
+    {
+     "text": "comes",
+     "start": 129.198,
+     "end": 129.508
+    },
+    {
+     "text": "back",
+     "start": 129.508,
+     "end": 129.768
+    },
+    {
+     "text": "at",
+     "start": 129.768,
+     "end": 129.928
+    },
+    {
+     "text": "sunset.",
+     "start": 129.928,
+     "end": 130.438
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "text": "Now, the clouds. If air scatters blue, why are clouds white?",
+   "start": 131.038,
+   "end": 134.88,
+   "words": [
+    {
+     "text": "Now,",
+     "start": 131.038,
+     "end": 131.379
+    },
+    {
+     "text": "the",
+     "start": 131.379,
+     "end": 131.578
+    },
+    {
+     "text": "clouds.",
+     "start": 131.578,
+     "end": 132.06
+    },
+    {
+     "text": "If",
+     "start": 132.31,
+     "end": 132.476
+    },
+    {
+     "text": "air",
+     "start": 132.476,
+     "end": 132.694
+    },
+    {
+     "text": "scatters",
+     "start": 132.694,
+     "end": 133.17
+    },
+    {
+     "text": "blue,",
+     "start": 133.17,
+     "end": 133.595
+    },
+    {
+     "text": "why",
+     "start": 133.595,
+     "end": 133.813
+    },
+    {
+     "text": "are",
+     "start": 133.813,
+     "end": 134.03
+    },
+    {
+     "text": "clouds",
+     "start": 134.03,
+     "end": 134.403
+    },
+    {
+     "text": "white?",
+     "start": 134.403,
+     "end": 134.88
+    }
+   ]
+  },
+  {
+   "id": "droplets",
+   "text": "A cloud is made of water droplets, and a droplet is huge next to an air molecule. It's bigger than the light waves themselves. Something that big scatters every colour about equally.",
+   "start": 135.38,
+   "end": 145.676,
+   "words": [
+    {
+     "text": "A",
+     "start": 135.38,
+     "end": 135.493
+    },
+    {
+     "text": "cloud",
+     "start": 135.493,
+     "end": 135.813
+    },
+    {
+     "text": "is",
+     "start": 135.813,
+     "end": 135.979
+    },
+    {
+     "text": "made",
+     "start": 135.979,
+     "end": 136.247
+    },
+    {
+     "text": "of",
+     "start": 136.247,
+     "end": 136.413
+    },
+    {
+     "text": "water",
+     "start": 136.413,
+     "end": 136.733
+    },
+    {
+     "text": "droplets,",
+     "start": 136.733,
+     "end": 137.363
+    },
+    {
+     "text": "and",
+     "start": 137.563,
+     "end": 137.79
+    },
+    {
+     "text": "a",
+     "start": 137.79,
+     "end": 137.909
+    },
+    {
+     "text": "droplet",
+     "start": 137.909,
+     "end": 138.352
+    },
+    {
+     "text": "is",
+     "start": 138.352,
+     "end": 138.525
+    },
+    {
+     "text": "huge",
+     "start": 138.525,
+     "end": 138.807
+    },
+    {
+     "text": "next",
+     "start": 138.807,
+     "end": 139.088
+    },
+    {
+     "text": "to",
+     "start": 139.088,
+     "end": 139.261
+    },
+    {
+     "text": "an",
+     "start": 139.261,
+     "end": 139.434
+    },
+    {
+     "text": "air",
+     "start": 139.434,
+     "end": 139.661
+    },
+    {
+     "text": "molecule.",
+     "start": 139.661,
+     "end": 140.321
+    },
+    {
+     "text": "It's",
+     "start": 140.521,
+     "end": 140.729
+    },
+    {
+     "text": "bigger",
+     "start": 140.729,
+     "end": 141.016
+    },
+    {
+     "text": "than",
+     "start": 141.016,
+     "end": 141.224
+    },
+    {
+     "text": "the",
+     "start": 141.224,
+     "end": 141.392
+    },
+    {
+     "text": "light",
+     "start": 141.392,
+     "end": 141.64
+    },
+    {
+     "text": "waves",
+     "start": 141.64,
+     "end": 141.887
+    },
+    {
+     "text": "themselves.",
+     "start": 141.887,
+     "end": 142.455
+    },
+    {
+     "text": "Something",
+     "start": 142.855,
+     "end": 143.338
+    },
+    {
+     "text": "that",
+     "start": 143.338,
+     "end": 143.584
+    },
+    {
+     "text": "big",
+     "start": 143.584,
+     "end": 143.783
+    },
+    {
+     "text": "scatters",
+     "start": 143.783,
+     "end": 144.218
+    },
+    {
+     "text": "every",
+     "start": 144.218,
+     "end": 144.512
+    },
+    {
+     "text": "colour",
+     "start": 144.512,
+     "end": 144.853
+    },
+    {
+     "text": "about",
+     "start": 144.853,
+     "end": 145.146
+    },
+    {
+     "text": "equally.",
+     "start": 145.146,
+     "end": 145.676
+    }
+   ]
+  },
+  {
+   "id": "cloudwhite",
+   "text": "So red, green and blue all bounce out of the cloud together, and all the colours together look white.",
+   "start": 146.076,
+   "end": 151.345,
+   "words": [
+    {
+     "text": "So",
+     "start": 146.076,
+     "end": 146.223
+    },
+    {
+     "text": "red,",
+     "start": 146.223,
+     "end": 146.553
+    },
+    {
+     "text": "green",
+     "start": 146.553,
+     "end": 146.837
+    },
+    {
+     "text": "and",
+     "start": 146.837,
+     "end": 147.029
+    },
+    {
+     "text": "blue",
+     "start": 147.029,
+     "end": 147.268
+    },
+    {
+     "text": "all",
+     "start": 147.268,
+     "end": 147.46
+    },
+    {
+     "text": "bounce",
+     "start": 147.46,
+     "end": 147.79
+    },
+    {
+     "text": "out",
+     "start": 147.79,
+     "end": 147.983
+    },
+    {
+     "text": "of",
+     "start": 147.983,
+     "end": 148.129
+    },
+    {
+     "text": "the",
+     "start": 148.129,
+     "end": 148.322
+    },
+    {
+     "text": "cloud",
+     "start": 148.322,
+     "end": 148.606
+    },
+    {
+     "text": "together,",
+     "start": 148.606,
+     "end": 149.165
+    },
+    {
+     "text": "and",
+     "start": 149.415,
+     "end": 149.597
+    },
+    {
+     "text": "all",
+     "start": 149.597,
+     "end": 149.78
+    },
+    {
+     "text": "the",
+     "start": 149.78,
+     "end": 149.963
+    },
+    {
+     "text": "colours",
+     "start": 149.963,
+     "end": 150.319
+    },
+    {
+     "text": "together",
+     "start": 150.319,
+     "end": 150.719
+    },
+    {
+     "text": "look",
+     "start": 150.719,
+     "end": 150.945
+    },
+    {
+     "text": "white.",
+     "start": 150.945,
+     "end": 151.345
+    }
+   ]
+  },
+  {
+   "id": "grey",
+   "text": "Stack the cloud thicker, and more light is bounced back up and out of the sides, so less reaches the bottom. That's why a rain cloud's base turns grey.",
+   "start": 151.745,
+   "end": 160.112,
+   "words": [
+    {
+     "text": "Stack",
+     "start": 151.745,
+     "end": 152.021
+    },
+    {
+     "text": "the",
+     "start": 152.021,
+     "end": 152.208
+    },
+    {
+     "text": "cloud",
+     "start": 152.208,
+     "end": 152.484
+    },
+    {
+     "text": "thicker,",
+     "start": 152.484,
+     "end": 152.982
+    },
+    {
+     "text": "and",
+     "start": 153.182,
+     "end": 153.372
+    },
+    {
+     "text": "more",
+     "start": 153.372,
+     "end": 153.607
+    },
+    {
+     "text": "light",
+     "start": 153.607,
+     "end": 153.886
+    },
+    {
+     "text": "is",
+     "start": 153.886,
+     "end": 154.031
+    },
+    {
+     "text": "bounced",
+     "start": 154.031,
+     "end": 154.401
+    },
+    {
+     "text": "back",
+     "start": 154.401,
+     "end": 154.636
+    },
+    {
+     "text": "up",
+     "start": 154.636,
+     "end": 154.78
+    },
+    {
+     "text": "and",
+     "start": 154.78,
+     "end": 154.97
+    },
+    {
+     "text": "out",
+     "start": 154.97,
+     "end": 155.159
+    },
+    {
+     "text": "of",
+     "start": 155.159,
+     "end": 155.304
+    },
+    {
+     "text": "the",
+     "start": 155.304,
+     "end": 155.493
+    },
+    {
+     "text": "sides,",
+     "start": 155.493,
+     "end": 155.909
+    },
+    {
+     "text": "so",
+     "start": 156.108,
+     "end": 156.256
+    },
+    {
+     "text": "less",
+     "start": 156.256,
+     "end": 156.495
+    },
+    {
+     "text": "reaches",
+     "start": 156.495,
+     "end": 156.872
+    },
+    {
+     "text": "the",
+     "start": 156.872,
+     "end": 157.065
+    },
+    {
+     "text": "bottom.",
+     "start": 157.065,
+     "end": 157.534
+    },
+    {
+     "text": "That's",
+     "start": 157.784,
+     "end": 158.143
+    },
+    {
+     "text": "why",
+     "start": 158.143,
+     "end": 158.353
+    },
+    {
+     "text": "a",
+     "start": 158.353,
+     "end": 158.463
+    },
+    {
+     "text": "rain",
+     "start": 158.463,
+     "end": 158.723
+    },
+    {
+     "text": "cloud's",
+     "start": 158.723,
+     "end": 159.132
+    },
+    {
+     "text": "base",
+     "start": 159.132,
+     "end": 159.392
+    },
+    {
+     "text": "turns",
+     "start": 159.392,
+     "end": 159.702
+    },
+    {
+     "text": "grey.",
+     "start": 159.702,
+     "end": 160.112
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "text": "So what turns the evening red?",
+   "start": 160.712,
+   "end": 162.298,
+   "words": [
+    {
+     "text": "So",
+     "start": 160.712,
+     "end": 160.86
+    },
+    {
+     "text": "what",
+     "start": 160.86,
+     "end": 161.101
+    },
+    {
+     "text": "turns",
+     "start": 161.101,
+     "end": 161.389
+    },
+    {
+     "text": "the",
+     "start": 161.389,
+     "end": 161.583
+    },
+    {
+     "text": "evening",
+     "start": 161.583,
+     "end": 161.964
+    },
+    {
+     "text": "red?",
+     "start": 161.964,
+     "end": 162.298
+    }
+   ]
+  },
+  {
+   "id": "path",
+   "text": "Watch the Sun sink. At noon, its light cuts through a thin slice of air. Right at the horizon, it slants through roughly thirty eight times as much.",
+   "start": 162.798,
+   "end": 171.131,
+   "words": [
+    {
+     "text": "Watch",
+     "start": 162.798,
+     "end": 163.109
+    },
+    {
+     "text": "the",
+     "start": 163.109,
+     "end": 163.321
+    },
+    {
+     "text": "Sun",
+     "start": 163.321,
+     "end": 163.532
+    },
+    {
+     "text": "sink.",
+     "start": 163.532,
+     "end": 163.944
+    },
+    {
+     "text": "At",
+     "start": 164.194,
+     "end": 164.336
+    },
+    {
+     "text": "noon,",
+     "start": 164.336,
+     "end": 164.701
+    },
+    {
+     "text": "its",
+     "start": 164.701,
+     "end": 164.888
+    },
+    {
+     "text": "light",
+     "start": 164.888,
+     "end": 165.163
+    },
+    {
+     "text": "cuts",
+     "start": 165.163,
+     "end": 165.395
+    },
+    {
+     "text": "through",
+     "start": 165.395,
+     "end": 165.759
+    },
+    {
+     "text": "a",
+     "start": 165.759,
+     "end": 165.857
+    },
+    {
+     "text": "thin",
+     "start": 165.857,
+     "end": 166.088
+    },
+    {
+     "text": "slice",
+     "start": 166.088,
+     "end": 166.364
+    },
+    {
+     "text": "of",
+     "start": 166.364,
+     "end": 166.506
+    },
+    {
+     "text": "air.",
+     "start": 166.506,
+     "end": 166.826
+    },
+    {
+     "text": "Right",
+     "start": 167.126,
+     "end": 167.427
+    },
+    {
+     "text": "at",
+     "start": 167.427,
+     "end": 167.582
+    },
+    {
+     "text": "the",
+     "start": 167.582,
+     "end": 167.786
+    },
+    {
+     "text": "horizon,",
+     "start": 167.786,
+     "end": 168.329
+    },
+    {
+     "text": "it",
+     "start": 168.329,
+     "end": 168.484
+    },
+    {
+     "text": "slants",
+     "start": 168.484,
+     "end": 168.833
+    },
+    {
+     "text": "through",
+     "start": 168.833,
+     "end": 169.231
+    },
+    {
+     "text": "roughly",
+     "start": 169.231,
+     "end": 169.628
+    },
+    {
+     "text": "thirty",
+     "start": 169.628,
+     "end": 169.977
+    },
+    {
+     "text": "eight",
+     "start": 169.977,
+     "end": 170.278
+    },
+    {
+     "text": "times",
+     "start": 170.278,
+     "end": 170.579
+    },
+    {
+     "text": "as",
+     "start": 170.579,
+     "end": 170.734
+    },
+    {
+     "text": "much.",
+     "start": 170.734,
+     "end": 171.131
+    }
+   ]
+  },
+  {
+   "id": "strip",
+   "text": "Along that long path, the same rule works again and again. Blue is scattered out of the beam, then green. By the time the sunlight reaches you, mostly yellow, orange and red are left.",
+   "start": 171.631,
+   "end": 182.121,
+   "words": [
+    {
+     "text": "Along",
+     "start": 171.631,
+     "end": 171.942
+    },
+    {
+     "text": "that",
+     "start": 171.942,
+     "end": 172.202
+    },
+    {
+     "text": "long",
+     "start": 172.202,
+     "end": 172.463
+    },
+    {
+     "text": "path,",
+     "start": 172.463,
+     "end": 172.874
+    },
+    {
+     "text": "the",
+     "start": 172.874,
+     "end": 173.084
+    },
+    {
+     "text": "same",
+     "start": 173.084,
+     "end": 173.344
+    },
+    {
+     "text": "rule",
+     "start": 173.344,
+     "end": 173.605
+    },
+    {
+     "text": "works",
+     "start": 173.605,
+     "end": 173.915
+    },
+    {
+     "text": "again",
+     "start": 173.915,
+     "end": 174.226
+    },
+    {
+     "text": "and",
+     "start": 174.226,
+     "end": 174.436
+    },
+    {
+     "text": "again.",
+     "start": 174.436,
+     "end": 174.897
+    },
+    {
+     "text": "Blue",
+     "start": 175.147,
+     "end": 175.367
+    },
+    {
+     "text": "is",
+     "start": 175.367,
+     "end": 175.503
+    },
+    {
+     "text": "scattered",
+     "start": 175.503,
+     "end": 175.935
+    },
+    {
+     "text": "out",
+     "start": 175.935,
+     "end": 176.113
+    },
+    {
+     "text": "of",
+     "start": 176.113,
+     "end": 176.249
+    },
+    {
+     "text": "the",
+     "start": 176.249,
+     "end": 176.427
+    },
+    {
+     "text": "beam,",
+     "start": 176.427,
+     "end": 176.774
+    },
+    {
+     "text": "then",
+     "start": 176.774,
+     "end": 176.994
+    },
+    {
+     "text": "green.",
+     "start": 176.994,
+     "end": 177.384
+    },
+    {
+     "text": "By",
+     "start": 177.684,
+     "end": 177.82
+    },
+    {
+     "text": "the",
+     "start": 177.82,
+     "end": 177.999
+    },
+    {
+     "text": "time",
+     "start": 177.999,
+     "end": 178.22
+    },
+    {
+     "text": "the",
+     "start": 178.22,
+     "end": 178.398
+    },
+    {
+     "text": "sunlight",
+     "start": 178.398,
+     "end": 178.789
+    },
+    {
+     "text": "reaches",
+     "start": 178.789,
+     "end": 179.138
+    },
+    {
+     "text": "you,",
+     "start": 179.138,
+     "end": 179.444
+    },
+    {
+     "text": "mostly",
+     "start": 179.644,
+     "end": 180.037
+    },
+    {
+     "text": "yellow,",
+     "start": 180.037,
+     "end": 180.593
+    },
+    {
+     "text": "orange",
+     "start": 180.593,
+     "end": 180.986
+    },
+    {
+     "text": "and",
+     "start": 180.986,
+     "end": 181.215
+    },
+    {
+     "text": "red",
+     "start": 181.215,
+     "end": 181.444
+    },
+    {
+     "text": "are",
+     "start": 181.444,
+     "end": 181.673
+    },
+    {
+     "text": "left.",
+     "start": 181.673,
+     "end": 182.121
+    }
+   ]
+  },
+  {
+   "id": "red",
+   "text": "The sunset isn't new colour added to the sky. It's what survives after the blue has been taken out.",
+   "start": 182.621,
+   "end": 188.256,
+   "words": [
+    {
+     "text": "The",
+     "start": 182.621,
+     "end": 182.839
+    },
+    {
+     "text": "sunset",
+     "start": 182.839,
+     "end": 183.214
+    },
+    {
+     "text": "isn't",
+     "start": 183.214,
+     "end": 183.536
+    },
+    {
+     "text": "new",
+     "start": 183.536,
+     "end": 183.755
+    },
+    {
+     "text": "colour",
+     "start": 183.755,
+     "end": 184.13
+    },
+    {
+     "text": "added",
+     "start": 184.13,
+     "end": 184.452
+    },
+    {
+     "text": "to",
+     "start": 184.452,
+     "end": 184.619
+    },
+    {
+     "text": "the",
+     "start": 184.619,
+     "end": 184.837
+    },
+    {
+     "text": "sky.",
+     "start": 184.837,
+     "end": 185.212
+    },
+    {
+     "text": "It's",
+     "start": 185.412,
+     "end": 185.667
+    },
+    {
+     "text": "what",
+     "start": 185.667,
+     "end": 185.922
+    },
+    {
+     "text": "survives",
+     "start": 185.922,
+     "end": 186.373
+    },
+    {
+     "text": "after",
+     "start": 186.373,
+     "end": 186.677
+    },
+    {
+     "text": "the",
+     "start": 186.677,
+     "end": 186.883
+    },
+    {
+     "text": "blue",
+     "start": 186.883,
+     "end": 187.138
+    },
+    {
+     "text": "has",
+     "start": 187.138,
+     "end": 187.344
+    },
+    {
+     "text": "been",
+     "start": 187.344,
+     "end": 187.599
+    },
+    {
+     "text": "taken",
+     "start": 187.599,
+     "end": 187.903
+    },
+    {
+     "text": "out.",
+     "start": 187.903,
+     "end": 188.256
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "text": "But here's the strange part. On Mars, it flips.",
+   "start": 188.856,
+   "end": 192.051,
+   "words": [
+    {
+     "text": "But",
+     "start": 188.856,
+     "end": 189.053
+    },
+    {
+     "text": "here's",
+     "start": 189.053,
+     "end": 189.391
+    },
+    {
+     "text": "the",
+     "start": 189.391,
+     "end": 189.589
+    },
+    {
+     "text": "strange",
+     "start": 189.589,
+     "end": 189.974
+    },
+    {
+     "text": "part.",
+     "start": 189.974,
+     "end": 190.36
+    },
+    {
+     "text": "On",
+     "start": 190.66,
+     "end": 190.847
+    },
+    {
+     "text": "Mars,",
+     "start": 190.847,
+     "end": 191.326
+    },
+    {
+     "text": "it",
+     "start": 191.326,
+     "end": 191.513
+    },
+    {
+     "text": "flips.",
+     "start": 191.513,
+     "end": 192.051
+    }
+   ]
+  },
+  {
+   "id": "mars1",
+   "text": "Mars has a thin atmosphere, with fine dust hanging in it. That dust absorbs blue light, so the daytime sky there is tinted red.",
+   "start": 192.551,
+   "end": 200.26,
+   "words": [
+    {
+     "text": "Mars",
+     "start": 192.551,
+     "end": 192.821
+    },
+    {
+     "text": "has",
+     "start": 192.821,
+     "end": 193.04
+    },
+    {
+     "text": "a",
+     "start": 193.04,
+     "end": 193.155
+    },
+    {
+     "text": "thin",
+     "start": 193.155,
+     "end": 193.425
+    },
+    {
+     "text": "atmosphere,",
+     "start": 193.425,
+     "end": 194.165
+    },
+    {
+     "text": "with",
+     "start": 194.165,
+     "end": 194.435
+    },
+    {
+     "text": "fine",
+     "start": 194.435,
+     "end": 194.706
+    },
+    {
+     "text": "dust",
+     "start": 194.706,
+     "end": 194.977
+    },
+    {
+     "text": "hanging",
+     "start": 194.977,
+     "end": 195.404
+    },
+    {
+     "text": "in",
+     "start": 195.404,
+     "end": 195.571
+    },
+    {
+     "text": "it.",
+     "start": 195.571,
+     "end": 195.893
+    },
+    {
+     "text": "That",
+     "start": 196.193,
+     "end": 196.469
+    },
+    {
+     "text": "dust",
+     "start": 196.469,
+     "end": 196.746
+    },
+    {
+     "text": "absorbs",
+     "start": 196.746,
+     "end": 197.181
+    },
+    {
+     "text": "blue",
+     "start": 197.181,
+     "end": 197.457
+    },
+    {
+     "text": "light,",
+     "start": 197.457,
+     "end": 197.946
+    },
+    {
+     "text": "so",
+     "start": 197.946,
+     "end": 198.115
+    },
+    {
+     "text": "the",
+     "start": 198.115,
+     "end": 198.338
+    },
+    {
+     "text": "daytime",
+     "start": 198.338,
+     "end": 198.774
+    },
+    {
+     "text": "sky",
+     "start": 198.774,
+     "end": 198.997
+    },
+    {
+     "text": "there",
+     "start": 198.997,
+     "end": 199.326
+    },
+    {
+     "text": "is",
+     "start": 199.326,
+     "end": 199.496
+    },
+    {
+     "text": "tinted",
+     "start": 199.496,
+     "end": 199.878
+    },
+    {
+     "text": "red.",
+     "start": 199.878,
+     "end": 200.26
+    }
+   ]
+  },
+  {
+   "id": "mars2",
+   "text": "But in twenty fifteen, NASA's Curiosity rover watched the Sun set, and the glow around the Sun was blue.",
+   "start": 200.76,
+   "end": 206.702,
+   "words": [
+    {
+     "text": "But",
+     "start": 200.76,
+     "end": 200.983
+    },
+    {
+     "text": "in",
+     "start": 200.983,
+     "end": 201.152
+    },
+    {
+     "text": "twenty",
+     "start": 201.152,
+     "end": 201.533
+    },
+    {
+     "text": "fifteen,",
+     "start": 201.533,
+     "end": 202.126
+    },
+    {
+     "text": "NASA's",
+     "start": 202.126,
+     "end": 202.507
+    },
+    {
+     "text": "Curiosity",
+     "start": 202.507,
+     "end": 203.047
+    },
+    {
+     "text": "rover",
+     "start": 203.047,
+     "end": 203.375
+    },
+    {
+     "text": "watched",
+     "start": 203.375,
+     "end": 203.809
+    },
+    {
+     "text": "the",
+     "start": 203.809,
+     "end": 204.031
+    },
+    {
+     "text": "Sun",
+     "start": 204.031,
+     "end": 204.253
+    },
+    {
+     "text": "set,",
+     "start": 204.253,
+     "end": 204.634
+    },
+    {
+     "text": "and",
+     "start": 204.884,
+     "end": 205.068
+    },
+    {
+     "text": "the",
+     "start": 205.068,
+     "end": 205.251
+    },
+    {
+     "text": "glow",
+     "start": 205.251,
+     "end": 205.478
+    },
+    {
+     "text": "around",
+     "start": 205.478,
+     "end": 205.793
+    },
+    {
+     "text": "the",
+     "start": 205.793,
+     "end": 205.976
+    },
+    {
+     "text": "Sun",
+     "start": 205.976,
+     "end": 206.16
+    },
+    {
+     "text": "was",
+     "start": 206.16,
+     "end": 206.343
+    },
+    {
+     "text": "blue.",
+     "start": 206.343,
+     "end": 206.702
+    }
+   ]
+  },
+  {
+   "id": "mars3",
+   "text": "The dust grains are the right size to let blue light through more easily than red, and to scatter some of that blue into the patch of sky right around the Sun. Different stuff in the air. Opposite sunset.",
+   "start": 207.202,
+   "end": 218.766,
+   "words": [
+    {
+     "text": "The",
+     "start": 207.202,
+     "end": 207.409
+    },
+    {
+     "text": "dust",
+     "start": 207.409,
+     "end": 207.665
+    },
+    {
+     "text": "grains",
+     "start": 207.665,
+     "end": 208.02
+    },
+    {
+     "text": "are",
+     "start": 208.02,
+     "end": 208.227
+    },
+    {
+     "text": "the",
+     "start": 208.227,
+     "end": 208.434
+    },
+    {
+     "text": "right",
+     "start": 208.434,
+     "end": 208.739
+    },
+    {
+     "text": "size",
+     "start": 208.739,
+     "end": 208.995
+    },
+    {
+     "text": "to",
+     "start": 208.995,
+     "end": 209.153
+    },
+    {
+     "text": "let",
+     "start": 209.153,
+     "end": 209.36
+    },
+    {
+     "text": "blue",
+     "start": 209.36,
+     "end": 209.616
+    },
+    {
+     "text": "light",
+     "start": 209.616,
+     "end": 209.922
+    },
+    {
+     "text": "through",
+     "start": 209.922,
+     "end": 210.326
+    },
+    {
+     "text": "more",
+     "start": 210.326,
+     "end": 210.582
+    },
+    {
+     "text": "easily",
+     "start": 210.582,
+     "end": 210.937
+    },
+    {
+     "text": "than",
+     "start": 210.937,
+     "end": 211.193
+    },
+    {
+     "text": "red,",
+     "start": 211.193,
+     "end": 211.548
+    },
+    {
+     "text": "and",
+     "start": 211.798,
+     "end": 211.995
+    },
+    {
+     "text": "to",
+     "start": 211.995,
+     "end": 212.146
+    },
+    {
+     "text": "scatter",
+     "start": 212.146,
+     "end": 212.531
+    },
+    {
+     "text": "some",
+     "start": 212.531,
+     "end": 212.776
+    },
+    {
+     "text": "of",
+     "start": 212.776,
+     "end": 212.926
+    },
+    {
+     "text": "that",
+     "start": 212.926,
+     "end": 213.17
+    },
+    {
+     "text": "blue",
+     "start": 213.17,
+     "end": 213.415
+    },
+    {
+     "text": "into",
+     "start": 213.415,
+     "end": 213.659
+    },
+    {
+     "text": "the",
+     "start": 213.659,
+     "end": 213.857
+    },
+    {
+     "text": "patch",
+     "start": 213.857,
+     "end": 214.148
+    },
+    {
+     "text": "of",
+     "start": 214.148,
+     "end": 214.298
+    },
+    {
+     "text": "sky",
+     "start": 214.298,
+     "end": 214.496
+    },
+    {
+     "text": "right",
+     "start": 214.496,
+     "end": 214.787
+    },
+    {
+     "text": "around",
+     "start": 214.787,
+     "end": 215.126
+    },
+    {
+     "text": "the",
+     "start": 215.126,
+     "end": 215.323
+    },
+    {
+     "text": "Sun.",
+     "start": 215.323,
+     "end": 215.661
+    },
+    {
+     "text": "Different",
+     "start": 215.961,
+     "end": 216.529
+    },
+    {
+     "text": "stuff",
+     "start": 216.529,
+     "end": 216.874
+    },
+    {
+     "text": "in",
+     "start": 216.874,
+     "end": 217.052
+    },
+    {
+     "text": "the",
+     "start": 217.052,
+     "end": 217.286
+    },
+    {
+     "text": "air.",
+     "start": 217.286,
+     "end": 217.687
+    },
+    {
+     "text": "Opposite",
+     "start": 217.687,
+     "end": 218.198
+    },
+    {
+     "text": "sunset.",
+     "start": 218.198,
+     "end": 218.766
+    }
+   ]
+  },
+  {
+   "id": "climax",
+   "text": "So here are all four skies, and one rule behind them. Tiny air molecules scatter short waves. Blue noon. Big droplets scatter every colour. White clouds. A long path strips the blue out. Red sunset. And dust of just the right size flips it. A blue sunset on Mars.",
+   "start": 219.366,
+   "end": 237.091,
+   "words": [
+    {
+     "text": "So",
+     "start": 219.366,
+     "end": 219.549
+    },
+    {
+     "text": "here",
+     "start": 219.549,
+     "end": 219.846
+    },
+    {
+     "text": "are",
+     "start": 219.846,
+     "end": 220.085
+    },
+    {
+     "text": "all",
+     "start": 220.085,
+     "end": 220.325
+    },
+    {
+     "text": "four",
+     "start": 220.325,
+     "end": 220.622
+    },
+    {
+     "text": "skies,",
+     "start": 220.622,
+     "end": 221.147
+    },
+    {
+     "text": "and",
+     "start": 221.147,
+     "end": 221.387
+    },
+    {
+     "text": "one",
+     "start": 221.387,
+     "end": 221.627
+    },
+    {
+     "text": "rule",
+     "start": 221.627,
+     "end": 221.924
+    },
+    {
+     "text": "behind",
+     "start": 221.924,
+     "end": 222.335
+    },
+    {
+     "text": "them.",
+     "start": 222.335,
+     "end": 222.803
+    },
+    {
+     "text": "Tiny",
+     "start": 223.203,
+     "end": 223.481
+    },
+    {
+     "text": "air",
+     "start": 223.481,
+     "end": 223.705
+    },
+    {
+     "text": "molecules",
+     "start": 223.705,
+     "end": 224.25
+    },
+    {
+     "text": "scatter",
+     "start": 224.25,
+     "end": 224.687
+    },
+    {
+     "text": "short",
+     "start": 224.687,
+     "end": 225.018
+    },
+    {
+     "text": "waves.",
+     "start": 225.018,
+     "end": 225.51
+    },
+    {
+     "text": "Blue",
+     "start": 225.71,
+     "end": 226.0
+    },
+    {
+     "text": "noon.",
+     "start": 226.0,
+     "end": 226.458
+    },
+    {
+     "text": "Big",
+     "start": 226.758,
+     "end": 226.962
+    },
+    {
+     "text": "droplets",
+     "start": 226.962,
+     "end": 227.408
+    },
+    {
+     "text": "scatter",
+     "start": 227.408,
+     "end": 227.807
+    },
+    {
+     "text": "every",
+     "start": 227.807,
+     "end": 228.108
+    },
+    {
+     "text": "colour.",
+     "start": 228.108,
+     "end": 228.603
+    },
+    {
+     "text": "White",
+     "start": 228.803,
+     "end": 229.183
+    },
+    {
+     "text": "clouds.",
+     "start": 229.183,
+     "end": 229.808
+    },
+    {
+     "text": "A",
+     "start": 230.108,
+     "end": 230.209
+    },
+    {
+     "text": "long",
+     "start": 230.209,
+     "end": 230.446
+    },
+    {
+     "text": "path",
+     "start": 230.446,
+     "end": 230.683
+    },
+    {
+     "text": "strips",
+     "start": 230.683,
+     "end": 231.012
+    },
+    {
+     "text": "the",
+     "start": 231.012,
+     "end": 231.203
+    },
+    {
+     "text": "blue",
+     "start": 231.203,
+     "end": 231.441
+    },
+    {
+     "text": "out.",
+     "start": 231.441,
+     "end": 231.769
+    },
+    {
+     "text": "Red",
+     "start": 231.969,
+     "end": 232.261
+    },
+    {
+     "text": "sunset.",
+     "start": 232.261,
+     "end": 232.97
+    },
+    {
+     "text": "And",
+     "start": 233.27,
+     "end": 233.456
+    },
+    {
+     "text": "dust",
+     "start": 233.456,
+     "end": 233.687
+    },
+    {
+     "text": "of",
+     "start": 233.687,
+     "end": 233.829
+    },
+    {
+     "text": "just",
+     "start": 233.829,
+     "end": 234.059
+    },
+    {
+     "text": "the",
+     "start": 234.059,
+     "end": 234.245
+    },
+    {
+     "text": "right",
+     "start": 234.245,
+     "end": 234.52
+    },
+    {
+     "text": "size",
+     "start": 234.52,
+     "end": 234.751
+    },
+    {
+     "text": "flips",
+     "start": 234.751,
+     "end": 235.026
+    },
+    {
+     "text": "it.",
+     "start": 235.026,
+     "end": 235.3
+    },
+    {
+     "text": "A",
+     "start": 235.5,
+     "end": 235.635
+    },
+    {
+     "text": "blue",
+     "start": 235.635,
+     "end": 235.953
+    },
+    {
+     "text": "sunset",
+     "start": 235.953,
+     "end": 236.394
+    },
+    {
+     "text": "on",
+     "start": 236.394,
+     "end": 236.589
+    },
+    {
+     "text": "Mars.",
+     "start": 236.589,
+     "end": 237.091
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "One white Sun. The sky is just sunlight, sorted by whatever is in its way.",
+   "start": 237.691,
+   "end": 242.939,
+   "words": [
+    {
+     "text": "One",
+     "start": 237.691,
+     "end": 237.935
+    },
+    {
+     "text": "white",
+     "start": 237.935,
+     "end": 238.294
+    },
+    {
+     "text": "Sun.",
+     "start": 238.294,
+     "end": 238.712
+    },
+    {
+     "text": "The",
+     "start": 239.012,
+     "end": 239.22
+    },
+    {
+     "text": "sky",
+     "start": 239.22,
+     "end": 239.429
+    },
+    {
+     "text": "is",
+     "start": 239.429,
+     "end": 239.587
+    },
+    {
+     "text": "just",
+     "start": 239.587,
+     "end": 239.846
+    },
+    {
+     "text": "sunlight,",
+     "start": 239.846,
+     "end": 240.451
+    },
+    {
+     "text": "sorted",
+     "start": 240.701,
+     "end": 241.132
+    },
+    {
+     "text": "by",
+     "start": 241.132,
+     "end": 241.323
+    },
+    {
+     "text": "whatever",
+     "start": 241.323,
+     "end": 241.874
+    },
+    {
+     "text": "is",
+     "start": 241.874,
+     "end": 242.065
+    },
+    {
+     "text": "in",
+     "start": 242.065,
+     "end": 242.257
+    },
+    {
+     "text": "its",
+     "start": 242.257,
+     "end": 242.508
+    },
+    {
+     "text": "way.",
+     "start": 242.508,
+     "end": 242.939
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "text": "For the thirty second version of more ideas like this, follow Why It Happens.",
+   "start": 243.539,
+   "end": 247.912,
+   "words": [
+    {
+     "text": "For",
+     "start": 243.539,
+     "end": 243.756
+    },
+    {
+     "text": "the",
+     "start": 243.756,
+     "end": 243.972
+    },
+    {
+     "text": "thirty",
+     "start": 243.972,
+     "end": 244.344
+    },
+    {
+     "text": "second",
+     "start": 244.344,
+     "end": 244.715
+    },
+    {
+     "text": "version",
+     "start": 244.715,
+     "end": 245.138
+    },
+    {
+     "text": "of",
+     "start": 245.138,
+     "end": 245.303
+    },
+    {
+     "text": "more",
+     "start": 245.303,
+     "end": 245.571
+    },
+    {
+     "text": "ideas",
+     "start": 245.571,
+     "end": 245.891
+    },
+    {
+     "text": "like",
+     "start": 245.891,
+     "end": 246.159
+    },
+    {
+     "text": "this,",
+     "start": 246.159,
+     "end": 246.582
+    },
+    {
+     "text": "follow",
+     "start": 246.582,
+     "end": 246.953
+    },
+    {
+     "text": "Why",
+     "start": 246.953,
+     "end": 247.169
+    },
+    {
+     "text": "It",
+     "start": 247.169,
+     "end": 247.335
+    },
+    {
+     "text": "Happens.",
+     "start": 247.335,
+     "end": 247.912
+    }
+   ]
+  }
+ ]
+}

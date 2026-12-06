@@ -3,6 +3,9 @@ import { BlueSky } from "./blueSky/BlueSky";
 import blueSkyTimeline from "../../videos/blue-sky/timeline.json";
 import blueSkyScript from "../../videos/blue-sky/script.json";
 import { FiberLight } from "./fiberLight/FiberLight";
+import { BlueSkyLong } from "./blueSkyLong/BlueSkyLong";
+import blueSkyLongTimeline from "../../videos/blue-sky-long/timeline.json";
+import blueSkyLongScript from "../../videos/blue-sky-long/script.json";
 import fiberLightTimeline from "../../videos/fiber-light/timeline.json";
 import fiberLightScript from "../../videos/fiber-light/script.json";
 import { RecordedVoice } from "./recordedVoice/RecordedVoice";
@@ -183,4 +186,5 @@ export const VIDEOS: { id: string; component: React.FC; duration: number; timeli
   { id: "fridge-heat", component: FridgeHeat, duration: fridgeHeatTimeline.duration, thumb: fridgeHeatScript.thumb },
   { id: "blue-sky", component: BlueSky, duration: blueSkyTimeline.duration, thumb: blueSkyScript.thumb },
   { id: "fiber-light", component: FiberLight, duration: fiberLightTimeline.duration, thumb: fiberLightScript.thumb },
+  { id: "blue-sky-long", component: BlueSkyLong, duration: blueSkyLongTimeline.duration, thumb: blueSkyLongScript.thumb, width: 1920, height: 1080 },
 ];
