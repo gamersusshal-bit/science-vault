@@ -2681,6 +2681,30 @@
     "D19BKbpjmGI": "405 -> 622, 57.5%"
    },
    "notes": "+2,332 views and +1 net subscriber since the 12-04 snapshot. All three Shorts of 12-04 went public at 12:30 UTC; recorded-voice (Why It Happens) took its usual first batch (973 views in 17.5 h) but both How It Works Shorts (flash-unplugged, fridge-heat) show only 5 views each, so they were apparently not pushed to the Shorts feed (possible causes: three uploads at once, or YouTube holding them; not diagnosable from the API). Analytics for 12-04 uploads not yet in the per-video report (1-2 day lag)."
+  },
+  {
+   "date": "2026-12-06",
+   "source": "composio: YOUTUBE_QUERY_ANALYTICS only (channel totals 2026-11-01..12-06; per-video 2026-11-08..12-05). YOUTUBE_GET_CHANNEL_STATISTICS and YOUTUBE_GET_VIDEO_DETAILS_BATCH failed with quotaExceeded at 06:07 UTC (Data API quota spent by the earlier long-video upload); vidiq_user_channels not exposed.",
+   "channel_totals_analytics_2026-11-01_to_12-06": {
+    "views": 45242,
+    "subscribersGained": 32,
+    "subscribersLost": 11,
+    "net_subscribers": 21
+   },
+   "last_28_days_by_video_columns": [
+    "video",
+    "views",
+    "averageViewPercentage",
+    "subscribersGained"
+   ],
+   "new_or_changed_since_last": {
+    "6uiUGO7wiRA": "1,028 views, 60.6%, 0 subs (not in the log: possibly uploaded by the owner)",
+    "vmrXFa_1H10": "1,381 -> 1,383",
+    "a6QwGxjO5HU": "1,251 -> 1,262, +1 sub",
+    "g_-EQ1Xd12A": "1,131 -> 1,134",
+    "D19BKbpjmGI": "622 -> 650"
+   },
+   "notes": "Analytics for the 12-04 and 12-05 uploads (flash-unplugged, recorded-voice, fridge-heat, blue-sky, fiber-light) are not in the per-video report yet (filtered query returned no rows for them; 1-2 day lag). Channel views +166 vs the 12-05 total (45,076 statistics vs 45,242 analytics, different sources, rough)."
   }
  ]
 }
