@@ -405,56 +405,45 @@ Add a "thumb" block to the script and render it:
 - Commit `thumbs/<slug>.jpg` to main and push before drafting, so it has a public link:
   `https://raw.githubusercontent.com/gamersusshal-bit/science-vault/main/thumbs/<slug>.jpg`
 
-## 5. Schedule with a veto window (owner's decision, 2026-11-24: auto with veto)
+## 5. Publish directly (owner's decision, 2026-12-06: no scheduling)
 
-The owner no longer approves each video. Every video that passes all the gates in
-sections 2-4 is scheduled to go public at **18:00 India time (12:30 UTC)** on the day
-of the run, and the owner gets the MP4s and a message they can veto from. A video that
-fails a gate is never scheduled. If a run reaches this step after 17:30 India time, use
-18:00 the next day instead.
+Replaces "auto with veto" (2026-11-24). Every video that passes all the gates in sections 2-4
+is **published public immediately, with its thumbnail, by the run itself, and before 12:00
+India time**. No `publishAt`, no veto window. A video that fails a gate is still never
+published (the owner can override one by asking in the run's session, as on 2026-12-06).
 
     scripts/publish_renders.sh <slug> [<slug> ...]   # prints one public link per video
 
-For each link:
+For each link (vidIQ path, when its posting tools are available):
 1. `vidiq_video_upload` with `url` = the link. Keep the `uploadId`.
 2. `vidiq_social_post_draft_create` with one YOUTUBE destination:
    platformAccountId `UClwsg9mIPTVoHTFwMblg9GA`, `privacyStatus` "public",
-   `categoryId` 28 (1-NICHE), `publishAt` = the 18:00 India time above as ISO 8601 with
-   `+05:30`, a title under 70 characters that states the surprise without
-   clickbait, 5 to 8 tags, media = the uploadId, and a description of 2 or 3 plain
-   sentences, then the comment question from 2d, then `#shorts` and three topic hashtags.
+   `categoryId` 28 (1-NICHE), **no `publishAt`**, a title under 70 characters that states the
+   surprise without clickbait, 5 to 8 tags, media = the uploadId, and a description of 2 or 3
+   plain sentences, then the comment question from 2d, then `#shorts` and three topic hashtags.
    Add the series name to the title or description as 2d says. If it is a thought
    experiment, say so in the description.
    Thumbnail: `vidiq_upload_image` with `image` = the thumbnail's public link, then pass
-   the returned imageId as `thumbnailImageId` on the YouTube destination. YouTube only
-   accepts uploaded Shorts thumbnails from some channels (Partner Program at launch,
-   July 2026); a refused thumbnail does not fail the upload. Always send the JPEG to
-   the owner as well.
+   the returned imageId as `thumbnailImageId` on the YouTube destination. A refused
+   thumbnail does not fail the upload. Always send the JPEG to the owner as well.
 3. If the draft comes back `ready`, call `vidiq_social_post_publish` with its postId and
-   revision. This schedules it; it does not go out before `publishAt`. Then call
-   `vidiq_social_post_status` once and record what it says (scheduled, or a failure).
-   If the draft is not ready or publishing is refused, do not retry with changes the
-   owner has not seen: report it and leave it as a draft.
+   revision. With no publishAt this posts it now. Then call `vidiq_social_post_status` once
+   and record the link (or the failure). If the draft is not ready or publishing is refused,
+   report it and leave it as a draft.
 
 Then:
-- Add each video to `videos/_log.json` with status "scheduled", `"publish_at"` and the
-  draft's postId and revision.
+- Add each video to `videos/_log.json` with status "published", `"published_at"` (UTC time of
+  the publish call), the postId (and revision for vidIQ) and `url`.
 - Commit the new script, timeline, scene and log to `main` and push.
-- Send the owner the MP4 files, then one message listing, per video: title, the
-  one-sentence hook, duration, sources, the scheduled time, and anything you are unsure
-  about (always: the voice and sound are unreviewed, because you cannot hear audio).
-  Tell them how to stop one before 18:00: reply "drop <slug>" in this run's session,
-  or delete or set it to private in YouTube Studio if it already appears there.
-- If the owner replies "drop <slug>" (or "drop all"), cancel it with
-  `vidiq_social_post_draft_update` (postId, `replaceScheduled` true, removing the
-  publish time), confirm with `vidiq_social_post_status`, set its log status to
-  "dropped", commit and push. Any other change they ask for: make it in the draft and
-  confirm the new state with them.
-- Start of every run (before section 1): for each log entry with status "scheduled" whose
-  `publish_at` has passed, call `vidiq_social_post_status` with its postId. If it has a
-  link, set status "published" and `url`. If it failed, set "failed" and tell the owner in
-  that run's message. Commit with the rest of the run.
-- The notification at the end of the run always names the videos scheduled and the time.
+- Send the owner the MP4 files and thumbnails, then one message listing, per video: title,
+  the one-sentence hook, duration, sources, the link and publish time, and anything you are
+  unsure about (always: the voice and sound are unreviewed, because you cannot hear audio).
+  If they want one taken down, they can reply "take down <slug>" in the run's session (set it
+  private: section 5b) or do it in YouTube Studio.
+- Start of every run (before section 1): any old log entry still marked "scheduled" whose
+  `publish_at` has passed is checked as before (vidIQ `vidiq_social_post_status`, or YouTube
+  status for Composio uploads) and set "published" with its URL, or "failed".
+- The notification at the end of the run always names the videos published, with links.
   If nothing passed, say so and why.
 
 ### 5b. Automatic upload through Composio (owner's decision, 2026-12-04)
@@ -462,32 +451,33 @@ Then:
 The owner asked for automatic uploads. vidIQ exposed no upload or scheduling tools from
 2026-11-29 to 2026-12-03, so **when `vidiq_video_upload` and the `vidiq_social_post_*` tools are
 not available in a run, upload with the Composio YouTube connection instead** (still auto with
-veto: only videos that passed every gate, going public at 18:00 India time as in section 5).
+publish directly as in section 5: only videos that passed every gate, public at once, before 12:00 India time).
 Composio session: `COMPOSIO_SEARCH_TOOLS` first, then for each passing video:
 1. Stage the MP4: in `COMPOSIO_REMOTE_WORKBENCH`, download the public render link from
    `scripts/publish_renders.sh` with `requests`, save it, and call `upload_local_file(path)`;
    keep the returned `s3key`.
 2. `YOUTUBE_MULTIPART_UPLOAD_VIDEO` with title, description (as section 5), tags, `categoryId`
-   "28", **`privacyStatus` "private"**, and `videoFile` {name, mimetype "video/mp4", s3key}.
-   Keep the returned video id.
-3. Schedule it: in the workbench, `proxy_execute("PUT", "/videos", "youtube",
-   query_params={"part": "status"}, body={"id": <id>, "status": {"privacyStatus": "private",
-   "publishAt": "<YYYY-MM-DD>T12:30:00Z", "selfDeclaredMadeForKids": False, "embeddable": True,
-   "license": "youtube", "publicStatsViewable": True}})`. The endpoint is relative ("/videos",
-   not "/youtube/v3/videos"). The response must echo `publishAt`; if it doesn't, report it and
-   leave the video private.
-4. Thumbnail: `YOUTUBE_UPDATE_THUMBNAIL` with the thumbnail's raw.githubusercontent link. It
-   may be refused (Shorts thumbnails, unverified channel or quota); that does not fail the upload.
-5. Log `"status": "scheduled"`, `"publish_at"`, `"postId"` = the YouTube video id,
+   "28", **`privacyStatus` "public"** (no publishAt: it goes live straight away), and
+   `videoFile` {name, mimetype "video/mp4", s3key}. Keep the returned video id and check the
+   response says `privacyStatus` "public"; if it does not, set it with `proxy_execute("PUT",
+   "/videos", "youtube", query_params={"part": "status"}, body={"id": <id>, "status":
+   {"privacyStatus": "public", "selfDeclaredMadeForKids": False, "embeddable": True, "license":
+   "youtube", "publicStatsViewable": True}})` (relative endpoint "/videos") and confirm the echo.
+3. Thumbnail, right after the upload: `YOUTUBE_UPDATE_THUMBNAIL` with the thumbnail's
+   raw.githubusercontent link (commit and push the JPEG first). It may be refused (Shorts
+   thumbnails, unverified channel or quota); that does not fail the upload, but say so.
+4. Log `"status": "published"`, `"published_at"`, `"postId"` = the YouTube video id,
    `"upload_via": "composio"`, `"url"` = https://www.youtube.com/shorts/<id>.
-- **Veto / "drop <slug>":** `proxy_execute("PUT", "/videos", "youtube", query_params={"part":
-  "status"}, body={"id": <id>, "status": {"privacyStatus": "private", "selfDeclaredMadeForKids":
-  False}})` (no publishAt removes the schedule; the video stays private). Log "dropped".
+- **Take down ("take down <slug>"):** `proxy_execute("PUT", "/videos", "youtube",
+  query_params={"part": "status"}, body={"id": <id>, "status": {"privacyStatus": "private",
+  "selfDeclaredMadeForKids": False}})`. Log "taken_down".
 - **Start-of-run check** for Composio uploads: after publish time, the video should be public;
   record "published" with its URL (read with `YOUTUBE_GET_VIDEO_DETAILS_BATCH` part status
   when quota allows, otherwise trust the confirmed publishAt and say it is unverified).
-- **Quota:** the YouTube Data API quota resets at midnight Pacific (13:30 India time). An upload
-  uses most of what is left; on 2026-12-03 the quota was exhausted right after one upload and a
+- **Timing and quota:** publish before 12:00 India time, so the daily run starts early (about
+  09:20 India time). The YouTube Data API quota resets at midnight Pacific (13:30 India time), so a
+  morning upload spends the quota day that began at 13:30 the day before; avoid other uploads
+  after 13:30 (e.g. re-uploads) that would leave too little. An upload uses most of what is left; on 2026-12-03 the quota was exhausted right after one upload and a
   schedule call. Do uploads first, before any optional Data API reads. If an upload fails with
   quotaExceeded, say so, keep the video for the next run and never schedule it unchecked.
 
@@ -546,8 +536,9 @@ expands on.
   - the description is 3-4 sentences, then the chapter list (`0:00 Intro` first, at least
     three chapters of 10 s or more, times taken from `timeline.json`), then the sources;
   - `categoryId` 28, and the thumbnail as in section 5.
-- Schedule it as section 5 says (veto window), but for 18:00 India time on the run's
-  Sunday; log it "scheduled". In the owner message, tell them which Shorts to link to it. YouTube Studio > each Short > Related video lets a Short point
+- Publish it directly as section 5 says (public at once with its thumbnail, before 12:00 India
+  time; with Composio, section 5b with the "/watch?v=" URL); log it "published". It is uploaded
+  with Composio when vidIQ's posting tools are missing. In the owner message, tell them which Shorts to link to it. YouTube Studio > each Short > Related video lets a Short point
   viewers to the long video, and that can't be set through vidIQ.
 - Log it with `"format": "long"` and `"related_shorts"`.
 
