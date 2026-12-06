@@ -927,10 +927,15 @@
    "fizz": false,
    "category_id": 28,
    "hero_visual": "dark teal-graphite desk at night, hot orange / sensor red / teal: invented generic mouse flicked across a walnut desk with the cursor shooting across a monitor; monitor turns into a PICTURES PER SECOND meter counting to 1,500 with a running TAKEN SO FAR total; mouse flipped to show the red light and lens, CAMERA VIEW pixel grid sliding; desk turns to clear glass, camera view goes blank with a red X and CURSOR FROZEN; side-view panel with red light skimming low over bumps and shadows; LAST vs NEW picture grids with an outline overlay trying shifts until MATCH: SLID 2 LEFT, 1 UP; mouse swinging with an orange cursor trail",
-   "status": "rendered",
+   "status": "scheduled",
    "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/mouse-camera.mp4",
-   "note": "Passed the gates on 2026-12-06 (31.5 s, -14.4 LUFS, PASS; two fix rounds: cursor moved off the meter text, mouse kept moving in the hook, glass slide away from the camera inset, red X on the blank view, bigger bumps and shadows in the side view, wider shift search in the compare panel, payoff backing). Residuals: motion warns in quiet stretches (0-3.5 s small objects moving, 9.5-12.2, 13.0-16.5, 17.0-22.5, 23.8-26.5 s); the side-view shadows read as dark shapes rather than crisp shadows; the cursor trail crosses the TAKEN SO FAR counter during the glide.",
-   "viral_evidence": "none: vidiq_outliers not exposed in this run; picked by field rotation (computing and AI, not in the last two entries)"
+   "note": "Passed the gates on 2026-12-06 (31.5 s, -14.4 LUFS, PASS; two fix rounds: cursor moved off the meter text, mouse kept moving in the hook, glass slide away from the camera inset, red X on the blank view, bigger bumps and shadows in the side view, wider shift search in the compare panel, payoff backing). Residuals: motion warns in quiet stretches (0-3.5 s small objects moving, 9.5-12.2, 13.0-16.5, 17.0-22.5, 23.8-26.5 s); the side-view shadows read as dark shapes rather than crisp shadows; the cursor trail crosses the TAKEN SO FAR counter during the glide. Uploaded with Composio as private at 08:04 UTC (after the 08:00 UTC quota reset), publishAt 2026-12-06T12:30:00Z confirmed in the PUT response; custom thumbnail accepted.",
+   "viral_evidence": "none: vidiq_outliers not exposed in this run; picked by field rotation (computing and AI, not in the last two entries)",
+   "publish_at": "2026-12-06T18:00:00+05:30",
+   "postId": "dFuyPDYibfs",
+   "revision": null,
+   "upload_via": "composio",
+   "url": "https://www.youtube.com/shorts/dFuyPDYibfs"
   }
  ]
 }
