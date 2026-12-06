@@ -1,0 +1,229 @@
+{
+  "slug": "onion-tears",
+  "title": "Why Do Onions Make You Cry? | Why It Happens #14",
+  "voice": "af_heart",
+  "series": "Why It Happens",
+  "series_no": 14,
+  "format": "short",
+  "field": "science: chemistry",
+  "simplified": "SIMPLIFIED: one onion cell drawn hugely enlarged with its two ingredients as two coloured pockets (an enzyme and a sulfur compound); really the enzymes alliinase and lachrymatory-factor synthase turn sulfur compounds into the gas syn-propanethial-S-oxide in steps. The gas is invisible; it is drawn as a yellow-green haze. The half-metre climb to the eyes is an everyday estimate, not a measurement.",
+  "hook_candidates": [
+    {
+      "text": "One slice, and you're crying. But nothing touched your eyes.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 12,
+      "chosen": true,
+      "note": "a knife slices the onion in the first second and a tear wells at 'crying'; leaves 'so what reached them?' open"
+    },
+    {
+      "text": "This onion has no tear gas in it. Watch one cut.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 1,
+        "true_as_worded": 2
+      },
+      "total": 10,
+      "note": "new format (dare); gives away that the cut makes the gas"
+    },
+    {
+      "text": "You're crying, and the onion hasn't even touched you.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 1,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 1,
+        "true_as_worded": 2
+      },
+      "total": 10
+    },
+    {
+      "text": "Why does a vegetable make grown adults cry?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 0,
+        "question_open": 2,
+        "about_this": 1,
+        "concrete_start": 0,
+        "true_as_worded": 2
+      },
+      "total": 7
+    },
+    {
+      "text": "Onions make tear gas. But only after you cut them.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 1,
+        "question_open": 0,
+        "about_this": 1,
+        "concrete_start": 1,
+        "true_as_worded": 2
+      },
+      "total": 7,
+      "note": "states the answer"
+    }
+  ],
+  "beats": {
+    "drop": {
+      "line": "hook",
+      "word": "slice"
+    },
+    "hit": {
+      "line": "tears",
+      "word": "flood"
+    }
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "parts": [
+        {
+          "text": "One slice, and you're crying.",
+          "tts": "One slice... and you're crying.",
+          "speed": 1.0,
+          "pause": 0.2
+        },
+        {
+          "text": "But nothing touched your eyes.",
+          "speed": 0.9,
+          "pause": 0.45
+        }
+      ]
+    },
+    {
+      "id": "meter",
+      "parts": [
+        {
+          "text": "Something had to float up,",
+          "speed": 1.02,
+          "pause": 0.1
+        },
+        {
+          "text": "about half a metre, to reach them.",
+          "speed": 0.98,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "whole",
+      "parts": [
+        {
+          "text": "Leave the onion whole,",
+          "speed": 1.0,
+          "pause": 0.12
+        },
+        {
+          "text": "and no gas forms.",
+          "speed": 0.95,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "cells",
+      "parts": [
+        {
+          "text": "Each cell keeps two chemicals apart.",
+          "speed": 1.02,
+          "pause": 0.15
+        },
+        {
+          "text": "The knife smashes the walls, and they mix.",
+          "tts": "The knife smashes the walls, and they mix!",
+          "speed": 1.0,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "parts": [
+        {
+          "text": "But here's the twist.",
+          "speed": 0.95,
+          "pause": 0.3
+        },
+        {
+          "text": "The mix becomes a gas that drifts up.",
+          "speed": 0.98,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "tears",
+      "parts": [
+        {
+          "text": "It hits the water on your eyes,",
+          "speed": 1.02,
+          "pause": 0.1
+        },
+        {
+          "text": "your nerves sound the alarm,",
+          "speed": 1.0,
+          "pause": 0.12
+        },
+        {
+          "text": "and tears flood in.",
+          "tts": "and tears flood in!",
+          "speed": 0.96,
+          "pause": 0.45
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "parts": [
+        {
+          "text": "The gas was never in the onion.",
+          "speed": 0.92,
+          "pause": 0.25
+        },
+        {
+          "text": "Your knife made it.",
+          "tts": "Your knife... made it.",
+          "speed": 0.84,
+          "pause": 0
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "Cutting releases the enzyme lachrymatory-factor synthase, which makes the tear-causing compound syn-propanethial-S-oxide; it 'gets into the air and comes in contact with our eyes' and 'the lachrymal glands become irritated and produce the tears'. Library of Congress, Everyday Mysteries, 'Why does chopping an onion make you cry?' https://www.loc.gov/everyday-mysteries/food-and-nutrition/item/why-does-chopping-an-onion-make-you-cry/ , citing Imai S. et al. (2002) 'Plant biochemistry: an onion enzyme that makes the eyes water', Nature 419:685 https://www.nature.com/articles/419685a",
+    "The enzymes and the sulfur compounds are 'previously separated' until cutting breaks open the cells and releases their contents; the product is volatile and 'floats up from the cutting board' to the eyes; the brain triggers tears 'to rinse the offending irritant away'. Britannica, 'Why do onions make you cry?' https://www.britannica.com/story/why-do-onions-make-you-cry",
+    "The volatile chemical 'wafts into the air and reacts with the water in our eyes'; the irritation 'irritates the eye's nerve cells, stimulating tears that help wash it away'; chilling slows the enzymes. University of Wisconsin-Madison News, 'Curiosities: Why do onions make us cry when we cut them?' (Prof. Irwin Goldman, horticulture) https://news.wisc.edu/?p=13649",
+    "No gas from a whole onion: the reaction needs the separated enzyme and sulfur compound to meet, which happens when cells are broken (Britannica and Imai 2002, above).",
+    "Half a metre from cutting board to eyes is an everyday estimate for a person standing at a counter, labelled as such; not a sourced measurement."
+  ],
+  "comment_question": "Do onions make you cry every time, or have you found a trick that works?",
+  "thumb": {
+    "at": 21.0,
+    "text": [
+      "YOUR KNIFE",
+      "MAKES IT"
+    ],
+    "accent": "#ffe14d"
+  },
+  "description": "Why It Happens #14\nOne slice and your eyes sting, but nothing touched them. Each onion cell keeps an enzyme and a sulfur compound apart; cutting breaks the cells, they mix, and a brand-new gas forms that drifts up and irritates your eyes until tears wash it away. Simplified animation: the real gas is invisible.\n\nDo onions make you cry every time, or have you found a trick that works?\n\n#shorts #science #chemistry #onions",
+  "tags": [
+    "onions",
+    "why onions make you cry",
+    "chemistry",
+    "science explained",
+    "kitchen science",
+    "tears",
+    "enzymes",
+    "why it happens"
+  ]
+}

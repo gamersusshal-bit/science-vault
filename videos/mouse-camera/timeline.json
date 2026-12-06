@@ -1,0 +1,477 @@
+{
+ "slug": "mouse-camera",
+ "fps": 30,
+ "duration": 31.398,
+ "beats": {
+  "drop": 0.388,
+  "hit": 24.493
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "No ball, no wheels. So how does this mouse know it moved?",
+   "start": 0.2,
+   "end": 3.641,
+   "words": [
+    {
+     "text": "No",
+     "start": 0.2,
+     "end": 0.388
+    },
+    {
+     "text": "ball,",
+     "start": 0.388,
+     "end": 0.87
+    },
+    {
+     "text": "no",
+     "start": 0.87,
+     "end": 1.059
+    },
+    {
+     "text": "wheels.",
+     "start": 1.059,
+     "end": 1.658
+    },
+    {
+     "text": "So",
+     "start": 1.838,
+     "end": 1.977
+    },
+    {
+     "text": "how",
+     "start": 1.977,
+     "end": 2.159
+    },
+    {
+     "text": "does",
+     "start": 2.159,
+     "end": 2.384
+    },
+    {
+     "text": "this",
+     "start": 2.384,
+     "end": 2.61
+    },
+    {
+     "text": "mouse",
+     "start": 2.61,
+     "end": 2.878
+    },
+    {
+     "text": "know",
+     "start": 2.878,
+     "end": 3.104
+    },
+    {
+     "text": "it",
+     "start": 3.104,
+     "end": 3.242
+    },
+    {
+     "text": "moved?",
+     "start": 3.242,
+     "end": 3.641
+    }
+   ]
+  },
+  {
+   "id": "meter",
+   "text": "Flip it over. A tiny camera, taking about fifteen hundred pictures a second.",
+   "start": 4.091,
+   "end": 8.541,
+   "words": [
+    {
+     "text": "Flip",
+     "start": 4.091,
+     "end": 4.374
+    },
+    {
+     "text": "it",
+     "start": 4.374,
+     "end": 4.548
+    },
+    {
+     "text": "over.",
+     "start": 4.548,
+     "end": 4.995
+    },
+    {
+     "text": "A",
+     "start": 4.995,
+     "end": 5.115
+    },
+    {
+     "text": "tiny",
+     "start": 5.115,
+     "end": 5.398
+    },
+    {
+     "text": "camera,",
+     "start": 5.398,
+     "end": 5.953
+    },
+    {
+     "text": "taking",
+     "start": 6.053,
+     "end": 6.402
+    },
+    {
+     "text": "about",
+     "start": 6.402,
+     "end": 6.702
+    },
+    {
+     "text": "fifteen",
+     "start": 6.702,
+     "end": 7.099
+    },
+    {
+     "text": "hundred",
+     "start": 7.099,
+     "end": 7.496
+    },
+    {
+     "text": "pictures",
+     "start": 7.496,
+     "end": 7.941
+    },
+    {
+     "text": "a",
+     "start": 7.941,
+     "end": 8.048
+    },
+    {
+     "text": "second.",
+     "start": 8.048,
+     "end": 8.541
+    }
+   ]
+  },
+  {
+   "id": "glass",
+   "text": "Slide it onto clear glass, and the cursor freezes.",
+   "start": 8.941,
+   "end": 12.151,
+   "words": [
+    {
+     "text": "Slide",
+     "start": 8.941,
+     "end": 9.231
+    },
+    {
+     "text": "it",
+     "start": 9.231,
+     "end": 9.381
+    },
+    {
+     "text": "onto",
+     "start": 9.381,
+     "end": 9.624
+    },
+    {
+     "text": "clear",
+     "start": 9.624,
+     "end": 9.913
+    },
+    {
+     "text": "glass,",
+     "start": 9.913,
+     "end": 10.343
+    },
+    {
+     "text": "and",
+     "start": 10.463,
+     "end": 10.727
+    },
+    {
+     "text": "the",
+     "start": 10.727,
+     "end": 10.992
+    },
+    {
+     "text": "cursor",
+     "start": 10.992,
+     "end": 11.445
+    },
+    {
+     "text": "freezes.",
+     "start": 11.445,
+     "end": 12.151
+    }
+   ]
+  },
+  {
+   "id": "specks",
+   "text": "Its light skims the desk sideways, so every tiny bump casts a shadow.",
+   "start": 12.551,
+   "end": 16.42,
+   "words": [
+    {
+     "text": "Its",
+     "start": 12.551,
+     "end": 12.751
+    },
+    {
+     "text": "light",
+     "start": 12.751,
+     "end": 13.048
+    },
+    {
+     "text": "skims",
+     "start": 13.048,
+     "end": 13.344
+    },
+    {
+     "text": "the",
+     "start": 13.344,
+     "end": 13.545
+    },
+    {
+     "text": "desk",
+     "start": 13.545,
+     "end": 13.793
+    },
+    {
+     "text": "sideways,",
+     "start": 13.793,
+     "end": 14.376
+    },
+    {
+     "text": "so",
+     "start": 14.476,
+     "end": 14.638
+    },
+    {
+     "text": "every",
+     "start": 14.638,
+     "end": 14.952
+    },
+    {
+     "text": "tiny",
+     "start": 14.952,
+     "end": 15.215
+    },
+    {
+     "text": "bump",
+     "start": 15.215,
+     "end": 15.479
+    },
+    {
+     "text": "casts",
+     "start": 15.479,
+     "end": 15.793
+    },
+    {
+     "text": "a",
+     "start": 15.793,
+     "end": 15.904
+    },
+    {
+     "text": "shadow.",
+     "start": 15.904,
+     "end": 16.42
+    }
+   ]
+  },
+  {
+   "id": "compare",
+   "text": "But here's the trick. It compares each picture to the last, and measures how far the shadows slid.",
+   "start": 16.82,
+   "end": 22.273,
+   "words": [
+    {
+     "text": "But",
+     "start": 16.82,
+     "end": 17.005
+    },
+    {
+     "text": "here's",
+     "start": 17.005,
+     "end": 17.321
+    },
+    {
+     "text": "the",
+     "start": 17.321,
+     "end": 17.506
+    },
+    {
+     "text": "trick.",
+     "start": 17.506,
+     "end": 17.911
+    },
+    {
+     "text": "It",
+     "start": 18.211,
+     "end": 18.359
+    },
+    {
+     "text": "compares",
+     "start": 18.359,
+     "end": 18.785
+    },
+    {
+     "text": "each",
+     "start": 18.785,
+     "end": 19.025
+    },
+    {
+     "text": "picture",
+     "start": 19.025,
+     "end": 19.405
+    },
+    {
+     "text": "to",
+     "start": 19.405,
+     "end": 19.553
+    },
+    {
+     "text": "the",
+     "start": 19.553,
+     "end": 19.747
+    },
+    {
+     "text": "last,",
+     "start": 19.747,
+     "end": 20.127
+    },
+    {
+     "text": "and",
+     "start": 20.227,
+     "end": 20.429
+    },
+    {
+     "text": "measures",
+     "start": 20.429,
+     "end": 20.873
+    },
+    {
+     "text": "how",
+     "start": 20.873,
+     "end": 21.076
+    },
+    {
+     "text": "far",
+     "start": 21.076,
+     "end": 21.279
+    },
+    {
+     "text": "the",
+     "start": 21.279,
+     "end": 21.481
+    },
+    {
+     "text": "shadows",
+     "start": 21.481,
+     "end": 21.877
+    },
+    {
+     "text": "slid.",
+     "start": 21.877,
+     "end": 22.273
+    }
+   ]
+  },
+  {
+   "id": "glide",
+   "text": "Those tiny slides become your cursor, gliding across the screen.",
+   "start": 22.673,
+   "end": 26.385,
+   "words": [
+    {
+     "text": "Those",
+     "start": 22.673,
+     "end": 23.051
+    },
+    {
+     "text": "tiny",
+     "start": 23.051,
+     "end": 23.368
+    },
+    {
+     "text": "slides",
+     "start": 23.368,
+     "end": 23.807
+    },
+    {
+     "text": "become",
+     "start": 23.907,
+     "end": 24.247
+    },
+    {
+     "text": "your",
+     "start": 24.247,
+     "end": 24.493
+    },
+    {
+     "text": "cursor,",
+     "start": 24.493,
+     "end": 24.976
+    },
+    {
+     "text": "gliding",
+     "start": 24.976,
+     "end": 25.363
+    },
+    {
+     "text": "across",
+     "start": 25.363,
+     "end": 25.704
+    },
+    {
+     "text": "the",
+     "start": 25.704,
+     "end": 25.902
+    },
+    {
+     "text": "screen.",
+     "start": 25.902,
+     "end": 26.385
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "It doesn't feel you move. It watches.",
+   "start": 26.835,
+   "end": 29.598,
+   "words": [
+    {
+     "text": "It",
+     "start": 26.835,
+     "end": 26.983
+    },
+    {
+     "text": "doesn't",
+     "start": 26.983,
+     "end": 27.363
+    },
+    {
+     "text": "feel",
+     "start": 27.363,
+     "end": 27.604
+    },
+    {
+     "text": "you",
+     "start": 27.604,
+     "end": 27.798
+    },
+    {
+     "text": "move.",
+     "start": 27.798,
+     "end": 28.178
+    },
+    {
+     "text": "It",
+     "start": 28.428,
+     "end": 28.688
+    },
+    {
+     "text": "watches.",
+     "start": 28.688,
+     "end": 29.598
+    }
+   ]
+  }
+ ]
+}

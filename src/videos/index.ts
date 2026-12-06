@@ -1,4 +1,10 @@
 import React from "react";
+import { OnionTears } from "./onionTears/OnionTears";
+import onionTearsTimeline from "../../videos/onion-tears/timeline.json";
+import onionTearsScript from "../../videos/onion-tears/script.json";
+import { MouseCamera } from "./mouseCamera/MouseCamera";
+import mouseCameraTimeline from "../../videos/mouse-camera/timeline.json";
+import mouseCameraScript from "../../videos/mouse-camera/script.json";
 import { BlueSky } from "./blueSky/BlueSky";
 import blueSkyTimeline from "../../videos/blue-sky/timeline.json";
 import blueSkyScript from "../../videos/blue-sky/script.json";
@@ -187,4 +193,6 @@ export const VIDEOS: { id: string; component: React.FC; duration: number; timeli
   { id: "blue-sky", component: BlueSky, duration: blueSkyTimeline.duration, thumb: blueSkyScript.thumb },
   { id: "fiber-light", component: FiberLight, duration: fiberLightTimeline.duration, thumb: fiberLightScript.thumb },
   { id: "blue-sky-long", component: BlueSkyLong, duration: blueSkyLongTimeline.duration, thumb: blueSkyLongScript.thumb, width: 1920, height: 1080 },
+  { id: "onion-tears", component: OnionTears, duration: onionTearsTimeline.duration, thumb: onionTearsScript.thumb },
+  { id: "mouse-camera", component: MouseCamera, duration: mouseCameraTimeline.duration, thumb: mouseCameraScript.thumb },
 ];

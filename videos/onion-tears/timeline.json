@@ -1,0 +1,482 @@
+{
+ "slug": "onion-tears",
+ "fps": 30,
+ "duration": 28.343,
+ "beats": {
+  "drop": 0.398,
+  "hit": 22.279
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "One slice, and you're crying. But nothing touched your eyes.",
+   "start": 0.2,
+   "end": 3.558,
+   "words": [
+    {
+     "text": "One",
+     "start": 0.2,
+     "end": 0.398
+    },
+    {
+     "text": "slice,",
+     "start": 0.398,
+     "end": 0.832
+    },
+    {
+     "text": "and",
+     "start": 0.832,
+     "end": 1.03
+    },
+    {
+     "text": "you're",
+     "start": 1.03,
+     "end": 1.369
+    },
+    {
+     "text": "crying.",
+     "start": 1.369,
+     "end": 1.85
+    },
+    {
+     "text": "But",
+     "start": 2.05,
+     "end": 2.236
+    },
+    {
+     "text": "nothing",
+     "start": 2.236,
+     "end": 2.6
+    },
+    {
+     "text": "touched",
+     "start": 2.6,
+     "end": 2.963
+    },
+    {
+     "text": "your",
+     "start": 2.963,
+     "end": 3.194
+    },
+    {
+     "text": "eyes.",
+     "start": 3.194,
+     "end": 3.558
+    }
+   ]
+  },
+  {
+   "id": "meter",
+   "text": "Something had to float up, about half a metre, to reach them.",
+   "start": 4.008,
+   "end": 7.123,
+   "words": [
+    {
+     "text": "Something",
+     "start": 4.008,
+     "end": 4.444
+    },
+    {
+     "text": "had",
+     "start": 4.444,
+     "end": 4.624
+    },
+    {
+     "text": "to",
+     "start": 4.624,
+     "end": 4.761
+    },
+    {
+     "text": "float",
+     "start": 4.761,
+     "end": 5.026
+    },
+    {
+     "text": "up,",
+     "start": 5.026,
+     "end": 5.291
+    },
+    {
+     "text": "about",
+     "start": 5.391,
+     "end": 5.657
+    },
+    {
+     "text": "half",
+     "start": 5.657,
+     "end": 5.88
+    },
+    {
+     "text": "a",
+     "start": 5.88,
+     "end": 5.974
+    },
+    {
+     "text": "metre,",
+     "start": 5.974,
+     "end": 6.369
+    },
+    {
+     "text": "to",
+     "start": 6.369,
+     "end": 6.506
+    },
+    {
+     "text": "reach",
+     "start": 6.506,
+     "end": 6.772
+    },
+    {
+     "text": "them.",
+     "start": 6.772,
+     "end": 7.123
+    }
+   ]
+  },
+  {
+   "id": "whole",
+   "text": "Leave the onion whole, and no gas forms.",
+   "start": 7.524,
+   "end": 10.056,
+   "words": [
+    {
+     "text": "Leave",
+     "start": 7.524,
+     "end": 7.815
+    },
+    {
+     "text": "the",
+     "start": 7.815,
+     "end": 8.012
+    },
+    {
+     "text": "onion",
+     "start": 8.012,
+     "end": 8.304
+    },
+    {
+     "text": "whole,",
+     "start": 8.304,
+     "end": 8.736
+    },
+    {
+     "text": "and",
+     "start": 8.856,
+     "end": 9.098
+    },
+    {
+     "text": "no",
+     "start": 9.098,
+     "end": 9.283
+    },
+    {
+     "text": "gas",
+     "start": 9.283,
+     "end": 9.525
+    },
+    {
+     "text": "forms.",
+     "start": 9.525,
+     "end": 10.056
+    }
+   ]
+  },
+  {
+   "id": "cells",
+   "text": "Each cell keeps two chemicals apart. The knife smashes the walls, and they mix.",
+   "start": 10.456,
+   "end": 14.566,
+   "words": [
+    {
+     "text": "Each",
+     "start": 10.456,
+     "end": 10.692
+    },
+    {
+     "text": "cell",
+     "start": 10.692,
+     "end": 10.928
+    },
+    {
+     "text": "keeps",
+     "start": 10.928,
+     "end": 11.21
+    },
+    {
+     "text": "two",
+     "start": 11.21,
+     "end": 11.401
+    },
+    {
+     "text": "chemicals",
+     "start": 11.401,
+     "end": 11.865
+    },
+    {
+     "text": "apart.",
+     "start": 11.865,
+     "end": 12.283
+    },
+    {
+     "text": "The",
+     "start": 12.433,
+     "end": 12.617
+    },
+    {
+     "text": "knife",
+     "start": 12.617,
+     "end": 12.889
+    },
+    {
+     "text": "smashes",
+     "start": 12.889,
+     "end": 13.249
+    },
+    {
+     "text": "the",
+     "start": 13.249,
+     "end": 13.434
+    },
+    {
+     "text": "walls,",
+     "start": 13.434,
+     "end": 13.837
+    },
+    {
+     "text": "and",
+     "start": 13.837,
+     "end": 14.022
+    },
+    {
+     "text": "they",
+     "start": 14.022,
+     "end": 14.25
+    },
+    {
+     "text": "mix.",
+     "start": 14.25,
+     "end": 14.566
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "text": "But here's the twist. The mix becomes a gas that drifts up.",
+   "start": 14.966,
+   "end": 18.388,
+   "words": [
+    {
+     "text": "But",
+     "start": 14.966,
+     "end": 15.165
+    },
+    {
+     "text": "here's",
+     "start": 15.165,
+     "end": 15.506
+    },
+    {
+     "text": "the",
+     "start": 15.506,
+     "end": 15.705
+    },
+    {
+     "text": "twist.",
+     "start": 15.705,
+     "end": 16.141
+    },
+    {
+     "text": "The",
+     "start": 16.441,
+     "end": 16.637
+    },
+    {
+     "text": "mix",
+     "start": 16.637,
+     "end": 16.834
+    },
+    {
+     "text": "becomes",
+     "start": 16.834,
+     "end": 17.218
+    },
+    {
+     "text": "a",
+     "start": 17.218,
+     "end": 17.321
+    },
+    {
+     "text": "gas",
+     "start": 17.321,
+     "end": 17.517
+    },
+    {
+     "text": "that",
+     "start": 17.517,
+     "end": 17.761
+    },
+    {
+     "text": "drifts",
+     "start": 17.761,
+     "end": 18.098
+    },
+    {
+     "text": "up.",
+     "start": 18.098,
+     "end": 18.388
+    }
+   ]
+  },
+  {
+   "id": "tears",
+   "text": "It hits the water on your eyes, your nerves sound the alarm, and tears flood in.",
+   "start": 18.738,
+   "end": 22.838,
+   "words": [
+    {
+     "text": "It",
+     "start": 18.738,
+     "end": 18.871
+    },
+    {
+     "text": "hits",
+     "start": 18.871,
+     "end": 19.086
+    },
+    {
+     "text": "the",
+     "start": 19.086,
+     "end": 19.26
+    },
+    {
+     "text": "water",
+     "start": 19.26,
+     "end": 19.517
+    },
+    {
+     "text": "on",
+     "start": 19.517,
+     "end": 19.649
+    },
+    {
+     "text": "your",
+     "start": 19.649,
+     "end": 19.865
+    },
+    {
+     "text": "eyes,",
+     "start": 19.865,
+     "end": 20.204
+    },
+    {
+     "text": "your",
+     "start": 20.304,
+     "end": 20.53
+    },
+    {
+     "text": "nerves",
+     "start": 20.53,
+     "end": 20.841
+    },
+    {
+     "text": "sound",
+     "start": 20.841,
+     "end": 21.11
+    },
+    {
+     "text": "the",
+     "start": 21.11,
+     "end": 21.292
+    },
+    {
+     "text": "alarm,",
+     "start": 21.292,
+     "end": 21.69
+    },
+    {
+     "text": "and",
+     "start": 21.81,
+     "end": 21.999
+    },
+    {
+     "text": "tears",
+     "start": 21.999,
+     "end": 22.279
+    },
+    {
+     "text": "flood",
+     "start": 22.279,
+     "end": 22.558
+    },
+    {
+     "text": "in.",
+     "start": 22.558,
+     "end": 22.838
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "The gas was never in the onion. Your knife made it.",
+   "start": 23.288,
+   "end": 26.543,
+   "words": [
+    {
+     "text": "The",
+     "start": 23.288,
+     "end": 23.486
+    },
+    {
+     "text": "gas",
+     "start": 23.486,
+     "end": 23.685
+    },
+    {
+     "text": "was",
+     "start": 23.685,
+     "end": 23.883
+    },
+    {
+     "text": "never",
+     "start": 23.883,
+     "end": 24.176
+    },
+    {
+     "text": "in",
+     "start": 24.176,
+     "end": 24.327
+    },
+    {
+     "text": "the",
+     "start": 24.327,
+     "end": 24.526
+    },
+    {
+     "text": "onion.",
+     "start": 24.526,
+     "end": 24.961
+    },
+    {
+     "text": "Your",
+     "start": 25.211,
+     "end": 25.515
+    },
+    {
+     "text": "knife",
+     "start": 25.515,
+     "end": 25.877
+    },
+    {
+     "text": "made",
+     "start": 25.877,
+     "end": 26.181
+    },
+    {
+     "text": "it.",
+     "start": 26.181,
+     "end": 26.543
+    }
+   ]
+  }
+ ]
+}
