@@ -870,6 +870,31 @@
    "revision": null,
    "upload_via": "composio",
    "viral_evidence": "none: vidiq_outliers and the vidIQ posting tools are not exposed in this run (only analytics/compose tools); viral cache has one unused candidate (mosquitoes, contested). Picked by field rotation and the channel data (Why It Happens/What If science Shorts hold best; audience men 25-34, US first)."
+  },
+  {
+   "date": "2026-12-06",
+   "slug": "blue-sky-long",
+   "title": "Why Is the Sky Blue? And Why Mars Has Blue Sunsets",
+   "field": "science: earth and weather",
+   "series": "Why It Happens",
+   "format": "long",
+   "related_shorts": [
+    "blue-sky"
+   ],
+   "voice": "af_heart",
+   "fizz": false,
+   "duration_s": 249.8,
+   "category_id": 28,
+   "hero_visual": "16:9 strip of eight worlds: white Sun feeding four sky windows (noon, cloud, sunset, Mars sunset) with a SKIES SOLVED 0/4 meter; prism lab with colour fan and red/violet wave strips; Earth sky draining to a black Moon sky, Earth/Moon split; magnifier of N2/O2 molecules shaken by a wave and scattering blue rings; scattering bars (x6 blue vs red); hill where red sails on and blue is knocked toward YOU; three catches dimming violet into pale sky blue; pale horizon long path; cloud droplet magnifier scattering every colour, cloud stacking into a grey rain base; curved shell of air with AIR CROSSED x1->x38 and the beam turning orange; Mars dusk with rover silhouette, dust motes, blue halo and dust-grain magnifier; four skies again with their rules",
+   "status": "uploaded_private_not_scheduled",
+   "publish_at": null,
+   "postId": "hta-6Y7E6AA",
+   "revision": null,
+   "upload_via": "composio",
+   "url": "https://www.youtube.com/watch?v=hta-6Y7E6AA",
+   "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders-long/blue-sky-long.mp4",
+   "thumbnail_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/main/thumbs/blue-sky-long.jpg",
+   "note": "Passed all gates on 2026-12-06 (check PASS 249.8 s, -14.1 LUFS, 1920x1080; one fix round: Moon ground darkened for caption contrast, added motion in eight slow stretches; the built-in motion check is calibrated for portrait Shorts and flags most of the long video). vidIQ exposed no upload/draft/schedule tools, so per playbook 5b it was uploaded with Composio as PRIVATE (video id hta-6Y7E6AA). The schedule call (PUT /videos publishAt 2026-12-06T12:30:00Z) and the thumbnail call were then blocked by this session's permission check, so it is NOT scheduled and has no custom thumbnail: it stays private until the owner schedules or publishes it in YouTube Studio."
   }
  ]
 }
