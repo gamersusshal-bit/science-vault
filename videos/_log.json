@@ -909,10 +909,16 @@
    "fizz": false,
    "category_id": 28,
    "hero_visual": "warm rust kitchen dusk, acid-yellow gas / cyan tears / purple onion: big generic eye above a cutting board, knife slicing a red onion in the first second, first tear; vertical GAS HEIGHT ruler (board to eyes, half a metre); onion whole again with a magnifier into sealed cells (yellow enzyme and blue sulfur pockets); full-screen cells cut by a blade and mixing green; yellow haze rising to the eye, red veins, red nerve lines, tears flooding; knife resting on the board",
-   "status": "failed_gate",
-   "render_url": null,
-   "note": "DROPPED at the visual gate on 2026-12-06 after the two allowed fix rounds (round 1: knife hidden after the slice, gentler climax zoom so the board stays above the captions, label pills; round 2: magnifier moved, ruler labels hidden under it). The final render still has text on text: 'NEW GAS RISING' sits over the ruler's 'HALF A METRE' label for about 1.5 s (17.2-18.7 s), and the 'WHOLE ONION' label is half covered by the growing magnifier at about 8.5-9.5 s. Script, sources and scene are committed; a later run can fix the two label positions and re-check it as a new video. make.sh PASS (28.4 s, -14.2 LUFS, motion OK).",
-   "viral_evidence": "none: vidiq_outliers not exposed in this run; picked by field rotation (chemistry, not in the last two entries)"
+   "status": "scheduled",
+   "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/onion-tears.mp4",
+   "note": "DROPPED at the visual gate on 2026-12-06 after the two allowed fix rounds (round 1: knife hidden after the slice, gentler climax zoom so the board stays above the captions, label pills; round 2: magnifier moved, ruler labels hidden under it). The final render still has text on text: 'NEW GAS RISING' sits over the ruler's 'HALF A METRE' label for about 1.5 s (17.2-18.7 s), and the 'WHOLE ONION' label is half covered by the growing magnifier at about 8.5-9.5 s. Script, sources and scene are committed; a later run can fix the two label positions and re-check it as a new video. make.sh PASS (28.4 s, -14.2 LUFS, motion OK). OWNER OVERRIDE 2026-12-06: after seeing the dropped render, the owner asked to make a thumbnail and publish it as rendered (no label fix). Uploaded with Composio as private at 08:14 UTC, publishAt 2026-12-06T12:30:00Z confirmed in the PUT response; custom thumbnail accepted.",
+   "viral_evidence": "none: vidiq_outliers not exposed in this run; picked by field rotation (chemistry, not in the last two entries)",
+   "publish_at": "2026-12-06T18:00:00+05:30",
+   "postId": "aA3kQUM0A-c",
+   "revision": null,
+   "upload_via": "composio",
+   "url": "https://www.youtube.com/shorts/aA3kQUM0A-c",
+   "owner_override": true
   },
   {
    "date": "2026-12-06",
