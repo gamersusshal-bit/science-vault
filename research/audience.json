@@ -1,6 +1,6 @@
 {
  "note": "Channel audience. Refresh weekly with Composio YOUTUBE_QUERY_ANALYTICS; see PLAYBOOK section 1a.",
- "checked": "2026-12-02",
+ "checked": "2026-12-07",
  "demographics_rows": [
   [
    "age13-17",
@@ -157,6 +157,120 @@
   [
    "AU",
    370
+  ]
+ ],
+ "age_gender_28d": [
+  [
+   "age13-17",
+   "female",
+   2.3
+  ],
+  [
+   "age13-17",
+   "male",
+   14.6
+  ],
+  [
+   "age18-24",
+   "female",
+   1.6
+  ],
+  [
+   "age18-24",
+   "male",
+   14.2
+  ],
+  [
+   "age25-34",
+   "female",
+   4.8
+  ],
+  [
+   "age25-34",
+   "male",
+   27.1
+  ],
+  [
+   "age35-44",
+   "female",
+   7.3
+  ],
+  [
+   "age35-44",
+   "male",
+   14.2
+  ],
+  [
+   "age45-54",
+   "female",
+   3
+  ],
+  [
+   "age45-54",
+   "male",
+   7.7
+  ],
+  [
+   "age55-64",
+   "female",
+   0.2
+  ],
+  [
+   "age55-64",
+   "male",
+   2
+  ],
+  [
+   "age65-",
+   "female",
+   0.2
+  ],
+  [
+   "age65-",
+   "male",
+   0.7
+  ]
+ ],
+ "country_28d": [
+  [
+   "US",
+   17870
+  ],
+  [
+   "IN",
+   7103
+  ],
+  [
+   "PH",
+   3017
+  ],
+  [
+   "ID",
+   2101
+  ],
+  [
+   "GB",
+   996
+  ],
+  [
+   "DE",
+   789
+  ],
+  [
+   "CA",
+   530
+  ],
+  [
+   "MY",
+   528
+  ],
+  [
+   "AU",
+   480
+  ],
+  [
+   "PL",
+   473
   ]
  ]
 }
