@@ -1,0 +1,58 @@
+{
+  "slug": "cat-flip",
+  "title": "Nothing to Push On. How Does a Falling Cat Flip? | Why It Happens #15",
+  "voice": "af_heart",
+  "series": "Why It Happens",
+  "series_no": 15,
+  "format": "short",
+  "field": "science: biology",
+  "simplified": "SIMPLIFIED: an invented cartoon cat drawn as two body halves; the turn is shown as the 'tuck and turn' model (legs in on the half that turns, legs out on the half that barely moves). Real cats also bend and twist their spine at the same time (Kane and Scher's bend model). No real cat was dropped: never drop a cat to test this.",
+  "hook_candidates": [
+    {"text": "Upside down, nothing to push against. So how does it flip?", "scores": {"under_12_words": 2, "visible_event": 2, "question_open": 2, "about_this": 2, "concrete_start": 2, "true_as_worded": 2}, "total": 12, "chosen": true, "note": "the cat drops off a ledge upside down from frame 0; 10 words; new 'nothing to push' contradiction"},
+    {"text": "This cat is falling on its back. Watch its feet.", "scores": {"under_12_words": 2, "visible_event": 2, "question_open": 1, "about_this": 2, "concrete_start": 2, "true_as_worded": 2}, "total": 11, "note": "dare format; question only implied"},
+    {"text": "You can't turn in mid-air without pushing something. Cats can.", "scores": {"under_12_words": 2, "visible_event": 1, "question_open": 2, "about_this": 1, "concrete_start": 1, "true_as_worded": 1}, "total": 8, "note": "people can also do it (astronauts, divers), so not quite true"},
+    {"text": "Half a turn before the floor. No push. Go.", "scores": {"under_12_words": 2, "visible_event": 2, "question_open": 1, "about_this": 1, "concrete_start": 1, "true_as_worded": 2}, "total": 9, "note": "new countdown format"},
+    {"text": "A cat lands on its feet. Physicists argued why for a century.", "scores": {"under_12_words": 1, "visible_event": 1, "question_open": 1, "about_this": 1, "concrete_start": 0, "true_as_worded": 2}, "total": 6}
+  ],
+  "beats": {"drop": {"line": "hook", "word": "upside"}, "hit": {"line": "swap", "word": "feet"}},
+  "lines": [
+    {"id": "hook", "parts": [
+      {"text": "Upside down, nothing to push against.", "tts": "Upside down. Nothing to push against.", "speed": 1.02, "pause": 0.15},
+      {"text": "So how does it flip?", "speed": 0.9, "pause": 0.4}
+    ]},
+    {"id": "meter", "parts": [
+      {"text": "It has to turn half a circle", "speed": 1.02, "pause": 0.08},
+      {"text": "before the floor arrives.", "speed": 0.98, "pause": 0.35}
+    ]},
+    {"id": "stiff", "parts": [
+      {"text": "A stiff toy cat can't.", "speed": 1.0, "pause": 0.15},
+      {"text": "With nothing to push, it lands on its back.", "tts": "With nothing to push... it lands on its back.", "speed": 0.96, "pause": 0.4}
+    ]},
+    {"id": "front", "parts": [
+      {"text": "The real cat bends in the middle.", "speed": 1.02, "pause": 0.1},
+      {"text": "Front legs tucked, its front half spins.", "speed": 1.0, "pause": 0.35}
+    ]},
+    {"id": "back", "parts": [
+      {"text": "But here's the strange part.", "speed": 0.95, "pause": 0.25},
+      {"text": "The back half turns the other way, only a little.", "speed": 0.98, "pause": 0.35}
+    ]},
+    {"id": "swap", "parts": [
+      {"text": "Then it swaps.", "speed": 0.98, "pause": 0.12},
+      {"text": "Back legs tucked, the back half catches up.", "speed": 1.0, "pause": 0.12},
+      {"text": "Feet down!", "tts": "Feet down!", "speed": 0.95, "pause": 0.4}
+    ]},
+    {"id": "payoff", "parts": [
+      {"text": "No push.", "speed": 0.9, "pause": 0.2},
+      {"text": "It twisted against itself.", "tts": "It twisted... against itself.", "speed": 0.86, "pause": 0}
+    ]}
+  ],
+  "sources": [
+    "Turning over by tucking and swapping legs: the cat 'brings in her front legs while leaving her back legs extended', so the front part has a much smaller moment of inertia; she turns her front half downward and 'to conserve angular momentum, the back part of her body turns in the opposite direction, but much less'; then she extends her front legs, pulls in her back legs and turns her back half. University College Cork, Department of Applied Mathematics, 'Cats and Physics' https://ucc.ie/en/raagn/cats",
+    "A falling cat starts with no spin and its 'angular momentum ... relative to the mass center of the system must be equal to zero at all times', so it cannot turn as one rigid body; it turns by bending its torso. T. R. Kane and M. P. Scher, 'A Dynamical Explanation of the Falling Cat Phenomenon', International Journal of Solids and Structures 5 (1969) 663-670 https://people.nscl.msu.edu/~hergert/phy820_fs19/material/pdfs/Kane1969_A Dynamical Explanation of the Falling Cat Phenomenon.pdf",
+    "Upper and lower body rotate in opposite directions; tucking the front paws reduces moment of inertia; stretching the hind legs increases it; the flexible spine makes this possible. Scientific American, 'Why Do Cats Land on Their Feet? Physics Explains' https://www.scientificamerican.com/article/why-do-cats-land-on-their-feet-physics-explains/"
+  ],
+  "comment_question": "Have you ever seen a cat turn over in mid-air? How high was it?",
+  "thumb": {"at": 14.5, "text": ["NOTHING TO", "PUSH ON"], "accent": "#ffd23f"},
+  "description": "Why It Happens #15\nA falling cat starts upside down with no spin and nothing to push against, so a stiff body could never turn over. A real cat bends in the middle: with its front legs tucked, the front half spins a lot while the back half turns the other way only a little; then it swaps, tucking its back legs so the back half catches up. Simplified animation of an invented cartoon cat. Please never drop a cat to test this.\n\nHave you ever seen a cat turn over in mid-air? How high was it?\n\n#shorts #science #physics #cats",
+  "tags": ["cat righting reflex", "why cats land on their feet", "falling cat", "angular momentum", "physics explained", "science shorts", "why it happens"]
+}

@@ -1,4 +1,10 @@
 import React from "react";
+import { ChargeCrawl } from "./chargeCrawl/ChargeCrawl";
+import chargeCrawlTimeline from "../../videos/charge-crawl/timeline.json";
+import chargeCrawlScript from "../../videos/charge-crawl/script.json";
+import { CatFlip } from "./catFlip/CatFlip";
+import catFlipTimeline from "../../videos/cat-flip/timeline.json";
+import catFlipScript from "../../videos/cat-flip/script.json";
 import { OnionTears } from "./onionTears/OnionTears";
 import onionTearsTimeline from "../../videos/onion-tears/timeline.json";
 import onionTearsScript from "../../videos/onion-tears/script.json";
@@ -195,4 +201,6 @@ export const VIDEOS: { id: string; component: React.FC; duration: number; timeli
   { id: "blue-sky-long", component: BlueSkyLong, duration: blueSkyLongTimeline.duration, thumb: blueSkyLongScript.thumb, width: 1920, height: 1080 },
   { id: "onion-tears", component: OnionTears, duration: onionTearsTimeline.duration, thumb: onionTearsScript.thumb },
   { id: "mouse-camera", component: MouseCamera, duration: mouseCameraTimeline.duration, thumb: mouseCameraScript.thumb },
+  { id: "cat-flip", component: CatFlip, duration: catFlipTimeline.duration, thumb: catFlipScript.thumb },
+  { id: "charge-crawl", component: ChargeCrawl, duration: chargeCrawlTimeline.duration, thumb: chargeCrawlScript.thumb },
 ];

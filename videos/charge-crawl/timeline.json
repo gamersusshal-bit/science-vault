@@ -1,0 +1,532 @@
+{
+ "slug": "charge-crawl",
+ "fps": 30,
+ "duration": 32.754,
+ "beats": {
+  "drop": 0.727,
+  "hit": 27.134
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Your phone races to eighty percent. Then it crawls. Why?",
+   "start": 0.2,
+   "end": 3.626,
+   "words": [
+    {
+     "text": "Your",
+     "start": 0.2,
+     "end": 0.441
+    },
+    {
+     "text": "phone",
+     "start": 0.441,
+     "end": 0.727
+    },
+    {
+     "text": "races",
+     "start": 0.727,
+     "end": 1.014
+    },
+    {
+     "text": "to",
+     "start": 1.014,
+     "end": 1.162
+    },
+    {
+     "text": "eighty",
+     "start": 1.162,
+     "end": 1.495
+    },
+    {
+     "text": "percent.",
+     "start": 1.495,
+     "end": 2.013
+    },
+    {
+     "text": "Then",
+     "start": 2.133,
+     "end": 2.434
+    },
+    {
+     "text": "it",
+     "start": 2.434,
+     "end": 2.619
+    },
+    {
+     "text": "crawls.",
+     "start": 2.619,
+     "end": 3.209
+    },
+    {
+     "text": "Why?",
+     "start": 3.209,
+     "end": 3.626
+    }
+   ]
+  },
+  {
+   "id": "meter",
+   "text": "Watch this bar climb to one hundred. Every step is lithium, packed into layers of carbon.",
+   "start": 4.026,
+   "end": 9.03,
+   "words": [
+    {
+     "text": "Watch",
+     "start": 4.026,
+     "end": 4.327
+    },
+    {
+     "text": "this",
+     "start": 4.327,
+     "end": 4.579
+    },
+    {
+     "text": "bar",
+     "start": 4.579,
+     "end": 4.783
+    },
+    {
+     "text": "climb",
+     "start": 4.783,
+     "end": 5.084
+    },
+    {
+     "text": "to",
+     "start": 5.084,
+     "end": 5.239
+    },
+    {
+     "text": "one",
+     "start": 5.239,
+     "end": 5.443
+    },
+    {
+     "text": "hundred.",
+     "start": 5.443,
+     "end": 5.987
+    },
+    {
+     "text": "Every",
+     "start": 6.087,
+     "end": 6.397
+    },
+    {
+     "text": "step",
+     "start": 6.397,
+     "end": 6.657
+    },
+    {
+     "text": "is",
+     "start": 6.657,
+     "end": 6.818
+    },
+    {
+     "text": "lithium,",
+     "start": 6.818,
+     "end": 7.378
+    },
+    {
+     "text": "packed",
+     "start": 7.378,
+     "end": 7.739
+    },
+    {
+     "text": "into",
+     "start": 7.739,
+     "end": 7.999
+    },
+    {
+     "text": "layers",
+     "start": 7.999,
+     "end": 8.359
+    },
+    {
+     "text": "of",
+     "start": 8.359,
+     "end": 8.52
+    },
+    {
+     "text": "carbon.",
+     "start": 8.52,
+     "end": 9.03
+    }
+   ]
+  },
+  {
+   "id": "plating",
+   "text": "Keep shoving at full speed near the top, and ions miss their spots and pile up as metal.",
+   "start": 9.38,
+   "end": 13.97,
+   "words": [
+    {
+     "text": "Keep",
+     "start": 9.38,
+     "end": 9.601
+    },
+    {
+     "text": "shoving",
+     "start": 9.601,
+     "end": 9.95
+    },
+    {
+     "text": "at",
+     "start": 9.95,
+     "end": 10.086
+    },
+    {
+     "text": "full",
+     "start": 10.086,
+     "end": 10.307
+    },
+    {
+     "text": "speed",
+     "start": 10.307,
+     "end": 10.571
+    },
+    {
+     "text": "near",
+     "start": 10.571,
+     "end": 10.792
+    },
+    {
+     "text": "the",
+     "start": 10.792,
+     "end": 10.97
+    },
+    {
+     "text": "top,",
+     "start": 10.97,
+     "end": 11.277
+    },
+    {
+     "text": "and",
+     "start": 11.377,
+     "end": 11.586
+    },
+    {
+     "text": "ions",
+     "start": 11.586,
+     "end": 11.845
+    },
+    {
+     "text": "miss",
+     "start": 11.845,
+     "end": 12.105
+    },
+    {
+     "text": "their",
+     "start": 12.105,
+     "end": 12.414
+    },
+    {
+     "text": "spots",
+     "start": 12.414,
+     "end": 12.723
+    },
+    {
+     "text": "and",
+     "start": 12.723,
+     "end": 12.933
+    },
+    {
+     "text": "pile",
+     "start": 12.933,
+     "end": 13.192
+    },
+    {
+     "text": "up",
+     "start": 13.192,
+     "end": 13.352
+    },
+    {
+     "text": "as",
+     "start": 13.352,
+     "end": 13.512
+    },
+    {
+     "text": "metal.",
+     "start": 13.512,
+     "end": 13.97
+    }
+   ]
+  },
+  {
+   "id": "hold",
+   "text": "So near full, the charger stops pushing harder. It holds the voltage steady.",
+   "start": 14.37,
+   "end": 18.61,
+   "words": [
+    {
+     "text": "So",
+     "start": 14.37,
+     "end": 14.527
+    },
+    {
+     "text": "near",
+     "start": 14.527,
+     "end": 14.78
+    },
+    {
+     "text": "full,",
+     "start": 14.78,
+     "end": 15.18
+    },
+    {
+     "text": "the",
+     "start": 15.18,
+     "end": 15.385
+    },
+    {
+     "text": "charger",
+     "start": 15.385,
+     "end": 15.785
+    },
+    {
+     "text": "stops",
+     "start": 15.785,
+     "end": 16.087
+    },
+    {
+     "text": "pushing",
+     "start": 16.087,
+     "end": 16.487
+    },
+    {
+     "text": "harder.",
+     "start": 16.487,
+     "end": 16.985
+    },
+    {
+     "text": "It",
+     "start": 17.085,
+     "end": 17.237
+    },
+    {
+     "text": "holds",
+     "start": 17.237,
+     "end": 17.533
+    },
+    {
+     "text": "the",
+     "start": 17.533,
+     "end": 17.733
+    },
+    {
+     "text": "voltage",
+     "start": 17.733,
+     "end": 18.124
+    },
+    {
+     "text": "steady.",
+     "start": 18.124,
+     "end": 18.61
+    }
+   ]
+  },
+  {
+   "id": "taper",
+   "text": "But here's the trick. As the spots fill, the current shrinks on its own.",
+   "start": 18.96,
+   "end": 22.888,
+   "words": [
+    {
+     "text": "But",
+     "start": 18.96,
+     "end": 19.145
+    },
+    {
+     "text": "here's",
+     "start": 19.145,
+     "end": 19.462
+    },
+    {
+     "text": "the",
+     "start": 19.462,
+     "end": 19.646
+    },
+    {
+     "text": "trick.",
+     "start": 19.646,
+     "end": 20.051
+    },
+    {
+     "text": "As",
+     "start": 20.301,
+     "end": 20.446
+    },
+    {
+     "text": "the",
+     "start": 20.446,
+     "end": 20.637
+    },
+    {
+     "text": "spots",
+     "start": 20.637,
+     "end": 20.918
+    },
+    {
+     "text": "fill,",
+     "start": 20.918,
+     "end": 21.29
+    },
+    {
+     "text": "the",
+     "start": 21.29,
+     "end": 21.481
+    },
+    {
+     "text": "current",
+     "start": 21.481,
+     "end": 21.853
+    },
+    {
+     "text": "shrinks",
+     "start": 21.853,
+     "end": 22.225
+    },
+    {
+     "text": "on",
+     "start": 22.225,
+     "end": 22.37
+    },
+    {
+     "text": "its",
+     "start": 22.37,
+     "end": 22.561
+    },
+    {
+     "text": "own.",
+     "start": 22.561,
+     "end": 22.888
+    }
+   ]
+  },
+  {
+   "id": "fill",
+   "text": "The last ions slip in gently, gap by gap, until the bar hits one hundred!",
+   "start": 23.238,
+   "end": 27.642,
+   "words": [
+    {
+     "text": "The",
+     "start": 23.238,
+     "end": 23.476
+    },
+    {
+     "text": "last",
+     "start": 23.476,
+     "end": 23.77
+    },
+    {
+     "text": "ions",
+     "start": 23.77,
+     "end": 24.065
+    },
+    {
+     "text": "slip",
+     "start": 24.065,
+     "end": 24.359
+    },
+    {
+     "text": "in",
+     "start": 24.359,
+     "end": 24.54
+    },
+    {
+     "text": "gently,",
+     "start": 24.54,
+     "end": 25.118
+    },
+    {
+     "text": "gap",
+     "start": 25.118,
+     "end": 25.356
+    },
+    {
+     "text": "by",
+     "start": 25.356,
+     "end": 25.537
+    },
+    {
+     "text": "gap,",
+     "start": 25.537,
+     "end": 25.945
+    },
+    {
+     "text": "until",
+     "start": 26.045,
+     "end": 26.326
+    },
+    {
+     "text": "the",
+     "start": 26.326,
+     "end": 26.517
+    },
+    {
+     "text": "bar",
+     "start": 26.517,
+     "end": 26.707
+    },
+    {
+     "text": "hits",
+     "start": 26.707,
+     "end": 26.943
+    },
+    {
+     "text": "one",
+     "start": 26.943,
+     "end": 27.134
+    },
+    {
+     "text": "hundred!",
+     "start": 27.134,
+     "end": 27.642
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "It isn't slowing down. It's being careful.",
+   "start": 28.042,
+   "end": 30.954,
+   "words": [
+    {
+     "text": "It",
+     "start": 28.042,
+     "end": 28.194
+    },
+    {
+     "text": "isn't",
+     "start": 28.194,
+     "end": 28.489
+    },
+    {
+     "text": "slowing",
+     "start": 28.489,
+     "end": 28.878
+    },
+    {
+     "text": "down.",
+     "start": 28.878,
+     "end": 29.268
+    },
+    {
+     "text": "It's",
+     "start": 29.468,
+     "end": 29.81
+    },
+    {
+     "text": "being",
+     "start": 29.81,
+     "end": 30.218
+    },
+    {
+     "text": "careful.",
+     "start": 30.218,
+     "end": 30.954
+    }
+   ]
+  }
+ ]
+}
