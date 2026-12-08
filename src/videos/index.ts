@@ -1,4 +1,10 @@
 import React from "react";
+import { LeapDay } from "./leapDay/LeapDay";
+import leapDayTimeline from "../../videos/leap-day/timeline.json";
+import leapDayScript from "../../videos/leap-day/script.json";
+import { MicrowavePlate } from "./microwavePlate/MicrowavePlate";
+import microwavePlateTimeline from "../../videos/microwave-plate/timeline.json";
+import microwavePlateScript from "../../videos/microwave-plate/script.json";
 import { ChargeCrawl } from "./chargeCrawl/ChargeCrawl";
 import chargeCrawlTimeline from "../../videos/charge-crawl/timeline.json";
 import chargeCrawlScript from "../../videos/charge-crawl/script.json";
@@ -203,4 +209,6 @@ export const VIDEOS: { id: string; component: React.FC; duration: number; timeli
   { id: "mouse-camera", component: MouseCamera, duration: mouseCameraTimeline.duration, thumb: mouseCameraScript.thumb },
   { id: "cat-flip", component: CatFlip, duration: catFlipTimeline.duration, thumb: catFlipScript.thumb },
   { id: "charge-crawl", component: ChargeCrawl, duration: chargeCrawlTimeline.duration, thumb: chargeCrawlScript.thumb },
+  { id: "leap-day", component: LeapDay, duration: leapDayTimeline.duration, thumb: leapDayScript.thumb },
+  { id: "microwave-plate", component: MicrowavePlate, duration: microwavePlateTimeline.duration, thumb: microwavePlateScript.thumb },
 ];

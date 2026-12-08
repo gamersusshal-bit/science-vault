@@ -1,0 +1,462 @@
+{
+ "slug": "leap-day",
+ "fps": 30,
+ "duration": 30.074,
+ "beats": {
+  "drop": 0.891,
+  "hit": 20.129
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "The calendar hit New Year. But Earth hasn't finished its lap.",
+   "start": 0.2,
+   "end": 3.171,
+   "words": [
+    {
+     "text": "The",
+     "start": 0.2,
+     "end": 0.365
+    },
+    {
+     "text": "calendar",
+     "start": 0.365,
+     "end": 0.726
+    },
+    {
+     "text": "hit",
+     "start": 0.726,
+     "end": 0.891
+    },
+    {
+     "text": "New",
+     "start": 0.891,
+     "end": 1.056
+    },
+    {
+     "text": "Year.",
+     "start": 1.056,
+     "end": 1.379
+    },
+    {
+     "text": "But",
+     "start": 1.529,
+     "end": 1.709
+    },
+    {
+     "text": "Earth",
+     "start": 1.709,
+     "end": 1.976
+    },
+    {
+     "text": "hasn't",
+     "start": 1.976,
+     "end": 2.285
+    },
+    {
+     "text": "finished",
+     "start": 2.285,
+     "end": 2.681
+    },
+    {
+     "text": "its",
+     "start": 2.681,
+     "end": 2.861
+    },
+    {
+     "text": "lap.",
+     "start": 2.861,
+     "end": 3.171
+    }
+   ]
+  },
+  {
+   "id": "meter",
+   "text": "It needs about six more hours. Now watch June, here in summer.",
+   "start": 3.571,
+   "end": 7.205,
+   "words": [
+    {
+     "text": "It",
+     "start": 3.571,
+     "end": 3.726
+    },
+    {
+     "text": "needs",
+     "start": 3.726,
+     "end": 4.027
+    },
+    {
+     "text": "about",
+     "start": 4.027,
+     "end": 4.328
+    },
+    {
+     "text": "six",
+     "start": 4.328,
+     "end": 4.531
+    },
+    {
+     "text": "more",
+     "start": 4.531,
+     "end": 4.784
+    },
+    {
+     "text": "hours.",
+     "start": 4.784,
+     "end": 5.23
+    },
+    {
+     "text": "Now",
+     "start": 5.38,
+     "end": 5.586
+    },
+    {
+     "text": "watch",
+     "start": 5.586,
+     "end": 5.89
+    },
+    {
+     "text": "June,",
+     "start": 5.89,
+     "end": 6.293
+    },
+    {
+     "text": "here",
+     "start": 6.293,
+     "end": 6.548
+    },
+    {
+     "text": "in",
+     "start": 6.548,
+     "end": 6.705
+    },
+    {
+     "text": "summer.",
+     "start": 6.705,
+     "end": 7.205
+    }
+   ]
+  },
+  {
+   "id": "grow",
+   "text": "Ignore those hours, and the gap grows, year after year.",
+   "start": 7.555,
+   "end": 10.656,
+   "words": [
+    {
+     "text": "Ignore",
+     "start": 7.555,
+     "end": 7.902
+    },
+    {
+     "text": "those",
+     "start": 7.902,
+     "end": 8.2
+    },
+    {
+     "text": "hours,",
+     "start": 8.2,
+     "end": 8.643
+    },
+    {
+     "text": "and",
+     "start": 8.743,
+     "end": 8.937
+    },
+    {
+     "text": "the",
+     "start": 8.937,
+     "end": 9.131
+    },
+    {
+     "text": "gap",
+     "start": 9.131,
+     "end": 9.325
+    },
+    {
+     "text": "grows,",
+     "start": 9.325,
+     "end": 9.75
+    },
+    {
+     "text": "year",
+     "start": 9.75,
+     "end": 9.991
+    },
+    {
+     "text": "after",
+     "start": 9.991,
+     "end": 10.277
+    },
+    {
+     "text": "year.",
+     "start": 10.277,
+     "end": 10.656
+    }
+   ]
+  },
+  {
+   "id": "drift",
+   "text": "Centuries pass. June slides back through spring, and lands in winter!",
+   "start": 10.956,
+   "end": 15.193,
+   "words": [
+    {
+     "text": "Centuries",
+     "start": 10.956,
+     "end": 11.566
+    },
+    {
+     "text": "pass.",
+     "start": 11.566,
+     "end": 12.056
+    },
+    {
+     "text": "June",
+     "start": 12.206,
+     "end": 12.466
+    },
+    {
+     "text": "slides",
+     "start": 12.466,
+     "end": 12.825
+    },
+    {
+     "text": "back",
+     "start": 12.825,
+     "end": 13.085
+    },
+    {
+     "text": "through",
+     "start": 13.085,
+     "end": 13.495
+    },
+    {
+     "text": "spring,",
+     "start": 13.495,
+     "end": 14.004
+    },
+    {
+     "text": "and",
+     "start": 14.004,
+     "end": 14.214
+    },
+    {
+     "text": "lands",
+     "start": 14.214,
+     "end": 14.524
+    },
+    {
+     "text": "in",
+     "start": 14.524,
+     "end": 14.684
+    },
+    {
+     "text": "winter!",
+     "start": 14.684,
+     "end": 15.193
+    }
+   ]
+  },
+  {
+   "id": "fix",
+   "text": "So why is June still warm? Every fourth year, the calendar adds a day.",
+   "start": 15.643,
+   "end": 19.829,
+   "words": [
+    {
+     "text": "So",
+     "start": 15.643,
+     "end": 15.81
+    },
+    {
+     "text": "why",
+     "start": 15.81,
+     "end": 16.028
+    },
+    {
+     "text": "is",
+     "start": 16.028,
+     "end": 16.194
+    },
+    {
+     "text": "June",
+     "start": 16.194,
+     "end": 16.465
+    },
+    {
+     "text": "still",
+     "start": 16.465,
+     "end": 16.787
+    },
+    {
+     "text": "warm?",
+     "start": 16.787,
+     "end": 17.213
+    },
+    {
+     "text": "Every",
+     "start": 17.513,
+     "end": 17.802
+    },
+    {
+     "text": "fourth",
+     "start": 17.802,
+     "end": 18.139
+    },
+    {
+     "text": "year,",
+     "start": 18.139,
+     "end": 18.521
+    },
+    {
+     "text": "the",
+     "start": 18.521,
+     "end": 18.718
+    },
+    {
+     "text": "calendar",
+     "start": 18.718,
+     "end": 19.147
+    },
+    {
+     "text": "adds",
+     "start": 19.147,
+     "end": 19.39
+    },
+    {
+     "text": "a",
+     "start": 19.39,
+     "end": 19.493
+    },
+    {
+     "text": "day.",
+     "start": 19.493,
+     "end": 19.829
+    }
+   ]
+  },
+  {
+   "id": "leap",
+   "text": "February twenty-ninth! The calendar waits, Earth catches up, and June stays in summer.",
+   "start": 20.129,
+   "end": 24.933,
+   "words": [
+    {
+     "text": "February",
+     "start": 20.129,
+     "end": 20.608
+    },
+    {
+     "text": "twenty-ninth!",
+     "start": 20.608,
+     "end": 21.4
+    },
+    {
+     "text": "The",
+     "start": 21.6,
+     "end": 21.794
+    },
+    {
+     "text": "calendar",
+     "start": 21.794,
+     "end": 22.218
+    },
+    {
+     "text": "waits,",
+     "start": 22.218,
+     "end": 22.643
+    },
+    {
+     "text": "Earth",
+     "start": 22.643,
+     "end": 22.929
+    },
+    {
+     "text": "catches",
+     "start": 22.929,
+     "end": 23.308
+    },
+    {
+     "text": "up,",
+     "start": 23.308,
+     "end": 23.594
+    },
+    {
+     "text": "and",
+     "start": 23.594,
+     "end": 23.788
+    },
+    {
+     "text": "June",
+     "start": 23.788,
+     "end": 24.028
+    },
+    {
+     "text": "stays",
+     "start": 24.028,
+     "end": 24.315
+    },
+    {
+     "text": "in",
+     "start": 24.315,
+     "end": 24.462
+    },
+    {
+     "text": "summer.",
+     "start": 24.462,
+     "end": 24.933
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "Leap day isn't extra. It's waiting for Earth.",
+   "start": 25.333,
+   "end": 28.274,
+   "words": [
+    {
+     "text": "Leap",
+     "start": 25.333,
+     "end": 25.612
+    },
+    {
+     "text": "day",
+     "start": 25.612,
+     "end": 25.837
+    },
+    {
+     "text": "isn't",
+     "start": 25.837,
+     "end": 26.17
+    },
+    {
+     "text": "extra.",
+     "start": 26.17,
+     "end": 26.663
+    },
+    {
+     "text": "It's",
+     "start": 26.863,
+     "end": 27.137
+    },
+    {
+     "text": "waiting",
+     "start": 27.137,
+     "end": 27.568
+    },
+    {
+     "text": "for",
+     "start": 27.568,
+     "end": 27.79
+    },
+    {
+     "text": "Earth.",
+     "start": 27.79,
+     "end": 28.274
+    }
+   ]
+  }
+ ]
+}

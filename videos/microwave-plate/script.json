@@ -1,0 +1,222 @@
+{
+  "slug": "microwave-plate",
+  "title": "Why Does Your Microwave Spin the Plate? | How It Works #18",
+  "voice": "af_heart",
+  "series": "How It Works",
+  "series_no": 18,
+  "format": "short",
+  "field": "tech: everyday gadgets",
+  "simplified": "SIMPLIFIED: an invented, generic microwave seen from above with its lid removed; the hot and cold spots are drawn as a fixed regular grid (in a real oven the pattern depends on the oven's shape and the food). Heating is sped up. Some ovens use a hidden rotating stirrer or other designs instead of a turntable.",
+  "hook_candidates": [
+    {
+      "text": "Your microwave spins the plate. What if it stops?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 12,
+      "chosen": true,
+      "note": "the plate is spinning from frame 0 and visibly stops at the question; 9 words; 'you' + an everyday object"
+    },
+    {
+      "text": "Stop this plate, and the cheese melts in polka dots.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 11,
+      "note": "dare / prediction, new for the channel; used as line 3"
+    },
+    {
+      "text": "Your microwave has cold spots. You just never see them.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 1,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 1
+      },
+      "total": 10,
+      "note": "'never see them' not quite true"
+    },
+    {
+      "text": "Microwaves heat food unevenly, so the plate turns.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 1,
+        "question_open": 0,
+        "about_this": 1,
+        "concrete_start": 0,
+        "true_as_worded": 2
+      },
+      "total": 6,
+      "note": "states the answer"
+    },
+    {
+      "text": "This cheese melted in dots six centimeters apart. Why?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 1,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 11,
+      "note": "two-number contradiction format; needs the stopped plate first"
+    }
+  ],
+  "beats": {
+    "drop": {
+      "line": "hook",
+      "word": "spins"
+    },
+    "hit": {
+      "line": "spin",
+      "word": "steams"
+    }
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "parts": [
+        {
+          "text": "Your microwave spins the plate.",
+          "speed": 1.04,
+          "pause": 0.12
+        },
+        {
+          "text": "What if it stops?",
+          "speed": 0.96,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "meter",
+      "parts": [
+        {
+          "text": "Watch this cold spot.",
+          "speed": 1.0,
+          "pause": 0.1
+        },
+        {
+          "text": "It has to reach steaming hot.",
+          "speed": 0.98,
+          "pause": 0.3
+        }
+      ]
+    },
+    {
+      "id": "stop",
+      "parts": [
+        {
+          "text": "Stop the plate, and the cheese melts in dots,",
+          "speed": 1.0,
+          "pause": 0.1
+        },
+        {
+          "text": "about six centimeters apart.",
+          "speed": 0.96,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "waves",
+      "parts": [
+        {
+          "text": "Why?",
+          "speed": 0.95,
+          "pause": 0.2
+        },
+        {
+          "text": "Waves bounce off the metal walls, jiggling water in the food.",
+          "speed": 1.0,
+          "pause": 0.3
+        }
+      ]
+    },
+    {
+      "id": "pattern",
+      "parts": [
+        {
+          "text": "Where the bouncing waves add up, the heat is strong.",
+          "speed": 1.0,
+          "pause": 0.15
+        },
+        {
+          "text": "Between them, almost none.",
+          "speed": 0.94,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "spin",
+      "parts": [
+        {
+          "text": "So the turning plate carries every bite through the hot spots,",
+          "speed": 1.02,
+          "pause": 0.1
+        },
+        {
+          "text": "until the cold spot steams!",
+          "tts": "until the cold spot... steams!",
+          "speed": 0.96,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "parts": [
+        {
+          "text": "The plate isn't for show.",
+          "speed": 0.94,
+          "pause": 0.2
+        },
+        {
+          "text": "It's dodging the cold.",
+          "tts": "It's dodging... the cold.",
+          "speed": 0.86,
+          "pause": 0
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "Microwaves heat food by making its water molecules vibrate, and they are reflected by the oven's metal interior: 'Microwaves cause water molecules in food to vibrate, producing heat that cooks the food.' 'The microwaves are reflected within the metal interior of the oven where they are absorbed by food.' US FDA, 'Microwave Ovens' https://www.fda.gov/radiation-emittingproducts/resourcesforyouradiationemittingproducts/ucm252762.htm",
+    "Standing waves make fixed hot and cold spots: 'standing waves of microwave radiation occur'; 'In the nodes, the food is not heated, and in the antinodes, the heating is maximal'; 'the distance between two antinodes is equal to half the wavelength'; usual frequency 2450 MHz; chocolate 'melts in the hotspots'; 'To achieve somewhat even heating, the food must rotate.' TU Delft, Show the Physics, demo 15.15 'Hot spots in the microwave' https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo49/demo49.html",
+    "Spacing: at 2450 MHz the wavelength is c/f = 3.0e8 / 2.45e9 = 12.2 cm, so hot spots along a line are about 6.1 cm apart ('about six centimeters'). Arithmetic from the TU Delft page; same experiment described in M. Vollmer, 'Physics of the microwave oven', Physics Education 39 (2004) 74 https://edisciplinas.usp.br/pluginfile.php/4638836/mod_resource/content/1/Michael_Vollmer_2004_Phys._Educ._39_006.pdf"
+  ],
+  "comment_question": "Have you ever pulled food out of the microwave that was boiling on one side and cold on the other?",
+  "thumb": {
+    "at": 11.0,
+    "text": [
+      "STOP THE",
+      "PLATE..."
+    ],
+    "accent": "#ff7a3d"
+  },
+  "description": "How It Works #18\nMicrowaves bounce off the oven's metal walls and overlap into a fixed pattern: where the waves add up, food heats fast, and in between it barely warms. Stop the turntable and cheese melts in dots about 6 cm apart (half the wavelength at 2450 MHz). The turning plate carries every bite through the hot spots. Simplified animation of an invented, generic oven; some ovens use a hidden stirrer instead of a turntable.\n\nHave you ever pulled food out of the microwave that was boiling on one side and cold on the other?\n\n#shorts #technology #microwave #howitworks",
+  "tags": [
+    "microwave",
+    "why does the microwave plate spin",
+    "microwave turntable",
+    "how microwaves work",
+    "how it works",
+    "standing waves",
+    "technology explained",
+    "kitchen science"
+  ]
+}

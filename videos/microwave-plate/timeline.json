@@ -1,0 +1,482 @@
+{
+ "slug": "microwave-plate",
+ "fps": 30,
+ "duration": 30.897,
+ "beats": {
+  "drop": 0.928,
+  "hit": 24.646
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Your microwave spins the plate. What if it stops?",
+   "start": 0.2,
+   "end": 3.017,
+   "words": [
+    {
+     "text": "Your",
+     "start": 0.2,
+     "end": 0.446
+    },
+    {
+     "text": "microwave",
+     "start": 0.446,
+     "end": 0.928
+    },
+    {
+     "text": "spins",
+     "start": 0.928,
+     "end": 1.221
+    },
+    {
+     "text": "the",
+     "start": 1.221,
+     "end": 1.42
+    },
+    {
+     "text": "plate.",
+     "start": 1.42,
+     "end": 1.855
+    },
+    {
+     "text": "What",
+     "start": 1.975,
+     "end": 2.235
+    },
+    {
+     "text": "if",
+     "start": 2.235,
+     "end": 2.396
+    },
+    {
+     "text": "it",
+     "start": 2.396,
+     "end": 2.556
+    },
+    {
+     "text": "stops?",
+     "start": 2.556,
+     "end": 3.017
+    }
+   ]
+  },
+  {
+   "id": "meter",
+   "text": "Watch this cold spot. It has to reach steaming hot.",
+   "start": 3.417,
+   "end": 6.337,
+   "words": [
+    {
+     "text": "Watch",
+     "start": 3.417,
+     "end": 3.749
+    },
+    {
+     "text": "this",
+     "start": 3.749,
+     "end": 4.027
+    },
+    {
+     "text": "cold",
+     "start": 4.027,
+     "end": 4.306
+    },
+    {
+     "text": "spot.",
+     "start": 4.306,
+     "end": 4.745
+    },
+    {
+     "text": "It",
+     "start": 4.845,
+     "end": 4.989
+    },
+    {
+     "text": "has",
+     "start": 4.989,
+     "end": 5.178
+    },
+    {
+     "text": "to",
+     "start": 5.178,
+     "end": 5.322
+    },
+    {
+     "text": "reach",
+     "start": 5.322,
+     "end": 5.6
+    },
+    {
+     "text": "steaming",
+     "start": 5.6,
+     "end": 6.014
+    },
+    {
+     "text": "hot.",
+     "start": 6.014,
+     "end": 6.337
+    }
+   ]
+  },
+  {
+   "id": "stop",
+   "text": "Stop the plate, and the cheese melts in dots, about six centimeters apart.",
+   "start": 6.637,
+   "end": 10.837,
+   "words": [
+    {
+     "text": "Stop",
+     "start": 6.637,
+     "end": 6.887
+    },
+    {
+     "text": "the",
+     "start": 6.887,
+     "end": 7.088
+    },
+    {
+     "text": "plate,",
+     "start": 7.088,
+     "end": 7.529
+    },
+    {
+     "text": "and",
+     "start": 7.529,
+     "end": 7.73
+    },
+    {
+     "text": "the",
+     "start": 7.73,
+     "end": 7.931
+    },
+    {
+     "text": "cheese",
+     "start": 7.931,
+     "end": 8.277
+    },
+    {
+     "text": "melts",
+     "start": 8.277,
+     "end": 8.574
+    },
+    {
+     "text": "in",
+     "start": 8.574,
+     "end": 8.727
+    },
+    {
+     "text": "dots,",
+     "start": 8.727,
+     "end": 9.12
+    },
+    {
+     "text": "about",
+     "start": 9.22,
+     "end": 9.535
+    },
+    {
+     "text": "six",
+     "start": 9.535,
+     "end": 9.749
+    },
+    {
+     "text": "centimeters",
+     "start": 9.749,
+     "end": 10.369
+    },
+    {
+     "text": "apart.",
+     "start": 10.369,
+     "end": 10.837
+    }
+   ]
+  },
+  {
+   "id": "waves",
+   "text": "Why? Waves bounce off the metal walls, jiggling water in the food.",
+   "start": 11.237,
+   "end": 15.317,
+   "words": [
+    {
+     "text": "Why?",
+     "start": 11.237,
+     "end": 11.743
+    },
+    {
+     "text": "Waves",
+     "start": 11.943,
+     "end": 12.25
+    },
+    {
+     "text": "bounce",
+     "start": 12.25,
+     "end": 12.606
+    },
+    {
+     "text": "off",
+     "start": 12.606,
+     "end": 12.814
+    },
+    {
+     "text": "the",
+     "start": 12.814,
+     "end": 13.021
+    },
+    {
+     "text": "metal",
+     "start": 13.021,
+     "end": 13.328
+    },
+    {
+     "text": "walls,",
+     "start": 13.328,
+     "end": 13.783
+    },
+    {
+     "text": "jiggling",
+     "start": 13.783,
+     "end": 14.239
+    },
+    {
+     "text": "water",
+     "start": 14.239,
+     "end": 14.545
+    },
+    {
+     "text": "in",
+     "start": 14.545,
+     "end": 14.704
+    },
+    {
+     "text": "the",
+     "start": 14.704,
+     "end": 14.911
+    },
+    {
+     "text": "food.",
+     "start": 14.911,
+     "end": 15.317
+    }
+   ]
+  },
+  {
+   "id": "pattern",
+   "text": "Where the bouncing waves add up, the heat is strong. Between them, almost none.",
+   "start": 15.617,
+   "end": 19.729,
+   "words": [
+    {
+     "text": "Where",
+     "start": 15.617,
+     "end": 15.88
+    },
+    {
+     "text": "the",
+     "start": 15.88,
+     "end": 16.059
+    },
+    {
+     "text": "bouncing",
+     "start": 16.059,
+     "end": 16.45
+    },
+    {
+     "text": "waves",
+     "start": 16.45,
+     "end": 16.713
+    },
+    {
+     "text": "add",
+     "start": 16.713,
+     "end": 16.891
+    },
+    {
+     "text": "up,",
+     "start": 16.891,
+     "end": 17.155
+    },
+    {
+     "text": "the",
+     "start": 17.155,
+     "end": 17.333
+    },
+    {
+     "text": "heat",
+     "start": 17.333,
+     "end": 17.554
+    },
+    {
+     "text": "is",
+     "start": 17.554,
+     "end": 17.69
+    },
+    {
+     "text": "strong.",
+     "start": 17.69,
+     "end": 18.123
+    },
+    {
+     "text": "Between",
+     "start": 18.273,
+     "end": 18.648
+    },
+    {
+     "text": "them,",
+     "start": 18.648,
+     "end": 19.024
+    },
+    {
+     "text": "almost",
+     "start": 19.024,
+     "end": 19.354
+    },
+    {
+     "text": "none.",
+     "start": 19.354,
+     "end": 19.729
+    }
+   ]
+  },
+  {
+   "id": "spin",
+   "text": "So the turning plate carries every bite through the hot spots, until the cold spot steams!",
+   "start": 20.129,
+   "end": 25.327,
+   "words": [
+    {
+     "text": "So",
+     "start": 20.129,
+     "end": 20.273
+    },
+    {
+     "text": "the",
+     "start": 20.273,
+     "end": 20.463
+    },
+    {
+     "text": "turning",
+     "start": 20.463,
+     "end": 20.832
+    },
+    {
+     "text": "plate",
+     "start": 20.832,
+     "end": 21.112
+    },
+    {
+     "text": "carries",
+     "start": 21.112,
+     "end": 21.481
+    },
+    {
+     "text": "every",
+     "start": 21.481,
+     "end": 21.761
+    },
+    {
+     "text": "bite",
+     "start": 21.761,
+     "end": 21.995
+    },
+    {
+     "text": "through",
+     "start": 21.995,
+     "end": 22.365
+    },
+    {
+     "text": "the",
+     "start": 22.365,
+     "end": 22.554
+    },
+    {
+     "text": "hot",
+     "start": 22.554,
+     "end": 22.743
+    },
+    {
+     "text": "spots,",
+     "start": 22.743,
+     "end": 23.158
+    },
+    {
+     "text": "until",
+     "start": 23.258,
+     "end": 23.672
+    },
+    {
+     "text": "the",
+     "start": 23.672,
+     "end": 23.952
+    },
+    {
+     "text": "cold",
+     "start": 23.952,
+     "end": 24.299
+    },
+    {
+     "text": "spot",
+     "start": 24.299,
+     "end": 24.646
+    },
+    {
+     "text": "steams!",
+     "start": 24.646,
+     "end": 25.327
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "The plate isn't for show. It's dodging the cold.",
+   "start": 25.727,
+   "end": 29.097,
+   "words": [
+    {
+     "text": "The",
+     "start": 25.727,
+     "end": 25.917
+    },
+    {
+     "text": "plate",
+     "start": 25.917,
+     "end": 26.197
+    },
+    {
+     "text": "isn't",
+     "start": 26.197,
+     "end": 26.477
+    },
+    {
+     "text": "for",
+     "start": 26.477,
+     "end": 26.666
+    },
+    {
+     "text": "show.",
+     "start": 26.666,
+     "end": 27.037
+    },
+    {
+     "text": "It's",
+     "start": 27.237,
+     "end": 27.612
+    },
+    {
+     "text": "dodging",
+     "start": 27.612,
+     "end": 28.203
+    },
+    {
+     "text": "the",
+     "start": 28.203,
+     "end": 28.506
+    },
+    {
+     "text": "cold.",
+     "start": 28.506,
+     "end": 29.097
+    }
+   ]
+  }
+ ]
+}

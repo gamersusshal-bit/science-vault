@@ -142,7 +142,7 @@
     },
     {
      "id": "L0TDYoAHhh0",
-     "title": "Why You Still Feel Like You’re Spinning After You Stop?  #ear #humanbody #humanity #biology #science",
+     "title": "Why You Still Feel Like You\u2019re Spinning After You Stop?  #ear #humanbody #humanity #biology #science",
      "published": "Nov 17, 2026",
      "duration_s": 35,
      "views": 1205,
@@ -3155,6 +3155,131 @@
     "blue-sky, fiber-light, onion-tears, mouse-camera": "not in the report yet (1-2 day lag)"
    },
    "notes": "Top by averageViewPercentage among logged Shorts: runaway-ramp 252%, coconut-water 160%, sun-vanishes 145%, doubling-giant 135%, red-fish-dark 109%; bottom: shell-dissolving 44%, spin-dizzy 52%, power-line-tube 57%. Many top-viewed ids are not in the log (possibly published through vidIQ under other ids or by the owner). 94% of views come from the Shorts feed. Views per new subscriber about 46,434/21 net = ~2,200, so the follow prompt and comment question remain the first thing to change (1f)."
+  },
+  {
+   "date": "2026-12-08",
+   "source": "composio: YOUTUBE_QUERY_ANALYTICS only (per-video 2026-11-30..12-07, channel totals 2026-11-01..12-07). YouTube Data API reads refused with quotaExceeded at 04:06 UTC, so no subscriber total or video statistics; vidiq_user_channels not exposed.",
+   "channel_totals_analytics_2026-11-01_to_12-07": {
+    "views": 48649,
+    "subscribersGained": 32,
+    "subscribersLost": 11,
+    "net_subscribers": 21
+   },
+   "last_8_days_by_video_columns": [
+    "video",
+    "views",
+    "averageViewDuration",
+    "averageViewPercentage",
+    "subscribersGained"
+   ],
+   "last_8_days_by_video": [
+    [
+     "a6QwGxjO5HU",
+     1266,
+     20,
+     69.56,
+     1
+    ],
+    [
+     "LlaAZ0bccS4",
+     1256,
+     21,
+     71.09,
+     1
+    ],
+    [
+     "6uiUGO7wiRA",
+     1215,
+     19,
+     61.21,
+     0
+    ],
+    [
+     "g_-EQ1Xd12A",
+     1132,
+     13,
+     42.84,
+     1
+    ],
+    [
+     "xn1fDaAxb9Y",
+     1101,
+     15,
+     52.13,
+     0
+    ],
+    [
+     "mqOYVRXNyu8",
+     1079,
+     15,
+     52.28,
+     0
+    ],
+    [
+     "OcfAzDjynIs",
+     1013,
+     21,
+     67.14,
+     0
+    ],
+    [
+     "bFFR6v8Pn9c",
+     685,
+     18,
+     58.78,
+     1
+    ],
+    [
+     "D19BKbpjmGI",
+     646,
+     18,
+     58.27,
+     1
+    ],
+    [
+     "_79RDNx5MIg",
+     451,
+     20,
+     62.77,
+     0
+    ],
+    [
+     "v4GzLN4pQVc",
+     96,
+     23,
+     84.8,
+     1
+    ],
+    [
+     "h92Tcoh0Sk4",
+     24,
+     20,
+     74.78,
+     0
+    ],
+    [
+     "S-Wmc0ODPHo",
+     9,
+     16,
+     53.26,
+     0
+    ],
+    [
+     "f1PeHSXm4DI",
+     8,
+     12,
+     40.04,
+     0
+    ]
+   ],
+   "mapped_to_log": {
+    "xn1fDaAxb9Y": "fiber-light",
+    "mqOYVRXNyu8": "blue-sky",
+    "OcfAzDjynIs": "recorded-voice",
+    "S-Wmc0ODPHo": "fridge-heat",
+    "f1PeHSXm4DI": "flash-unplugged"
+   },
+   "note": "Analytics lags 1-2 days: onion-tears (aA3kQUM0A-c), mouse-camera (dFuyPDYibfs) and charge-crawl (XDxlHL0ctAk) have no rows yet. Several ids with 450-1,270 views (a6QwGxjO5HU, LlaAZ0bccS4, 6uiUGO7wiRA, g_-EQ1Xd12A, bFFR6v8Pn9c, D19BKbpjmGI, _79RDNx5MIg, v4GzLN4pQVc) are not in videos/_log.json (likely owner uploads in Studio); fridge-heat and flash-unplugged show under 10 views on their logged ids."
   }
  ]
 }
