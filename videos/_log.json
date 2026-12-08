@@ -886,7 +886,7 @@
    "duration_s": 249.8,
    "category_id": 28,
    "hero_visual": "16:9 strip of eight worlds: white Sun feeding four sky windows (noon, cloud, sunset, Mars sunset) with a SKIES SOLVED 0/4 meter; prism lab with colour fan and red/violet wave strips; Earth sky draining to a black Moon sky, Earth/Moon split; magnifier of N2/O2 molecules shaken by a wave and scattering blue rings; scattering bars (x6 blue vs red); hill where red sails on and blue is knocked toward YOU; three catches dimming violet into pale sky blue; pale horizon long path; cloud droplet magnifier scattering every colour, cloud stacking into a grey rain base; curved shell of air with AIR CROSSED x1->x38 and the beam turning orange; Mars dusk with rover silhouette, dust motes, blue halo and dust-grain magnifier; four skies again with their rules",
-   "status": "uploaded_private_not_scheduled",
+   "status": "published",
    "publish_at": null,
    "postId": "hta-6Y7E6AA",
    "revision": null,
@@ -894,7 +894,7 @@
    "url": "https://www.youtube.com/watch?v=hta-6Y7E6AA",
    "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders-long/blue-sky-long.mp4",
    "thumbnail_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/main/thumbs/blue-sky-long.jpg",
-   "note": "Passed all gates on 2026-12-06 (check PASS 249.8 s, -14.1 LUFS, 1920x1080; one fix round: Moon ground darkened for caption contrast, added motion in eight slow stretches; the built-in motion check is calibrated for portrait Shorts and flags most of the long video). vidIQ exposed no upload/draft/schedule tools, so per playbook 5b it was uploaded with Composio as PRIVATE (video id hta-6Y7E6AA). The schedule call (PUT /videos publishAt 2026-12-06T12:30:00Z) and the thumbnail call were then blocked by this session's permission check, so it is NOT scheduled and has no custom thumbnail: it stays private until the owner schedules or publishes it in YouTube Studio."
+   "note": "Passed all gates on 2026-12-06 (check PASS 249.8 s, -14.1 LUFS, 1920x1080; one fix round: Moon ground darkened for caption contrast, added motion in eight slow stretches; the built-in motion check is calibrated for portrait Shorts and flags most of the long video). vidIQ exposed no upload/draft/schedule tools, so per playbook 5b it was uploaded with Composio as PRIVATE (video id hta-6Y7E6AA). The schedule call (PUT /videos publishAt 2026-12-06T12:30:00Z) and the thumbnail call were then blocked by this session's permission check, so it is NOT scheduled and has no custom thumbnail: it stays private until the owner schedules or publishes it in YouTube Studio. 2026-12-08: public on the channel uploads list (set public by the owner; exact time unknown)."
   },
   {
    "date": "2026-12-06",
@@ -949,12 +949,12 @@
    "voice": "af_heart",
    "fizz": false,
    "category_id": 28,
-   "status": "passed_awaiting_upload",
-   "published_at": null,
-   "postId": null,
+   "status": "published",
+   "published_at": "2026-12-07T12:50:09Z",
+   "postId": "U7ACu63Nc3I",
    "revision": null,
-   "upload_via": "composio",
-   "url": null,
+   "upload_via": "owner (YouTube Studio)",
+   "url": "https://www.youtube.com/shorts/U7ACu63Nc3I",
    "viral_evidence": "none: vidiq_outliers not exposed in this run; picked by field rotation (last two: chemistry, computing and AI)",
    "slug": "cat-flip",
    "field": "science: biology",
@@ -964,7 +964,7 @@
    "duration_s": 29.8,
    "hero_visual": "deep indigo falling room, sunflower yellow / mint / coral: invented cartoon tabby drawn as two halves dropping upside down past scrolling wallpaper; FRONT HALF and BACK HALF dials heading to a FEET DOWN zone (goal: half a turn); grey stiff toy cat lands on its back; front legs tuck and the front half spins with a yellow arrow while the back half turns a little the other way (coral arrow); swap with mint arrow; lands on a purple cushion",
    "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/cat-flip.mp4",
-   "note": "Passed the gates on 2026-12-07 (29.8 s, -14.3 LUFS, PASS, motion OK; one layout fix before the render: cat bigger and lower, toy label clash, label clipping). Residuals: 2.5-7 s the cat holds the same upside-down pose (wallpaper, speed lines and dials move); hook is 3.7 s with its pause. Upload refused at ~04:25 UTC: YouTube 'Video Uploads per day' quota exceeded (429) for the Composio project; retry after the 08:00 UTC reset. Owner uploading it in YouTube Studio: at 08:21 UTC it was private, title \"cat flip\", no description yet (still in the upload flow)."
+   "note": "Passed the gates on 2026-12-07 (29.8 s, -14.3 LUFS, PASS, motion OK; one layout fix before the render: cat bigger and lower, toy label clash, label clipping). Residuals: 2.5-7 s the cat holds the same upside-down pose (wallpaper, speed lines and dials move); hook is 3.7 s with its pause. Upload refused at ~04:25 UTC: YouTube 'Video Uploads per day' quota exceeded (429) for the Composio project; retry after the 08:00 UTC reset. Owner uploading it in YouTube Studio: at 08:21 UTC it was private, title \"cat flip\", no description yet (still in the upload flow). Start-of-run check 2026-12-08: public on the channel uploads list as U7ACu63Nc3I (playlist time 2026-12-07T12:50:09Z, 18:20 India time), with the planned title."
   },
   {
    "date": "2026-12-07",
@@ -1010,7 +1010,7 @@
    "url": "https://www.youtube.com/shorts/50_b4R21cik",
    "hero_visual": "deep navy starfield, teal / gold / four season colours: slanted oval orbit round a glowing sun, finish line at the front; calendar page flips DEC 31 -> JAN 1 while Earth stops short; teal gap arc grows each lap and turns red, swinging to half an orbit as YEAR counter races to 750; season band WINTER|SPRING|SUMMER|AUTUMN with a JUNE pin sliding into winter under falling snow; four +6H chips merge into 1 DAY; FEB 29 leap-day page, Earth crosses the finish line",
    "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/leap-day.mp4",
-   "thumbnail": "pending: YOUTUBE_UPDATE_THUMBNAIL refused (Data API quotaExceeded) at 04:30 UTC; retry after the 08:00 UTC reset",
+   "thumbnail": "accepted: YOUTUBE_UPDATE_THUMBNAIL succeeded at 08:05 UTC after the quota reset (refused at 04:30 UTC with quotaExceeded); status confirmed public and processed",
    "note": "Passed the gates (30.2 s, -14.2 LUFS, PASS; two fix rounds: label overlaps, bigger orbit, faster-growing gap so the 8-12 s stretch changes). Residual: motion WARN 0-4.2 s, 5.8-9.5 s, 13.5-20 s (small moving Earth on a large still frame; calendar, labels and band change every 1-2 s). Hook 3.0 s."
   },
   {
@@ -1034,7 +1034,7 @@
    "url": "https://www.youtube.com/shorts/LPq9v9fyKSw",
    "hero_visual": "warm dark-brown kitchen, orange / cream / cold blue / steel: invented generic microwave seen from above, glass turntable with a pepperoni cheese pizza; plate spins then stops; cold-spot ring and COLD SPOT thermometer with a STEAMING goal line; cheese melts in a grid of dots with a 6 CM ruler; orange wave rays bounce off glowing metal walls, water molecules jiggle; hot-spot glow grid with blue nodes; fresh pizza spinning heats evenly, thermometer hits HOT, steam rises",
    "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/microwave-plate.mp4",
-   "thumbnail": "pending: YOUTUBE_UPDATE_THUMBNAIL refused (Data API quotaExceeded); retry after the 08:00 UTC reset",
+   "thumbnail": "accepted: YOUTUBE_UPDATE_THUMBNAIL succeeded at 08:05 UTC after the quota reset (refused at 04:30 UTC with quotaExceeded); status confirmed public and processed",
    "note": "Passed the gates (31.0 s, -14.2 LUFS, PASS; two fix rounds: thermometer label wrap, round cheese cells, stronger melt, zoom and shimmer while stopped, normalised spin heating so the cold spot reaches STEAMING on 'steams'). Residuals: motion WARN at several stretches (melting is gradual); thermometer labels are 26-28 px (below the 34 px label rule). Hook 2.8 s."
   }
  ]
