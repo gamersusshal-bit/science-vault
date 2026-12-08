@@ -3279,7 +3279,12 @@
     "S-Wmc0ODPHo": "fridge-heat",
     "f1PeHSXm4DI": "flash-unplugged"
    },
-   "note": "Analytics lags 1-2 days: onion-tears (aA3kQUM0A-c), mouse-camera (dFuyPDYibfs) and charge-crawl (XDxlHL0ctAk) have no rows yet. Several ids with 450-1,270 views (a6QwGxjO5HU, LlaAZ0bccS4, 6uiUGO7wiRA, g_-EQ1Xd12A, bFFR6v8Pn9c, D19BKbpjmGI, _79RDNx5MIg, v4GzLN4pQVc) are not in videos/_log.json (likely owner uploads in Studio); fridge-heat and flash-unplugged show under 10 views on their logged ids."
+   "note": "Analytics lags 1-2 days: onion-tears (aA3kQUM0A-c), mouse-camera (dFuyPDYibfs) and charge-crawl (XDxlHL0ctAk) have no rows yet. Several ids with 450-1,270 views (a6QwGxjO5HU, LlaAZ0bccS4, 6uiUGO7wiRA, g_-EQ1Xd12A, bFFR6v8Pn9c, D19BKbpjmGI, _79RDNx5MIg, v4GzLN4pQVc) are not in videos/_log.json (likely owner uploads in Studio); fridge-heat and flash-unplugged show under 10 views on their logged ids.",
+   "uploads_today": {
+    "leap-day": "50_b4R21cik public 04:29:48Z",
+    "microwave-plate": "LPq9v9fyKSw public 04:29:58Z",
+    "note": "uploads went through although Data API reads were quotaExceeded; thumbnails refused (quotaExceeded)"
+   }
   }
  ]
 }
