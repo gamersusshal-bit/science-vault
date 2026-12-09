@@ -142,7 +142,7 @@
     },
     {
      "id": "L0TDYoAHhh0",
-     "title": "Why You Still Feel Like You\u2019re Spinning After You Stop?  #ear #humanbody #humanity #biology #science",
+     "title": "Why You Still Feel Like You’re Spinning After You Stop?  #ear #humanbody #humanity #biology #science",
      "published": "Nov 17, 2026",
      "duration_s": 35,
      "views": 1205,
@@ -3285,6 +3285,117 @@
     "microwave-plate": "LPq9v9fyKSw public 04:29:58Z",
     "note": "uploads went through although Data API reads were quotaExceeded; thumbnails refused (quotaExceeded)"
    }
+  },
+  {
+   "date": "2026-12-09",
+   "source": "composio: YOUTUBE_QUERY_ANALYTICS only (per-video 2026-12-01..12-08, channel totals 2026-11-01..12-08). No Data API reads (quota kept for uploads; uploads then refused anyway); vidiq_user_channels not exposed, so no subscriber total.",
+   "channel_totals_analytics_2026-11-01_to_12-08": {
+    "views": 51027,
+    "subscribersGained": 36,
+    "subscribersLost": 12,
+    "net_subscribers": 24
+   },
+   "last_8_days_by_video_columns": [
+    "video",
+    "views",
+    "averageViewDuration",
+    "averageViewPercentage",
+    "subscribersGained"
+   ],
+   "last_8_days_by_video": [
+    [
+     "a6QwGxjO5HU",
+     1266,
+     20,
+     69.56,
+     1
+    ],
+    [
+     "LlaAZ0bccS4",
+     1257,
+     21,
+     71.04,
+     1
+    ],
+    [
+     "dFuyPDYibfs",
+     1237,
+     19,
+     60.43,
+     1
+    ],
+    [
+     "6uiUGO7wiRA",
+     1216,
+     19,
+     61.2,
+     0
+    ],
+    [
+     "g_-EQ1Xd12A",
+     1134,
+     13,
+     42.92,
+     1
+    ],
+    [
+     "xn1fDaAxb9Y",
+     1109,
+     15,
+     52.11,
+     0
+    ],
+    [
+     "aA3kQUM0A-c",
+     1104,
+     17,
+     59.15,
+     2
+    ],
+    [
+     "mqOYVRXNyu8",
+     1084,
+     15,
+     52.18,
+     0
+    ],
+    [
+     "OcfAzDjynIs",
+     1012,
+     21,
+     67.21,
+     0
+    ],
+    [
+     "D19BKbpjmGI",
+     646,
+     18,
+     58.27,
+     1
+    ],
+    [
+     "bFFR6v8Pn9c",
+     150,
+     17,
+     55.05,
+     0
+    ],
+    [
+     "_79RDNx5MIg",
+     77,
+     22,
+     70.61,
+     0
+    ]
+   ],
+   "mapped_to_log": {
+    "dFuyPDYibfs": "mouse-camera",
+    "aA3kQUM0A-c": "onion-tears",
+    "xn1fDaAxb9Y": "fiber-light",
+    "mqOYVRXNyu8": "blue-sky",
+    "OcfAzDjynIs": "recorded-voice"
+   },
+   "note": "Analytics lags 1-2 days: cat-flip (U7ACu63Nc3I), charge-crawl (XDxlHL0ctAk), leap-day (50_b4R21cik), microwave-plate (LPq9v9fyKSw) have no rows yet. Several ids are not in the log's url fields (a6QwGxjO5HU, LlaAZ0bccS4, 6uiUGO7wiRA, g_-EQ1Xd12A, D19BKbpjmGI, bFFR6v8Pn9c, _79RDNx5MIg) and are not mapped."
   }
  ]
 }
