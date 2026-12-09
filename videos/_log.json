@@ -1043,13 +1043,13 @@
    "voice": "af_heart",
    "fizz": false,
    "category_id": 28,
-   "status": "upload_pending",
+   "status": "published",
    "revision": null,
    "upload_via": "composio",
    "viral_evidence": "none: vidiq_outliers not exposed in this run and the viral cache (refreshed 2026-11-16) has one unused candidate; picked by field rotation (last two: space, everyday gadgets)",
-   "published_at": null,
-   "postId": null,
-   "url": null,
+   "published_at": "2026-12-09T08:06:47Z",
+   "postId": "fxzaYPvr6DU",
+   "url": "https://www.youtube.com/shorts/fxzaYPvr6DU",
    "slug": "self-tickle",
    "field": "science: the human body",
    "series": "Why It Happens",
@@ -1058,8 +1058,8 @@
    "duration_s": 30.6,
    "hero_visual": "deep plum night, hot pink / mint: big open palm seen from above with a TICKLE meter (FRIEND goal line); own finger vs friend's finger; robot arm with a soft pad driven by a joystick; DELAY clock 0 to 0.20 s; brain with a volume dimmer and a mint dashed PREDICTED ghost touch that separates from the real touch when delayed and twisted",
    "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/self-tickle.mp4",
-   "thumbnail": "pending: upload refused",
-   "note": "Passed the gates (30.6 s, -14.2 LUFS, PASS, motion OK after one fix round: shorter finger sleeves, NOTHING. stamp and camera push in the 8-12 s stretch, payoff font). Hook 2.7 s. Upload refused 2026-12-09 04:3x UTC: YouTube 'Video Uploads per day' quota exceeded for the Composio project; retry after 08:00 UTC."
+   "thumbnail": "accepted: YOUTUBE_UPDATE_THUMBNAIL succeeded right after the upload",
+   "note": "Passed the gates (30.6 s, -14.2 LUFS, PASS, motion OK after one fix round: shorter finger sleeves, NOTHING. stamp and camera push in the 8-12 s stretch, payoff font). Hook 2.7 s. Upload refused 2026-12-09 04:3x UTC: YouTube 'Video Uploads per day' quota exceeded for the Composio project; retry after 08:00 UTC. Retried after the quota reset: uploaded public at 2026-12-09T08:06:47Z (late, 13:36 India time, because of the quota); response confirmed privacyStatus public."
   },
   {
    "date": "2026-12-09",
@@ -1067,13 +1067,13 @@
    "voice": "af_heart",
    "fizz": false,
    "category_id": 28,
-   "status": "upload_pending",
+   "status": "published",
    "revision": null,
    "upload_via": "composio",
    "viral_evidence": "none: vidiq_outliers not exposed in this run and the viral cache (refreshed 2026-11-16) has one unused candidate; picked by field rotation (last two: space, everyday gadgets)",
-   "published_at": null,
-   "postId": null,
-   "url": null,
+   "published_at": "2026-12-09T08:06:56Z",
+   "postId": "TaGM2OG7sjs",
+   "url": "https://www.youtube.com/shorts/TaGM2OG7sjs",
    "slug": "screen-yellow",
    "field": "tech: internet and phones",
    "series": "How It Works",
@@ -1082,8 +1082,8 @@
    "duration_s": 31.1,
    "hero_visual": "cool graphite glass, yellow / pure RGB: invented generic phone with a yellow banana on deep blue; magnifier lens showing RGB stripes; zoom into a red/green subpixel grid with RED ON / GREEN ON / BLUE OFF switches; banana turns red then green; side-view eye with yellow lamp beam vs red+green beams, three cone bars with dashed real-yellow marks, optic nerve to a brain that glows yellow; MATCH WITH REAL YELLOW meter to 100%",
    "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/screen-yellow.mp4",
-   "thumbnail": "pending: upload refused",
-   "note": "Passed the gates (31.1 s, -14.2 LUFS, PASS; one fix round: magnifier lens in the hook, shimmering pixel grid and slower zoom, label placement, payoff font). Residuals: motion WARN 20.5-24.5 s (bars hold at the match while signals travel); hook question completes at 3.3 s (slightly over 3 s). Title carries no series tag (would exceed 70 chars), so 'How It Works #19' is the first line of the description. Upload refused 2026-12-09 04:3x UTC: YouTube 'Video Uploads per day' quota exceeded; retry after 08:00 UTC."
+   "thumbnail": "accepted: YOUTUBE_UPDATE_THUMBNAIL succeeded right after the upload",
+   "note": "Passed the gates (31.1 s, -14.2 LUFS, PASS; one fix round: magnifier lens in the hook, shimmering pixel grid and slower zoom, label placement, payoff font). Residuals: motion WARN 20.5-24.5 s (bars hold at the match while signals travel); hook question completes at 3.3 s (slightly over 3 s). Title carries no series tag (would exceed 70 chars), so 'How It Works #19' is the first line of the description. Upload refused 2026-12-09 04:3x UTC: YouTube 'Video Uploads per day' quota exceeded; retry after 08:00 UTC. Retried after the quota reset: uploaded public at 2026-12-09T08:06:56Z (late, 13:36 India time, because of the quota); response confirmed privacyStatus public."
   }
  ]
 }
