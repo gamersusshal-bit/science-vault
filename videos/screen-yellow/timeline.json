@@ -1,0 +1,497 @@
+{
+ "slug": "screen-yellow",
+ "fps": 30,
+ "duration": 30.984,
+ "beats": {
+  "drop": 1.177,
+  "hit": 24.823
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Your phone has no yellow pixels. So why is this yellow?",
+   "start": 0.2,
+   "end": 3.517,
+   "words": [
+    {
+     "text": "Your",
+     "start": 0.2,
+     "end": 0.47
+    },
+    {
+     "text": "phone",
+     "start": 0.47,
+     "end": 0.793
+    },
+    {
+     "text": "has",
+     "start": 0.793,
+     "end": 1.011
+    },
+    {
+     "text": "no",
+     "start": 1.011,
+     "end": 1.177
+    },
+    {
+     "text": "yellow",
+     "start": 1.177,
+     "end": 1.551
+    },
+    {
+     "text": "pixels.",
+     "start": 1.551,
+     "end": 2.082
+    },
+    {
+     "text": "So",
+     "start": 2.202,
+     "end": 2.363
+    },
+    {
+     "text": "why",
+     "start": 2.363,
+     "end": 2.576
+    },
+    {
+     "text": "is",
+     "start": 2.576,
+     "end": 2.738
+    },
+    {
+     "text": "this",
+     "start": 2.738,
+     "end": 3.001
+    },
+    {
+     "text": "yellow?",
+     "start": 3.001,
+     "end": 3.517
+    }
+   ]
+  },
+  {
+   "id": "zoom",
+   "text": "Zoom in: only red and green glow. This meter must hit a perfect match.",
+   "start": 3.917,
+   "end": 8.293,
+   "words": [
+    {
+     "text": "Zoom",
+     "start": 3.917,
+     "end": 4.213
+    },
+    {
+     "text": "in:",
+     "start": 4.213,
+     "end": 4.566
+    },
+    {
+     "text": "only",
+     "start": 4.566,
+     "end": 4.862
+    },
+    {
+     "text": "red",
+     "start": 4.862,
+     "end": 5.101
+    },
+    {
+     "text": "and",
+     "start": 5.101,
+     "end": 5.34
+    },
+    {
+     "text": "green",
+     "start": 5.34,
+     "end": 5.694
+    },
+    {
+     "text": "glow.",
+     "start": 5.694,
+     "end": 6.16
+    },
+    {
+     "text": "This",
+     "start": 6.26,
+     "end": 6.522
+    },
+    {
+     "text": "meter",
+     "start": 6.522,
+     "end": 6.834
+    },
+    {
+     "text": "must",
+     "start": 6.834,
+     "end": 7.095
+    },
+    {
+     "text": "hit",
+     "start": 7.095,
+     "end": 7.307
+    },
+    {
+     "text": "a",
+     "start": 7.307,
+     "end": 7.417
+    },
+    {
+     "text": "perfect",
+     "start": 7.417,
+     "end": 7.83
+    },
+    {
+     "text": "match.",
+     "start": 7.83,
+     "end": 8.293
+    }
+   ]
+  },
+  {
+   "id": "kill",
+   "text": "Kill the green, the banana turns red. Kill the red, it turns green.",
+   "start": 8.593,
+   "end": 12.422,
+   "words": [
+    {
+     "text": "Kill",
+     "start": 8.593,
+     "end": 8.844
+    },
+    {
+     "text": "the",
+     "start": 8.844,
+     "end": 9.047
+    },
+    {
+     "text": "green,",
+     "start": 9.047,
+     "end": 9.491
+    },
+    {
+     "text": "the",
+     "start": 9.491,
+     "end": 9.694
+    },
+    {
+     "text": "banana",
+     "start": 9.694,
+     "end": 10.041
+    },
+    {
+     "text": "turns",
+     "start": 10.041,
+     "end": 10.341
+    },
+    {
+     "text": "red.",
+     "start": 10.341,
+     "end": 10.689
+    },
+    {
+     "text": "Kill",
+     "start": 10.789,
+     "end": 11.03
+    },
+    {
+     "text": "the",
+     "start": 11.03,
+     "end": 11.225
+    },
+    {
+     "text": "red,",
+     "start": 11.225,
+     "end": 11.559
+    },
+    {
+     "text": "it",
+     "start": 11.559,
+     "end": 11.708
+    },
+    {
+     "text": "turns",
+     "start": 11.708,
+     "end": 11.995
+    },
+    {
+     "text": "green.",
+     "start": 11.995,
+     "end": 12.422
+    }
+   ]
+  },
+  {
+   "id": "cones",
+   "text": "Your eye has three kinds of color cones. Real yellow excites two: red and green.",
+   "start": 12.772,
+   "end": 17.49,
+   "words": [
+    {
+     "text": "Your",
+     "start": 12.772,
+     "end": 13.013
+    },
+    {
+     "text": "eye",
+     "start": 13.013,
+     "end": 13.207
+    },
+    {
+     "text": "has",
+     "start": 13.207,
+     "end": 13.402
+    },
+    {
+     "text": "three",
+     "start": 13.402,
+     "end": 13.688
+    },
+    {
+     "text": "kinds",
+     "start": 13.688,
+     "end": 13.975
+    },
+    {
+     "text": "of",
+     "start": 13.975,
+     "end": 14.123
+    },
+    {
+     "text": "color",
+     "start": 14.123,
+     "end": 14.41
+    },
+    {
+     "text": "cones.",
+     "start": 14.41,
+     "end": 14.836
+    },
+    {
+     "text": "Real",
+     "start": 14.936,
+     "end": 15.228
+    },
+    {
+     "text": "yellow",
+     "start": 15.228,
+     "end": 15.633
+    },
+    {
+     "text": "excites",
+     "start": 15.633,
+     "end": 16.095
+    },
+    {
+     "text": "two:",
+     "start": 16.095,
+     "end": 16.5
+    },
+    {
+     "text": "red",
+     "start": 16.5,
+     "end": 16.736
+    },
+    {
+     "text": "and",
+     "start": 16.736,
+     "end": 16.972
+    },
+    {
+     "text": "green.",
+     "start": 16.972,
+     "end": 17.49
+    }
+   ]
+  },
+  {
+   "id": "trick",
+   "text": "But here's the trick. Red plus green light excites the same pair.",
+   "start": 17.84,
+   "end": 21.626,
+   "words": [
+    {
+     "text": "But",
+     "start": 17.84,
+     "end": 18.024
+    },
+    {
+     "text": "here's",
+     "start": 18.024,
+     "end": 18.341
+    },
+    {
+     "text": "the",
+     "start": 18.341,
+     "end": 18.526
+    },
+    {
+     "text": "trick.",
+     "start": 18.526,
+     "end": 18.93
+    },
+    {
+     "text": "Red",
+     "start": 19.13,
+     "end": 19.35
+    },
+    {
+     "text": "plus",
+     "start": 19.35,
+     "end": 19.623
+    },
+    {
+     "text": "green",
+     "start": 19.623,
+     "end": 19.948
+    },
+    {
+     "text": "light",
+     "start": 19.948,
+     "end": 20.273
+    },
+    {
+     "text": "excites",
+     "start": 20.273,
+     "end": 20.703
+    },
+    {
+     "text": "the",
+     "start": 20.703,
+     "end": 20.923
+    },
+    {
+     "text": "same",
+     "start": 20.923,
+     "end": 21.196
+    },
+    {
+     "text": "pair.",
+     "start": 21.196,
+     "end": 21.626
+    }
+   ]
+  },
+  {
+   "id": "brain",
+   "text": "Your brain gets almost the same signal, so it sees yellow!",
+   "start": 21.926,
+   "end": 25.486,
+   "words": [
+    {
+     "text": "Your",
+     "start": 21.926,
+     "end": 22.17
+    },
+    {
+     "text": "brain",
+     "start": 22.17,
+     "end": 22.462
+    },
+    {
+     "text": "gets",
+     "start": 22.462,
+     "end": 22.707
+    },
+    {
+     "text": "almost",
+     "start": 22.707,
+     "end": 23.045
+    },
+    {
+     "text": "the",
+     "start": 23.045,
+     "end": 23.243
+    },
+    {
+     "text": "same",
+     "start": 23.243,
+     "end": 23.488
+    },
+    {
+     "text": "signal,",
+     "start": 23.488,
+     "end": 23.968
+    },
+    {
+     "text": "so",
+     "start": 24.068,
+     "end": 24.276
+    },
+    {
+     "text": "it",
+     "start": 24.276,
+     "end": 24.484
+    },
+    {
+     "text": "sees",
+     "start": 24.484,
+     "end": 24.823
+    },
+    {
+     "text": "yellow!",
+     "start": 24.823,
+     "end": 25.486
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "The yellow isn't on your screen. It's in your eyes.",
+   "start": 25.886,
+   "end": 29.184,
+   "words": [
+    {
+     "text": "The",
+     "start": 25.886,
+     "end": 26.074
+    },
+    {
+     "text": "yellow",
+     "start": 26.074,
+     "end": 26.397
+    },
+    {
+     "text": "isn't",
+     "start": 26.397,
+     "end": 26.674
+    },
+    {
+     "text": "on",
+     "start": 26.674,
+     "end": 26.818
+    },
+    {
+     "text": "your",
+     "start": 26.818,
+     "end": 27.051
+    },
+    {
+     "text": "screen.",
+     "start": 27.051,
+     "end": 27.507
+    },
+    {
+     "text": "It's",
+     "start": 27.657,
+     "end": 28.022
+    },
+    {
+     "text": "in",
+     "start": 28.022,
+     "end": 28.246
+    },
+    {
+     "text": "your",
+     "start": 28.246,
+     "end": 28.61
+    },
+    {
+     "text": "eyes.",
+     "start": 28.61,
+     "end": 29.184
+    }
+   ]
+  }
+ ]
+}

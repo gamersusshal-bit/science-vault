@@ -1,4 +1,10 @@
 import React from "react";
+import { SelfTickle } from "./selfTickle/SelfTickle";
+import selfTickleTimeline from "../../videos/self-tickle/timeline.json";
+import selfTickleScript from "../../videos/self-tickle/script.json";
+import { ScreenYellow } from "./screenYellow/ScreenYellow";
+import screenYellowTimeline from "../../videos/screen-yellow/timeline.json";
+import screenYellowScript from "../../videos/screen-yellow/script.json";
 import { LeapDay } from "./leapDay/LeapDay";
 import leapDayTimeline from "../../videos/leap-day/timeline.json";
 import leapDayScript from "../../videos/leap-day/script.json";
@@ -211,4 +217,6 @@ export const VIDEOS: { id: string; component: React.FC; duration: number; timeli
   { id: "charge-crawl", component: ChargeCrawl, duration: chargeCrawlTimeline.duration, thumb: chargeCrawlScript.thumb },
   { id: "leap-day", component: LeapDay, duration: leapDayTimeline.duration, thumb: leapDayScript.thumb },
   { id: "microwave-plate", component: MicrowavePlate, duration: microwavePlateTimeline.duration, thumb: microwavePlateScript.thumb },
+  { id: "self-tickle", component: SelfTickle, duration: selfTickleTimeline.duration, thumb: selfTickleScript.thumb },
+  { id: "screen-yellow", component: ScreenYellow, duration: screenYellowTimeline.duration, thumb: screenYellowScript.thumb },
 ];

@@ -1,0 +1,467 @@
+{
+ "slug": "self-tickle",
+ "fps": 30,
+ "duration": 30.499,
+ "beats": {
+  "drop": 0.642,
+  "hit": 24.323
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "You can't tickle yourself. So why can your friend?",
+   "start": 0.2,
+   "end": 2.863,
+   "words": [
+    {
+     "text": "You",
+     "start": 0.2,
+     "end": 0.378
+    },
+    {
+     "text": "can't",
+     "start": 0.378,
+     "end": 0.642
+    },
+    {
+     "text": "tickle",
+     "start": 0.642,
+     "end": 0.948
+    },
+    {
+     "text": "yourself.",
+     "start": 0.948,
+     "end": 1.466
+    },
+    {
+     "text": "So",
+     "start": 1.616,
+     "end": 1.764
+    },
+    {
+     "text": "why",
+     "start": 1.764,
+     "end": 1.958
+    },
+    {
+     "text": "can",
+     "start": 1.958,
+     "end": 2.152
+    },
+    {
+     "text": "your",
+     "start": 2.152,
+     "end": 2.392
+    },
+    {
+     "text": "friend?",
+     "start": 2.392,
+     "end": 2.863
+    }
+   ]
+  },
+  {
+   "id": "meter",
+   "text": "Same touch, same spot. This meter has to reach a friend's tickle.",
+   "start": 3.263,
+   "end": 6.96,
+   "words": [
+    {
+     "text": "Same",
+     "start": 3.263,
+     "end": 3.523
+    },
+    {
+     "text": "touch,",
+     "start": 3.523,
+     "end": 3.983
+    },
+    {
+     "text": "same",
+     "start": 3.983,
+     "end": 4.243
+    },
+    {
+     "text": "spot.",
+     "start": 4.243,
+     "end": 4.653
+    },
+    {
+     "text": "This",
+     "start": 4.753,
+     "end": 4.999
+    },
+    {
+     "text": "meter",
+     "start": 4.999,
+     "end": 5.293
+    },
+    {
+     "text": "has",
+     "start": 5.293,
+     "end": 5.492
+    },
+    {
+     "text": "to",
+     "start": 5.492,
+     "end": 5.643
+    },
+    {
+     "text": "reach",
+     "start": 5.643,
+     "end": 5.937
+    },
+    {
+     "text": "a",
+     "start": 5.937,
+     "end": 6.041
+    },
+    {
+     "text": "friend's",
+     "start": 6.041,
+     "end": 6.477
+    },
+    {
+     "text": "tickle.",
+     "start": 6.477,
+     "end": 6.96
+    }
+   ]
+  },
+  {
+   "id": "robot",
+   "text": "Scientists had people tickle themselves through a robot. Nothing.",
+   "start": 7.26,
+   "end": 10.893,
+   "words": [
+    {
+     "text": "Scientists",
+     "start": 7.26,
+     "end": 7.791
+    },
+    {
+     "text": "had",
+     "start": 7.791,
+     "end": 7.99
+    },
+    {
+     "text": "people",
+     "start": 7.99,
+     "end": 8.332
+    },
+    {
+     "text": "tickle",
+     "start": 8.332,
+     "end": 8.673
+    },
+    {
+     "text": "themselves",
+     "start": 8.673,
+     "end": 9.205
+    },
+    {
+     "text": "through",
+     "start": 9.205,
+     "end": 9.594
+    },
+    {
+     "text": "a",
+     "start": 9.594,
+     "end": 9.698
+    },
+    {
+     "text": "robot.",
+     "start": 9.698,
+     "end": 10.134
+    },
+    {
+     "text": "Nothing.",
+     "start": 10.234,
+     "end": 10.893
+    }
+   ]
+  },
+  {
+   "id": "delay",
+   "text": "Then they added a delay, one fifth of a second, and the tickle came back!",
+   "start": 11.243,
+   "end": 15.433,
+   "words": [
+    {
+     "text": "Then",
+     "start": 11.243,
+     "end": 11.49
+    },
+    {
+     "text": "they",
+     "start": 11.49,
+     "end": 11.736
+    },
+    {
+     "text": "added",
+     "start": 11.736,
+     "end": 12.03
+    },
+    {
+     "text": "a",
+     "start": 12.03,
+     "end": 12.135
+    },
+    {
+     "text": "delay,",
+     "start": 12.135,
+     "end": 12.571
+    },
+    {
+     "text": "one",
+     "start": 12.571,
+     "end": 12.771
+    },
+    {
+     "text": "fifth",
+     "start": 12.771,
+     "end": 13.065
+    },
+    {
+     "text": "of",
+     "start": 13.065,
+     "end": 13.216
+    },
+    {
+     "text": "a",
+     "start": 13.216,
+     "end": 13.321
+    },
+    {
+     "text": "second,",
+     "start": 13.321,
+     "end": 13.805
+    },
+    {
+     "text": "and",
+     "start": 13.905,
+     "end": 14.126
+    },
+    {
+     "text": "the",
+     "start": 14.126,
+     "end": 14.347
+    },
+    {
+     "text": "tickle",
+     "start": 14.347,
+     "end": 14.727
+    },
+    {
+     "text": "came",
+     "start": 14.727,
+     "end": 15.001
+    },
+    {
+     "text": "back!",
+     "start": 15.001,
+     "end": 15.433
+    }
+   ]
+  },
+  {
+   "id": "predict",
+   "text": "Here's why. When you move, your brain predicts the touch, and turns it down.",
+   "start": 15.833,
+   "end": 19.817,
+   "words": [
+    {
+     "text": "Here's",
+     "start": 15.833,
+     "end": 16.229
+    },
+    {
+     "text": "why.",
+     "start": 16.229,
+     "end": 16.626
+    },
+    {
+     "text": "When",
+     "start": 16.776,
+     "end": 16.991
+    },
+    {
+     "text": "you",
+     "start": 16.991,
+     "end": 17.165
+    },
+    {
+     "text": "move,",
+     "start": 17.165,
+     "end": 17.505
+    },
+    {
+     "text": "your",
+     "start": 17.505,
+     "end": 17.721
+    },
+    {
+     "text": "brain",
+     "start": 17.721,
+     "end": 17.978
+    },
+    {
+     "text": "predicts",
+     "start": 17.978,
+     "end": 18.359
+    },
+    {
+     "text": "the",
+     "start": 18.359,
+     "end": 18.533
+    },
+    {
+     "text": "touch,",
+     "start": 18.533,
+     "end": 18.914
+    },
+    {
+     "text": "and",
+     "start": 18.914,
+     "end": 19.088
+    },
+    {
+     "text": "turns",
+     "start": 19.088,
+     "end": 19.345
+    },
+    {
+     "text": "it",
+     "start": 19.345,
+     "end": 19.477
+    },
+    {
+     "text": "down.",
+     "start": 19.477,
+     "end": 19.817
+    }
+   ]
+  },
+  {
+   "id": "miss",
+   "text": "Delay it, or twist its direction, and the prediction misses. Surprise. It tickles!",
+   "start": 20.117,
+   "end": 24.973,
+   "words": [
+    {
+     "text": "Delay",
+     "start": 20.117,
+     "end": 20.401
+    },
+    {
+     "text": "it,",
+     "start": 20.401,
+     "end": 20.685
+    },
+    {
+     "text": "or",
+     "start": 20.685,
+     "end": 20.832
+    },
+    {
+     "text": "twist",
+     "start": 20.832,
+     "end": 21.116
+    },
+    {
+     "text": "its",
+     "start": 21.116,
+     "end": 21.308
+    },
+    {
+     "text": "direction,",
+     "start": 21.308,
+     "end": 21.913
+    },
+    {
+     "text": "and",
+     "start": 21.913,
+     "end": 22.106
+    },
+    {
+     "text": "the",
+     "start": 22.106,
+     "end": 22.298
+    },
+    {
+     "text": "prediction",
+     "start": 22.298,
+     "end": 22.811
+    },
+    {
+     "text": "misses.",
+     "start": 22.811,
+     "end": 23.279
+    },
+    {
+     "text": "Surprise.",
+     "start": 23.429,
+     "end": 24.137
+    },
+    {
+     "text": "It",
+     "start": 24.137,
+     "end": 24.323
+    },
+    {
+     "text": "tickles!",
+     "start": 24.323,
+     "end": 24.973
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "You can't tickle yourself. You can't surprise yourself.",
+   "start": 25.373,
+   "end": 28.699,
+   "words": [
+    {
+     "text": "You",
+     "start": 25.373,
+     "end": 25.562
+    },
+    {
+     "text": "can't",
+     "start": 25.562,
+     "end": 25.841
+    },
+    {
+     "text": "tickle",
+     "start": 25.841,
+     "end": 26.166
+    },
+    {
+     "text": "yourself.",
+     "start": 26.166,
+     "end": 26.716
+    },
+    {
+     "text": "You",
+     "start": 26.866,
+     "end": 27.108
+    },
+    {
+     "text": "can't",
+     "start": 27.108,
+     "end": 27.465
+    },
+    {
+     "text": "surprise",
+     "start": 27.465,
+     "end": 27.996
+    },
+    {
+     "text": "yourself.",
+     "start": 27.996,
+     "end": 28.699
+    }
+   ]
+  }
+ ]
+}

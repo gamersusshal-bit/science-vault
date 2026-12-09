@@ -1,0 +1,223 @@
+{
+  "slug": "self-tickle",
+  "title": "Why Can't You Tickle Yourself? | Why It Happens #17",
+  "voice": "af_heart",
+  "series": "Why It Happens",
+  "series_no": 17,
+  "format": "short",
+  "field": "science: the human body",
+  "simplified": "SIMPLIFIED: an invented two-hand robot rig drawn after the 1999 experiment (left hand moves a lever, a robot arm strokes a soft pad on the right palm). The brain's prediction is drawn as a ghost copy of the touch; the TICKLE meter is an illustration of the volunteers' average ratings, not a measured scale.",
+  "hook_candidates": [
+    {
+      "text": "You can't tickle yourself. So why can your friend?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 1
+      },
+      "total": 11,
+      "chosen": true,
+      "note": "a hand tries to tickle its own palm in the first second and the meter stays flat; 9 words; 'you' + an experience everyone has had. 'Can't' is the everyday wording: self-touch is rated much less tickly, not always zero"
+    },
+    {
+      "text": "Same touch, same spot. Only one of them tickles.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 2,
+        "about_this": 1,
+        "concrete_start": 1,
+        "true_as_worded": 2
+      },
+      "total": 10,
+      "note": "new contradiction format; less personal"
+    },
+    {
+      "text": "Scientists made people tickle themselves with a robot. It worked.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 1,
+        "question_open": 1,
+        "about_this": 0,
+        "concrete_start": 0,
+        "true_as_worded": 1
+      },
+      "total": 5,
+      "note": "abstract opening; only worked with a delay"
+    },
+    {
+      "text": "Watch this meter. Your own fingers can't move it.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 1,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 1
+      },
+      "total": 10,
+      "note": "dare format, new for the channel; used as line 2"
+    },
+    {
+      "text": "Your brain cancels your own tickles before you feel them.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 0,
+        "question_open": 0,
+        "about_this": 2,
+        "concrete_start": 1,
+        "true_as_worded": 2
+      },
+      "total": 7,
+      "note": "states the answer"
+    }
+  ],
+  "beats": {
+    "drop": {
+      "line": "hook",
+      "word": "tickle"
+    },
+    "hit": {
+      "line": "miss",
+      "word": "tickles"
+    }
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "parts": [
+        {
+          "text": "You can't tickle yourself.",
+          "speed": 1.0,
+          "pause": 0.15
+        },
+        {
+          "text": "So why can your friend?",
+          "speed": 0.94,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "meter",
+      "parts": [
+        {
+          "text": "Same touch, same spot.",
+          "speed": 1.0,
+          "pause": 0.1
+        },
+        {
+          "text": "This meter has to reach a friend's tickle.",
+          "speed": 0.98,
+          "pause": 0.3
+        }
+      ]
+    },
+    {
+      "id": "robot",
+      "parts": [
+        {
+          "text": "Scientists had people tickle themselves through a robot.",
+          "speed": 1.04,
+          "pause": 0.1
+        },
+        {
+          "text": "Nothing.",
+          "speed": 0.9,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "delay",
+      "parts": [
+        {
+          "text": "Then they added a delay, one fifth of a second,",
+          "speed": 1.0,
+          "pause": 0.1
+        },
+        {
+          "text": "and the tickle came back!",
+          "tts": "and the tickle... came back!",
+          "speed": 0.96,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "predict",
+      "parts": [
+        {
+          "text": "Here's why.",
+          "speed": 0.95,
+          "pause": 0.15
+        },
+        {
+          "text": "When you move, your brain predicts the touch, and turns it down.",
+          "speed": 1.02,
+          "pause": 0.3
+        }
+      ]
+    },
+    {
+      "id": "miss",
+      "parts": [
+        {
+          "text": "Delay it, or twist its direction, and the prediction misses.",
+          "speed": 1.02,
+          "pause": 0.15
+        },
+        {
+          "text": "Surprise. It tickles!",
+          "tts": "Surprise... it tickles!",
+          "speed": 0.96,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "parts": [
+        {
+          "text": "You can't tickle yourself.",
+          "speed": 0.94,
+          "pause": 0.15
+        },
+        {
+          "text": "You can't surprise yourself.",
+          "tts": "You can't... surprise yourself.",
+          "speed": 0.86,
+          "pause": 0
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "Self-produced touch is rated less tickly than the same touch produced by a robot (the external condition): subjects rated a self-produced tactile sensation as 'significantly less tickly, intense and pleasant than an identical stimulus produced by a robot'; the cerebellum uses 'a forward model of the motor apparatus' that predicts the sensory consequences of motor commands and provides 'the signal that is used to attenuate the sensory response to self-produced tactile stimulation'. Blakemore, Wolpert & Frith, 'The Cerebellum Contributes to Somatosensory Cortical Activity during Self-Produced Tactile Stimulation', NeuroImage 10, 448-459 (1999) https://wolpertlab.neuroscience.columbia.edu/sites/default/files/content/papers/BlaWolFri99.pdf",
+    "Robot experiment with delays and rotations: the left hand moved a robot that stroked a soft piece of foam across the right palm; delays of 0, 100, 200 and 300 ms and trajectory rotations of 30, 60 and 90 degrees were added. Tickliness ratings rose significantly as the delay grew from 0 to 200 ms (200 ms = 'one fifth of a second') and as the rotation grew; at 200 and 300 ms ratings did not differ significantly from the externally produced condition ('the tickle came back'). The authors conclude that 'tickliness of a tactile stimulus is proportional to the error produced by the comparison' between predicted and actual sensory feedback. Blakemore, Frith & Wolpert, 'Spatio-temporal prediction modulates the perception of self-produced stimuli', Journal of Cognitive Neuroscience 11(5), 551-559 (1999) https://Gwern.net/doc/psychology/neuroscience/1999-blakemore.pdf",
+    "Earlier finding of central cancellation of self-produced tickle: Blakemore, Wolpert & Frith, 'Central cancellation of self-produced tickle sensation', Nature Neuroscience 1, 635-640 (1998) https://link.springer.com/article/10.1038/2870"
+  ],
+  "comment_question": "Can you tickle yourself at all, even a little? Where?",
+  "thumb": {
+    "at": 14.0,
+    "text": [
+      "CAN'T TICKLE",
+      "YOURSELF?"
+    ],
+    "accent": "#ff5fa2"
+  },
+  "description": "Why It Happens #17\nEvery time you move, your brain predicts the touch it is about to feel and turns that feeling down, so your own fingers barely tickle. In a 1999 experiment, people tickled their own palm through a robot: add a delay of a fifth of a second, or twist the direction, and the prediction misses and the touch tickles almost like someone else's. Simplified animation of the experiment.\n\nCan you tickle yourself at all, even a little? Where?\n\n#shorts #science #brain #humanbody",
+  "tags": [
+    "why can't you tickle yourself",
+    "tickle",
+    "brain science",
+    "human body facts",
+    "why it happens",
+    "neuroscience",
+    "science explained",
+    "forward model"
+  ]
+}

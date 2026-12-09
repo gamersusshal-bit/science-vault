@@ -1,0 +1,224 @@
+{
+  "slug": "screen-yellow",
+  "title": "Your Phone Has No Yellow Pixels. So Why Do You See Yellow?",
+  "voice": "af_heart",
+  "series": "How It Works",
+  "series_no": 19,
+  "format": "short",
+  "field": "tech: internet and phones",
+  "simplified": "SIMPLIFIED: an invented, generic phone screen with a plain stripe of red, green and blue subpixels (real phones use various layouts); the three cone types are drawn as three bars labelled by the colour they respond to most, and the EYE MATCH meter is an illustration.",
+  "hook_candidates": [
+    {
+      "text": "Your phone has no yellow pixels. So why is this yellow?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 12,
+      "chosen": true,
+      "note": "a yellow banana appears on a phone in the first second and the camera starts zooming toward its pixels; 11 words"
+    },
+    {
+      "text": "Zoom into this yellow. There's no yellow in it.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 11,
+      "note": "something-happening-now format; used in line 2"
+    },
+    {
+      "text": "Watch this meter. Red and green have to fake yellow.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 1,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 10,
+      "note": "dare format; gives part of the answer"
+    },
+    {
+      "text": "Screens mix red and green light to make yellow.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 1,
+        "question_open": 0,
+        "about_this": 1,
+        "concrete_start": 0,
+        "true_as_worded": 2
+      },
+      "total": 6,
+      "note": "states the answer"
+    },
+    {
+      "text": "This banana is yellow. Not one dot of it is.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 1
+      },
+      "total": 11,
+      "note": "contradiction; 'not one dot' wording loose"
+    }
+  ],
+  "beats": {
+    "drop": {
+      "line": "hook",
+      "word": "yellow"
+    },
+    "hit": {
+      "line": "brain",
+      "word": "yellow"
+    }
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "parts": [
+        {
+          "text": "Your phone has no yellow pixels.",
+          "speed": 1.02,
+          "pause": 0.12
+        },
+        {
+          "text": "So why is this yellow?",
+          "speed": 0.96,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "zoom",
+      "parts": [
+        {
+          "text": "Zoom in: only red and green glow.",
+          "tts": "Zoom in: only red, and green, glow.",
+          "speed": 1.0,
+          "pause": 0.1
+        },
+        {
+          "text": "This meter must hit a perfect match.",
+          "speed": 0.98,
+          "pause": 0.3
+        }
+      ]
+    },
+    {
+      "id": "kill",
+      "parts": [
+        {
+          "text": "Kill the green, the banana turns red.",
+          "speed": 1.02,
+          "pause": 0.1
+        },
+        {
+          "text": "Kill the red, it turns green.",
+          "speed": 1.0,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "cones",
+      "parts": [
+        {
+          "text": "Your eye has three kinds of color cones.",
+          "speed": 1.02,
+          "pause": 0.1
+        },
+        {
+          "text": "Real yellow excites two: red and green.",
+          "tts": "Real yellow excites two: red, and green.",
+          "speed": 0.98,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "trick",
+      "parts": [
+        {
+          "text": "But here's the trick.",
+          "speed": 0.95,
+          "pause": 0.2
+        },
+        {
+          "text": "Red plus green light excites the same pair.",
+          "speed": 1.0,
+          "pause": 0.3
+        }
+      ]
+    },
+    {
+      "id": "brain",
+      "parts": [
+        {
+          "text": "Your brain gets almost the same signal,",
+          "speed": 1.0,
+          "pause": 0.1
+        },
+        {
+          "text": "so it sees yellow!",
+          "tts": "so it sees... yellow!",
+          "speed": 0.94,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "parts": [
+        {
+          "text": "The yellow isn't on your screen.",
+          "speed": 0.94,
+          "pause": 0.15
+        },
+        {
+          "text": "It's in your eyes.",
+          "tts": "It's in... your eyes.",
+          "speed": 0.86,
+          "pause": 0
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "A monitor has no yellow emitters and makes yellow from red and green light; real (spectral) yellow near 580 nm stimulates both the 'red' and 'green' photoreceptors, and the red-plus-green mixture from the screen stimulates the same pair, 'so we perceive the effect as similar to light with wavelength 580 nm, even though no light of this wavelength is present'. 'The monitor makes yellow colour using red light and green light from the same pixel.' 'The photoreceptors in your retina that respond to colour come in just three varieties', named red, green and blue after the colour of maximal response. J. Wolfe, UNSW Physics, 'Colour mixing and colour vision' https://animations.physics.unsw.edu.au/jw/light/colour-mixing.htm",
+    "Three cone types give three numbers and that triple is all the information the eye keeps about the spectrum; different spectra that give the same triple are metamers, which is what makes colour reproduction on a three-primary (RGB) screen possible. F. Durand (MIT CSAIL), computational photography notes, 'Human and animal vision and color' https://people.csail.mit.edu/fredo/comp-photo-book/02-fundamentals-08-human-and-animal-vision-and-color.html",
+    "Phone screens build each pixel from red, green and blue subpixels (no yellow subpixel); stated in both sources above as the RGB additive primaries of displays. 'Almost the same signal' is used because a red-plus-green mixture matches spectral yellow closely but not always exactly."
+  ],
+  "comment_question": "Have you ever zoomed in on your screen with a magnifier or a water drop and seen the tiny colored dots?",
+  "thumb": {
+    "at": 3.75,
+    "text": [
+      "NO YELLOW",
+      "PIXELS"
+    ],
+    "accent": "#ffd31a"
+  },
+  "description": "How It Works #19\nZoom into anything yellow on a phone and you only find red and green subpixels glowing. Your eye has three kinds of colour-sensing cones, and real yellow light excites the red- and green-sensitive ones; red light plus green light excites that same pair in almost the same way, so your brain sees yellow that the screen never emits. Simplified animation with an invented, generic screen.\n\nHave you ever zoomed in on your screen with a magnifier or a water drop and seen the tiny colored dots?\n\n#shorts #technology #screens #howitworks",
+  "tags": [
+    "phone screen pixels",
+    "how screens make yellow",
+    "rgb pixels",
+    "how it works",
+    "color vision",
+    "subpixels",
+    "technology explained",
+    "how displays work"
+  ]
+}
