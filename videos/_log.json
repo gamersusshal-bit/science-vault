@@ -1091,13 +1091,13 @@
    "voice": "af_heart",
    "fizz": false,
    "category_id": 28,
-   "status": "upload_pending",
+   "status": "published",
    "revision": null,
    "upload_via": "composio",
    "viral_evidence": "none: vidIQ research/posting tools not exposed in this run; picked by field rotation (last two: the human body, internet and phones)",
-   "published_at": null,
-   "postId": null,
-   "url": null,
+   "published_at": "2026-12-10T08:04:57Z",
+   "postId": "9xf_rjwMg6Y",
+   "url": "https://www.youtube.com/shorts/9xf_rjwMg6Y",
    "slug": "static-shock",
    "field": "science: physics",
    "series": "Why It Happens",
@@ -1106,8 +1106,8 @@
    "duration_s": 29.3,
    "hero_visual": "winter-navy room, electric cyan / brass / crimson carpet: generic cartoon person at a wooden door, spark snapping from finger to brass knob in the first second; vertical CHARGE meter with a ZAP LINE; rewind and walk across the carpet with cyan electrons hopping into the shoes; damp summer swap (olive room, sunny window, floating droplets) where charge leaks away and the touch gives NO SPARK; magnifier of carpet fibres to shoe sole; camera dives into the finger-knob gap with air molecules and dashed field lines, molecules ionise, electron stream and bolt with white flash; payoff 'IT WAS YOU'",
    "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/static-shock.mp4",
-   "thumbnail": "pending",
-   "note": "Passed the gates (29.4 s, -14.1 LUFS, PASS, motion OK) after one fix round (gap molecules shrunk and confined, magnifier moved, camera drift and fingertip charge crowding to fill 16-23 s, window hidden in the hook zoom, meter hidden at payoff). Upload refused 2026-12-10 04:1x UTC: YouTube 'Video Uploads per day' quota exceeded (window began 2026-12-09 08:00 UTC, used by yesterday's late uploads); retry scheduled after 08:00 UTC."
+   "thumbnail": "accepted: YOUTUBE_UPDATE_THUMBNAIL succeeded right after the upload",
+   "note": "Passed the gates (29.4 s, -14.1 LUFS, PASS, motion OK) after one fix round (gap molecules shrunk and confined, magnifier moved, camera drift and fingertip charge crowding to fill 16-23 s, window hidden in the hook zoom, meter hidden at payoff). Upload refused 2026-12-10 04:1x UTC: YouTube 'Video Uploads per day' quota exceeded (window began 2026-12-09 08:00 UTC, used by yesterday's late uploads); retry scheduled after 08:00 UTC. Retried after the quota reset: uploaded public at 2026-12-10T08:04:57Z (late, 13:35 India time, because of the quota); response confirmed privacyStatus public."
   },
   {
    "date": "2026-12-10",
@@ -1115,13 +1115,13 @@
    "voice": "af_heart",
    "fizz": false,
    "category_id": 28,
-   "status": "upload_pending",
+   "status": "published",
    "revision": null,
    "upload_via": "composio",
    "viral_evidence": "none: vidIQ research/posting tools not exposed in this run; picked by field rotation (last two: the human body, internet and phones)",
-   "published_at": null,
-   "postId": null,
-   "url": null,
+   "published_at": "2026-12-10T08:05:07Z",
+   "postId": "3Cwr7PnMuvQ",
+   "url": "https://www.youtube.com/shorts/3Cwr7PnMuvQ",
    "slug": "quartz-tick",
    "field": "tech: engineering of everyday tech",
    "series": "How It Works",
@@ -1130,8 +1130,8 @@
    "duration_s": 31.8,
    "hero_visual": "warm espresso dark, watch orange / pale quartz / mint voltage: invented generic analogue watch ticking, face fades to show battery, chip, stepping motor and a tiny quartz tuning fork; dive into the fork vibrating with hum rings and a VIBRATIONS counter to 32,768 = 1 TICK; bigger crystal hums slower with REAL TIME vs THIS WATCH dial drifting; squeeze arrows -> mint electrodes (voltage), voltage -> prongs bend, circuit loop keeps it ringing; 16-row halving chain from solid buzz down to one blink a second; pulse to the coil and the red/blue rotor flips; zoom out to the TICK",
    "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/quartz-tick.mp4",
-   "thumbnail": "pending",
-   "note": "Passed the gates (31.9 s, -14.3 LUFS, PASS, motion OK) after two fix rounds (real tuning-fork shape with visible prong vibration and hum rings, lag dial and labels moved off the crystal, squeeze arrows enlarged, chain overlay darkened, camera drift through 4.5-19 s). Hook is 3.25 s (slightly over 3 s). Upload refused 2026-12-10 04:1x UTC: 'Video Uploads per day' quota exceeded; retry scheduled after 08:00 UTC."
+   "thumbnail": "accepted: YOUTUBE_UPDATE_THUMBNAIL succeeded right after the upload",
+   "note": "Passed the gates (31.9 s, -14.3 LUFS, PASS, motion OK) after two fix rounds (real tuning-fork shape with visible prong vibration and hum rings, lag dial and labels moved off the crystal, squeeze arrows enlarged, chain overlay darkened, camera drift through 4.5-19 s). Hook is 3.25 s (slightly over 3 s). Upload refused 2026-12-10 04:1x UTC: 'Video Uploads per day' quota exceeded; retry scheduled after 08:00 UTC. Retried after the quota reset: uploaded public at 2026-12-10T08:05:07Z (late, 13:35 India time, because of the quota); response confirmed privacyStatus public."
   }
  ]
 }
