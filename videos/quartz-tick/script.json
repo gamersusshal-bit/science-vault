@@ -1,6 +1,6 @@
 {
   "slug": "quartz-tick",
-  "title": "No Spring, No Pendulum. What Counts the Seconds?",
+  "title": "No Spring, No Pendulum. What Counts the Seconds? | How It Works #20",
   "voice": "af_heart",
   "series": "How It Works",
   "series_no": 20,
@@ -213,7 +213,7 @@
     ],
     "accent": "#ff8a3d"
   },
-  "description": "How It Works #20\nA quartz watch has no spring or pendulum: a tiny quartz crystal shaped like a tuning fork rings 32,768 times a second, kept going by a circuit because quartz bends when you give it a voltage and makes a voltage when it bends. A chip halves that count fifteen times, down to one pulse a second, and a small stepping motor moves the second hand. Simplified animation with an invented, generic watch.\n\nDo you still wear a watch with hands, or just check your phone?\n\n#shorts #technology #quartz #howitworks",
+  "description": "A quartz watch has no spring or pendulum: a tiny quartz crystal shaped like a tuning fork rings 32,768 times a second, kept going by a circuit because quartz bends when you give it a voltage and makes a voltage when it bends. A chip halves that count fifteen times, down to one pulse a second, and a small stepping motor moves the second hand. Simplified animation with an invented, generic watch.\n\nDo you still wear a watch with hands, or just check your phone?\n\n#shorts #technology #quartz #howitworks",
   "tags": [
     "quartz watch",
     "how a quartz watch works",

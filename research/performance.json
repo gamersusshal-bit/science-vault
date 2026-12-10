@@ -3396,6 +3396,76 @@
     "OcfAzDjynIs": "recorded-voice"
    },
    "note": "Analytics lags 1-2 days: cat-flip (U7ACu63Nc3I), charge-crawl (XDxlHL0ctAk), leap-day (50_b4R21cik), microwave-plate (LPq9v9fyKSw) have no rows yet. Several ids are not in the log's url fields (a6QwGxjO5HU, LlaAZ0bccS4, 6uiUGO7wiRA, g_-EQ1Xd12A, D19BKbpjmGI, bFFR6v8Pn9c, _79RDNx5MIg) and are not mapped."
+  },
+  {
+   "date": "2026-12-10",
+   "source": "composio: YOUTUBE_QUERY_ANALYTICS only (per-video 2026-11-12..12-09; channel totals 2026-01-01..12-09). Data API quota exhausted (YOUTUBE_LIST_CHANNELS refused quotaExceeded), vidiq_user_channels not exposed, so no subscriber total.",
+   "channel_totals_analytics_2026-01-01_to_12-09": {
+    "views": 53419,
+    "subscribersGained": 38,
+    "subscribersLost": 15,
+    "net_subscribers": 23
+   },
+   "recent_shorts_columns": [
+    "video",
+    "views",
+    "averageViewDuration",
+    "averageViewPercentage",
+    "subscribersGained"
+   ],
+   "recent_shorts": [
+    [
+     "U7ACu63Nc3I",
+     283,
+     22,
+     75.21,
+     0
+    ],
+    [
+     "XDxlHL0ctAk",
+     12,
+     21,
+     65.43,
+     0
+    ],
+    [
+     "50_b4R21cik",
+     939,
+     25,
+     81.77,
+     1
+    ],
+    [
+     "LPq9v9fyKSw",
+     1125,
+     18,
+     57.09,
+     1
+    ],
+    [
+     "aA3kQUM0A-c",
+     1108,
+     17,
+     58.99,
+     2
+    ],
+    [
+     "dFuyPDYibfs",
+     1253,
+     19,
+     60.63,
+     1
+    ]
+   ],
+   "mapped_to_log": {
+    "U7ACu63Nc3I": "cat-flip",
+    "XDxlHL0ctAk": "charge-crawl",
+    "50_b4R21cik": "leap-day",
+    "LPq9v9fyKSw": "microwave-plate",
+    "aA3kQUM0A-c": "onion-tears",
+    "dFuyPDYibfs": "mouse-camera"
+   },
+   "note": "Analytics lag: self-tickle (fxzaYPvr6DU) and screen-yellow (TaGM2OG7sjs) have no rows yet. charge-crawl shows only 12 views after 3 days and cat-flip 283: both well under the usual ~1,100-1,250 first batch."
   }
  ]
 }
