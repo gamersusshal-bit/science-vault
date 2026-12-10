@@ -1,0 +1,482 @@
+{
+ "slug": "static-shock",
+ "fps": 30,
+ "duration": 29.308,
+ "beats": {
+  "drop": 0.82,
+  "hit": 23.393
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "You touched a doorknob. So where did that spark come from?",
+   "start": 0.2,
+   "end": 3.016,
+   "words": [
+    {
+     "text": "You",
+     "start": 0.2,
+     "end": 0.378
+    },
+    {
+     "text": "touched",
+     "start": 0.378,
+     "end": 0.727
+    },
+    {
+     "text": "a",
+     "start": 0.727,
+     "end": 0.82
+    },
+    {
+     "text": "doorknob.",
+     "start": 0.82,
+     "end": 1.339
+    },
+    {
+     "text": "So",
+     "start": 1.459,
+     "end": 1.588
+    },
+    {
+     "text": "where",
+     "start": 1.588,
+     "end": 1.84
+    },
+    {
+     "text": "did",
+     "start": 1.84,
+     "end": 2.01
+    },
+    {
+     "text": "that",
+     "start": 2.01,
+     "end": 2.221
+    },
+    {
+     "text": "spark",
+     "start": 2.221,
+     "end": 2.472
+    },
+    {
+     "text": "come",
+     "start": 2.472,
+     "end": 2.683
+    },
+    {
+     "text": "from?",
+     "start": 2.683,
+     "end": 3.016
+    }
+   ]
+  },
+  {
+   "id": "rewind",
+   "text": "Rewind. Every step loads you up. Cross this line, you get zapped.",
+   "start": 3.416,
+   "end": 7.534,
+   "words": [
+    {
+     "text": "Rewind.",
+     "start": 3.416,
+     "end": 3.995
+    },
+    {
+     "text": "Every",
+     "start": 3.995,
+     "end": 4.347
+    },
+    {
+     "text": "step",
+     "start": 4.347,
+     "end": 4.643
+    },
+    {
+     "text": "loads",
+     "start": 4.643,
+     "end": 4.995
+    },
+    {
+     "text": "you",
+     "start": 4.995,
+     "end": 5.233
+    },
+    {
+     "text": "up.",
+     "start": 5.233,
+     "end": 5.586
+    },
+    {
+     "text": "Cross",
+     "start": 5.686,
+     "end": 5.986
+    },
+    {
+     "text": "this",
+     "start": 5.986,
+     "end": 6.237
+    },
+    {
+     "text": "line,",
+     "start": 6.237,
+     "end": 6.634
+    },
+    {
+     "text": "you",
+     "start": 6.634,
+     "end": 6.837
+    },
+    {
+     "text": "get",
+     "start": 6.837,
+     "end": 7.041
+    },
+    {
+     "text": "zapped.",
+     "start": 7.041,
+     "end": 7.534
+    }
+   ]
+  },
+  {
+   "id": "summer",
+   "text": "On a damp summer day, it leaks away. No spark.",
+   "start": 7.834,
+   "end": 10.651,
+   "words": [
+    {
+     "text": "On",
+     "start": 7.834,
+     "end": 7.972
+    },
+    {
+     "text": "a",
+     "start": 7.972,
+     "end": 8.066
+    },
+    {
+     "text": "damp",
+     "start": 8.066,
+     "end": 8.29
+    },
+    {
+     "text": "summer",
+     "start": 8.29,
+     "end": 8.599
+    },
+    {
+     "text": "day,",
+     "start": 8.599,
+     "end": 8.909
+    },
+    {
+     "text": "it",
+     "start": 8.909,
+     "end": 9.046
+    },
+    {
+     "text": "leaks",
+     "start": 9.046,
+     "end": 9.313
+    },
+    {
+     "text": "away.",
+     "start": 9.313,
+     "end": 9.665
+    },
+    {
+     "text": "No",
+     "start": 9.765,
+     "end": 9.994
+    },
+    {
+     "text": "spark.",
+     "start": 9.994,
+     "end": 10.651
+    }
+   ]
+  },
+  {
+   "id": "steps",
+   "text": "Your shoes scrape electrons off the carpet. Dry winter air traps them on you.",
+   "start": 11.001,
+   "end": 15.041,
+   "words": [
+    {
+     "text": "Your",
+     "start": 11.001,
+     "end": 11.239
+    },
+    {
+     "text": "shoes",
+     "start": 11.239,
+     "end": 11.522
+    },
+    {
+     "text": "scrape",
+     "start": 11.522,
+     "end": 11.851
+    },
+    {
+     "text": "electrons",
+     "start": 11.851,
+     "end": 12.318
+    },
+    {
+     "text": "off",
+     "start": 12.318,
+     "end": 12.51
+    },
+    {
+     "text": "the",
+     "start": 12.51,
+     "end": 12.702
+    },
+    {
+     "text": "carpet.",
+     "start": 12.702,
+     "end": 13.168
+    },
+    {
+     "text": "Dry",
+     "start": 13.268,
+     "end": 13.467
+    },
+    {
+     "text": "winter",
+     "start": 13.467,
+     "end": 13.808
+    },
+    {
+     "text": "air",
+     "start": 13.808,
+     "end": 14.008
+    },
+    {
+     "text": "traps",
+     "start": 14.008,
+     "end": 14.302
+    },
+    {
+     "text": "them",
+     "start": 14.302,
+     "end": 14.548
+    },
+    {
+     "text": "on",
+     "start": 14.548,
+     "end": 14.7
+    },
+    {
+     "text": "you.",
+     "start": 14.7,
+     "end": 15.041
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "text": "But air doesn't carry electricity. So how does it jump?",
+   "start": 15.391,
+   "end": 18.322,
+   "words": [
+    {
+     "text": "But",
+     "start": 15.391,
+     "end": 15.581
+    },
+    {
+     "text": "air",
+     "start": 15.581,
+     "end": 15.771
+    },
+    {
+     "text": "doesn't",
+     "start": 15.771,
+     "end": 16.142
+    },
+    {
+     "text": "carry",
+     "start": 16.142,
+     "end": 16.423
+    },
+    {
+     "text": "electricity.",
+     "start": 16.423,
+     "end": 17.11
+    },
+    {
+     "text": "So",
+     "start": 17.23,
+     "end": 17.376
+    },
+    {
+     "text": "how",
+     "start": 17.376,
+     "end": 17.567
+    },
+    {
+     "text": "does",
+     "start": 17.567,
+     "end": 17.803
+    },
+    {
+     "text": "it",
+     "start": 17.803,
+     "end": 17.949
+    },
+    {
+     "text": "jump?",
+     "start": 17.949,
+     "end": 18.322
+    }
+   ]
+  },
+  {
+   "id": "breaks",
+   "text": "Near metal, the push gets so strong the air breaks, and electrons leap across in a flash!",
+   "start": 18.622,
+   "end": 23.89,
+   "words": [
+    {
+     "text": "Near",
+     "start": 18.622,
+     "end": 18.883
+    },
+    {
+     "text": "metal,",
+     "start": 18.883,
+     "end": 19.346
+    },
+    {
+     "text": "the",
+     "start": 19.346,
+     "end": 19.557
+    },
+    {
+     "text": "push",
+     "start": 19.557,
+     "end": 19.819
+    },
+    {
+     "text": "gets",
+     "start": 19.819,
+     "end": 20.08
+    },
+    {
+     "text": "so",
+     "start": 20.08,
+     "end": 20.241
+    },
+    {
+     "text": "strong",
+     "start": 20.241,
+     "end": 20.603
+    },
+    {
+     "text": "the",
+     "start": 20.653,
+     "end": 20.88
+    },
+    {
+     "text": "air",
+     "start": 20.88,
+     "end": 21.106
+    },
+    {
+     "text": "breaks,",
+     "start": 21.106,
+     "end": 21.656
+    },
+    {
+     "text": "and",
+     "start": 21.656,
+     "end": 21.883
+    },
+    {
+     "text": "electrons",
+     "start": 21.883,
+     "end": 22.433
+    },
+    {
+     "text": "leap",
+     "start": 22.433,
+     "end": 22.714
+    },
+    {
+     "text": "across",
+     "start": 22.714,
+     "end": 23.102
+    },
+    {
+     "text": "in",
+     "start": 23.102,
+     "end": 23.275
+    },
+    {
+     "text": "a",
+     "start": 23.275,
+     "end": 23.393
+    },
+    {
+     "text": "flash!",
+     "start": 23.393,
+     "end": 23.89
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "The spark wasn't in the doorknob. It was you.",
+   "start": 24.29,
+   "end": 27.508,
+   "words": [
+    {
+     "text": "The",
+     "start": 24.29,
+     "end": 24.48
+    },
+    {
+     "text": "spark",
+     "start": 24.48,
+     "end": 24.761
+    },
+    {
+     "text": "wasn't",
+     "start": 24.761,
+     "end": 25.087
+    },
+    {
+     "text": "in",
+     "start": 25.087,
+     "end": 25.232
+    },
+    {
+     "text": "the",
+     "start": 25.232,
+     "end": 25.423
+    },
+    {
+     "text": "doorknob.",
+     "start": 25.423,
+     "end": 25.976
+    },
+    {
+     "text": "It",
+     "start": 26.126,
+     "end": 26.429
+    },
+    {
+     "text": "was",
+     "start": 26.429,
+     "end": 26.827
+    },
+    {
+     "text": "you.",
+     "start": 26.827,
+     "end": 27.508
+    }
+   ]
+  }
+ ]
+}

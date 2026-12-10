@@ -1,0 +1,224 @@
+{
+  "slug": "static-shock",
+  "title": "Why Does a Doorknob Shock You in Winter? | Why It Happens #18",
+  "voice": "af_heart",
+  "series": "Why It Happens",
+  "series_no": 18,
+  "format": "short",
+  "field": "science: physics",
+  "simplified": "SIMPLIFIED: electrons drawn as dots moving from an invented carpet onto a cartoon shoe and body; the CHARGE meter and its SPARK LINE are an illustration, not a measured scale. Which way charge moves depends on the materials; here the shoes pick up electrons, as in the source.",
+  "hook_candidates": [
+    {
+      "text": "You touched a doorknob. So where did that spark come from?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 12,
+      "chosen": true,
+      "note": "a finger reaches a doorknob and a spark snaps in the first second; 11 words; the answer (you were the charged one) comes in the payoff"
+    },
+    {
+      "text": "Same doorknob, same finger. Why only in winter?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 1,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 11,
+      "note": "new format (two-scene contradiction); answer arrives early at the humidity line"
+    },
+    {
+      "text": "Watch this meter. When it crosses the line, you get zapped.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 1,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 10,
+      "note": "dare format; used in line 2"
+    },
+    {
+      "text": "Static electricity builds up on you when you walk on carpet.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 1,
+        "question_open": 0,
+        "about_this": 1,
+        "concrete_start": 0,
+        "true_as_worded": 2
+      },
+      "total": 6,
+      "note": "states the answer"
+    },
+    {
+      "text": "That spark didn't come from the doorknob.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 1,
+        "true_as_worded": 2
+      },
+      "total": 10,
+      "note": "gives away half the punchline; kept for the payoff"
+    }
+  ],
+  "beats": {
+    "drop": {
+      "line": "hook",
+      "word": "doorknob"
+    },
+    "hit": {
+      "line": "breaks",
+      "word": "flash"
+    }
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "parts": [
+        {
+          "text": "You touched a doorknob.",
+          "speed": 1.02,
+          "pause": 0.12
+        },
+        {
+          "text": "So where did that spark come from?",
+          "speed": 0.96,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "rewind",
+      "parts": [
+        {
+          "text": "Rewind. Every step loads you up.",
+          "tts": "Rewind. Every step... loads you up.",
+          "speed": 1.0,
+          "pause": 0.1
+        },
+        {
+          "text": "Cross this line, you get zapped.",
+          "tts": "Cross this line, and you get zapped.",
+          "speed": 0.98,
+          "pause": 0.3
+        }
+      ]
+    },
+    {
+      "id": "summer",
+      "parts": [
+        {
+          "text": "On a damp summer day, it leaks away.",
+          "speed": 1.02,
+          "pause": 0.1
+        },
+        {
+          "text": "No spark.",
+          "speed": 0.92,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "parts": [
+        {
+          "text": "Your shoes scrape electrons off the carpet.",
+          "speed": 1.02,
+          "pause": 0.1
+        },
+        {
+          "text": "Dry winter air traps them on you.",
+          "speed": 0.98,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "parts": [
+        {
+          "text": "But air doesn't carry electricity.",
+          "speed": 0.97,
+          "pause": 0.12
+        },
+        {
+          "text": "So how does it jump?",
+          "speed": 0.95,
+          "pause": 0.3
+        }
+      ]
+    },
+    {
+      "id": "breaks",
+      "parts": [
+        {
+          "text": "Near metal, the push gets so strong",
+          "speed": 1.02,
+          "pause": 0.05
+        },
+        {
+          "text": "the air breaks, and electrons leap across in a flash!",
+          "tts": "the air breaks, and electrons leap across... in a flash!",
+          "speed": 0.98,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "parts": [
+        {
+          "text": "The spark wasn't in the doorknob.",
+          "speed": 0.94,
+          "pause": 0.15
+        },
+        {
+          "text": "It was you.",
+          "tts": "It was... you.",
+          "speed": 0.86,
+          "pause": 0
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "Walking on a rug, 'our shoes pick up electrons from the rug' and 'our bodies accumulate a negative charge (an excess of electrons)'. 'Damp air is a better conductor than dry air.' 'Dry air is such a poor conductor that a charge will build to very high levels'; in moister air the charge leaks off before it builds. 'Air is a poor conductor (in fact, it makes a pretty fair insulator).' L. Gedney, 'The Wintertime Static Jump-Start', Alaska Science Forum, Geophysical Institute, University of Alaska Fairbanks https://www.gi.alaska.edu/alaska-science-forum/wintertime-static-jump-start",
+    "A spark needs the electric field to be strong enough to strip electrons from air molecules (breakdown); about 30,000 volts per centimetre of air, threshold about 3.4 million volts per metre. HyperPhysics, Georgia State University, 'Ionizing the Air' https://www.hyperphysics.gsu.edu/hbase/electric/airionize.html",
+    "The field is strongest across the small gap between a charged hand and a conductor, so the breakdown happens as the finger nears the metal: same HyperPhysics page (spark drawn to a metal sphere) and Gedney (30,000 volts for a one-centimetre gap). 'Air doesn't carry electricity' is used in the sense of the source: air is normally an insulator."
+  ],
+  "comment_question": "What zaps you the most in winter: doorknobs, car doors, or other people?",
+  "thumb": {
+    "at": 22.0,
+    "text": [
+      "THE SPARK",
+      "WAS YOU"
+    ],
+    "accent": "#5ee7ff"
+  },
+  "description": "Walking across a carpet, your shoes pick up electrons and your body slowly charges up. Damp air lets that charge leak away, but dry winter air traps it until your finger nears metal, where the push gets strong enough to break down the air and the electrons leap across as a spark. Simplified animation with an invented, generic room.\n\nWhat zaps you the most in winter: doorknobs, car doors, or other people?\n\n#shorts #science #physics #staticelectricity",
+  "tags": [
+    "static shock",
+    "why do i get shocked",
+    "static electricity",
+    "doorknob shock",
+    "winter static",
+    "physics explained",
+    "why it happens",
+    "science shorts"
+  ]
+}

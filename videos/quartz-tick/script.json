@@ -1,0 +1,227 @@
+{
+  "slug": "quartz-tick",
+  "title": "No Spring, No Pendulum. What Counts the Seconds?",
+  "voice": "af_heart",
+  "series": "How It Works",
+  "series_no": 20,
+  "format": "short",
+  "field": "tech: engineering of everyday tech",
+  "simplified": "SIMPLIFIED: an invented, generic quartz watch; the crystal is drawn as a large tuning fork and its vibration is slowed down so you can see it; the halving chain is drawn as a column of bars; the counter is an illustration.",
+  "hook_candidates": [
+    {
+      "text": "No spring, no pendulum. What counts the seconds?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 12,
+      "chosen": true,
+      "note": "the watch's second hand ticks on the first beat and the case opens to show no spring inside; 8 words (cut from 9 to keep the hook near 3 s)"
+    },
+    {
+      "text": "This watch counts to thirty-two thousand every single second.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 1,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 1
+      },
+      "total": 9,
+      "note": "number contradiction; 'counts to thirty-two thousand' is loose; used in line 2"
+    },
+    {
+      "text": "Watch this counter. When it fills, the hand moves once.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 11,
+      "note": "dare format, new for the channel; used for the meter"
+    },
+    {
+      "text": "Your watch has a crystal inside that vibrates.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 1,
+        "question_open": 0,
+        "about_this": 2,
+        "concrete_start": 1,
+        "true_as_worded": 2
+      },
+      "total": 8,
+      "note": "states the answer"
+    },
+    {
+      "text": "Tick. Something in here just counted thirty-two thousand times.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 1,
+        "true_as_worded": 2
+      },
+      "total": 11,
+      "note": "something-happening-now; one word short of concrete start"
+    }
+  ],
+  "beats": {
+    "drop": {
+      "line": "hook",
+      "word": "spring"
+    },
+    "hit": {
+      "line": "tick",
+      "word": "tick"
+    }
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "parts": [
+        {
+          "text": "No spring, no pendulum.",
+          "tts": "No spring. No pendulum.",
+          "speed": 1.02,
+          "pause": 0.08
+        },
+        {
+          "text": "What counts the seconds?",
+          "speed": 0.96,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "parts": [
+        {
+          "text": "A tiny crystal hums inside.",
+          "speed": 1.0,
+          "pause": 0.1
+        },
+        {
+          "text": "This counter must reach thirty-two thousand, seven hundred sixty-eight.",
+          "tts": "This counter must reach thirty-two thousand, seven hundred and sixty-eight.",
+          "speed": 1.04,
+          "pause": 0.3
+        }
+      ]
+    },
+    {
+      "id": "bigger",
+      "parts": [
+        {
+          "text": "Cut the crystal bigger, it hums slower.",
+          "tts": "Cut the crystal bigger, and it hums slower.",
+          "speed": 1.02,
+          "pause": 0.1
+        },
+        {
+          "text": "The watch falls behind.",
+          "speed": 0.96,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "quartz",
+      "parts": [
+        {
+          "text": "Squeeze quartz, it makes a voltage.",
+          "tts": "Squeeze quartz, and it makes a voltage.",
+          "speed": 1.02,
+          "pause": 0.1
+        },
+        {
+          "text": "Give it voltage, it bends, so a circuit keeps it ringing.",
+          "tts": "Give it voltage, and it bends. So a circuit keeps it ringing.",
+          "speed": 1.0,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "parts": [
+        {
+          "text": "But here's the trick:",
+          "speed": 0.95,
+          "pause": 0.15
+        },
+        {
+          "text": "a chip halves the count, again and again.",
+          "tts": "a chip halves the count, again, and again.",
+          "speed": 1.0,
+          "pause": 0.3
+        }
+      ]
+    },
+    {
+      "id": "tick",
+      "parts": [
+        {
+          "text": "Down to one pulse a second,",
+          "speed": 1.0,
+          "pause": 0.05
+        },
+        {
+          "text": "and a motor kicks the hand. Tick!",
+          "speed": 0.96,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "parts": [
+        {
+          "text": "The hand doesn't keep time.",
+          "speed": 0.94,
+          "pause": 0.15
+        },
+        {
+          "text": "The crystal does.",
+          "tts": "The crystal... does.",
+          "speed": 0.86,
+          "pause": 0
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "Quartz watch movements run at 32,768 Hz: Girard-Perregaux's GP350 (1972) 'ran at a frequency of 32768 Hz', which 'became the standard for the quartz watch industry'; it 'included a 15-stage CMOS divider circuit' (32,768 halved fifteen times is 1). 'Dividing to 1 Hz and using a stepper motor became standard practice'; earlier movements used binary divider stages 'and a stepping motor to drive its second hand'. Watch crystals are quartz tuning forks (Seiko Astron 'used a quartz tuning fork oscillator'). M. A. Lombardi (NIST), 'The Evolution of Time Measurement, Part 2: Quartz Clocks', IEEE Instrumentation & Measurement Magazine, Oct 2011 https://tf.boulder.nist.gov/general/pdf/2534.pdf",
+    "Piezoelectricity is 'electricity resulting from pressure'; and 'if an electrical charge was applied to the crystal, it would physically strain and change its shape'. An oscillator circuit 'could sustain oscillation with a constant frequency determined by the crystal alone'. Quartz oscillator frequency 'is determined by the cut and size of the crystal'. Same NIST paper.",
+    "'Cut the crystal bigger, and it hums slower': a larger tuning fork of the same shape has a lower resonant frequency; the paper states frequency is set by cut and size. Shown as an illustration (a watch built around a bigger crystal without changing its circuit would run slow)."
+  ],
+  "comment_question": "Do you still wear a watch with hands, or just check your phone?",
+  "thumb": {
+    "at": 6.6,
+    "text": [
+      "32,768",
+      "TIMES A SEC"
+    ],
+    "accent": "#ff8a3d"
+  },
+  "description": "How It Works #20\nA quartz watch has no spring or pendulum: a tiny quartz crystal shaped like a tuning fork rings 32,768 times a second, kept going by a circuit because quartz bends when you give it a voltage and makes a voltage when it bends. A chip halves that count fifteen times, down to one pulse a second, and a small stepping motor moves the second hand. Simplified animation with an invented, generic watch.\n\nDo you still wear a watch with hands, or just check your phone?\n\n#shorts #technology #quartz #howitworks",
+  "tags": [
+    "quartz watch",
+    "how a quartz watch works",
+    "32768 hz",
+    "piezoelectric",
+    "how it works",
+    "watch crystal",
+    "technology explained",
+    "engineering shorts"
+  ]
+}

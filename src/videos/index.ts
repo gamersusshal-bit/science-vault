@@ -1,3 +1,9 @@
+import { StaticShock } from "./staticShock/StaticShock";
+import staticShockTimeline from "../../videos/static-shock/timeline.json";
+import staticShockScript from "../../videos/static-shock/script.json";
+import { QuartzTick } from "./quartzTick/QuartzTick";
+import quartzTickTimeline from "../../videos/quartz-tick/timeline.json";
+import quartzTickScript from "../../videos/quartz-tick/script.json";
 import React from "react";
 import { SelfTickle } from "./selfTickle/SelfTickle";
 import selfTickleTimeline from "../../videos/self-tickle/timeline.json";
@@ -219,4 +225,6 @@ export const VIDEOS: { id: string; component: React.FC; duration: number; timeli
   { id: "microwave-plate", component: MicrowavePlate, duration: microwavePlateTimeline.duration, thumb: microwavePlateScript.thumb },
   { id: "self-tickle", component: SelfTickle, duration: selfTickleTimeline.duration, thumb: selfTickleScript.thumb },
   { id: "screen-yellow", component: ScreenYellow, duration: screenYellowTimeline.duration, thumb: screenYellowScript.thumb },
+  { id: "static-shock", component: StaticShock, duration: staticShockTimeline.duration, thumb: staticShockScript.thumb },
+  { id: "quartz-tick", component: QuartzTick, duration: quartzTickTimeline.duration, thumb: quartzTickScript.thumb },
 ];
