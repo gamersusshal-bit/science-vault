@@ -1,0 +1,223 @@
+{
+  "slug": "remote-glow",
+  "title": "Your Eyes Can't See This Light. Your Camera Can. | How It Works #21",
+  "voice": "af_heart",
+  "series": "How It Works",
+  "series_no": 21,
+  "format": "short",
+  "field": "tech: everyday gadgets",
+  "simplified": "SIMPLIFIED: an invented, generic TV remote and TV; infrared is drawn as a dim red-violet beam so it can be seen at all; the 38 kHz flicker is slowed down enormously; the burst pattern is an illustration, not a real button code.",
+  "hook_candidates": [
+    {
+      "text": "Nothing glows. So why does your phone camera see it flash?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 1,
+        "true_as_worded": 1
+      },
+      "total": 10,
+      "note": "thumb presses the remote, the bulb stays dark, then the phone screen shows it blinking; some rear cameras filter infrared out, so 'your phone camera' is only mostly true"
+    },
+    {
+      "text": "Press the button. Nothing lights up. Now look through a camera.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 11,
+      "note": "dare format, new for the channel; question implied"
+    },
+    {
+      "text": "This remote is flashing right now. You just can't see it.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 12,
+      "chosen": true,
+      "note": "something happening now; 11 words; the 'why it flashes' answer lands at the sunlight line"
+    },
+    {
+      "text": "You press the remote thirty times a day and never see its light.",
+      "scores": {
+        "under_12_words": 0,
+        "visible_event": 1,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 1
+      },
+      "total": 7,
+      "note": "too long; invented number"
+    },
+    {
+      "text": "Thirty-eight thousand flashes a second, and not one you can see.",
+      "scores": {
+        "under_12_words": 1,
+        "visible_event": 1,
+        "question_open": 1,
+        "about_this": 1,
+        "concrete_start": 1,
+        "true_as_worded": 2
+      },
+      "total": 7,
+      "note": "number hook; used in line 2 instead"
+    }
+  ],
+  "beats": {
+    "drop": {
+      "line": "hook",
+      "word": "flashing"
+    },
+    "hit": {
+      "line": "beat",
+      "word": "rhythm"
+    }
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "parts": [
+        {
+          "text": "This remote is flashing right now.",
+          "speed": 1.02,
+          "pause": 0.2
+        },
+        {
+          "text": "You just can't see it.",
+          "speed": 0.9,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "meter",
+      "parts": [
+        {
+          "text": "Thirty-eight thousand flashes every second.",
+          "speed": 1.0,
+          "pause": 0.2
+        },
+        {
+          "text": "It has to be that fast.",
+          "speed": 0.95,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "infra",
+      "parts": [
+        {
+          "text": "Its light is infrared,",
+          "speed": 1.0,
+          "pause": 0.15
+        },
+        {
+          "text": "just past red, where your eyes can't see.",
+          "speed": 1.0,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "camera",
+      "parts": [
+        {
+          "text": "But a camera's silicon sensor catches some,",
+          "speed": 1.02,
+          "pause": 0.15
+        },
+        {
+          "text": "so on screen, it glows.",
+          "speed": 0.95,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "sun",
+      "parts": [
+        {
+          "text": "The problem?",
+          "speed": 0.95,
+          "pause": 0.25
+        },
+        {
+          "text": "Sunlight and lamps give off infrared too. A steady glow would drown.",
+          "tts": "Sunlight and lamps give off infrared too. A steady glow, would drown.",
+          "speed": 1.02,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "beat",
+      "parts": [
+        {
+          "text": "So the remote flickers at one exact rhythm,",
+          "speed": 1.0,
+          "pause": 0.15
+        },
+        {
+          "text": "and the TV listens only for that beat.",
+          "tts": "and the TV listens only for that beat!",
+          "speed": 0.97,
+          "pause": 0.45
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "parts": [
+        {
+          "text": "Your eyes miss it.",
+          "speed": 0.92,
+          "pause": 0.3
+        },
+        {
+          "text": "Your camera doesn't.",
+          "tts": "Your camera... doesn't.",
+          "speed": 0.84,
+          "pause": 0
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "Visible light 'ranges from (about) 380 to 700 nanometers in wavelength'; digital cameras 'have silicon-based sensors that are very sensitive to NIR', and most have a 'hot mirror' filter that 'lets only visible light pass' (which is why some phone cameras show a remote's LED faintly or not at all). EPFL Image and Visual Representation Lab, 'Near-Infrared Imaging' https://www.epfl.ch/labs/ivrl/research/near-infrared/infrared-imaging/",
+    "Remote-control receivers are built for an infrared carrier near 38 kHz (Vishay TSOP38S family: band-pass centre frequency, figures at f = 38 kHz; measured with 950 nm infrared). The receiver 'suppresses' DC light such as 'tungsten bulbs and sunlight', continuous signals and modulated fluorescent-lamp patterns using automatic gain control, and tells data from noise by 'frequency, burst length, and envelope duty cycle' (minimum burst length 10 carrier cycles). Vishay TSOP38S datasheet https://wwwlegacy.vishay.com/docs/82723/tsop38s.pdf",
+    "The button is encoded as a pattern of carrier bursts and gaps (same datasheet's data-format requirements on burst length and gap). The pattern shown is an illustration, not any maker's code.",
+    "Sunlight contains near-infrared; incandescent lamps emit strongly in the infrared (standard physics; the Vishay datasheet lists sunlight and tungsten bulbs as the disturbances the receiver must reject)."
+  ],
+  "comment_question": "Did you know your phone camera could see a remote's light? Try it and tell us if yours does.",
+  "thumb": {
+    "at": 3.4,
+    "text": [
+      "YOUR EYES",
+      "CAN'T SEE IT"
+    ],
+    "accent": "#ff4fb0"
+  },
+  "description": "A TV remote talks in infrared, light just past red that your eyes can't see, but a camera's silicon sensor can catch some of it, so the LED blinks on your phone screen (try the front camera if the rear one shows nothing). Because sunlight and lamps give off infrared too, the remote flickers about 38,000 times a second and the TV's receiver listens only for that rhythm, reading the bursts and gaps as your button. Simplified animation; the flicker is slowed down enormously.",
+  "tags": [
+    "tv remote infrared",
+    "infrared light",
+    "phone camera trick",
+    "how remotes work",
+    "38 khz",
+    "how it works",
+    "technology explained"
+  ]
+}

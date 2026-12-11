@@ -4,6 +4,12 @@ import staticShockScript from "../../videos/static-shock/script.json";
 import { QuartzTick } from "./quartzTick/QuartzTick";
 import quartzTickTimeline from "../../videos/quartz-tick/timeline.json";
 import quartzTickScript from "../../videos/quartz-tick/script.json";
+import { SaltySea } from "./saltySea/SaltySea";
+import saltySeaTimeline from "../../videos/salty-sea/timeline.json";
+import saltySeaScript from "../../videos/salty-sea/script.json";
+import { RemoteGlow } from "./remoteGlow/RemoteGlow";
+import remoteGlowTimeline from "../../videos/remote-glow/timeline.json";
+import remoteGlowScript from "../../videos/remote-glow/script.json";
 import React from "react";
 import { SelfTickle } from "./selfTickle/SelfTickle";
 import selfTickleTimeline from "../../videos/self-tickle/timeline.json";
@@ -227,4 +233,6 @@ export const VIDEOS: { id: string; component: React.FC; duration: number; timeli
   { id: "screen-yellow", component: ScreenYellow, duration: screenYellowTimeline.duration, thumb: screenYellowScript.thumb },
   { id: "static-shock", component: StaticShock, duration: staticShockTimeline.duration, thumb: staticShockScript.thumb },
   { id: "quartz-tick", component: QuartzTick, duration: quartzTickTimeline.duration, thumb: quartzTickScript.thumb },
+  { id: "salty-sea", component: SaltySea, duration: saltySeaTimeline.duration, thumb: saltySeaScript.thumb },
+  { id: "remote-glow", component: RemoteGlow, duration: remoteGlowTimeline.duration, thumb: remoteGlowScript.thumb },
 ];

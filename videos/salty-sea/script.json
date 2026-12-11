@@ -1,0 +1,221 @@
+{
+  "slug": "salty-sea",
+  "title": "Rivers Are Fresh. So Why Is the Sea Salty? | Why It Happens #19",
+  "voice": "af_heart",
+  "series": "Why It Happens",
+  "series_no": 19,
+  "format": "short",
+  "field": "science: earth and weather",
+  "simplified": "SIMPLIFIED: a cross-section of an invented coast (hill, river, lake, sea); salt is drawn as glowing grains, far larger and fewer than real dissolved ions; geological time is compressed to seconds; the jar meter is an illustration of 35 grams in a kilogram of seawater.",
+  "hook_candidates": [
+    {
+      "text": "Rivers pour fresh water in. So why is the sea salty?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 12,
+      "chosen": true,
+      "note": "a river visibly bursts into the sea on 'pour'; 10 words; answer arrives only at the evaporation line"
+    },
+    {
+      "text": "This sea gets fresh water every second. Taste it anyway.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 1,
+        "true_as_worded": 2
+      },
+      "total": 10,
+      "note": "dare format, new for the channel; question less explicit"
+    },
+    {
+      "text": "You can drink a river. You can't drink the sea.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 1,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 1
+      },
+      "total": 9,
+      "note": "you + experience; 'drink a river' is not safe advice as worded"
+    },
+    {
+      "text": "Thirty-five grams of salt in every kilo. Rivers brought none of it?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 1,
+        "question_open": 2,
+        "about_this": 1,
+        "concrete_start": 1,
+        "true_as_worded": 1
+      },
+      "total": 8,
+      "note": "two-number contradiction; misleading because rivers did bring it"
+    },
+    {
+      "text": "Rain is fresh. Rivers are fresh. Watch the sea turn salty.",
+      "scores": {
+        "under_12_words": 1,
+        "visible_event": 2,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 11,
+      "note": "something happening now; 11 words but slower to read"
+    }
+  ],
+  "beats": {
+    "drop": {
+      "line": "hook",
+      "word": "pour"
+    },
+    "hit": {
+      "line": "climax",
+      "word": "piles"
+    }
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "parts": [
+        {
+          "text": "Rivers pour fresh water in.",
+          "tts": "Rivers pour fresh water in.",
+          "speed": 1.0,
+          "pause": 0.2
+        },
+        {
+          "text": "So why is the sea salty?",
+          "speed": 0.9,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "meter",
+      "parts": [
+        {
+          "text": "Every kilo of seawater holds thirty-five grams of salt.",
+          "speed": 1.0,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "rock",
+      "parts": [
+        {
+          "text": "Rain is slightly acidic.",
+          "speed": 1.0,
+          "pause": 0.15
+        },
+        {
+          "text": "It eats rock, and rivers carry the salt away.",
+          "speed": 1.02,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "exit",
+      "parts": [
+        {
+          "text": "Give a lake an exit,",
+          "speed": 1.0,
+          "pause": 0.15
+        },
+        {
+          "text": "and the salt washes through. It stays fresh.",
+          "speed": 1.0,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "parts": [
+        {
+          "text": "But the sea has no exit.",
+          "speed": 0.95,
+          "pause": 0.3
+        },
+        {
+          "text": "The Sun lifts water off, and the salt can't follow.",
+          "tts": "The Sun lifts water off, and the salt, can't follow.",
+          "speed": 1.0,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "climax",
+      "parts": [
+        {
+          "text": "Rain falls fresh, rivers bring more salt,",
+          "tts": "Rain falls fresh, rivers bring more salt,",
+          "speed": 1.04,
+          "pause": 0.15
+        },
+        {
+          "text": "and over ages, it piles up.",
+          "tts": "and over ages, it piles up!",
+          "speed": 0.95,
+          "pause": 0.45
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "parts": [
+        {
+          "text": "Fresh water comes in.",
+          "speed": 0.92,
+          "pause": 0.3
+        },
+        {
+          "text": "Only fresh water leaves.",
+          "tts": "Only fresh water... leaves.",
+          "speed": 0.84,
+          "pause": 0
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "Average ocean salinity is about 35 parts per thousand: 'about 3.5 percent of the weight of seawater comes from the dissolved salts' (i.e. 35 g of salt per kg of seawater). NOAA National Ocean Service, 'Why is the ocean salty?' https://oceanservice.noaa.gov/facts/whysalty.html ; same figure in USGS FAQ 'Why is the ocean salty?' https://www.usgs.gov/faqs/why-ocean-salty-0",
+    "Salt comes from rocks on land: 'Rainwater that falls on land is slightly acidic, so it erodes rocks. This releases ions that are carried away to streams and rivers that eventually feed into the ocean.' Some ions are used by organisms; 'others are not removed, so their concentrations increase over time.' NOAA, same page; USGS FAQ: 'Salt in the ocean comes from rocks on land.'",
+    "Rivers stay fresh because 'Rain replenishes freshwater in rivers and streams, so they don't taste salty', while 'the water in the ocean collects all of the salt and minerals from all of the rivers that flow into it.' NOAA National Ocean Service, 'Why are rivers not salty?' https://oceanservice.noaa.gov/facts/riversnotsalty.html",
+    "Evaporation leaves salt behind: 'As water evaporates from these land-locked bodies of water, salts are left behind'; salty lakes are land-locked. Woods Hole Oceanographic Institution, 'What makes the ocean salty?' https://www.whoi.edu/ocean-learning-hub/ocean-facts/what-makes-the-ocean-salty/ . A lake with an outflowing river keeps flushing its dissolved salt downstream (the same contrast as land-locked vs open lakes); shown as an illustration.",
+    "'Over ages it piles up' describes how the sea became salty over geological time; NOAA's rivers page adds that today about the same tonnage of salt is probably deposited as sediment on the sea floor as rivers bring in, so the present ocean is roughly balanced. Not claimed that it is still getting saltier."
+  ],
+  "comment_question": "Have you ever swum in the sea and tasted the salt? Where was it?",
+  "thumb": {
+    "at": 19.5,
+    "text": [
+      "WHY IS THE",
+      "SEA SALTY?"
+    ],
+    "accent": "#5ef0d0"
+  },
+  "description": "Rivers are fresh, rain is fresh, so where does the sea's salt come from? Slightly acidic rain wears down rock and rivers carry the dissolved salt to the sea, but the only way out of the sea is evaporation, and the salt can't leave with the vapor, so over ages it built up to about 35 grams in every kilo of seawater. Simplified animation; salt grains are drawn far larger than real dissolved salt.",
+  "tags": [
+    "why is the sea salty",
+    "ocean salt",
+    "earth science",
+    "water cycle",
+    "evaporation",
+    "science explained",
+    "why it happens"
+  ]
+}

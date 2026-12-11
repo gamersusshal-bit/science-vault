@@ -1,0 +1,482 @@
+{
+ "slug": "remote-glow",
+ "fps": 30,
+ "duration": 30.754,
+ "beats": {
+  "drop": 0.894,
+  "hit": 22.726
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "This remote is flashing right now. You just can't see it.",
+   "start": 0.2,
+   "end": 3.203,
+   "words": [
+    {
+     "text": "This",
+     "start": 0.2,
+     "end": 0.431
+    },
+    {
+     "text": "remote",
+     "start": 0.431,
+     "end": 0.752
+    },
+    {
+     "text": "is",
+     "start": 0.752,
+     "end": 0.894
+    },
+    {
+     "text": "flashing",
+     "start": 0.894,
+     "end": 1.303
+    },
+    {
+     "text": "right",
+     "start": 1.303,
+     "end": 1.579
+    },
+    {
+     "text": "now.",
+     "start": 1.579,
+     "end": 1.899
+    },
+    {
+     "text": "You",
+     "start": 2.099,
+     "end": 2.278
+    },
+    {
+     "text": "just",
+     "start": 2.278,
+     "end": 2.499
+    },
+    {
+     "text": "can't",
+     "start": 2.499,
+     "end": 2.762
+    },
+    {
+     "text": "see",
+     "start": 2.762,
+     "end": 2.94
+    },
+    {
+     "text": "it.",
+     "start": 2.94,
+     "end": 3.203
+    }
+   ]
+  },
+  {
+   "id": "meter",
+   "text": "Thirty-eight thousand flashes every second. It has to be that fast.",
+   "start": 3.603,
+   "end": 7.356,
+   "words": [
+    {
+     "text": "Thirty-eight",
+     "start": 3.603,
+     "end": 4.198
+    },
+    {
+     "text": "thousand",
+     "start": 4.198,
+     "end": 4.646
+    },
+    {
+     "text": "flashes",
+     "start": 4.646,
+     "end": 5.046
+    },
+    {
+     "text": "every",
+     "start": 5.046,
+     "end": 5.348
+    },
+    {
+     "text": "second.",
+     "start": 5.348,
+     "end": 5.845
+    },
+    {
+     "text": "It",
+     "start": 6.045,
+     "end": 6.199
+    },
+    {
+     "text": "has",
+     "start": 6.199,
+     "end": 6.402
+    },
+    {
+     "text": "to",
+     "start": 6.402,
+     "end": 6.556
+    },
+    {
+     "text": "be",
+     "start": 6.556,
+     "end": 6.71
+    },
+    {
+     "text": "that",
+     "start": 6.71,
+     "end": 6.961
+    },
+    {
+     "text": "fast.",
+     "start": 6.961,
+     "end": 7.356
+    }
+   ]
+  },
+  {
+   "id": "infra",
+   "text": "Its light is infrared, just past red, where your eyes can't see.",
+   "start": 7.706,
+   "end": 11.334,
+   "words": [
+    {
+     "text": "Its",
+     "start": 7.706,
+     "end": 7.913
+    },
+    {
+     "text": "light",
+     "start": 7.913,
+     "end": 8.219
+    },
+    {
+     "text": "is",
+     "start": 8.219,
+     "end": 8.377
+    },
+    {
+     "text": "infrared,",
+     "start": 8.377,
+     "end": 8.978
+    },
+    {
+     "text": "just",
+     "start": 9.128,
+     "end": 9.369
+    },
+    {
+     "text": "past",
+     "start": 9.369,
+     "end": 9.61
+    },
+    {
+     "text": "red,",
+     "start": 9.61,
+     "end": 9.943
+    },
+    {
+     "text": "where",
+     "start": 9.943,
+     "end": 10.231
+    },
+    {
+     "text": "your",
+     "start": 10.231,
+     "end": 10.472
+    },
+    {
+     "text": "eyes",
+     "start": 10.472,
+     "end": 10.713
+    },
+    {
+     "text": "can't",
+     "start": 10.713,
+     "end": 11.0
+    },
+    {
+     "text": "see.",
+     "start": 11.0,
+     "end": 11.334
+    }
+   ]
+  },
+  {
+   "id": "camera",
+   "text": "But a camera's silicon sensor catches some, so on screen, it glows.",
+   "start": 11.684,
+   "end": 15.334,
+   "words": [
+    {
+     "text": "But",
+     "start": 11.684,
+     "end": 11.874
+    },
+    {
+     "text": "a",
+     "start": 11.874,
+     "end": 11.974
+    },
+    {
+     "text": "camera's",
+     "start": 11.974,
+     "end": 12.391
+    },
+    {
+     "text": "silicon",
+     "start": 12.391,
+     "end": 12.762
+    },
+    {
+     "text": "sensor",
+     "start": 12.762,
+     "end": 13.088
+    },
+    {
+     "text": "catches",
+     "start": 13.088,
+     "end": 13.46
+    },
+    {
+     "text": "some,",
+     "start": 13.46,
+     "end": 13.831
+    },
+    {
+     "text": "so",
+     "start": 13.981,
+     "end": 14.131
+    },
+    {
+     "text": "on",
+     "start": 14.131,
+     "end": 14.28
+    },
+    {
+     "text": "screen,",
+     "start": 14.28,
+     "end": 14.756
+    },
+    {
+     "text": "it",
+     "start": 14.756,
+     "end": 14.905
+    },
+    {
+     "text": "glows.",
+     "start": 14.905,
+     "end": 15.334
+    }
+   ]
+  },
+  {
+   "id": "sun",
+   "text": "The problem? Sunlight and lamps give off infrared too. A steady glow would drown.",
+   "start": 15.734,
+   "end": 20.661,
+   "words": [
+    {
+     "text": "The",
+     "start": 15.734,
+     "end": 15.936
+    },
+    {
+     "text": "problem?",
+     "start": 15.936,
+     "end": 16.475
+    },
+    {
+     "text": "Sunlight",
+     "start": 16.725,
+     "end": 17.205
+    },
+    {
+     "text": "and",
+     "start": 17.205,
+     "end": 17.424
+    },
+    {
+     "text": "lamps",
+     "start": 17.424,
+     "end": 17.748
+    },
+    {
+     "text": "give",
+     "start": 17.748,
+     "end": 18.019
+    },
+    {
+     "text": "off",
+     "start": 18.019,
+     "end": 18.239
+    },
+    {
+     "text": "infrared",
+     "start": 18.239,
+     "end": 18.719
+    },
+    {
+     "text": "too.",
+     "start": 18.719,
+     "end": 19.095
+    },
+    {
+     "text": "A",
+     "start": 19.095,
+     "end": 19.21
+    },
+    {
+     "text": "steady",
+     "start": 19.21,
+     "end": 19.586
+    },
+    {
+     "text": "glow",
+     "start": 19.586,
+     "end": 19.857
+    },
+    {
+     "text": "would",
+     "start": 19.857,
+     "end": 20.181
+    },
+    {
+     "text": "drown.",
+     "start": 20.181,
+     "end": 20.661
+    }
+   ]
+  },
+  {
+   "id": "beat",
+   "text": "So the remote flickers at one exact rhythm, and the TV listens only for that beat.",
+   "start": 21.011,
+   "end": 25.565,
+   "words": [
+    {
+     "text": "So",
+     "start": 21.011,
+     "end": 21.158
+    },
+    {
+     "text": "the",
+     "start": 21.158,
+     "end": 21.35
+    },
+    {
+     "text": "remote",
+     "start": 21.35,
+     "end": 21.68
+    },
+    {
+     "text": "flickers",
+     "start": 21.68,
+     "end": 22.102
+    },
+    {
+     "text": "at",
+     "start": 22.102,
+     "end": 22.249
+    },
+    {
+     "text": "one",
+     "start": 22.249,
+     "end": 22.441
+    },
+    {
+     "text": "exact",
+     "start": 22.441,
+     "end": 22.726
+    },
+    {
+     "text": "rhythm,",
+     "start": 22.726,
+     "end": 23.193
+    },
+    {
+     "text": "and",
+     "start": 23.343,
+     "end": 23.562
+    },
+    {
+     "text": "the",
+     "start": 23.562,
+     "end": 23.781
+    },
+    {
+     "text": "TV",
+     "start": 23.781,
+     "end": 23.948
+    },
+    {
+     "text": "listens",
+     "start": 23.948,
+     "end": 24.376
+    },
+    {
+     "text": "only",
+     "start": 24.376,
+     "end": 24.647
+    },
+    {
+     "text": "for",
+     "start": 24.647,
+     "end": 24.866
+    },
+    {
+     "text": "that",
+     "start": 24.866,
+     "end": 25.138
+    },
+    {
+     "text": "beat.",
+     "start": 25.138,
+     "end": 25.565
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "Your eyes miss it. Your camera doesn't.",
+   "start": 26.015,
+   "end": 28.954,
+   "words": [
+    {
+     "text": "Your",
+     "start": 26.015,
+     "end": 26.269
+    },
+    {
+     "text": "eyes",
+     "start": 26.269,
+     "end": 26.523
+    },
+    {
+     "text": "miss",
+     "start": 26.523,
+     "end": 26.777
+    },
+    {
+     "text": "it.",
+     "start": 26.777,
+     "end": 27.079
+    },
+    {
+     "text": "Your",
+     "start": 27.379,
+     "end": 27.726
+    },
+    {
+     "text": "camera",
+     "start": 27.726,
+     "end": 28.207
+    },
+    {
+     "text": "doesn't.",
+     "start": 28.207,
+     "end": 28.954
+    }
+   ]
+  }
+ ]
+}
