@@ -142,7 +142,7 @@
     },
     {
      "id": "L0TDYoAHhh0",
-     "title": "Why You Still Feel Like You’re Spinning After You Stop?  #ear #humanbody #humanity #biology #science",
+     "title": "Why You Still Feel Like You\u2019re Spinning After You Stop?  #ear #humanbody #humanity #biology #science",
      "published": "Nov 17, 2026",
      "duration_s": 35,
      "views": 1205,
@@ -3466,6 +3466,80 @@
     "dFuyPDYibfs": "mouse-camera"
    },
    "note": "Analytics lag: self-tickle (fxzaYPvr6DU) and screen-yellow (TaGM2OG7sjs) have no rows yet. charge-crawl shows only 12 views after 3 days and cat-flip 283: both well under the usual ~1,100-1,250 first batch."
+  },
+  {
+   "date": "2026-12-11",
+   "source": "composio: YOUTUBE_QUERY_ANALYTICS only (per-video 2026-11-13..12-10; channel totals 2026-01-01..12-10). vidiq_user_channels not exposed and Data API reads skipped to save quota, so no subscriber total.",
+   "channel_totals_analytics_2026-01-01_to_12-10": {
+    "views": 55070,
+    "subscribersGained": 41,
+    "subscribersLost": 15,
+    "net_subscribers": 26
+   },
+   "change_since_2026-12-10": {
+    "views": 1651,
+    "net_subscribers": 3
+   },
+   "recent_shorts_columns": [
+    "video",
+    "views",
+    "averageViewDuration",
+    "averageViewPercentage",
+    "subscribersGained"
+   ],
+   "recent_shorts": [
+    [
+     "U7ACu63Nc3I",
+     708,
+     21,
+     71.32,
+     2
+    ],
+    [
+     "XDxlHL0ctAk",
+     12,
+     21,
+     65.43,
+     0
+    ],
+    [
+     "50_b4R21cik",
+     1190,
+     25,
+     82.74,
+     1
+    ],
+    [
+     "LPq9v9fyKSw",
+     1194,
+     18,
+     57.99,
+     1
+    ],
+    [
+     "aA3kQUM0A-c",
+     1109,
+     17,
+     58.99,
+     2
+    ],
+    [
+     "dFuyPDYibfs",
+     1264,
+     19,
+     60.62,
+     1
+    ]
+   ],
+   "mapped_to_log": {
+    "U7ACu63Nc3I": "cat-flip",
+    "XDxlHL0ctAk": "charge-crawl",
+    "50_b4R21cik": "leap-day",
+    "LPq9v9fyKSw": "microwave-plate",
+    "aA3kQUM0A-c": "onion-tears",
+    "dFuyPDYibfs": "mouse-camera"
+   },
+   "note": "self-tickle, screen-yellow, static-shock and quartz-tick have no rows yet (analytics lag, or very few views). charge-crawl still only 12 views after 4 days."
   }
  ]
 }
