@@ -1139,7 +1139,7 @@
    "voice": "af_heart",
    "fizz": false,
    "category_id": 28,
-   "status": "ready_quota_wait",
+   "status": "published",
    "revision": null,
    "upload_via": "composio",
    "viral_evidence": "none: vidIQ research/posting tools not exposed in this run; picked by field rotation (last two: physics, engineering of everyday tech)",
@@ -1151,7 +1151,11 @@
    "duration_s": 31.0,
    "hero_visual": "dusk teal sky / aqua salt glow / brown strata: cross-section of an invented coast with a hill, a river through a lake, and a deep sea; river pours in on the hook; jar meter shows 35 g per kg then rewinds to a fresh sea; acidic rain cracks the rock and glowing salt grains ride the river; lake with an exit stays fresh while grains pass through; dashed NO EXIT walls round the sea; sun lifts vapor while salt grains bounce back; AGES PASS day-night flicker, sea turns teal, jar hits 35 g",
    "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/salty-sea.mp4",
-   "note": "Passed the gates (31.0 s, -14.3 LUFS, PASS, motion OK) after one fix round (composition moved down and sea deepened, label overlaps fixed, sun moved off the jar, payoff panel lowered). Hook is 3.28 s. Upload refused 2026-12-11 04:25 UTC: 'Video Uploads per day' quota exceeded; retry after 08:00 UTC."
+   "note": "Passed the gates (31.0 s, -14.3 LUFS, PASS, motion OK) after one fix round (composition moved down and sea deepened, label overlaps fixed, sun moved off the jar, payoff panel lowered). Hook is 3.28 s. Upload refused 2026-12-11 04:25 UTC: 'Video Uploads per day' quota exceeded; retry after 08:00 UTC. Retried after the quota reset: uploaded public at 2026-12-11T08:04:01Z (late, 13:34 India time, because of the quota); response confirmed privacyStatus public.",
+   "published_at": "2026-12-11T08:04:01Z",
+   "postId": "VRRsZlrKB6k",
+   "url": "https://www.youtube.com/shorts/VRRsZlrKB6k",
+   "thumbnail": "accepted: YOUTUBE_UPDATE_THUMBNAIL succeeded right after the upload"
   },
   {
    "date": "2026-12-11",
@@ -1159,7 +1163,7 @@
    "voice": "af_heart",
    "fizz": false,
    "category_id": 28,
-   "status": "ready_quota_wait",
+   "status": "published",
    "revision": null,
    "upload_via": "composio",
    "viral_evidence": "none: vidIQ research/posting tools not exposed in this run; picked by field rotation (last two: physics, engineering of everyday tech)",
@@ -1171,7 +1175,11 @@
    "duration_s": 30.8,
    "hero_visual": "plum night room / infrared magenta / lamp amber: invented TV, remote and phone; thumb presses the remote, eyes see nothing while the phone viewfinder shows the LED blazing; 38,000 flashes counter with pulse train; spectrum bar slides to reveal infrared past red; phone zooms into a silicon pixel grid lit by magenta photons; sun window and lamp flood the receiver with infrared, steady beam DROWNED OUT; remote switches to bursts, TV turns on; STEADY GLOW x / THE RHYTHM tick filter lanes",
    "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/remote-glow.mp4",
-   "note": "Passed the gates (30.8 s, -14.1 LUFS, PASS, motion OK) after one fix round (phone moved clear of the panels, camera push and receiver haze added to the 17-20 s stretch, DROWNED OUT boxed, labels moved). Hook is 3.0 s. Upload refused 2026-12-11 04:25 UTC: 'Video Uploads per day' quota exceeded; retry after 08:00 UTC."
+   "note": "Passed the gates (30.8 s, -14.1 LUFS, PASS, motion OK) after one fix round (phone moved clear of the panels, camera push and receiver haze added to the 17-20 s stretch, DROWNED OUT boxed, labels moved). Hook is 3.0 s. Upload refused 2026-12-11 04:25 UTC: 'Video Uploads per day' quota exceeded; retry after 08:00 UTC. Retried after the quota reset: uploaded public at 2026-12-11T08:04:13Z (late, 13:34 India time, because of the quota); response confirmed privacyStatus public.",
+   "published_at": "2026-12-11T08:04:13Z",
+   "postId": "_GMomuylTTM",
+   "url": "https://www.youtube.com/shorts/_GMomuylTTM",
+   "thumbnail": "accepted: YOUTUBE_UPDATE_THUMBNAIL succeeded right after the upload"
   }
  ]
 }
