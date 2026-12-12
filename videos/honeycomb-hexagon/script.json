@@ -1,0 +1,228 @@
+{
+  "slug": "honeycomb-hexagon",
+  "title": "Bees Can't Do Geometry. So Why Only Hexagons? | Why It Happens #20",
+  "voice": "af_heart",
+  "series": "Why It Happens",
+  "series_no": 20,
+  "format": "short",
+  "field": "science: mathematics of nature",
+  "simplified": "SIMPLIFIED: a flat slice through an invented comb; real cells are 3-D with angled bases, and the animation does not show how bees physically shape the wax. Wall lengths compare shapes of equal area.",
+  "hook_candidates": [
+    {
+      "text": "Bees can't do geometry. So why only hexagons?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 12,
+      "chosen": true,
+      "note": "8 words; cells snap into hexagons in the first second; answer (least wax) lands in the climax"
+    },
+    {
+      "text": "Watch these bars. The shape with the least wax wins.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 1,
+        "true_as_worded": 2
+      },
+      "total": 10,
+      "note": "dare format; gives away the rule"
+    },
+    {
+      "text": "You've seen honeycomb. Ever wonder why it's never squares?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 1,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 1,
+        "true_as_worded": 2
+      },
+      "total": 10,
+      "note": "you + experience; weaker event"
+    },
+    {
+      "text": "This shape took mathematicians two thousand years to prove. Bees found it first.",
+      "scores": {
+        "under_12_words": 0,
+        "visible_event": 1,
+        "question_open": 1,
+        "about_this": 1,
+        "concrete_start": 1,
+        "true_as_worded": 1
+      },
+      "total": 5,
+      "note": "too long; 'found' implies intent"
+    },
+    {
+      "text": "Circles, squares, triangles, hexagons. Only one saves honey.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 1,
+        "about_this": 1,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 10,
+      "note": "list hook; answer guessable"
+    }
+  ],
+  "beats": {
+    "drop": {
+      "line": "hook",
+      "word": "geometry"
+    },
+    "hit": {
+      "line": "climax",
+      "word": "less"
+    }
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "parts": [
+        {
+          "text": "Bees can't do geometry.",
+          "speed": 1.0,
+          "pause": 0.25
+        },
+        {
+          "text": "So why only hexagons?",
+          "speed": 0.92,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "meter",
+      "parts": [
+        {
+          "text": "The least wall wins.",
+          "speed": 0.95,
+          "pause": 0.25
+        },
+        {
+          "text": "Every wall costs wax, and wax costs honey.",
+          "speed": 1.02,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "circles",
+      "parts": [
+        {
+          "text": "Try circles first.",
+          "speed": 1.0,
+          "pause": 0.15
+        },
+        {
+          "text": "Snug walls, but look at the wasted gaps.",
+          "speed": 0.98,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "squares",
+      "parts": [
+        {
+          "text": "Squares and triangles leave no gaps,",
+          "speed": 1.02,
+          "pause": 0.15
+        },
+        {
+          "text": "but they burn more wax.",
+          "speed": 0.95,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "parts": [
+        {
+          "text": "But here's the strange part.",
+          "speed": 0.95,
+          "pause": 0.35
+        },
+        {
+          "text": "No shape beats the hexagon.",
+          "speed": 0.95,
+          "pause": 0.2
+        },
+        {
+          "text": "It took until nineteen ninety-nine to prove it.",
+          "speed": 1.02,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "climax",
+      "parts": [
+        {
+          "text": "Same honey,",
+          "tts": "Same honey,",
+          "speed": 0.98,
+          "pause": 0.15
+        },
+        {
+          "text": "about seven percent less wax than squares.",
+          "tts": "about seven percent less wax than squares!",
+          "speed": 0.98,
+          "pause": 0.45
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "parts": [
+        {
+          "text": "The bees never did the math.",
+          "speed": 0.92,
+          "pause": 0.3
+        },
+        {
+          "text": "Saving wax did it for them.",
+          "tts": "Saving wax... did it for them.",
+          "speed": 0.85,
+          "pause": 0
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "Honeycomb theorem: any partition of the plane into regions of equal area has perimeter at least that of the regular hexagonal honeycomb tiling; first general proof by Thomas C. Hales, 'The Honeycomb Conjecture', arXiv math/9906042, submitted 8 June 1999; Discrete & Computational Geometry 25 (2001) 1-22, doi:10.1007/s004540010071. Pappus discussed the problem in antiquity (same abstract).",
+    "Wall per cell at equal area (computed, standard geometry): for area 1, square perimeter 4.000, regular hexagon perimeter 2*sqrt(2*sqrt(3)) = 3.722 (7.0% less than the square), equilateral triangle 4.559, circle 3.545 but circles leave gaps (about 9.3% of the area when packed hexagonally, since packing density is pi/(2*sqrt(3)) = 0.9069). Because each wall is shared by two neighbours, the wall-per-honey ratio between tilings equals the perimeter ratio.",
+    "Bees make wax from honey: wax is secreted by four pairs of glands on the worker's abdomen 'only at relatively high temperatures and after a large intake of honey or nectar'. Bee Health, Cooperative Extension (extension.org) https://bee-health.extension.org/?p=803",
+    "That comb shape reflects economy of wax is the classic natural-selection explanation (Darwin, On the Origin of Species, 1859, ch. 7/8 on the cell-making instinct of the hive bee); the video makes no claim about how bees physically form the shape, which is still studied."
+  ],
+  "comment_question": "Where else have you spotted hexagons in nature?",
+  "thumb": {
+    "at": 19.3,
+    "text": [
+      "WHY ONLY",
+      "HEXAGONS?"
+    ],
+    "accent": "#ffc23d"
+  },
+  "description": "Why It Happens #20. Every wall in a honeycomb is made of wax, and bees make wax by eating honey, so the cell shape that stores the most honey for the least wall wins. Circles leave gaps, squares and triangles waste wall, and in 1999 Thomas Hales proved that no way of dividing a flat surface into equal cells beats the hexagon, which uses about 7% less wall than squares. Simplified animation of a flat slice through the comb.",
+  "tags": [
+    "honeycomb",
+    "why hexagons",
+    "bees",
+    "honeycomb conjecture",
+    "math in nature",
+    "why it happens",
+    "science explained"
+  ]
+}

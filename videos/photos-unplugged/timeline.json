@@ -1,0 +1,497 @@
+{
+ "slug": "photos-unplugged",
+ "fps": 30,
+ "duration": 33.216,
+ "beats": {
+  "drop": 0.2,
+  "hit": 24.809
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Unplug this drive for a year. Why are your photos still there?",
+   "start": 0.2,
+   "end": 3.51,
+   "words": [
+    {
+     "text": "Unplug",
+     "start": 0.2,
+     "end": 0.537
+    },
+    {
+     "text": "this",
+     "start": 0.537,
+     "end": 0.78
+    },
+    {
+     "text": "drive",
+     "start": 0.78,
+     "end": 1.07
+    },
+    {
+     "text": "for",
+     "start": 1.07,
+     "end": 1.266
+    },
+    {
+     "text": "a",
+     "start": 1.266,
+     "end": 1.369
+    },
+    {
+     "text": "year.",
+     "start": 1.369,
+     "end": 1.753
+    },
+    {
+     "text": "Why",
+     "start": 1.953,
+     "end": 2.133
+    },
+    {
+     "text": "are",
+     "start": 2.133,
+     "end": 2.314
+    },
+    {
+     "text": "your",
+     "start": 2.314,
+     "end": 2.538
+    },
+    {
+     "text": "photos",
+     "start": 2.538,
+     "end": 2.847
+    },
+    {
+     "text": "still",
+     "start": 2.847,
+     "end": 3.114
+    },
+    {
+     "text": "there?",
+     "start": 3.114,
+     "end": 3.51
+    }
+   ]
+  },
+  {
+   "id": "meter",
+   "text": "No power. Each bit is a tiny pile of electrons, locked in a cage.",
+   "start": 3.91,
+   "end": 8.302,
+   "words": [
+    {
+     "text": "No",
+     "start": 3.91,
+     "end": 4.12
+    },
+    {
+     "text": "power.",
+     "start": 4.12,
+     "end": 4.726
+    },
+    {
+     "text": "Each",
+     "start": 4.926,
+     "end": 5.207
+    },
+    {
+     "text": "bit",
+     "start": 5.207,
+     "end": 5.434
+    },
+    {
+     "text": "is",
+     "start": 5.434,
+     "end": 5.608
+    },
+    {
+     "text": "a",
+     "start": 5.608,
+     "end": 5.727
+    },
+    {
+     "text": "tiny",
+     "start": 5.727,
+     "end": 6.008
+    },
+    {
+     "text": "pile",
+     "start": 6.008,
+     "end": 6.289
+    },
+    {
+     "text": "of",
+     "start": 6.289,
+     "end": 6.462
+    },
+    {
+     "text": "electrons,",
+     "start": 6.462,
+     "end": 7.176
+    },
+    {
+     "text": "locked",
+     "start": 7.176,
+     "end": 7.566
+    },
+    {
+     "text": "in",
+     "start": 7.566,
+     "end": 7.739
+    },
+    {
+     "text": "a",
+     "start": 7.739,
+     "end": 7.858
+    },
+    {
+     "text": "cage.",
+     "start": 7.858,
+     "end": 8.302
+    }
+   ]
+  },
+  {
+   "id": "leak",
+   "text": "Thin the cage walls, and they leak away. The photo fades.",
+   "start": 8.702,
+   "end": 12.092,
+   "words": [
+    {
+     "text": "Thin",
+     "start": 8.702,
+     "end": 8.951
+    },
+    {
+     "text": "the",
+     "start": 8.951,
+     "end": 9.152
+    },
+    {
+     "text": "cage",
+     "start": 9.152,
+     "end": 9.401
+    },
+    {
+     "text": "walls,",
+     "start": 9.401,
+     "end": 9.842
+    },
+    {
+     "text": "and",
+     "start": 9.992,
+     "end": 10.2
+    },
+    {
+     "text": "they",
+     "start": 10.2,
+     "end": 10.458
+    },
+    {
+     "text": "leak",
+     "start": 10.458,
+     "end": 10.715
+    },
+    {
+     "text": "away.",
+     "start": 10.715,
+     "end": 11.121
+    },
+    {
+     "text": "The",
+     "start": 11.121,
+     "end": 11.329
+    },
+    {
+     "text": "photo",
+     "start": 11.329,
+     "end": 11.636
+    },
+    {
+     "text": "fades.",
+     "start": 11.636,
+     "end": 12.092
+    }
+   ]
+  },
+  {
+   "id": "write",
+   "text": "To save, a voltage kick throws electrons through the wall, onto an island touching nothing.",
+   "start": 12.492,
+   "end": 17.609,
+   "words": [
+    {
+     "text": "To",
+     "start": 12.492,
+     "end": 12.651
+    },
+    {
+     "text": "save,",
+     "start": 12.651,
+     "end": 13.059
+    },
+    {
+     "text": "a",
+     "start": 13.059,
+     "end": 13.169
+    },
+    {
+     "text": "voltage",
+     "start": 13.169,
+     "end": 13.577
+    },
+    {
+     "text": "kick",
+     "start": 13.577,
+     "end": 13.836
+    },
+    {
+     "text": "throws",
+     "start": 13.836,
+     "end": 14.194
+    },
+    {
+     "text": "electrons",
+     "start": 14.194,
+     "end": 14.702
+    },
+    {
+     "text": "through",
+     "start": 14.702,
+     "end": 15.111
+    },
+    {
+     "text": "the",
+     "start": 15.111,
+     "end": 15.32
+    },
+    {
+     "text": "wall,",
+     "start": 15.32,
+     "end": 15.728
+    },
+    {
+     "text": "onto",
+     "start": 15.848,
+     "end": 16.102
+    },
+    {
+     "text": "an",
+     "start": 16.102,
+     "end": 16.259
+    },
+    {
+     "text": "island",
+     "start": 16.259,
+     "end": 16.611
+    },
+    {
+     "text": "touching",
+     "start": 16.611,
+     "end": 17.061
+    },
+    {
+     "text": "nothing.",
+     "start": 17.061,
+     "end": 17.609
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "text": "But here's the strange part. Reading never opens the cage. The trapped charge just blocks the current below.",
+   "start": 18.009,
+   "end": 24.1,
+   "words": [
+    {
+     "text": "But",
+     "start": 18.009,
+     "end": 18.199
+    },
+    {
+     "text": "here's",
+     "start": 18.199,
+     "end": 18.524
+    },
+    {
+     "text": "the",
+     "start": 18.524,
+     "end": 18.713
+    },
+    {
+     "text": "strange",
+     "start": 18.713,
+     "end": 19.083
+    },
+    {
+     "text": "part.",
+     "start": 19.083,
+     "end": 19.453
+    },
+    {
+     "text": "Reading",
+     "start": 19.803,
+     "end": 20.252
+    },
+    {
+     "text": "never",
+     "start": 20.252,
+     "end": 20.592
+    },
+    {
+     "text": "opens",
+     "start": 20.592,
+     "end": 20.932
+    },
+    {
+     "text": "the",
+     "start": 20.932,
+     "end": 21.162
+    },
+    {
+     "text": "cage.",
+     "start": 21.162,
+     "end": 21.611
+    },
+    {
+     "text": "The",
+     "start": 21.761,
+     "end": 21.944
+    },
+    {
+     "text": "trapped",
+     "start": 21.944,
+     "end": 22.302
+    },
+    {
+     "text": "charge",
+     "start": 22.302,
+     "end": 22.616
+    },
+    {
+     "text": "just",
+     "start": 22.616,
+     "end": 22.843
+    },
+    {
+     "text": "blocks",
+     "start": 22.843,
+     "end": 23.157
+    },
+    {
+     "text": "the",
+     "start": 23.157,
+     "end": 23.341
+    },
+    {
+     "text": "current",
+     "start": 23.341,
+     "end": 23.699
+    },
+    {
+     "text": "below.",
+     "start": 23.699,
+     "end": 24.1
+    }
+   ]
+  },
+  {
+   "id": "climax",
+   "text": "Stack billions of caged islands, and that's your phone's storage.",
+   "start": 24.5,
+   "end": 27.825,
+   "words": [
+    {
+     "text": "Stack",
+     "start": 24.5,
+     "end": 24.809
+    },
+    {
+     "text": "billions",
+     "start": 24.809,
+     "end": 25.268
+    },
+    {
+     "text": "of",
+     "start": 25.268,
+     "end": 25.428
+    },
+    {
+     "text": "caged",
+     "start": 25.428,
+     "end": 25.737
+    },
+    {
+     "text": "islands,",
+     "start": 25.737,
+     "end": 26.296
+    },
+    {
+     "text": "and",
+     "start": 26.446,
+     "end": 26.606
+    },
+    {
+     "text": "that's",
+     "start": 26.606,
+     "end": 26.882
+    },
+    {
+     "text": "your",
+     "start": 26.882,
+     "end": 27.081
+    },
+    {
+     "text": "phone's",
+     "start": 27.081,
+     "end": 27.396
+    },
+    {
+     "text": "storage.",
+     "start": 27.396,
+     "end": 27.825
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "Your photos aren't powered. They're trapped.",
+   "start": 28.275,
+   "end": 31.416,
+   "words": [
+    {
+     "text": "Your",
+     "start": 28.275,
+     "end": 28.525
+    },
+    {
+     "text": "photos",
+     "start": 28.525,
+     "end": 28.871
+    },
+    {
+     "text": "aren't",
+     "start": 28.871,
+     "end": 29.217
+    },
+    {
+     "text": "powered.",
+     "start": 29.217,
+     "end": 29.755
+    },
+    {
+     "text": "They're",
+     "start": 30.055,
+     "end": 30.63
+    },
+    {
+     "text": "trapped.",
+     "start": 30.63,
+     "end": 31.416
+    }
+   ]
+  }
+ ]
+}

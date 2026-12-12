@@ -1,3 +1,9 @@
+import { PhotosUnplugged } from "./photosUnplugged/PhotosUnplugged";
+import photosUnpluggedTimeline from "../../videos/photos-unplugged/timeline.json";
+import photosUnpluggedScript from "../../videos/photos-unplugged/script.json";
+import { HoneycombHexagon } from "./honeycombHexagon/HoneycombHexagon";
+import honeycombHexagonTimeline from "../../videos/honeycomb-hexagon/timeline.json";
+import honeycombHexagonScript from "../../videos/honeycomb-hexagon/script.json";
 import { StaticShock } from "./staticShock/StaticShock";
 import staticShockTimeline from "../../videos/static-shock/timeline.json";
 import staticShockScript from "../../videos/static-shock/script.json";
@@ -235,4 +241,6 @@ export const VIDEOS: { id: string; component: React.FC; duration: number; timeli
   { id: "quartz-tick", component: QuartzTick, duration: quartzTickTimeline.duration, thumb: quartzTickScript.thumb },
   { id: "salty-sea", component: SaltySea, duration: saltySeaTimeline.duration, thumb: saltySeaScript.thumb },
   { id: "remote-glow", component: RemoteGlow, duration: remoteGlowTimeline.duration, thumb: remoteGlowScript.thumb },
+  { id: "honeycomb-hexagon", component: HoneycombHexagon, duration: honeycombHexagonTimeline.duration, thumb: honeycombHexagonScript.thumb },
+  { id: "photos-unplugged", component: PhotosUnplugged, duration: photosUnpluggedTimeline.duration, thumb: photosUnpluggedScript.thumb },
 ];

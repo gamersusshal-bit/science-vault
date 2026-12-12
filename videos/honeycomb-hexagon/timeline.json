@@ -1,0 +1,472 @@
+{
+ "slug": "honeycomb-hexagon",
+ "fps": 30,
+ "duration": 32.046,
+ "beats": {
+  "drop": 0.926,
+  "hit": 24.752
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Bees can't do geometry. So why only hexagons?",
+   "start": 0.2,
+   "end": 3.281,
+   "words": [
+    {
+     "text": "Bees",
+     "start": 0.2,
+     "end": 0.459
+    },
+    {
+     "text": "can't",
+     "start": 0.459,
+     "end": 0.767
+    },
+    {
+     "text": "do",
+     "start": 0.767,
+     "end": 0.926
+    },
+    {
+     "text": "geometry.",
+     "start": 0.926,
+     "end": 1.532
+    },
+    {
+     "text": "So",
+     "start": 1.782,
+     "end": 1.976
+    },
+    {
+     "text": "why",
+     "start": 1.976,
+     "end": 2.23
+    },
+    {
+     "text": "only",
+     "start": 2.23,
+     "end": 2.544
+    },
+    {
+     "text": "hexagons?",
+     "start": 2.544,
+     "end": 3.281
+    }
+   ]
+  },
+  {
+   "id": "meter",
+   "text": "The least wall wins. Every wall costs wax, and wax costs honey.",
+   "start": 3.681,
+   "end": 7.701,
+   "words": [
+    {
+     "text": "The",
+     "start": 3.681,
+     "end": 3.885
+    },
+    {
+     "text": "least",
+     "start": 3.885,
+     "end": 4.187
+    },
+    {
+     "text": "wall",
+     "start": 4.187,
+     "end": 4.44
+    },
+    {
+     "text": "wins.",
+     "start": 4.44,
+     "end": 4.839
+    },
+    {
+     "text": "Every",
+     "start": 5.089,
+     "end": 5.422
+    },
+    {
+     "text": "wall",
+     "start": 5.422,
+     "end": 5.702
+    },
+    {
+     "text": "costs",
+     "start": 5.702,
+     "end": 6.035
+    },
+    {
+     "text": "wax,",
+     "start": 6.035,
+     "end": 6.422
+    },
+    {
+     "text": "and",
+     "start": 6.422,
+     "end": 6.648
+    },
+    {
+     "text": "wax",
+     "start": 6.648,
+     "end": 6.873
+    },
+    {
+     "text": "costs",
+     "start": 6.873,
+     "end": 7.206
+    },
+    {
+     "text": "honey.",
+     "start": 7.206,
+     "end": 7.701
+    }
+   ]
+  },
+  {
+   "id": "circles",
+   "text": "Try circles first. Snug walls, but look at the wasted gaps.",
+   "start": 8.101,
+   "end": 11.678,
+   "words": [
+    {
+     "text": "Try",
+     "start": 8.101,
+     "end": 8.326
+    },
+    {
+     "text": "circles",
+     "start": 8.326,
+     "end": 8.766
+    },
+    {
+     "text": "first.",
+     "start": 8.766,
+     "end": 9.259
+    },
+    {
+     "text": "Snug",
+     "start": 9.409,
+     "end": 9.662
+    },
+    {
+     "text": "walls,",
+     "start": 9.662,
+     "end": 10.11
+    },
+    {
+     "text": "but",
+     "start": 10.11,
+     "end": 10.315
+    },
+    {
+     "text": "look",
+     "start": 10.315,
+     "end": 10.568
+    },
+    {
+     "text": "at",
+     "start": 10.568,
+     "end": 10.724
+    },
+    {
+     "text": "the",
+     "start": 10.724,
+     "end": 10.928
+    },
+    {
+     "text": "wasted",
+     "start": 10.928,
+     "end": 11.279
+    },
+    {
+     "text": "gaps.",
+     "start": 11.279,
+     "end": 11.678
+    }
+   ]
+  },
+  {
+   "id": "squares",
+   "text": "Squares and triangles leave no gaps, but they burn more wax.",
+   "start": 12.078,
+   "end": 15.704,
+   "words": [
+    {
+     "text": "Squares",
+     "start": 12.078,
+     "end": 12.517
+    },
+    {
+     "text": "and",
+     "start": 12.517,
+     "end": 12.741
+    },
+    {
+     "text": "triangles",
+     "start": 12.741,
+     "end": 13.287
+    },
+    {
+     "text": "leave",
+     "start": 13.287,
+     "end": 13.619
+    },
+    {
+     "text": "no",
+     "start": 13.619,
+     "end": 13.79
+    },
+    {
+     "text": "gaps,",
+     "start": 13.79,
+     "end": 14.229
+    },
+    {
+     "text": "but",
+     "start": 14.379,
+     "end": 14.585
+    },
+    {
+     "text": "they",
+     "start": 14.585,
+     "end": 14.84
+    },
+    {
+     "text": "burn",
+     "start": 14.84,
+     "end": 15.095
+    },
+    {
+     "text": "more",
+     "start": 15.095,
+     "end": 15.351
+    },
+    {
+     "text": "wax.",
+     "start": 15.351,
+     "end": 15.704
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "text": "But here's the strange part. No shape beats the hexagon. It took until nineteen ninety-nine to prove it.",
+   "start": 16.104,
+   "end": 22.456,
+   "words": [
+    {
+     "text": "But",
+     "start": 16.104,
+     "end": 16.294
+    },
+    {
+     "text": "here's",
+     "start": 16.294,
+     "end": 16.619
+    },
+    {
+     "text": "the",
+     "start": 16.619,
+     "end": 16.808
+    },
+    {
+     "text": "strange",
+     "start": 16.808,
+     "end": 17.178
+    },
+    {
+     "text": "part.",
+     "start": 17.178,
+     "end": 17.548
+    },
+    {
+     "text": "No",
+     "start": 17.898,
+     "end": 18.069
+    },
+    {
+     "text": "shape",
+     "start": 18.069,
+     "end": 18.4
+    },
+    {
+     "text": "beats",
+     "start": 18.4,
+     "end": 18.732
+    },
+    {
+     "text": "the",
+     "start": 18.732,
+     "end": 18.956
+    },
+    {
+     "text": "hexagon.",
+     "start": 18.956,
+     "end": 19.554
+    },
+    {
+     "text": "It",
+     "start": 19.754,
+     "end": 19.925
+    },
+    {
+     "text": "took",
+     "start": 19.925,
+     "end": 20.203
+    },
+    {
+     "text": "until",
+     "start": 20.203,
+     "end": 20.534
+    },
+    {
+     "text": "nineteen",
+     "start": 20.534,
+     "end": 21.025
+    },
+    {
+     "text": "ninety-nine",
+     "start": 21.025,
+     "end": 21.623
+    },
+    {
+     "text": "to",
+     "start": 21.623,
+     "end": 21.794
+    },
+    {
+     "text": "prove",
+     "start": 21.794,
+     "end": 22.125
+    },
+    {
+     "text": "it.",
+     "start": 22.125,
+     "end": 22.456
+    }
+   ]
+  },
+  {
+   "id": "climax",
+   "text": "Same honey, about seven percent less wax than squares.",
+   "start": 22.856,
+   "end": 26.001,
+   "words": [
+    {
+     "text": "Same",
+     "start": 22.856,
+     "end": 23.126
+    },
+    {
+     "text": "honey,",
+     "start": 23.126,
+     "end": 23.604
+    },
+    {
+     "text": "about",
+     "start": 23.754,
+     "end": 24.054
+    },
+    {
+     "text": "seven",
+     "start": 24.054,
+     "end": 24.355
+    },
+    {
+     "text": "percent",
+     "start": 24.355,
+     "end": 24.752
+    },
+    {
+     "text": "less",
+     "start": 24.752,
+     "end": 25.004
+    },
+    {
+     "text": "wax",
+     "start": 25.004,
+     "end": 25.207
+    },
+    {
+     "text": "than",
+     "start": 25.207,
+     "end": 25.459
+    },
+    {
+     "text": "squares.",
+     "start": 25.459,
+     "end": 26.001
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "The bees never did the math. Saving wax did it for them.",
+   "start": 26.451,
+   "end": 30.246,
+   "words": [
+    {
+     "text": "The",
+     "start": 26.451,
+     "end": 26.651
+    },
+    {
+     "text": "bees",
+     "start": 26.651,
+     "end": 26.897
+    },
+    {
+     "text": "never",
+     "start": 26.897,
+     "end": 27.192
+    },
+    {
+     "text": "did",
+     "start": 27.192,
+     "end": 27.391
+    },
+    {
+     "text": "the",
+     "start": 27.391,
+     "end": 27.591
+    },
+    {
+     "text": "math.",
+     "start": 27.591,
+     "end": 27.98
+    },
+    {
+     "text": "Saving",
+     "start": 28.28,
+     "end": 28.734
+    },
+    {
+     "text": "wax",
+     "start": 28.734,
+     "end": 28.998
+    },
+    {
+     "text": "did",
+     "start": 28.998,
+     "end": 29.263
+    },
+    {
+     "text": "it",
+     "start": 29.263,
+     "end": 29.464
+    },
+    {
+     "text": "for",
+     "start": 29.464,
+     "end": 29.729
+    },
+    {
+     "text": "them.",
+     "start": 29.729,
+     "end": 30.246
+    }
+   ]
+  }
+ ]
+}
