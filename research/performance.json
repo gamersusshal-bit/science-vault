@@ -3540,6 +3540,72 @@
     "dFuyPDYibfs": "mouse-camera"
    },
    "note": "self-tickle, screen-yellow, static-shock and quartz-tick have no rows yet (analytics lag, or very few views). charge-crawl still only 12 views after 4 days."
+  },
+  {
+   "date": "2026-12-12",
+   "source": "composio: YOUTUBE_QUERY_ANALYTICS only (per-video 2026-11-13..12-11; channel totals 2026-01-01..12-11). vidiq_user_channels not exposed; Data API reads skipped (quota), so no subscriber total.",
+   "channel_totals_analytics_2026-01-01_to_12-11": {
+    "views": 57944,
+    "subscribersGained": 43,
+    "subscribersLost": 17,
+    "net_subscribers": 26
+   },
+   "change_since_2026-12-11": {
+    "views": 2874,
+    "net_subscribers": 0
+   },
+   "recent_shorts_columns": [
+    "video",
+    "views",
+    "averageViewDuration",
+    "averageViewPercentage",
+    "subscribersGained"
+   ],
+   "recent_shorts": [
+    [
+     "U7ACu63Nc3I",
+     953,
+     21,
+     70.88,
+     2
+    ],
+    [
+     "XDxlHL0ctAk",
+     11,
+     16,
+     50.61,
+     0
+    ],
+    [
+     "50_b4R21cik",
+     1193,
+     25,
+     82.51,
+     1
+    ],
+    [
+     "LPq9v9fyKSw",
+     1182,
+     18,
+     57.79,
+     1
+    ],
+    [
+     "TaGM2OG7sjs",
+     1104,
+     22,
+     69.41,
+     0
+    ]
+   ],
+   "mapped_to_log": {
+    "U7ACu63Nc3I": "cat-flip",
+    "XDxlHL0ctAk": "charge-crawl",
+    "50_b4R21cik": "leap-day",
+    "LPq9v9fyKSw": "microwave-plate",
+    "TaGM2OG7sjs": "screen-yellow"
+   },
+   "note": "self-tickle, static-shock, quartz-tick, salty-sea and remote-glow have no rows yet (analytics lag or very few views). charge-crawl still 11 views."
   }
  ]
 }
