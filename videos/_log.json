@@ -1203,7 +1203,7 @@
    "published_at": "2026-12-12T04:20:40Z",
    "postId": "xy6V2uarQqs",
    "url": "https://www.youtube.com/shorts/xy6V2uarQqs",
-   "thumbnail": "refused: YOUTUBE_UPDATE_THUMBNAIL quotaExceeded right after the upload (2026-12-12 ~04:21 UTC); retry after the quota reset at 08:00 UTC"
+   "thumbnail": "accepted on retry: YOUTUBE_UPDATE_THUMBNAIL succeeded at 2026-12-12T08:10Z after the quota reset (first attempt ~04:21 UTC refused with quotaExceeded)"
   },
   {
    "date": "2026-12-12",
@@ -1227,7 +1227,7 @@
    "published_at": "2026-12-12T04:20:39Z",
    "postId": "pCLJOfsUthg",
    "url": "https://www.youtube.com/shorts/pCLJOfsUthg",
-   "thumbnail": "refused: YOUTUBE_UPDATE_THUMBNAIL quotaExceeded right after the upload (2026-12-12 ~04:21 UTC); retry after the quota reset at 08:00 UTC"
+   "thumbnail": "accepted on retry: YOUTUBE_UPDATE_THUMBNAIL succeeded at 2026-12-12T08:10Z after the quota reset (first attempt ~04:21 UTC refused with quotaExceeded)"
   }
  ]
 }
