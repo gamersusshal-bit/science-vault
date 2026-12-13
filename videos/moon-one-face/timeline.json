@@ -1,0 +1,497 @@
+{
+ "slug": "moon-one-face",
+ "fps": 30,
+ "duration": 31.686,
+ "beats": {
+  "drop": 0.816,
+  "hit": 23.573
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "This Moon is spinning. So why do we never see its back?",
+   "start": 0.2,
+   "end": 3.321,
+   "words": [
+    {
+     "text": "This",
+     "start": 0.2,
+     "end": 0.436
+    },
+    {
+     "text": "Moon",
+     "start": 0.436,
+     "end": 0.671
+    },
+    {
+     "text": "is",
+     "start": 0.671,
+     "end": 0.816
+    },
+    {
+     "text": "spinning.",
+     "start": 0.816,
+     "end": 1.369
+    },
+    {
+     "text": "So",
+     "start": 1.569,
+     "end": 1.722
+    },
+    {
+     "text": "why",
+     "start": 1.722,
+     "end": 1.923
+    },
+    {
+     "text": "do",
+     "start": 1.923,
+     "end": 2.076
+    },
+    {
+     "text": "we",
+     "start": 2.076,
+     "end": 2.23
+    },
+    {
+     "text": "never",
+     "start": 2.23,
+     "end": 2.526
+    },
+    {
+     "text": "see",
+     "start": 2.526,
+     "end": 2.728
+    },
+    {
+     "text": "its",
+     "start": 2.728,
+     "end": 2.929
+    },
+    {
+     "text": "back?",
+     "start": 2.929,
+     "end": 3.321
+    }
+   ]
+  },
+  {
+   "id": "meter",
+   "text": "One trip around Earth: twenty-seven days. Count the turns.",
+   "start": 3.721,
+   "end": 7.179,
+   "words": [
+    {
+     "text": "One",
+     "start": 3.721,
+     "end": 3.939
+    },
+    {
+     "text": "trip",
+     "start": 3.939,
+     "end": 4.208
+    },
+    {
+     "text": "around",
+     "start": 4.208,
+     "end": 4.58
+    },
+    {
+     "text": "Earth:",
+     "start": 4.58,
+     "end": 5.056
+    },
+    {
+     "text": "twenty-seven",
+     "start": 5.056,
+     "end": 5.688
+    },
+    {
+     "text": "days.",
+     "start": 5.688,
+     "end": 6.112
+    },
+    {
+     "text": "Count",
+     "start": 6.262,
+     "end": 6.552
+    },
+    {
+     "text": "the",
+     "start": 6.552,
+     "end": 6.749
+    },
+    {
+     "text": "turns.",
+     "start": 6.749,
+     "end": 7.179
+    }
+   ]
+  },
+  {
+   "id": "nospin",
+   "text": "If it didn't spin, its back would swing into view.",
+   "start": 7.579,
+   "end": 10.118,
+   "words": [
+    {
+     "text": "If",
+     "start": 7.579,
+     "end": 7.721
+    },
+    {
+     "text": "it",
+     "start": 7.721,
+     "end": 7.862
+    },
+    {
+     "text": "didn't",
+     "start": 7.862,
+     "end": 8.181
+    },
+    {
+     "text": "spin,",
+     "start": 8.181,
+     "end": 8.543
+    },
+    {
+     "text": "its",
+     "start": 8.643,
+     "end": 8.819
+    },
+    {
+     "text": "back",
+     "start": 8.819,
+     "end": 9.037
+    },
+    {
+     "text": "would",
+     "start": 9.037,
+     "end": 9.297
+    },
+    {
+     "text": "swing",
+     "start": 9.297,
+     "end": 9.557
+    },
+    {
+     "text": "into",
+     "start": 9.557,
+     "end": 9.775
+    },
+    {
+     "text": "view.",
+     "start": 9.775,
+     "end": 10.118
+    }
+   ]
+  },
+  {
+   "id": "bulge",
+   "text": "Earth's gravity stretches it into a slight egg, pointing at us.",
+   "start": 10.518,
+   "end": 13.922,
+   "words": [
+    {
+     "text": "Earth's",
+     "start": 10.518,
+     "end": 10.884
+    },
+    {
+     "text": "gravity",
+     "start": 10.884,
+     "end": 11.25
+    },
+    {
+     "text": "stretches",
+     "start": 11.25,
+     "end": 11.705
+    },
+    {
+     "text": "it",
+     "start": 11.705,
+     "end": 11.848
+    },
+    {
+     "text": "into",
+     "start": 11.848,
+     "end": 12.08
+    },
+    {
+     "text": "a",
+     "start": 12.08,
+     "end": 12.178
+    },
+    {
+     "text": "slight",
+     "start": 12.178,
+     "end": 12.5
+    },
+    {
+     "text": "egg,",
+     "start": 12.5,
+     "end": 12.821
+    },
+    {
+     "text": "pointing",
+     "start": 12.921,
+     "end": 13.416
+    },
+    {
+     "text": "at",
+     "start": 13.416,
+     "end": 13.588
+    },
+    {
+     "text": "us.",
+     "start": 13.588,
+     "end": 13.922
+    }
+   ]
+  },
+  {
+   "id": "brake",
+   "text": "But here's the twist. It once spun faster. Earth's pull dragged on the bulge until one spin matched one orbit.",
+   "start": 14.322,
+   "end": 20.772,
+   "words": [
+    {
+     "text": "But",
+     "start": 14.322,
+     "end": 14.52
+    },
+    {
+     "text": "here's",
+     "start": 14.52,
+     "end": 14.861
+    },
+    {
+     "text": "the",
+     "start": 14.861,
+     "end": 15.06
+    },
+    {
+     "text": "twist.",
+     "start": 15.06,
+     "end": 15.496
+    },
+    {
+     "text": "It",
+     "start": 15.796,
+     "end": 15.956
+    },
+    {
+     "text": "once",
+     "start": 15.956,
+     "end": 16.215
+    },
+    {
+     "text": "spun",
+     "start": 16.215,
+     "end": 16.475
+    },
+    {
+     "text": "faster.",
+     "start": 16.475,
+     "end": 16.984
+    },
+    {
+     "text": "Earth's",
+     "start": 17.104,
+     "end": 17.463
+    },
+    {
+     "text": "pull",
+     "start": 17.463,
+     "end": 17.691
+    },
+    {
+     "text": "dragged",
+     "start": 17.691,
+     "end": 18.05
+    },
+    {
+     "text": "on",
+     "start": 18.05,
+     "end": 18.19
+    },
+    {
+     "text": "the",
+     "start": 18.19,
+     "end": 18.374
+    },
+    {
+     "text": "bulge",
+     "start": 18.374,
+     "end": 18.645
+    },
+    {
+     "text": "until",
+     "start": 18.745,
+     "end": 19.083
+    },
+    {
+     "text": "one",
+     "start": 19.083,
+     "end": 19.312
+    },
+    {
+     "text": "spin",
+     "start": 19.312,
+     "end": 19.595
+    },
+    {
+     "text": "matched",
+     "start": 19.595,
+     "end": 20.042
+    },
+    {
+     "text": "one",
+     "start": 20.042,
+     "end": 20.271
+    },
+    {
+     "text": "orbit.",
+     "start": 20.271,
+     "end": 20.772
+    }
+   ]
+  },
+  {
+   "id": "climax",
+   "text": "The brake works both ways. Earth's spin slows, and the Moon drifts four centimeters farther every year.",
+   "start": 21.172,
+   "end": 26.684,
+   "words": [
+    {
+     "text": "The",
+     "start": 21.172,
+     "end": 21.381
+    },
+    {
+     "text": "brake",
+     "start": 21.381,
+     "end": 21.69
+    },
+    {
+     "text": "works",
+     "start": 21.69,
+     "end": 21.999
+    },
+    {
+     "text": "both",
+     "start": 21.999,
+     "end": 22.258
+    },
+    {
+     "text": "ways.",
+     "start": 22.258,
+     "end": 22.666
+    },
+    {
+     "text": "Earth's",
+     "start": 22.866,
+     "end": 23.299
+    },
+    {
+     "text": "spin",
+     "start": 23.299,
+     "end": 23.573
+    },
+    {
+     "text": "slows,",
+     "start": 23.573,
+     "end": 24.059
+    },
+    {
+     "text": "and",
+     "start": 24.179,
+     "end": 24.352
+    },
+    {
+     "text": "the",
+     "start": 24.352,
+     "end": 24.525
+    },
+    {
+     "text": "Moon",
+     "start": 24.525,
+     "end": 24.739
+    },
+    {
+     "text": "drifts",
+     "start": 24.739,
+     "end": 25.036
+    },
+    {
+     "text": "four",
+     "start": 25.036,
+     "end": 25.25
+    },
+    {
+     "text": "centimeters",
+     "start": 25.25,
+     "end": 25.753
+    },
+    {
+     "text": "farther",
+     "start": 25.753,
+     "end": 26.091
+    },
+    {
+     "text": "every",
+     "start": 26.091,
+     "end": 26.346
+    },
+    {
+     "text": "year.",
+     "start": 26.346,
+     "end": 26.684
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "It's not hiding. It's locked onto us.",
+   "start": 27.134,
+   "end": 29.886,
+   "words": [
+    {
+     "text": "It's",
+     "start": 27.134,
+     "end": 27.389
+    },
+    {
+     "text": "not",
+     "start": 27.389,
+     "end": 27.595
+    },
+    {
+     "text": "hiding.",
+     "start": 27.595,
+     "end": 28.096
+    },
+    {
+     "text": "It's",
+     "start": 28.346,
+     "end": 28.683
+    },
+    {
+     "text": "locked",
+     "start": 28.683,
+     "end": 29.148
+    },
+    {
+     "text": "onto",
+     "start": 29.148,
+     "end": 29.485
+    },
+    {
+     "text": "us.",
+     "start": 29.485,
+     "end": 29.886
+    }
+   ]
+  }
+ ]
+}

@@ -1,3 +1,9 @@
+import { MoonOneFace } from "./moonOneFace/MoonOneFace";
+import moonOneFaceTimeline from "../../videos/moon-one-face/timeline.json";
+import moonOneFaceScript from "../../videos/moon-one-face/script.json";
+import { SmokeAlarmCurrent } from "./smokeAlarmCurrent/SmokeAlarmCurrent";
+import smokeAlarmCurrentTimeline from "../../videos/smoke-alarm-current/timeline.json";
+import smokeAlarmCurrentScript from "../../videos/smoke-alarm-current/script.json";
 import { PhotosUnplugged } from "./photosUnplugged/PhotosUnplugged";
 import photosUnpluggedTimeline from "../../videos/photos-unplugged/timeline.json";
 import photosUnpluggedScript from "../../videos/photos-unplugged/script.json";
@@ -243,4 +249,6 @@ export const VIDEOS: { id: string; component: React.FC; duration: number; timeli
   { id: "remote-glow", component: RemoteGlow, duration: remoteGlowTimeline.duration, thumb: remoteGlowScript.thumb },
   { id: "honeycomb-hexagon", component: HoneycombHexagon, duration: honeycombHexagonTimeline.duration, thumb: honeycombHexagonScript.thumb },
   { id: "photos-unplugged", component: PhotosUnplugged, duration: photosUnpluggedTimeline.duration, thumb: photosUnpluggedScript.thumb },
+  { id: "moon-one-face", component: MoonOneFace, duration: moonOneFaceTimeline.duration, thumb: moonOneFaceScript.thumb },
+  { id: "smoke-alarm-current", component: SmokeAlarmCurrent, duration: smokeAlarmCurrentTimeline.duration, thumb: smokeAlarmCurrentScript.thumb },
 ];

@@ -3606,6 +3606,139 @@
     "TaGM2OG7sjs": "screen-yellow"
    },
    "note": "self-tickle, static-shock, quartz-tick, salty-sea and remote-glow have no rows yet (analytics lag or very few views). charge-crawl still 11 views."
+  },
+  {
+   "date": "2026-12-13",
+   "source": "composio: YOUTUBE_QUERY_ANALYTICS only (per-video 2026-11-15..12-12, top 50 by views; channel totals 2026-01-01..12-12). vidiq_user_channels not exposed; Data API reads skipped (quota), so no subscriber total.",
+   "channel_totals_analytics_2026-01-01_to_12-12": {
+    "views": 59993,
+    "subscribersGained": 44,
+    "subscribersLost": 17,
+    "net_subscribers": 27
+   },
+   "change_since_2026-12-12": {
+    "views": 2049,
+    "net_subscribers": 1
+   },
+   "recent_shorts_columns": [
+    "slug",
+    "video",
+    "views",
+    "averageViewDuration",
+    "averageViewPercentage",
+    "subscribersGained"
+   ],
+   "recent_shorts": [
+    [
+     "self-tickle",
+     "fxzaYPvr6DU",
+     null,
+     null,
+     null,
+     null
+    ],
+    [
+     "screen-yellow",
+     "TaGM2OG7sjs",
+     1107,
+     22,
+     69.46,
+     0
+    ],
+    [
+     "static-shock",
+     "9xf_rjwMg6Y",
+     1083,
+     17,
+     58.15,
+     1
+    ],
+    [
+     "quartz-tick",
+     "3Cwr7PnMuvQ",
+     952,
+     21,
+     68.31,
+     0
+    ],
+    [
+     "salty-sea",
+     "VRRsZlrKB6k",
+     null,
+     null,
+     null,
+     null
+    ],
+    [
+     "remote-glow",
+     "_GMomuylTTM",
+     null,
+     null,
+     null,
+     null
+    ],
+    [
+     "honeycomb-hexagon",
+     "xy6V2uarQqs",
+     null,
+     null,
+     null,
+     null
+    ],
+    [
+     "photos-unplugged",
+     "pCLJOfsUthg",
+     null,
+     null,
+     null,
+     null
+    ]
+   ],
+   "top_by_views_28d": [
+    [
+     "fZrz85zqi18",
+     3783,
+     23,
+     85.24,
+     1
+    ],
+    [
+     "mR_LtSKPdU8",
+     2633,
+     31,
+     108.53,
+     0
+    ],
+    [
+     "TUp_Qd6skF8",
+     1851,
+     22,
+     79.69,
+     0
+    ],
+    [
+     "c03-_i_MhaE",
+     1746,
+     43,
+     145.33,
+     2
+    ],
+    [
+     "5AjOT6voTjo",
+     1455,
+     19,
+     66.47,
+     0
+    ],
+    [
+     "FSV48dVBVW0",
+     1430,
+     24,
+     83.16,
+     2
+    ]
+   ],
+   "note": "Shorts with None have no rows yet in the 28-day window (analytics lag 1-2 days, or outside top 50)."
   }
  ]
 }

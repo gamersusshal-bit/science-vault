@@ -1,0 +1,487 @@
+{
+ "slug": "smoke-alarm-current",
+ "fps": 30,
+ "duration": 32.363,
+ "beats": {
+  "drop": 0.389,
+  "hit": 26.277
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "No nose. No camera. So how does this catch smoke?",
+   "start": 0.2,
+   "end": 3.226,
+   "words": [
+    {
+     "text": "No",
+     "start": 0.2,
+     "end": 0.389
+    },
+    {
+     "text": "nose.",
+     "start": 0.389,
+     "end": 0.873
+    },
+    {
+     "text": "No",
+     "start": 0.873,
+     "end": 1.061
+    },
+    {
+     "text": "camera.",
+     "start": 1.061,
+     "end": 1.663
+    },
+    {
+     "text": "So",
+     "start": 1.813,
+     "end": 1.949
+    },
+    {
+     "text": "how",
+     "start": 1.949,
+     "end": 2.128
+    },
+    {
+     "text": "does",
+     "start": 2.128,
+     "end": 2.349
+    },
+    {
+     "text": "this",
+     "start": 2.349,
+     "end": 2.571
+    },
+    {
+     "text": "catch",
+     "start": 2.571,
+     "end": 2.835
+    },
+    {
+     "text": "smoke?",
+     "start": 2.835,
+     "end": 3.226
+    }
+   ]
+  },
+  {
+   "id": "meter",
+   "text": "Inside, a tiny current flows nonstop. If it falls below this line, it screams.",
+   "start": 3.626,
+   "end": 8.404,
+   "words": [
+    {
+     "text": "Inside,",
+     "start": 3.626,
+     "end": 4.209
+    },
+    {
+     "text": "a",
+     "start": 4.209,
+     "end": 4.334
+    },
+    {
+     "text": "tiny",
+     "start": 4.334,
+     "end": 4.631
+    },
+    {
+     "text": "current",
+     "start": 4.631,
+     "end": 5.099
+    },
+    {
+     "text": "flows",
+     "start": 5.099,
+     "end": 5.453
+    },
+    {
+     "text": "nonstop.",
+     "start": 5.453,
+     "end": 6.092
+    },
+    {
+     "text": "If",
+     "start": 6.212,
+     "end": 6.363
+    },
+    {
+     "text": "it",
+     "start": 6.363,
+     "end": 6.513
+    },
+    {
+     "text": "falls",
+     "start": 6.513,
+     "end": 6.805
+    },
+    {
+     "text": "below",
+     "start": 6.805,
+     "end": 7.096
+    },
+    {
+     "text": "this",
+     "start": 7.096,
+     "end": 7.341
+    },
+    {
+     "text": "line,",
+     "start": 7.341,
+     "end": 7.727
+    },
+    {
+     "text": "it",
+     "start": 7.727,
+     "end": 7.877
+    },
+    {
+     "text": "screams.",
+     "start": 7.877,
+     "end": 8.404
+    }
+   ]
+  },
+  {
+   "id": "puff",
+   "text": "One puff of smoke, and the current crashes.",
+   "start": 8.804,
+   "end": 11.26,
+   "words": [
+    {
+     "text": "One",
+     "start": 8.804,
+     "end": 9.014
+    },
+    {
+     "text": "puff",
+     "start": 9.014,
+     "end": 9.273
+    },
+    {
+     "text": "of",
+     "start": 9.273,
+     "end": 9.433
+    },
+    {
+     "text": "smoke,",
+     "start": 9.433,
+     "end": 9.892
+    },
+    {
+     "text": "and",
+     "start": 10.042,
+     "end": 10.226
+    },
+    {
+     "text": "the",
+     "start": 10.226,
+     "end": 10.41
+    },
+    {
+     "text": "current",
+     "start": 10.41,
+     "end": 10.769
+    },
+    {
+     "text": "crashes.",
+     "start": 10.769,
+     "end": 11.26
+    }
+   ]
+  },
+  {
+   "id": "source",
+   "text": "Why? A sealed speck of americium fires tiny particles into the air.",
+   "start": 11.71,
+   "end": 15.665,
+   "words": [
+    {
+     "text": "Why?",
+     "start": 11.71,
+     "end": 12.093
+    },
+    {
+     "text": "A",
+     "start": 12.093,
+     "end": 12.211
+    },
+    {
+     "text": "sealed",
+     "start": 12.211,
+     "end": 12.594
+    },
+    {
+     "text": "speck",
+     "start": 12.594,
+     "end": 12.925
+    },
+    {
+     "text": "of",
+     "start": 12.925,
+     "end": 13.096
+    },
+    {
+     "text": "americium",
+     "start": 13.096,
+     "end": 13.639
+    },
+    {
+     "text": "fires",
+     "start": 13.739,
+     "end": 14.052
+    },
+    {
+     "text": "tiny",
+     "start": 14.052,
+     "end": 14.314
+    },
+    {
+     "text": "particles",
+     "start": 14.314,
+     "end": 14.828
+    },
+    {
+     "text": "into",
+     "start": 14.828,
+     "end": 15.091
+    },
+    {
+     "text": "the",
+     "start": 15.091,
+     "end": 15.302
+    },
+    {
+     "text": "air.",
+     "start": 15.302,
+     "end": 15.665
+    }
+   ]
+  },
+  {
+   "id": "ions",
+   "text": "They knock electrons loose, and the charged air drifts between two plates. That's the current.",
+   "start": 16.015,
+   "end": 20.902,
+   "words": [
+    {
+     "text": "They",
+     "start": 16.015,
+     "end": 16.265
+    },
+    {
+     "text": "knock",
+     "start": 16.265,
+     "end": 16.563
+    },
+    {
+     "text": "electrons",
+     "start": 16.563,
+     "end": 17.053
+    },
+    {
+     "text": "loose,",
+     "start": 17.053,
+     "end": 17.495
+    },
+    {
+     "text": "and",
+     "start": 17.595,
+     "end": 17.783
+    },
+    {
+     "text": "the",
+     "start": 17.783,
+     "end": 17.971
+    },
+    {
+     "text": "charged",
+     "start": 17.971,
+     "end": 18.338
+    },
+    {
+     "text": "air",
+     "start": 18.338,
+     "end": 18.525
+    },
+    {
+     "text": "drifts",
+     "start": 18.525,
+     "end": 18.847
+    },
+    {
+     "text": "between",
+     "start": 18.847,
+     "end": 19.214
+    },
+    {
+     "text": "two",
+     "start": 19.214,
+     "end": 19.402
+    },
+    {
+     "text": "plates.",
+     "start": 19.402,
+     "end": 19.858
+    },
+    {
+     "text": "That's",
+     "start": 19.958,
+     "end": 20.259
+    },
+    {
+     "text": "the",
+     "start": 20.259,
+     "end": 20.434
+    },
+    {
+     "text": "current.",
+     "start": 20.434,
+     "end": 20.902
+    }
+   ]
+  },
+  {
+   "id": "grab",
+   "text": "But smoke particles are giants. They grab the charged bits and carry them off. The current starves.",
+   "start": 21.302,
+   "end": 26.828,
+   "words": [
+    {
+     "text": "But",
+     "start": 21.302,
+     "end": 21.519
+    },
+    {
+     "text": "smoke",
+     "start": 21.519,
+     "end": 21.839
+    },
+    {
+     "text": "particles",
+     "start": 21.839,
+     "end": 22.366
+    },
+    {
+     "text": "are",
+     "start": 22.366,
+     "end": 22.583
+    },
+    {
+     "text": "giants.",
+     "start": 22.583,
+     "end": 23.11
+    },
+    {
+     "text": "They",
+     "start": 23.36,
+     "end": 23.584
+    },
+    {
+     "text": "grab",
+     "start": 23.584,
+     "end": 23.808
+    },
+    {
+     "text": "the",
+     "start": 23.808,
+     "end": 23.989
+    },
+    {
+     "text": "charged",
+     "start": 23.989,
+     "end": 24.342
+    },
+    {
+     "text": "bits",
+     "start": 24.342,
+     "end": 24.566
+    },
+    {
+     "text": "and",
+     "start": 24.566,
+     "end": 24.747
+    },
+    {
+     "text": "carry",
+     "start": 24.747,
+     "end": 25.014
+    },
+    {
+     "text": "them",
+     "start": 25.014,
+     "end": 25.237
+    },
+    {
+     "text": "off.",
+     "start": 25.237,
+     "end": 25.547
+    },
+    {
+     "text": "The",
+     "start": 25.668,
+     "end": 25.874
+    },
+    {
+     "text": "current",
+     "start": 25.874,
+     "end": 26.277
+    },
+    {
+     "text": "starves.",
+     "start": 26.277,
+     "end": 26.828
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "No nose needed. Just a current that stops.",
+   "start": 27.278,
+   "end": 30.563,
+   "words": [
+    {
+     "text": "No",
+     "start": 27.278,
+     "end": 27.46
+    },
+    {
+     "text": "nose",
+     "start": 27.46,
+     "end": 27.756
+    },
+    {
+     "text": "needed.",
+     "start": 27.756,
+     "end": 28.337
+    },
+    {
+     "text": "Just",
+     "start": 28.587,
+     "end": 28.93
+    },
+    {
+     "text": "a",
+     "start": 28.93,
+     "end": 29.075
+    },
+    {
+     "text": "current",
+     "start": 29.075,
+     "end": 29.615
+    },
+    {
+     "text": "that",
+     "start": 29.615,
+     "end": 29.957
+    },
+    {
+     "text": "stops.",
+     "start": 29.957,
+     "end": 30.563
+    }
+   ]
+  }
+ ]
+}
