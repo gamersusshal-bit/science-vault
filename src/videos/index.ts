@@ -4,6 +4,9 @@ import moonOneFaceScript from "../../videos/moon-one-face/script.json";
 import { SmokeAlarmCurrent } from "./smokeAlarmCurrent/SmokeAlarmCurrent";
 import smokeAlarmCurrentTimeline from "../../videos/smoke-alarm-current/timeline.json";
 import smokeAlarmCurrentScript from "../../videos/smoke-alarm-current/script.json";
+import { LeapDayLong } from "./leapDayLong/LeapDayLong";
+import leapDayLongTimeline from "../../videos/leap-day-long/timeline.json";
+import leapDayLongScript from "../../videos/leap-day-long/script.json";
 import { PhotosUnplugged } from "./photosUnplugged/PhotosUnplugged";
 import photosUnpluggedTimeline from "../../videos/photos-unplugged/timeline.json";
 import photosUnpluggedScript from "../../videos/photos-unplugged/script.json";
@@ -251,4 +254,5 @@ export const VIDEOS: { id: string; component: React.FC; duration: number; timeli
   { id: "photos-unplugged", component: PhotosUnplugged, duration: photosUnpluggedTimeline.duration, thumb: photosUnpluggedScript.thumb },
   { id: "moon-one-face", component: MoonOneFace, duration: moonOneFaceTimeline.duration, thumb: moonOneFaceScript.thumb },
   { id: "smoke-alarm-current", component: SmokeAlarmCurrent, duration: smokeAlarmCurrentTimeline.duration, thumb: smokeAlarmCurrentScript.thumb },
+  { id: "leap-day-long", component: LeapDayLong, duration: leapDayLongTimeline.duration, thumb: leapDayLongScript.thumb, width: 1920, height: 1080 },
 ];

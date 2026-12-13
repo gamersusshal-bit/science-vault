@@ -1,0 +1,842 @@
+{
+  "slug": "leap-day-long",
+  "title": "Why 10 Days Vanished in 1582, and Why Earth's Days Keep Growing",
+  "format": "long",
+  "voice": "af_heart",
+  "series": "Why It Happens",
+  "field": "science: space",
+  "related_shorts": [
+    "leap-day"
+  ],
+  "pick_reason": "Shorts of the last 7 days (2026-12-06..12-12): onion-tears, mouse-camera, cat-flip, charge-crawl, leap-day, microwave-plate, self-tickle, screen-yellow, static-shock, quartz-tick, salty-sea, remote-glow, honeycomb-hexagon, photos-unplugged. From the 2026-12-12 performance snapshot (Composio YouTube Analytics), leap-day had the most views (1,193) and the highest average view (82.5%) of those with data. Science (Why It Happens), and lots to add: the Julian and Gregorian fixes, the deleted days of 1582 and 1752, leap seconds and their end, tidal braking by the Moon, and the 372-day year of the Late Cretaceous.",
+  "simplified": "SIMPLIFIED MODEL: Earth's orbit, the tidal bulges and the Moon's distance are drawn far from scale; drift and rotation are sped up; the seasons band is the northern hemisphere; the rudist shell and its layers are illustrative, not a drawing of the real specimen.",
+  "hook_candidates": [
+    {
+      "text": "Ten days just vanished from the calendar. On purpose. Why?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 12,
+      "chosen": true,
+      "note": "calendar page for October 1582 on screen from frame 0; days 5-14 tear away in the first second; answered latest-but-one (chapter 3); new 'something happening right now' format for a long video. True: in 1582 the day after 4 October was 15 October (Gregorian reform)."
+    },
+    {
+      "text": "A dinosaur's year had three hundred seventy-two days. Same orbit.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 1,
+        "question_open": 2,
+        "about_this": 1,
+        "concrete_start": 1,
+        "true_as_worded": 2
+      },
+      "total": 9,
+      "note": "contradiction with two numbers; kept as the promise line, answered at the climax"
+    },
+    {
+      "text": "You've probably lived through a minute with sixty-one seconds.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 1,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 1,
+        "true_as_worded": 1
+      },
+      "total": 9,
+      "note": "'probably' depends on viewer age (last leap second 2016); used as chapter 4's question"
+    },
+    {
+      "text": "The calendar hit New Year. But Earth hasn't finished its lap.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 12,
+      "note": "the Short's own hook; tie broken for the vanished-days hook so the long video doesn't reopen with the Short's line"
+    },
+    {
+      "text": "Watch this calendar. Every year it slides further off the seasons.",
+      "scores": {
+        "under_12_words": 1,
+        "visible_event": 2,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 1,
+        "true_as_worded": 1
+      },
+      "total": 8,
+      "note": "dare format; true only for a calendar without leap days"
+    }
+  ],
+  "beats": {
+    "drop": {
+      "line": "hook",
+      "word": "vanished"
+    },
+    "hit": {
+      "line": "climax",
+      "word": "More"
+    }
+  },
+  "chapters": [
+    {
+      "title": "Intro",
+      "line": "hook"
+    },
+    {
+      "title": "What a year really is",
+      "line": "q1"
+    },
+    {
+      "title": "Fix 1: Caesar's leap day",
+      "line": "q2"
+    },
+    {
+      "title": "Fix 2: the ten days that vanished",
+      "line": "q3"
+    },
+    {
+      "title": "Fix 3: the minute with 61 seconds",
+      "line": "q4"
+    },
+    {
+      "title": "The Moon's brake",
+      "line": "q5"
+    },
+    {
+      "title": "A year with 372 days",
+      "line": "q6"
+    },
+    {
+      "title": "Why we keep catching up",
+      "line": "climax"
+    }
+  ],
+  "lines": [
+    {
+      "id": "hook",
+      "parts": [
+        {
+          "text": "Ten days just vanished from the calendar.",
+          "speed": 1.0,
+          "pause": 0.3
+        },
+        {
+          "text": "On purpose.",
+          "speed": 0.92,
+          "pause": 0.3
+        },
+        {
+          "text": "Why?",
+          "speed": 0.85,
+          "pause": 0.6
+        }
+      ]
+    },
+    {
+      "id": "meter",
+      "parts": [
+        {
+          "text": "To see why, it takes three fixes,",
+          "speed": 1.0,
+          "pause": 0.2
+        },
+        {
+          "text": "each one smaller than the last.",
+          "speed": 0.96,
+          "pause": 0.3
+        },
+        {
+          "text": "And the last one fixes the clock, not the calendar.",
+          "speed": 0.98,
+          "pause": 0.45
+        }
+      ]
+    },
+    {
+      "id": "promise",
+      "parts": [
+        {
+          "text": "By the end, you'll see why a year, back when dinosaurs lived, had three hundred and seventy-two days.",
+          "speed": 1.0,
+          "pause": 0.3
+        },
+        {
+          "text": "Same orbit.",
+          "speed": 0.92,
+          "pause": 0.2
+        },
+        {
+          "text": "More days.",
+          "speed": 0.9,
+          "pause": 0.6
+        }
+      ]
+    },
+    {
+      "id": "q1",
+      "parts": [
+        {
+          "text": "First: what is a year, really?",
+          "speed": 0.95,
+          "pause": 0.45
+        }
+      ]
+    },
+    {
+      "id": "lap",
+      "parts": [
+        {
+          "text": "It's one trip through the seasons,",
+          "speed": 1.0,
+          "pause": 0.15
+        },
+        {
+          "text": "from one spring equinox to the next.",
+          "speed": 0.98,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "quarter",
+      "parts": [
+        {
+          "text": "That trip takes three hundred and sixty-five days,",
+          "speed": 1.0,
+          "pause": 0.15
+        },
+        {
+          "text": "plus almost six hours.",
+          "speed": 0.92,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "fraction",
+      "parts": [
+        {
+          "text": "And no calendar can hold a fraction of a day.",
+          "speed": 0.98,
+          "pause": 0.2
+        },
+        {
+          "text": "A calendar needs whole days.",
+          "speed": 0.95,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "drift",
+      "parts": [
+        {
+          "text": "So a calendar of three hundred and sixty-five days finishes early.",
+          "speed": 1.0,
+          "pause": 0.2
+        },
+        {
+          "text": "Every year, the seasons arrive about six hours later on the calendar.",
+          "speed": 0.98,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "centuries",
+      "parts": [
+        {
+          "text": "Leave it alone,",
+          "speed": 0.96,
+          "pause": 0.15
+        },
+        {
+          "text": "and after about seven and a half centuries,",
+          "speed": 1.0,
+          "pause": 0.2
+        },
+        {
+          "text": "June lands in the middle of winter.",
+          "speed": 0.94,
+          "pause": 0.5
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "parts": [
+        {
+          "text": "So how do you fix a quarter of a day?",
+          "speed": 0.95,
+          "pause": 0.45
+        }
+      ]
+    },
+    {
+      "id": "caesar",
+      "parts": [
+        {
+          "text": "More than two thousand years ago, Julius Caesar's calendar gave the answer.",
+          "speed": 1.0,
+          "pause": 0.25
+        },
+        {
+          "text": "Collect the quarters.",
+          "speed": 0.95,
+          "pause": 0.2
+        },
+        {
+          "text": "Every fourth year, add one whole day.",
+          "speed": 0.96,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "born",
+      "parts": [
+        {
+          "text": "Four quarters make a day.",
+          "speed": 0.95,
+          "pause": 0.2
+        },
+        {
+          "text": "The leap day is born.",
+          "speed": 0.9,
+          "pause": 0.45
+        }
+      ]
+    },
+    {
+      "id": "waits",
+      "parts": [
+        {
+          "text": "On that day, the calendar simply waits,",
+          "speed": 0.98,
+          "pause": 0.15
+        },
+        {
+          "text": "so Earth can finish its lap and catch up.",
+          "speed": 0.95,
+          "pause": 0.45
+        }
+      ]
+    },
+    {
+      "id": "overshoot",
+      "parts": [
+        {
+          "text": "But the gap isn't quite six hours.",
+          "speed": 0.98,
+          "pause": 0.2
+        },
+        {
+          "text": "It's about eleven minutes less.",
+          "speed": 0.95,
+          "pause": 0.3
+        },
+        {
+          "text": "So now the calendar adds a little too much, every single year.",
+          "speed": 1.0,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "creep",
+      "parts": [
+        {
+          "text": "Eleven minutes is nothing,",
+          "speed": 0.98,
+          "pause": 0.15
+        },
+        {
+          "text": "until you wait twelve centuries.",
+          "speed": 0.94,
+          "pause": 0.3
+        },
+        {
+          "text": "By the fifteen hundreds, the start of spring had crept about ten days early.",
+          "speed": 1.0,
+          "pause": 0.5
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "parts": [
+        {
+          "text": "So how do you pull spring back by ten days?",
+          "speed": 0.95,
+          "pause": 0.45
+        }
+      ]
+    },
+    {
+      "id": "gregory",
+      "parts": [
+        {
+          "text": "In fifteen eighty-two, Pope Gregory the Thirteenth simply deleted them.",
+          "speed": 1.0,
+          "pause": 0.3
+        },
+        {
+          "text": "The day after October fourth was October fifteenth.",
+          "speed": 0.95,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "rule",
+      "parts": [
+        {
+          "text": "Then came fix number two.",
+          "speed": 0.98,
+          "pause": 0.2
+        },
+        {
+          "text": "Century years lose their leap day,",
+          "speed": 0.98,
+          "pause": 0.15
+        },
+        {
+          "text": "unless they divide by four hundred.",
+          "speed": 0.95,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "which",
+      "parts": [
+        {
+          "text": "Nineteen hundred: no leap day.",
+          "speed": 0.96,
+          "pause": 0.25
+        },
+        {
+          "text": "Two thousand: leap day.",
+          "speed": 0.94,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "parts": [
+        {
+          "text": "That drops three leap days every four hundred years,",
+          "speed": 1.0,
+          "pause": 0.2
+        },
+        {
+          "text": "and the yearly error shrinks from eleven minutes to under half a minute.",
+          "speed": 0.98,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "britain",
+      "parts": [
+        {
+          "text": "Britain waited until seventeen fifty-two.",
+          "speed": 1.0,
+          "pause": 0.2
+        },
+        {
+          "text": "By then, it had to delete eleven days.",
+          "speed": 0.96,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "catch",
+      "parts": [
+        {
+          "text": "Now the calendar won't drift a full day for more than three thousand years.",
+          "speed": 1.0,
+          "pause": 0.25
+        },
+        {
+          "text": "But here's the catch.",
+          "speed": 0.92,
+          "pause": 0.25
+        },
+        {
+          "text": "The calendar counts days,",
+          "speed": 0.98,
+          "pause": 0.15
+        },
+        {
+          "text": "and the day itself isn't steady.",
+          "speed": 0.94,
+          "pause": 0.5
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "parts": [
+        {
+          "text": "Have you ever lived through a minute with sixty-one seconds?",
+          "speed": 0.95,
+          "pause": 0.45
+        }
+      ]
+    },
+    {
+      "id": "atomic",
+      "parts": [
+        {
+          "text": "Atomic clocks tick perfectly evenly.",
+          "speed": 1.0,
+          "pause": 0.2
+        },
+        {
+          "text": "Earth's spin doesn't.",
+          "speed": 0.94,
+          "pause": 0.2
+        },
+        {
+          "text": "It wobbles, and over the centuries, it slows down.",
+          "speed": 0.98,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "phone",
+      "parts": [
+        {
+          "text": "The clock on your phone follows atomic time.",
+          "speed": 1.0,
+          "pause": 0.15
+        },
+        {
+          "text": "Sunrise and noon follow Earth.",
+          "speed": 0.96,
+          "pause": 0.2
+        },
+        {
+          "text": "Somebody has to keep the two together.",
+          "speed": 0.95,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "second",
+      "parts": [
+        {
+          "text": "So when Earth falls behind the clocks, timekeepers add one extra second:",
+          "speed": 1.0,
+          "pause": 0.2
+        },
+        {
+          "text": "twenty-three, fifty-nine,",
+          "speed": 0.92,
+          "pause": 0.1,
+          "tts": "twenty-three... fifty-nine..."
+        },
+        {
+          "text": "sixty.",
+          "speed": 0.88,
+          "pause": 0.4,
+          "tts": "sixty!"
+        }
+      ]
+    },
+    {
+      "id": "since",
+      "parts": [
+        {
+          "text": "Since nineteen seventy-two, they've added twenty-seven of them.",
+          "speed": 1.0,
+          "pause": 0.2
+        },
+        {
+          "text": "The last one came on the final night of twenty sixteen.",
+          "speed": 0.98,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "vote",
+      "parts": [
+        {
+          "text": "In twenty twenty-two, the world's timekeepers voted to stop adding them by twenty thirty-five at the latest,",
+          "speed": 1.0,
+          "pause": 0.15
+        },
+        {
+          "text": "and let the gap grow instead.",
+          "speed": 0.96,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "parts": [
+        {
+          "text": "So what is putting the brakes on Earth?",
+          "speed": 0.95,
+          "pause": 0.3
+        },
+        {
+          "text": "Look up.",
+          "speed": 0.9,
+          "pause": 0.5
+        }
+      ]
+    },
+    {
+      "id": "tides",
+      "parts": [
+        {
+          "text": "The Moon's gravity pulls the oceans into two tidal bulges.",
+          "speed": 1.0,
+          "pause": 0.2
+        },
+        {
+          "text": "Earth spins underneath them,",
+          "speed": 0.98,
+          "pause": 0.15
+        },
+        {
+          "text": "and the moving water drags on the planet, like a brake.",
+          "speed": 0.96,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "bulge",
+      "parts": [
+        {
+          "text": "Here's the trick.",
+          "speed": 0.95,
+          "pause": 0.2
+        },
+        {
+          "text": "Earth's spin drags those bulges slightly ahead of the Moon.",
+          "speed": 1.0,
+          "pause": 0.2
+        },
+        {
+          "text": "The Moon pulls back on them, and that tug slows Earth down.",
+          "speed": 0.98,
+          "pause": 0.2
+        },
+        {
+          "text": "The bulges pull the Moon forward too, and it swings into a wider orbit.",
+          "speed": 0.98,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "rate",
+      "parts": [
+        {
+          "text": "Records of ancient eclipses show the day growing longer,",
+          "speed": 1.0,
+          "pause": 0.15
+        },
+        {
+          "text": "by almost two thousandths of a second every century.",
+          "speed": 0.96,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "moon",
+      "parts": [
+        {
+          "text": "And as Earth slows, the Moon drifts away,",
+          "speed": 0.98,
+          "pause": 0.2
+        },
+        {
+          "text": "about as fast as your fingernails grow.",
+          "speed": 0.95,
+          "pause": 0.45
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "parts": [
+        {
+          "text": "So what did that do to a year, long ago?",
+          "speed": 0.95,
+          "pause": 0.45
+        }
+      ]
+    },
+    {
+      "id": "clam",
+      "parts": [
+        {
+          "text": "Seventy million years ago, a clam called a rudist grew its shell in tiny daily layers.",
+          "speed": 1.0,
+          "pause": 0.25
+        },
+        {
+          "text": "Scientists read those layers with a laser,",
+          "speed": 0.98,
+          "pause": 0.15
+        },
+        {
+          "text": "and counted three hundred and seventy-two days in one year.",
+          "speed": 0.95,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "reef",
+      "parts": [
+        {
+          "text": "Rudists built reefs in warm, shallow seas,",
+          "speed": 1.0,
+          "pause": 0.15
+        },
+        {
+          "text": "and they died out in the same event as the dinosaurs.",
+          "speed": 0.97,
+          "pause": 0.2
+        },
+        {
+          "text": "This one lived for over nine years, so its shell is a diary.",
+          "speed": 0.97,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "shorter",
+      "parts": [
+        {
+          "text": "The year was just as long.",
+          "speed": 0.96,
+          "pause": 0.2
+        },
+        {
+          "text": "But each day was about half an hour shorter,",
+          "speed": 0.98,
+          "pause": 0.15
+        },
+        {
+          "text": "so more of them fit.",
+          "speed": 0.92,
+          "pause": 0.5
+        }
+      ]
+    },
+    {
+      "id": "climax",
+      "parts": [
+        {
+          "text": "Same orbit.",
+          "speed": 0.92,
+          "pause": 0.2
+        },
+        {
+          "text": "More spins.",
+          "speed": 0.9,
+          "pause": 0.35
+        },
+        {
+          "text": "The Moon has been stretching our days for as long as it has orbited us,",
+          "speed": 1.0,
+          "pause": 0.2
+        },
+        {
+          "text": "and every leap day, every leap second, and that deleted October, is us trying to keep up.",
+          "speed": 0.97,
+          "pause": 0.6
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "parts": [
+        {
+          "text": "Ten days didn't vanish.",
+          "speed": 0.92,
+          "pause": 0.25
+        },
+        {
+          "text": "We handed them back to Earth.",
+          "speed": 0.86,
+          "pause": 0.8
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "parts": [
+        {
+          "text": "For the thirty-second version of more ideas like this, follow Why It Happens.",
+          "speed": 1.0,
+          "pause": 0.2
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "Tropical year (one cycle of the seasons) is about 365.2422 days, i.e. 365 days plus about 5.8 hours ('almost six hours'). U.S. Naval Observatory, Astronomical Applications Dept., 'Leap Years' https://aa.usno.navy.mil/faq/leap_years ; Royal Museums Greenwich, 'Which years are leap years?' https://www.rmg.co.uk/stories/time/which-years-are-leap-years-can-you-have-leap-seconds",
+    "'No calendar can hold a fraction of a day': RMG: 'The Solar year is 365.2422 days long, a length which no calendar year can accommodate.' https://www.rmg.co.uk/stories/time/which-years-are-leap-years-can-you-have-leap-seconds",
+    "Without leap days the seasons fall out of step with the calendar; drift of 0.2422 days a year means half a year (about 182.6 days) after roughly 750 years, so June would fall in northern winter (arithmetic from the figure above; same as the leap-day Short).",
+    "Julian calendar instituted by Julius Caesar in 46 BCE, year of 365.25 days with a leap year every 4 years; it 'produced an annual error of 11 minutes with respect to the tropical year'; the vernal equinox had slipped about ten days from its position at the Council of Nicaea (325 CE) by the reform; ten days were removed to return the equinox to 21 March. Alan Longstaff, 'Calendars from around the world', National Maritime Museum / Royal Museums Greenwich https://www.rmg.co.uk/sites/default/files/Calendars-from-around-the-world.pdf ; USNO 'Leap Years' (Julian average 365.25 days, 0.0078 days longer than the tropical year; Gregorian reform 1582 under Pope Gregory XIII).",
+    "'Wait twelve centuries': from 325 CE (Nicaea) to 1582 is about 1,257 years; 1,257 x 11 minutes is about 9.6 days, consistent with the ten days removed (my arithmetic).",
+    "October 1582: 'The pope eliminated 10 days from October 1582. October 4, then, was followed by October 15.' Oxford University Press, 'This Day in World History', OUPblog, 14 Oct 2011 https://blog.oup.com/2011/10/gregorian-calendar/",
+    "Gregorian rule: years divisible by 4 are leap years except century years not divisible by 400 (1900 not a leap year, 2000 a leap year); 97 leap days every 400 years (three fewer than the Julian 100); average year 365.2425 days, which 'agrees to within a half a minute' of the tropical year; about 3,300 years before it is one day out of step with the seasons ('more than three thousand years'). USNO 'Leap Years' https://aa.usno.navy.mil/faq/leap_years",
+    "Britain adopted the Gregorian calendar in 1752; eleven days (3-13 September) were removed. Longstaff, RMG 'Calendars from around the world' (above).",
+    "Leap seconds: 27 added since 1972; the last at 23:59:60 UTC on 31 December 2016. timeanddate.com 'Leap Seconds' https://www.timeanddate.com/time/leapseconds.html (data from IERS Bulletin C). Earth's rotation is irregular and slowing on average: Stephenson, Morrison & Hohenkerk 2016 (below).",
+    "2022 decision: Resolution 4 of the 27th General Conference on Weights and Measures (CGPM, November 2022): 'the maximum value for the difference (UT1-UTC) will be increased in, or before, 2035', i.e. leap seconds stop being added and the gap between Earth time and atomic time is allowed to grow. BIPM https://www.bipm.org/en/cgpm-2022/resolution-4 ; Scientific American, 'The Leap Second's Time Is Up: World Votes to Stop Pausing Clocks' https://www.scientificamerican.com/article/the-leap-seconds-time-is-up-world-votes-to-stop-pausing-clocks/",
+    "Day lengthening: from eclipse records 720 BC to AD 2015, the length of the mean solar day 'increases at an average rate of +1.8 ms per century' ('almost two thousandths of a second'); tidal friction alone predicts +2.3 ms per century. F. R. Stephenson, L. V. Morrison, C. Y. Hohenkerk, 'Measurement of the Earth's rotation: 720 BC to AD 2015', Proc. R. Soc. A 472: 20160404 (2016) https://doi.org/10.1098/rspa.2016.0404",
+    "Tidal friction: 'friction from ocean tides, caused by the Moon's gravity, slows Earth's rotation'; the Moon is moving away at 3.82 cm per year. AGU press release on de Winter et al. 2020 (below). NASA: Earth and Moon 'drifting apart at the rate that fingernails grow, or 1.5 inches (3.8 centimeters) per year' https://www.nasa.gov/missions/laser-beams-reflected-between-earth-and-moon-boost-science/",
+    "Late Cretaceous year: a 70-million-year-old rudist clam (Torreites sanchezi) shell, analysed with laser sampling of its daily growth layers, shows Earth rotated 372 times a year and 'a day lasted only 23 and a half hours'; 'The length of a year has been constant over Earth's history, because Earth's orbit around the Sun does not change.' N. J. de Winter et al., 'Sub-daily scale chemical variability in a Torreites sanchezi rudist shell', Paleoceanography and Paleoclimatology (2020) https://doi.org/10.1029/2019PA003723 ; AGU release https://news.agu.org/press-release/ancient-shell-shows-days-were-half-hour-shorter-70-million-years-ago/ . Dinosaurs (non-avian) lived until about 66 million years ago, so 70 million years ago is 'back when dinosaurs lived'.",
+    "Tidal bulge mechanism: 'The resulting tidal bulge in Earth's oceans is dragged ahead of the Moon in its orbit due to the daily rotation of Earth'; the offset mass 'exerts a pull on the Moon and accelerates it in its orbit', and the Moon's tug on it 'exerts a torque that decelerates the rotation of Earth', so the lunar orbit grows. NASA GSFC, F. Espenak, 'Secular Acceleration of the Moon' https://eclipse.gsfc.nasa.gov/SEcat5/secular.html",
+    "Rudists 'dominated the reef-building niche in tropical waters' and 'disappeared in the same event that killed the non-avian dinosaurs 66 million years ago'; the studied individual 'lived for over nine years in a shallow seabed in the tropics'; a laser made 10-micrometre holes in the shell for chemical analysis. AGU release on de Winter et al. 2020 (above).",
+    "Leap seconds keep atomic time (UTC) close to Earth-rotation time (UT1): they are inserted so that |UT1-UTC| stays below 0.9 s (IERS; see the CGPM 2022 resolution and timeanddate leap seconds page above)."
+  ],
+  "comment_question": "Do you know anyone born on February twenty-ninth? How do they celebrate in other years?",
+  "thumb": {
+    "at": 2.0,
+    "text": [
+      "10 DAYS",
+      "VANISHED"
+    ],
+    "accent": "#ff6b5b"
+  },
+  "description": "Why It Happens \u00b7 long version\nIn October 1582 the calendar skipped straight from the 4th to the 15th, on purpose. This video follows the three fixes that keep our calendar and clocks in step with Earth: Julius Caesar's leap day, Pope Gregory's century rule, and the leap second. Then it shows what is really stretching our days: the Moon's tides, which is why a year 70 million years ago had 372 days. Simplified animation, not to scale.\n\n0:00 Intro\n0:20 What a year really is\n0:50 Fix 1: Caesar's leap day\n1:24 Fix 2: the ten days that vanished\n2:05 Fix 3: the minute with 61 seconds\n2:45 The Moon's brake\n3:20 A year with 372 days\n3:49 Why we keep catching up\n\nSources:\nU.S. Naval Observatory, Leap Years: https://aa.usno.navy.mil/faq/leap_years\nRoyal Museums Greenwich, Calendars from around the world: https://www.rmg.co.uk/sites/default/files/Calendars-from-around-the-world.pdf\nOxford University Press, This Day in World History (Oct 1582): https://blog.oup.com/2011/10/gregorian-calendar/\nBIPM, CGPM 2022 Resolution 4 (leap second): https://www.bipm.org/en/cgpm-2022/resolution-4\ntimeanddate.com, Leap seconds: https://www.timeanddate.com/time/leapseconds.html\nStephenson, Morrison & Hohenkerk 2016, Proc. R. Soc. A: https://doi.org/10.1098/rspa.2016.0404\nNASA, Earth-Moon laser ranging: https://www.nasa.gov/missions/laser-beams-reflected-between-earth-and-moon-boost-science/\nNASA GSFC, Secular acceleration of the Moon: https://eclipse.gsfc.nasa.gov/SEcat5/secular.html\nde Winter et al. 2020, Paleoceanography and Paleoclimatology: https://doi.org/10.1029/2019PA003723\n\nDo you know anyone born on February 29th? How do they celebrate in other years?\n\n#science #space #leapyear",
+  "tags": [
+    "leap year",
+    "why do we have leap years",
+    "gregorian calendar 1582",
+    "10 days missing 1582",
+    "leap second",
+    "earth rotation slowing",
+    "moon tides",
+    "science explained"
+  ]
+}

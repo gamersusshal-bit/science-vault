@@ -1,0 +1,3971 @@
+{
+ "slug": "leap-day-long",
+ "fps": 30,
+ "duration": 251.544,
+ "beats": {
+  "drop": 0.872,
+  "hit": 230.547
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Ten days just vanished from the calendar. On purpose. Why?",
+   "start": 0.2,
+   "end": 4.323,
+   "words": [
+    {
+     "text": "Ten",
+     "start": 0.2,
+     "end": 0.393
+    },
+    {
+     "text": "days",
+     "start": 0.393,
+     "end": 0.633
+    },
+    {
+     "text": "just",
+     "start": 0.633,
+     "end": 0.872
+    },
+    {
+     "text": "vanished",
+     "start": 0.872,
+     "end": 1.296
+    },
+    {
+     "text": "from",
+     "start": 1.296,
+     "end": 1.536
+    },
+    {
+     "text": "the",
+     "start": 1.536,
+     "end": 1.729
+    },
+    {
+     "text": "calendar.",
+     "start": 1.729,
+     "end": 2.291
+    },
+    {
+     "text": "On",
+     "start": 2.591,
+     "end": 2.781
+    },
+    {
+     "text": "purpose.",
+     "start": 2.781,
+     "end": 3.446
+    },
+    {
+     "text": "Why?",
+     "start": 3.746,
+     "end": 4.323
+    }
+   ]
+  },
+  {
+   "id": "meter",
+   "text": "To see why, it takes three fixes, each one smaller than the last. And the last one fixes the clock, not the calendar.",
+   "start": 4.923,
+   "end": 11.776,
+   "words": [
+    {
+     "text": "To",
+     "start": 4.923,
+     "end": 5.082
+    },
+    {
+     "text": "see",
+     "start": 5.082,
+     "end": 5.292
+    },
+    {
+     "text": "why,",
+     "start": 5.292,
+     "end": 5.651
+    },
+    {
+     "text": "it",
+     "start": 5.651,
+     "end": 5.811
+    },
+    {
+     "text": "takes",
+     "start": 5.811,
+     "end": 6.12
+    },
+    {
+     "text": "three",
+     "start": 6.12,
+     "end": 6.429
+    },
+    {
+     "text": "fixes,",
+     "start": 6.429,
+     "end": 6.888
+    },
+    {
+     "text": "each",
+     "start": 7.088,
+     "end": 7.333
+    },
+    {
+     "text": "one",
+     "start": 7.333,
+     "end": 7.53
+    },
+    {
+     "text": "smaller",
+     "start": 7.53,
+     "end": 7.914
+    },
+    {
+     "text": "than",
+     "start": 7.914,
+     "end": 8.158
+    },
+    {
+     "text": "the",
+     "start": 8.158,
+     "end": 8.356
+    },
+    {
+     "text": "last.",
+     "start": 8.356,
+     "end": 8.74
+    },
+    {
+     "text": "And",
+     "start": 9.04,
+     "end": 9.238
+    },
+    {
+     "text": "the",
+     "start": 9.238,
+     "end": 9.437
+    },
+    {
+     "text": "last",
+     "start": 9.437,
+     "end": 9.682
+    },
+    {
+     "text": "one",
+     "start": 9.682,
+     "end": 9.88
+    },
+    {
+     "text": "fixes",
+     "start": 9.88,
+     "end": 10.172
+    },
+    {
+     "text": "the",
+     "start": 10.172,
+     "end": 10.37
+    },
+    {
+     "text": "clock,",
+     "start": 10.37,
+     "end": 10.804
+    },
+    {
+     "text": "not",
+     "start": 10.804,
+     "end": 11.002
+    },
+    {
+     "text": "the",
+     "start": 11.002,
+     "end": 11.2
+    },
+    {
+     "text": "calendar.",
+     "start": 11.2,
+     "end": 11.776
+    }
+   ]
+  },
+  {
+   "id": "promise",
+   "text": "By the end, you'll see why a year, back when dinosaurs lived, had three hundred and seventy-two days. Same orbit. More days.",
+   "start": 12.226,
+   "end": 20.311,
+   "words": [
+    {
+     "text": "By",
+     "start": 12.226,
+     "end": 12.393
+    },
+    {
+     "text": "the",
+     "start": 12.393,
+     "end": 12.612
+    },
+    {
+     "text": "end,",
+     "start": 12.612,
+     "end": 12.988
+    },
+    {
+     "text": "you'll",
+     "start": 12.988,
+     "end": 13.364
+    },
+    {
+     "text": "see",
+     "start": 13.364,
+     "end": 13.584
+    },
+    {
+     "text": "why",
+     "start": 13.584,
+     "end": 13.803
+    },
+    {
+     "text": "a",
+     "start": 13.803,
+     "end": 13.918
+    },
+    {
+     "text": "year,",
+     "start": 13.918,
+     "end": 14.346
+    },
+    {
+     "text": "back",
+     "start": 14.346,
+     "end": 14.618
+    },
+    {
+     "text": "when",
+     "start": 14.618,
+     "end": 14.89
+    },
+    {
+     "text": "dinosaurs",
+     "start": 14.89,
+     "end": 15.423
+    },
+    {
+     "text": "lived,",
+     "start": 15.423,
+     "end": 15.903
+    },
+    {
+     "text": "had",
+     "start": 15.903,
+     "end": 16.122
+    },
+    {
+     "text": "three",
+     "start": 16.122,
+     "end": 16.446
+    },
+    {
+     "text": "hundred",
+     "start": 16.446,
+     "end": 16.875
+    },
+    {
+     "text": "and",
+     "start": 16.875,
+     "end": 17.094
+    },
+    {
+     "text": "seventy-two",
+     "start": 17.094,
+     "end": 17.679
+    },
+    {
+     "text": "days.",
+     "start": 17.679,
+     "end": 18.108
+    },
+    {
+     "text": "Same",
+     "start": 18.407,
+     "end": 18.727
+    },
+    {
+     "text": "orbit.",
+     "start": 18.727,
+     "end": 19.292
+    },
+    {
+     "text": "More",
+     "start": 19.492,
+     "end": 19.81
+    },
+    {
+     "text": "days.",
+     "start": 19.81,
+     "end": 20.311
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "text": "First: what is a year, really?",
+   "start": 20.911,
+   "end": 22.517,
+   "words": [
+    {
+     "text": "First:",
+     "start": 20.911,
+     "end": 21.298
+    },
+    {
+     "text": "what",
+     "start": 21.298,
+     "end": 21.516
+    },
+    {
+     "text": "is",
+     "start": 21.516,
+     "end": 21.651
+    },
+    {
+     "text": "a",
+     "start": 21.651,
+     "end": 21.743
+    },
+    {
+     "text": "year,",
+     "start": 21.743,
+     "end": 22.088
+    },
+    {
+     "text": "really?",
+     "start": 22.088,
+     "end": 22.517
+    }
+   ]
+  },
+  {
+   "id": "lap",
+   "text": "It's one trip through the seasons, from one spring equinox to the next.",
+   "start": 22.967,
+   "end": 26.772,
+   "words": [
+    {
+     "text": "It's",
+     "start": 22.967,
+     "end": 23.186
+    },
+    {
+     "text": "one",
+     "start": 23.186,
+     "end": 23.363
+    },
+    {
+     "text": "trip",
+     "start": 23.363,
+     "end": 23.582
+    },
+    {
+     "text": "through",
+     "start": 23.582,
+     "end": 23.927
+    },
+    {
+     "text": "the",
+     "start": 23.927,
+     "end": 24.104
+    },
+    {
+     "text": "seasons,",
+     "start": 24.104,
+     "end": 24.575
+    },
+    {
+     "text": "from",
+     "start": 24.725,
+     "end": 24.989
+    },
+    {
+     "text": "one",
+     "start": 24.989,
+     "end": 25.202
+    },
+    {
+     "text": "spring",
+     "start": 25.202,
+     "end": 25.566
+    },
+    {
+     "text": "equinox",
+     "start": 25.566,
+     "end": 25.982
+    },
+    {
+     "text": "to",
+     "start": 25.982,
+     "end": 26.144
+    },
+    {
+     "text": "the",
+     "start": 26.144,
+     "end": 26.356
+    },
+    {
+     "text": "next.",
+     "start": 26.356,
+     "end": 26.772
+    }
+   ]
+  },
+  {
+   "id": "quarter",
+   "text": "That trip takes three hundred and sixty-five days, plus almost six hours.",
+   "start": 27.122,
+   "end": 31.218,
+   "words": [
+    {
+     "text": "That",
+     "start": 27.122,
+     "end": 27.369
+    },
+    {
+     "text": "trip",
+     "start": 27.369,
+     "end": 27.617
+    },
+    {
+     "text": "takes",
+     "start": 27.617,
+     "end": 27.912
+    },
+    {
+     "text": "three",
+     "start": 27.912,
+     "end": 28.207
+    },
+    {
+     "text": "hundred",
+     "start": 28.207,
+     "end": 28.598
+    },
+    {
+     "text": "and",
+     "start": 28.598,
+     "end": 28.798
+    },
+    {
+     "text": "sixty-five",
+     "start": 28.798,
+     "end": 29.283
+    },
+    {
+     "text": "days,",
+     "start": 29.283,
+     "end": 29.674
+    },
+    {
+     "text": "plus",
+     "start": 29.824,
+     "end": 30.105
+    },
+    {
+     "text": "almost",
+     "start": 30.105,
+     "end": 30.494
+    },
+    {
+     "text": "six",
+     "start": 30.494,
+     "end": 30.721
+    },
+    {
+     "text": "hours.",
+     "start": 30.721,
+     "end": 31.218
+    }
+   ]
+  },
+  {
+   "id": "fraction",
+   "text": "And no calendar can hold a fraction of a day. A calendar needs whole days.",
+   "start": 31.618,
+   "end": 35.945,
+   "words": [
+    {
+     "text": "And",
+     "start": 31.618,
+     "end": 31.829
+    },
+    {
+     "text": "no",
+     "start": 31.829,
+     "end": 31.99
+    },
+    {
+     "text": "calendar",
+     "start": 31.99,
+     "end": 32.453
+    },
+    {
+     "text": "can",
+     "start": 32.453,
+     "end": 32.665
+    },
+    {
+     "text": "hold",
+     "start": 32.665,
+     "end": 32.926
+    },
+    {
+     "text": "a",
+     "start": 32.926,
+     "end": 33.037
+    },
+    {
+     "text": "fraction",
+     "start": 33.037,
+     "end": 33.5
+    },
+    {
+     "text": "of",
+     "start": 33.5,
+     "end": 33.661
+    },
+    {
+     "text": "a",
+     "start": 33.661,
+     "end": 33.772
+    },
+    {
+     "text": "day.",
+     "start": 33.772,
+     "end": 34.134
+    },
+    {
+     "text": "A",
+     "start": 34.334,
+     "end": 34.445
+    },
+    {
+     "text": "calendar",
+     "start": 34.445,
+     "end": 34.908
+    },
+    {
+     "text": "needs",
+     "start": 34.908,
+     "end": 35.22
+    },
+    {
+     "text": "whole",
+     "start": 35.22,
+     "end": 35.532
+    },
+    {
+     "text": "days.",
+     "start": 35.532,
+     "end": 35.945
+    }
+   ]
+  },
+  {
+   "id": "drift",
+   "text": "So a calendar of three hundred and sixty-five days finishes early. Every year, the seasons arrive about six hours later on the calendar.",
+   "start": 36.345,
+   "end": 43.989,
+   "words": [
+    {
+     "text": "So",
+     "start": 36.345,
+     "end": 36.511
+    },
+    {
+     "text": "a",
+     "start": 36.511,
+     "end": 36.624
+    },
+    {
+     "text": "calendar",
+     "start": 36.624,
+     "end": 37.1
+    },
+    {
+     "text": "of",
+     "start": 37.1,
+     "end": 37.265
+    },
+    {
+     "text": "three",
+     "start": 37.265,
+     "end": 37.586
+    },
+    {
+     "text": "hundred",
+     "start": 37.586,
+     "end": 38.01
+    },
+    {
+     "text": "and",
+     "start": 38.01,
+     "end": 38.227
+    },
+    {
+     "text": "sixty-five",
+     "start": 38.227,
+     "end": 38.754
+    },
+    {
+     "text": "days",
+     "start": 38.754,
+     "end": 39.023
+    },
+    {
+     "text": "finishes",
+     "start": 39.023,
+     "end": 39.499
+    },
+    {
+     "text": "early.",
+     "start": 39.499,
+     "end": 39.974
+    },
+    {
+     "text": "Every",
+     "start": 40.174,
+     "end": 40.484
+    },
+    {
+     "text": "year,",
+     "start": 40.484,
+     "end": 40.893
+    },
+    {
+     "text": "the",
+     "start": 40.893,
+     "end": 41.103
+    },
+    {
+     "text": "seasons",
+     "start": 41.103,
+     "end": 41.513
+    },
+    {
+     "text": "arrive",
+     "start": 41.513,
+     "end": 41.872
+    },
+    {
+     "text": "about",
+     "start": 41.872,
+     "end": 42.182
+    },
+    {
+     "text": "six",
+     "start": 42.182,
+     "end": 42.391
+    },
+    {
+     "text": "hours",
+     "start": 42.391,
+     "end": 42.701
+    },
+    {
+     "text": "later",
+     "start": 42.701,
+     "end": 43.011
+    },
+    {
+     "text": "on",
+     "start": 43.011,
+     "end": 43.17
+    },
+    {
+     "text": "the",
+     "start": 43.17,
+     "end": 43.38
+    },
+    {
+     "text": "calendar.",
+     "start": 43.38,
+     "end": 43.989
+    }
+   ]
+  },
+  {
+   "id": "centuries",
+   "text": "Leave it alone, and after about seven and a half centuries, June lands in the middle of winter.",
+   "start": 44.339,
+   "end": 49.522,
+   "words": [
+    {
+     "text": "Leave",
+     "start": 44.339,
+     "end": 44.646
+    },
+    {
+     "text": "it",
+     "start": 44.646,
+     "end": 44.805
+    },
+    {
+     "text": "alone,",
+     "start": 44.805,
+     "end": 45.26
+    },
+    {
+     "text": "and",
+     "start": 45.41,
+     "end": 45.601
+    },
+    {
+     "text": "after",
+     "start": 45.601,
+     "end": 45.884
+    },
+    {
+     "text": "about",
+     "start": 45.884,
+     "end": 46.166
+    },
+    {
+     "text": "seven",
+     "start": 46.166,
+     "end": 46.448
+    },
+    {
+     "text": "and",
+     "start": 46.448,
+     "end": 46.64
+    },
+    {
+     "text": "a",
+     "start": 46.64,
+     "end": 46.74
+    },
+    {
+     "text": "half",
+     "start": 46.74,
+     "end": 46.977
+    },
+    {
+     "text": "centuries,",
+     "start": 46.977,
+     "end": 47.578
+    },
+    {
+     "text": "June",
+     "start": 47.778,
+     "end": 48.008
+    },
+    {
+     "text": "lands",
+     "start": 48.008,
+     "end": 48.283
+    },
+    {
+     "text": "in",
+     "start": 48.283,
+     "end": 48.424
+    },
+    {
+     "text": "the",
+     "start": 48.424,
+     "end": 48.61
+    },
+    {
+     "text": "middle",
+     "start": 48.61,
+     "end": 48.929
+    },
+    {
+     "text": "of",
+     "start": 48.929,
+     "end": 49.071
+    },
+    {
+     "text": "winter.",
+     "start": 49.071,
+     "end": 49.522
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "So how do you fix a quarter of a day?",
+   "start": 50.022,
+   "end": 51.852,
+   "words": [
+    {
+     "text": "So",
+     "start": 50.022,
+     "end": 50.162
+    },
+    {
+     "text": "how",
+     "start": 50.162,
+     "end": 50.345
+    },
+    {
+     "text": "do",
+     "start": 50.345,
+     "end": 50.484
+    },
+    {
+     "text": "you",
+     "start": 50.484,
+     "end": 50.667
+    },
+    {
+     "text": "fix",
+     "start": 50.667,
+     "end": 50.85
+    },
+    {
+     "text": "a",
+     "start": 50.85,
+     "end": 50.946
+    },
+    {
+     "text": "quarter",
+     "start": 50.946,
+     "end": 51.303
+    },
+    {
+     "text": "of",
+     "start": 51.303,
+     "end": 51.442
+    },
+    {
+     "text": "a",
+     "start": 51.442,
+     "end": 51.538
+    },
+    {
+     "text": "day?",
+     "start": 51.538,
+     "end": 51.852
+    }
+   ]
+  },
+  {
+   "id": "caesar",
+   "text": "More than two thousand years ago, Julius Caesar's calendar gave the answer. Collect the quarters. Every fourth year, add one whole day.",
+   "start": 52.302,
+   "end": 59.984,
+   "words": [
+    {
+     "text": "More",
+     "start": 52.302,
+     "end": 52.559
+    },
+    {
+     "text": "than",
+     "start": 52.559,
+     "end": 52.816
+    },
+    {
+     "text": "two",
+     "start": 52.816,
+     "end": 53.024
+    },
+    {
+     "text": "thousand",
+     "start": 53.024,
+     "end": 53.478
+    },
+    {
+     "text": "years",
+     "start": 53.478,
+     "end": 53.785
+    },
+    {
+     "text": "ago,",
+     "start": 53.785,
+     "end": 54.141
+    },
+    {
+     "text": "Julius",
+     "start": 54.141,
+     "end": 54.497
+    },
+    {
+     "text": "Caesar's",
+     "start": 54.497,
+     "end": 54.952
+    },
+    {
+     "text": "calendar",
+     "start": 54.952,
+     "end": 55.406
+    },
+    {
+     "text": "gave",
+     "start": 55.406,
+     "end": 55.663
+    },
+    {
+     "text": "the",
+     "start": 55.663,
+     "end": 55.871
+    },
+    {
+     "text": "answer.",
+     "start": 55.871,
+     "end": 56.375
+    },
+    {
+     "text": "Collect",
+     "start": 56.625,
+     "end": 56.997
+    },
+    {
+     "text": "the",
+     "start": 56.997,
+     "end": 57.187
+    },
+    {
+     "text": "quarters.",
+     "start": 57.187,
+     "end": 57.74
+    },
+    {
+     "text": "Every",
+     "start": 57.94,
+     "end": 58.232
+    },
+    {
+     "text": "fourth",
+     "start": 58.232,
+     "end": 58.571
+    },
+    {
+     "text": "year,",
+     "start": 58.571,
+     "end": 58.957
+    },
+    {
+     "text": "add",
+     "start": 58.957,
+     "end": 59.155
+    },
+    {
+     "text": "one",
+     "start": 59.155,
+     "end": 59.353
+    },
+    {
+     "text": "whole",
+     "start": 59.353,
+     "end": 59.645
+    },
+    {
+     "text": "day.",
+     "start": 59.645,
+     "end": 59.984
+    }
+   ]
+  },
+  {
+   "id": "born",
+   "text": "Four quarters make a day. The leap day is born.",
+   "start": 60.334,
+   "end": 63.222,
+   "words": [
+    {
+     "text": "Four",
+     "start": 60.334,
+     "end": 60.582
+    },
+    {
+     "text": "quarters",
+     "start": 60.582,
+     "end": 61.022
+    },
+    {
+     "text": "make",
+     "start": 61.022,
+     "end": 61.27
+    },
+    {
+     "text": "a",
+     "start": 61.27,
+     "end": 61.375
+    },
+    {
+     "text": "day.",
+     "start": 61.375,
+     "end": 61.719
+    },
+    {
+     "text": "The",
+     "start": 61.919,
+     "end": 62.138
+    },
+    {
+     "text": "leap",
+     "start": 62.138,
+     "end": 62.409
+    },
+    {
+     "text": "day",
+     "start": 62.409,
+     "end": 62.628
+    },
+    {
+     "text": "is",
+     "start": 62.628,
+     "end": 62.795
+    },
+    {
+     "text": "born.",
+     "start": 62.795,
+     "end": 63.222
+    }
+   ]
+  },
+  {
+   "id": "waits",
+   "text": "On that day, the calendar simply waits, so Earth can finish its lap and catch up.",
+   "start": 63.672,
+   "end": 68.183,
+   "words": [
+    {
+     "text": "On",
+     "start": 63.672,
+     "end": 63.822
+    },
+    {
+     "text": "that",
+     "start": 63.822,
+     "end": 64.064
+    },
+    {
+     "text": "day,",
+     "start": 64.064,
+     "end": 64.4
+    },
+    {
+     "text": "the",
+     "start": 64.4,
+     "end": 64.596
+    },
+    {
+     "text": "calendar",
+     "start": 64.596,
+     "end": 65.026
+    },
+    {
+     "text": "simply",
+     "start": 65.026,
+     "end": 65.362
+    },
+    {
+     "text": "waits,",
+     "start": 65.362,
+     "end": 65.791
+    },
+    {
+     "text": "so",
+     "start": 65.941,
+     "end": 66.098
+    },
+    {
+     "text": "Earth",
+     "start": 66.098,
+     "end": 66.401
+    },
+    {
+     "text": "can",
+     "start": 66.401,
+     "end": 66.607
+    },
+    {
+     "text": "finish",
+     "start": 66.607,
+     "end": 66.959
+    },
+    {
+     "text": "its",
+     "start": 66.959,
+     "end": 67.165
+    },
+    {
+     "text": "lap",
+     "start": 67.165,
+     "end": 67.371
+    },
+    {
+     "text": "and",
+     "start": 67.371,
+     "end": 67.576
+    },
+    {
+     "text": "catch",
+     "start": 67.576,
+     "end": 67.88
+    },
+    {
+     "text": "up.",
+     "start": 67.88,
+     "end": 68.183
+    }
+   ]
+  },
+  {
+   "id": "overshoot",
+   "text": "But the gap isn't quite six hours. It's about eleven minutes less. So now the calendar adds a little too much, every single year.",
+   "start": 68.633,
+   "end": 75.764,
+   "words": [
+    {
+     "text": "But",
+     "start": 68.633,
+     "end": 68.823
+    },
+    {
+     "text": "the",
+     "start": 68.823,
+     "end": 69.013
+    },
+    {
+     "text": "gap",
+     "start": 69.013,
+     "end": 69.203
+    },
+    {
+     "text": "isn't",
+     "start": 69.203,
+     "end": 69.483
+    },
+    {
+     "text": "quite",
+     "start": 69.483,
+     "end": 69.764
+    },
+    {
+     "text": "six",
+     "start": 69.764,
+     "end": 69.954
+    },
+    {
+     "text": "hours.",
+     "start": 69.954,
+     "end": 70.37
+    },
+    {
+     "text": "It's",
+     "start": 70.57,
+     "end": 70.803
+    },
+    {
+     "text": "about",
+     "start": 70.803,
+     "end": 71.081
+    },
+    {
+     "text": "eleven",
+     "start": 71.081,
+     "end": 71.405
+    },
+    {
+     "text": "minutes",
+     "start": 71.405,
+     "end": 71.773
+    },
+    {
+     "text": "less.",
+     "start": 71.773,
+     "end": 72.141
+    },
+    {
+     "text": "So",
+     "start": 72.441,
+     "end": 72.594
+    },
+    {
+     "text": "now",
+     "start": 72.594,
+     "end": 72.795
+    },
+    {
+     "text": "the",
+     "start": 72.795,
+     "end": 72.996
+    },
+    {
+     "text": "calendar",
+     "start": 72.996,
+     "end": 73.437
+    },
+    {
+     "text": "adds",
+     "start": 73.437,
+     "end": 73.686
+    },
+    {
+     "text": "a",
+     "start": 73.686,
+     "end": 73.791
+    },
+    {
+     "text": "little",
+     "start": 73.791,
+     "end": 74.136
+    },
+    {
+     "text": "too",
+     "start": 74.136,
+     "end": 74.337
+    },
+    {
+     "text": "much,",
+     "start": 74.337,
+     "end": 74.729
+    },
+    {
+     "text": "every",
+     "start": 74.729,
+     "end": 75.026
+    },
+    {
+     "text": "single",
+     "start": 75.026,
+     "end": 75.371
+    },
+    {
+     "text": "year.",
+     "start": 75.371,
+     "end": 75.764
+    }
+   ]
+  },
+  {
+   "id": "creep",
+   "text": "Eleven minutes is nothing, until you wait twelve centuries. By the fifteen hundreds, the start of spring had crept about ten days early.",
+   "start": 76.114,
+   "end": 83.572,
+   "words": [
+    {
+     "text": "Eleven",
+     "start": 76.114,
+     "end": 76.443
+    },
+    {
+     "text": "minutes",
+     "start": 76.443,
+     "end": 76.817
+    },
+    {
+     "text": "is",
+     "start": 76.817,
+     "end": 76.964
+    },
+    {
+     "text": "nothing,",
+     "start": 76.964,
+     "end": 77.475
+    },
+    {
+     "text": "until",
+     "start": 77.625,
+     "end": 77.923
+    },
+    {
+     "text": "you",
+     "start": 77.923,
+     "end": 78.124
+    },
+    {
+     "text": "wait",
+     "start": 78.124,
+     "end": 78.374
+    },
+    {
+     "text": "twelve",
+     "start": 78.374,
+     "end": 78.719
+    },
+    {
+     "text": "centuries.",
+     "start": 78.719,
+     "end": 79.353
+    },
+    {
+     "text": "By",
+     "start": 79.653,
+     "end": 79.802
+    },
+    {
+     "text": "the",
+     "start": 79.802,
+     "end": 79.999
+    },
+    {
+     "text": "fifteen",
+     "start": 79.999,
+     "end": 80.382
+    },
+    {
+     "text": "hundreds,",
+     "start": 80.382,
+     "end": 80.953
+    },
+    {
+     "text": "the",
+     "start": 80.953,
+     "end": 81.149
+    },
+    {
+     "text": "start",
+     "start": 81.149,
+     "end": 81.439
+    },
+    {
+     "text": "of",
+     "start": 81.439,
+     "end": 81.589
+    },
+    {
+     "text": "spring",
+     "start": 81.589,
+     "end": 81.926
+    },
+    {
+     "text": "had",
+     "start": 81.926,
+     "end": 82.122
+    },
+    {
+     "text": "crept",
+     "start": 82.122,
+     "end": 82.412
+    },
+    {
+     "text": "about",
+     "start": 82.412,
+     "end": 82.702
+    },
+    {
+     "text": "ten",
+     "start": 82.702,
+     "end": 82.898
+    },
+    {
+     "text": "days",
+     "start": 82.898,
+     "end": 83.142
+    },
+    {
+     "text": "early.",
+     "start": 83.142,
+     "end": 83.572
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "So how do you pull spring back by ten days?",
+   "start": 84.072,
+   "end": 86.346,
+   "words": [
+    {
+     "text": "So",
+     "start": 84.072,
+     "end": 84.224
+    },
+    {
+     "text": "how",
+     "start": 84.224,
+     "end": 84.423
+    },
+    {
+     "text": "do",
+     "start": 84.423,
+     "end": 84.574
+    },
+    {
+     "text": "you",
+     "start": 84.574,
+     "end": 84.773
+    },
+    {
+     "text": "pull",
+     "start": 84.773,
+     "end": 85.02
+    },
+    {
+     "text": "spring",
+     "start": 85.02,
+     "end": 85.361
+    },
+    {
+     "text": "back",
+     "start": 85.361,
+     "end": 85.607
+    },
+    {
+     "text": "by",
+     "start": 85.607,
+     "end": 85.759
+    },
+    {
+     "text": "ten",
+     "start": 85.759,
+     "end": 85.958
+    },
+    {
+     "text": "days?",
+     "start": 85.958,
+     "end": 86.346
+    }
+   ]
+  },
+  {
+   "id": "gregory",
+   "text": "In fifteen eighty-two, Pope Gregory the Thirteenth simply deleted them. The day after October fourth was October fifteenth.",
+   "start": 86.796,
+   "end": 93.962,
+   "words": [
+    {
+     "text": "In",
+     "start": 86.796,
+     "end": 86.96
+    },
+    {
+     "text": "fifteen",
+     "start": 86.96,
+     "end": 87.379
+    },
+    {
+     "text": "eighty-two,",
+     "start": 87.379,
+     "end": 88.054
+    },
+    {
+     "text": "Pope",
+     "start": 88.054,
+     "end": 88.32
+    },
+    {
+     "text": "Gregory",
+     "start": 88.32,
+     "end": 88.739
+    },
+    {
+     "text": "the",
+     "start": 88.739,
+     "end": 88.954
+    },
+    {
+     "text": "Thirteenth",
+     "start": 88.954,
+     "end": 89.527
+    },
+    {
+     "text": "simply",
+     "start": 89.527,
+     "end": 89.895
+    },
+    {
+     "text": "deleted",
+     "start": 89.895,
+     "end": 90.314
+    },
+    {
+     "text": "them.",
+     "start": 90.314,
+     "end": 90.733
+    },
+    {
+     "text": "The",
+     "start": 91.033,
+     "end": 91.254
+    },
+    {
+     "text": "day",
+     "start": 91.254,
+     "end": 91.476
+    },
+    {
+     "text": "after",
+     "start": 91.476,
+     "end": 91.802
+    },
+    {
+     "text": "October",
+     "start": 91.802,
+     "end": 92.234
+    },
+    {
+     "text": "fourth",
+     "start": 92.234,
+     "end": 92.614
+    },
+    {
+     "text": "was",
+     "start": 92.614,
+     "end": 92.835
+    },
+    {
+     "text": "October",
+     "start": 92.835,
+     "end": 93.267
+    },
+    {
+     "text": "fifteenth.",
+     "start": 93.267,
+     "end": 93.962
+    }
+   ]
+  },
+  {
+   "id": "rule",
+   "text": "Then came fix number two. Century years lose their leap day, unless they divide by four hundred.",
+   "start": 94.362,
+   "end": 99.949,
+   "words": [
+    {
+     "text": "Then",
+     "start": 94.362,
+     "end": 94.612
+    },
+    {
+     "text": "came",
+     "start": 94.612,
+     "end": 94.861
+    },
+    {
+     "text": "fix",
+     "start": 94.861,
+     "end": 95.063
+    },
+    {
+     "text": "number",
+     "start": 95.063,
+     "end": 95.408
+    },
+    {
+     "text": "two.",
+     "start": 95.408,
+     "end": 95.754
+    },
+    {
+     "text": "Century",
+     "start": 95.954,
+     "end": 96.371
+    },
+    {
+     "text": "years",
+     "start": 96.371,
+     "end": 96.686
+    },
+    {
+     "text": "lose",
+     "start": 96.686,
+     "end": 96.951
+    },
+    {
+     "text": "their",
+     "start": 96.951,
+     "end": 97.266
+    },
+    {
+     "text": "leap",
+     "start": 97.266,
+     "end": 97.53
+    },
+    {
+     "text": "day,",
+     "start": 97.53,
+     "end": 97.896
+    },
+    {
+     "text": "unless",
+     "start": 98.046,
+     "end": 98.396
+    },
+    {
+     "text": "they",
+     "start": 98.396,
+     "end": 98.648
+    },
+    {
+     "text": "divide",
+     "start": 98.648,
+     "end": 98.998
+    },
+    {
+     "text": "by",
+     "start": 98.998,
+     "end": 99.153
+    },
+    {
+     "text": "four",
+     "start": 99.153,
+     "end": 99.406
+    },
+    {
+     "text": "hundred.",
+     "start": 99.406,
+     "end": 99.949
+    }
+   ]
+  },
+  {
+   "id": "which",
+   "text": "Nineteen hundred: no leap day. Two thousand: leap day.",
+   "start": 100.299,
+   "end": 103.95,
+   "words": [
+    {
+     "text": "Nineteen",
+     "start": 100.299,
+     "end": 100.791
+    },
+    {
+     "text": "hundred:",
+     "start": 100.791,
+     "end": 101.388
+    },
+    {
+     "text": "no",
+     "start": 101.388,
+     "end": 101.559
+    },
+    {
+     "text": "leap",
+     "start": 101.559,
+     "end": 101.837
+    },
+    {
+     "text": "day.",
+     "start": 101.837,
+     "end": 102.221
+    },
+    {
+     "text": "Two",
+     "start": 102.471,
+     "end": 102.687
+    },
+    {
+     "text": "thousand:",
+     "start": 102.687,
+     "end": 103.313
+    },
+    {
+     "text": "leap",
+     "start": 103.313,
+     "end": 103.58
+    },
+    {
+     "text": "day.",
+     "start": 103.58,
+     "end": 103.95
+    }
+   ]
+  },
+  {
+   "id": "count",
+   "text": "That drops three leap days every four hundred years, and the yearly error shrinks from eleven minutes to under half a minute.",
+   "start": 104.35,
+   "end": 110.761,
+   "words": [
+    {
+     "text": "That",
+     "start": 104.35,
+     "end": 104.598
+    },
+    {
+     "text": "drops",
+     "start": 104.598,
+     "end": 104.894
+    },
+    {
+     "text": "three",
+     "start": 104.894,
+     "end": 105.19
+    },
+    {
+     "text": "leap",
+     "start": 105.19,
+     "end": 105.438
+    },
+    {
+     "text": "days",
+     "start": 105.438,
+     "end": 105.687
+    },
+    {
+     "text": "every",
+     "start": 105.687,
+     "end": 105.983
+    },
+    {
+     "text": "four",
+     "start": 105.983,
+     "end": 106.231
+    },
+    {
+     "text": "hundred",
+     "start": 106.231,
+     "end": 106.623
+    },
+    {
+     "text": "years,",
+     "start": 106.623,
+     "end": 107.062
+    },
+    {
+     "text": "and",
+     "start": 107.262,
+     "end": 107.452
+    },
+    {
+     "text": "the",
+     "start": 107.452,
+     "end": 107.641
+    },
+    {
+     "text": "yearly",
+     "start": 107.641,
+     "end": 107.966
+    },
+    {
+     "text": "error",
+     "start": 107.966,
+     "end": 108.245
+    },
+    {
+     "text": "shrinks",
+     "start": 108.245,
+     "end": 108.615
+    },
+    {
+     "text": "from",
+     "start": 108.615,
+     "end": 108.849
+    },
+    {
+     "text": "eleven",
+     "start": 108.849,
+     "end": 109.174
+    },
+    {
+     "text": "minutes",
+     "start": 109.174,
+     "end": 109.543
+    },
+    {
+     "text": "to",
+     "start": 109.543,
+     "end": 109.688
+    },
+    {
+     "text": "under",
+     "start": 109.688,
+     "end": 109.967
+    },
+    {
+     "text": "half",
+     "start": 109.967,
+     "end": 110.202
+    },
+    {
+     "text": "a",
+     "start": 110.202,
+     "end": 110.301
+    },
+    {
+     "text": "minute.",
+     "start": 110.301,
+     "end": 110.761
+    }
+   ]
+  },
+  {
+   "id": "britain",
+   "text": "Britain waited until seventeen fifty-two. By then, it had to delete eleven days.",
+   "start": 111.161,
+   "end": 116.3,
+   "words": [
+    {
+     "text": "Britain",
+     "start": 111.161,
+     "end": 111.631
+    },
+    {
+     "text": "waited",
+     "start": 111.631,
+     "end": 112.044
+    },
+    {
+     "text": "until",
+     "start": 112.044,
+     "end": 112.4
+    },
+    {
+     "text": "seventeen",
+     "start": 112.4,
+     "end": 112.985
+    },
+    {
+     "text": "fifty-two.",
+     "start": 112.985,
+     "end": 113.685
+    },
+    {
+     "text": "By",
+     "start": 113.885,
+     "end": 114.058
+    },
+    {
+     "text": "then,",
+     "start": 114.058,
+     "end": 114.502
+    },
+    {
+     "text": "it",
+     "start": 114.502,
+     "end": 114.675
+    },
+    {
+     "text": "had",
+     "start": 114.675,
+     "end": 114.903
+    },
+    {
+     "text": "to",
+     "start": 114.903,
+     "end": 115.076
+    },
+    {
+     "text": "delete",
+     "start": 115.076,
+     "end": 115.466
+    },
+    {
+     "text": "eleven",
+     "start": 115.466,
+     "end": 115.856
+    },
+    {
+     "text": "days.",
+     "start": 115.856,
+     "end": 116.3
+    }
+   ]
+  },
+  {
+   "id": "catch",
+   "text": "Now the calendar won't drift a full day for more than three thousand years. But here's the catch. The calendar counts days, and the day itself isn't steady.",
+   "start": 116.7,
+   "end": 125.209,
+   "words": [
+    {
+     "text": "Now",
+     "start": 116.7,
+     "end": 116.896
+    },
+    {
+     "text": "the",
+     "start": 116.896,
+     "end": 117.093
+    },
+    {
+     "text": "calendar",
+     "start": 117.093,
+     "end": 117.523
+    },
+    {
+     "text": "won't",
+     "start": 117.523,
+     "end": 117.813
+    },
+    {
+     "text": "drift",
+     "start": 117.813,
+     "end": 118.103
+    },
+    {
+     "text": "a",
+     "start": 118.103,
+     "end": 118.205
+    },
+    {
+     "text": "full",
+     "start": 118.205,
+     "end": 118.449
+    },
+    {
+     "text": "day",
+     "start": 118.449,
+     "end": 118.645
+    },
+    {
+     "text": "for",
+     "start": 118.645,
+     "end": 118.841
+    },
+    {
+     "text": "more",
+     "start": 118.841,
+     "end": 119.085
+    },
+    {
+     "text": "than",
+     "start": 119.085,
+     "end": 119.328
+    },
+    {
+     "text": "three",
+     "start": 119.328,
+     "end": 119.618
+    },
+    {
+     "text": "thousand",
+     "start": 119.618,
+     "end": 120.048
+    },
+    {
+     "text": "years.",
+     "start": 120.048,
+     "end": 120.478
+    },
+    {
+     "text": "But",
+     "start": 120.728,
+     "end": 120.908
+    },
+    {
+     "text": "here's",
+     "start": 120.908,
+     "end": 121.215
+    },
+    {
+     "text": "the",
+     "start": 121.215,
+     "end": 121.395
+    },
+    {
+     "text": "catch.",
+     "start": 121.395,
+     "end": 121.788
+    },
+    {
+     "text": "The",
+     "start": 122.038,
+     "end": 122.235
+    },
+    {
+     "text": "calendar",
+     "start": 122.235,
+     "end": 122.666
+    },
+    {
+     "text": "counts",
+     "start": 122.666,
+     "end": 123.003
+    },
+    {
+     "text": "days,",
+     "start": 123.003,
+     "end": 123.387
+    },
+    {
+     "text": "and",
+     "start": 123.537,
+     "end": 123.731
+    },
+    {
+     "text": "the",
+     "start": 123.731,
+     "end": 123.925
+    },
+    {
+     "text": "day",
+     "start": 123.925,
+     "end": 124.119
+    },
+    {
+     "text": "itself",
+     "start": 124.119,
+     "end": 124.452
+    },
+    {
+     "text": "isn't",
+     "start": 124.452,
+     "end": 124.738
+    },
+    {
+     "text": "steady.",
+     "start": 124.738,
+     "end": 125.209
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "text": "Have you ever lived through a minute with sixty-one seconds?",
+   "start": 125.709,
+   "end": 128.447,
+   "words": [
+    {
+     "text": "Have",
+     "start": 125.709,
+     "end": 125.932
+    },
+    {
+     "text": "you",
+     "start": 125.932,
+     "end": 126.112
+    },
+    {
+     "text": "ever",
+     "start": 126.112,
+     "end": 126.334
+    },
+    {
+     "text": "lived",
+     "start": 126.334,
+     "end": 126.599
+    },
+    {
+     "text": "through",
+     "start": 126.599,
+     "end": 126.95
+    },
+    {
+     "text": "a",
+     "start": 126.95,
+     "end": 127.044
+    },
+    {
+     "text": "minute",
+     "start": 127.044,
+     "end": 127.352
+    },
+    {
+     "text": "with",
+     "start": 127.352,
+     "end": 127.575
+    },
+    {
+     "text": "sixty-one",
+     "start": 127.575,
+     "end": 127.968
+    },
+    {
+     "text": "seconds?",
+     "start": 127.968,
+     "end": 128.447
+    }
+   ]
+  },
+  {
+   "id": "atomic",
+   "text": "Atomic clocks tick perfectly evenly. Earth's spin doesn't. It wobbles, and over the centuries, it slows down.",
+   "start": 128.897,
+   "end": 135.115,
+   "words": [
+    {
+     "text": "Atomic",
+     "start": 128.897,
+     "end": 129.263
+    },
+    {
+     "text": "clocks",
+     "start": 129.263,
+     "end": 129.628
+    },
+    {
+     "text": "tick",
+     "start": 129.628,
+     "end": 129.892
+    },
+    {
+     "text": "perfectly",
+     "start": 129.892,
+     "end": 130.41
+    },
+    {
+     "text": "evenly.",
+     "start": 130.41,
+     "end": 130.928
+    },
+    {
+     "text": "Earth's",
+     "start": 131.128,
+     "end": 131.49
+    },
+    {
+     "text": "spin",
+     "start": 131.49,
+     "end": 131.72
+    },
+    {
+     "text": "doesn't.",
+     "start": 131.72,
+     "end": 132.214
+    },
+    {
+     "text": "It",
+     "start": 132.414,
+     "end": 132.561
+    },
+    {
+     "text": "wobbles,",
+     "start": 132.561,
+     "end": 133.075
+    },
+    {
+     "text": "and",
+     "start": 133.075,
+     "end": 133.268
+    },
+    {
+     "text": "over",
+     "start": 133.268,
+     "end": 133.507
+    },
+    {
+     "text": "the",
+     "start": 133.507,
+     "end": 133.7
+    },
+    {
+     "text": "centuries,",
+     "start": 133.7,
+     "end": 134.306
+    },
+    {
+     "text": "it",
+     "start": 134.306,
+     "end": 134.453
+    },
+    {
+     "text": "slows",
+     "start": 134.453,
+     "end": 134.738
+    },
+    {
+     "text": "down.",
+     "start": 134.738,
+     "end": 135.115
+    }
+   ]
+  },
+  {
+   "id": "phone",
+   "text": "The clock on your phone follows atomic time. Sunrise and noon follow Earth. Somebody has to keep the two together.",
+   "start": 135.465,
+   "end": 142.125,
+   "words": [
+    {
+     "text": "The",
+     "start": 135.465,
+     "end": 135.678
+    },
+    {
+     "text": "clock",
+     "start": 135.678,
+     "end": 135.994
+    },
+    {
+     "text": "on",
+     "start": 135.994,
+     "end": 136.156
+    },
+    {
+     "text": "your",
+     "start": 136.156,
+     "end": 136.421
+    },
+    {
+     "text": "phone",
+     "start": 136.421,
+     "end": 136.736
+    },
+    {
+     "text": "follows",
+     "start": 136.736,
+     "end": 137.153
+    },
+    {
+     "text": "atomic",
+     "start": 137.153,
+     "end": 137.519
+    },
+    {
+     "text": "time.",
+     "start": 137.519,
+     "end": 137.936
+    },
+    {
+     "text": "Sunrise",
+     "start": 138.086,
+     "end": 138.533
+    },
+    {
+     "text": "and",
+     "start": 138.533,
+     "end": 138.763
+    },
+    {
+     "text": "noon",
+     "start": 138.763,
+     "end": 139.046
+    },
+    {
+     "text": "follow",
+     "start": 139.046,
+     "end": 139.439
+    },
+    {
+     "text": "Earth.",
+     "start": 139.439,
+     "end": 139.941
+    },
+    {
+     "text": "Somebody",
+     "start": 140.141,
+     "end": 140.572
+    },
+    {
+     "text": "has",
+     "start": 140.572,
+     "end": 140.768
+    },
+    {
+     "text": "to",
+     "start": 140.768,
+     "end": 140.918
+    },
+    {
+     "text": "keep",
+     "start": 140.918,
+     "end": 141.161
+    },
+    {
+     "text": "the",
+     "start": 141.161,
+     "end": 141.358
+    },
+    {
+     "text": "two",
+     "start": 141.358,
+     "end": 141.554
+    },
+    {
+     "text": "together.",
+     "start": 141.554,
+     "end": 142.125
+    }
+   ]
+  },
+  {
+   "id": "second",
+   "text": "So when Earth falls behind the clocks, timekeepers add one extra second: twenty-three, fifty-nine, sixty.",
+   "start": 142.525,
+   "end": 149.679,
+   "words": [
+    {
+     "text": "So",
+     "start": 142.525,
+     "end": 142.701
+    },
+    {
+     "text": "when",
+     "start": 142.701,
+     "end": 142.987
+    },
+    {
+     "text": "Earth",
+     "start": 142.987,
+     "end": 143.328
+    },
+    {
+     "text": "falls",
+     "start": 143.328,
+     "end": 143.668
+    },
+    {
+     "text": "behind",
+     "start": 143.668,
+     "end": 144.064
+    },
+    {
+     "text": "the",
+     "start": 144.064,
+     "end": 144.295
+    },
+    {
+     "text": "clocks,",
+     "start": 144.295,
+     "end": 144.856
+    },
+    {
+     "text": "timekeepers",
+     "start": 144.856,
+     "end": 145.527
+    },
+    {
+     "text": "add",
+     "start": 145.527,
+     "end": 145.758
+    },
+    {
+     "text": "one",
+     "start": 145.758,
+     "end": 145.989
+    },
+    {
+     "text": "extra",
+     "start": 145.989,
+     "end": 146.329
+    },
+    {
+     "text": "second:",
+     "start": 146.329,
+     "end": 146.89
+    },
+    {
+     "text": "twenty-three,",
+     "start": 147.09,
+     "end": 148.02
+    },
+    {
+     "text": "fifty-nine,",
+     "start": 148.02,
+     "end": 148.828
+    },
+    {
+     "text": "sixty.",
+     "start": 148.928,
+     "end": 149.679
+    }
+   ]
+  },
+  {
+   "id": "since",
+   "text": "Since nineteen seventy-two, they've added twenty-seven of them. The last one came on the final night of twenty sixteen.",
+   "start": 150.079,
+   "end": 156.647,
+   "words": [
+    {
+     "text": "Since",
+     "start": 150.079,
+     "end": 150.389
+    },
+    {
+     "text": "nineteen",
+     "start": 150.389,
+     "end": 150.85
+    },
+    {
+     "text": "seventy-two,",
+     "start": 150.85,
+     "end": 151.56
+    },
+    {
+     "text": "they've",
+     "start": 151.56,
+     "end": 151.971
+    },
+    {
+     "text": "added",
+     "start": 151.971,
+     "end": 152.281
+    },
+    {
+     "text": "twenty-seven",
+     "start": 152.281,
+     "end": 152.892
+    },
+    {
+     "text": "of",
+     "start": 152.892,
+     "end": 153.052
+    },
+    {
+     "text": "them.",
+     "start": 153.052,
+     "end": 153.462
+    },
+    {
+     "text": "The",
+     "start": 153.662,
+     "end": 153.87
+    },
+    {
+     "text": "last",
+     "start": 153.87,
+     "end": 154.128
+    },
+    {
+     "text": "one",
+     "start": 154.128,
+     "end": 154.336
+    },
+    {
+     "text": "came",
+     "start": 154.336,
+     "end": 154.594
+    },
+    {
+     "text": "on",
+     "start": 154.594,
+     "end": 154.753
+    },
+    {
+     "text": "the",
+     "start": 154.753,
+     "end": 154.961
+    },
+    {
+     "text": "final",
+     "start": 154.961,
+     "end": 155.268
+    },
+    {
+     "text": "night",
+     "start": 155.268,
+     "end": 155.576
+    },
+    {
+     "text": "of",
+     "start": 155.576,
+     "end": 155.734
+    },
+    {
+     "text": "twenty",
+     "start": 155.734,
+     "end": 156.091
+    },
+    {
+     "text": "sixteen.",
+     "start": 156.091,
+     "end": 156.647
+    }
+   ]
+  },
+  {
+   "id": "vote",
+   "text": "In twenty twenty-two, the world's timekeepers voted to stop adding them by twenty thirty-five at the latest, and let the gap grow instead.",
+   "start": 156.997,
+   "end": 164.634,
+   "words": [
+    {
+     "text": "In",
+     "start": 156.997,
+     "end": 157.166
+    },
+    {
+     "text": "twenty",
+     "start": 157.166,
+     "end": 157.545
+    },
+    {
+     "text": "twenty-two,",
+     "start": 157.545,
+     "end": 158.242
+    },
+    {
+     "text": "the",
+     "start": 158.242,
+     "end": 158.464
+    },
+    {
+     "text": "world's",
+     "start": 158.464,
+     "end": 158.896
+    },
+    {
+     "text": "timekeepers",
+     "start": 158.896,
+     "end": 159.54
+    },
+    {
+     "text": "voted",
+     "start": 159.54,
+     "end": 159.867
+    },
+    {
+     "text": "to",
+     "start": 159.867,
+     "end": 160.036
+    },
+    {
+     "text": "stop",
+     "start": 160.036,
+     "end": 160.31
+    },
+    {
+     "text": "adding",
+     "start": 160.31,
+     "end": 160.69
+    },
+    {
+     "text": "them",
+     "start": 160.69,
+     "end": 160.965
+    },
+    {
+     "text": "by",
+     "start": 160.965,
+     "end": 161.134
+    },
+    {
+     "text": "twenty",
+     "start": 161.134,
+     "end": 161.514
+    },
+    {
+     "text": "thirty-five",
+     "start": 161.514,
+     "end": 162.105
+    },
+    {
+     "text": "at",
+     "start": 162.105,
+     "end": 162.273
+    },
+    {
+     "text": "the",
+     "start": 162.273,
+     "end": 162.495
+    },
+    {
+     "text": "latest,",
+     "start": 162.495,
+     "end": 163.033
+    },
+    {
+     "text": "and",
+     "start": 163.183,
+     "end": 163.367
+    },
+    {
+     "text": "let",
+     "start": 163.367,
+     "end": 163.55
+    },
+    {
+     "text": "the",
+     "start": 163.55,
+     "end": 163.734
+    },
+    {
+     "text": "gap",
+     "start": 163.734,
+     "end": 163.917
+    },
+    {
+     "text": "grow",
+     "start": 163.917,
+     "end": 164.144
+    },
+    {
+     "text": "instead.",
+     "start": 164.144,
+     "end": 164.634
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "text": "So what is putting the brakes on Earth? Look up.",
+   "start": 165.034,
+   "end": 167.737,
+   "words": [
+    {
+     "text": "So",
+     "start": 165.034,
+     "end": 165.161
+    },
+    {
+     "text": "what",
+     "start": 165.161,
+     "end": 165.369
+    },
+    {
+     "text": "is",
+     "start": 165.369,
+     "end": 165.497
+    },
+    {
+     "text": "putting",
+     "start": 165.497,
+     "end": 165.824
+    },
+    {
+     "text": "the",
+     "start": 165.824,
+     "end": 165.992
+    },
+    {
+     "text": "brakes",
+     "start": 165.992,
+     "end": 166.279
+    },
+    {
+     "text": "on",
+     "start": 166.279,
+     "end": 166.407
+    },
+    {
+     "text": "Earth?",
+     "start": 166.407,
+     "end": 166.775
+    },
+    {
+     "text": "Look",
+     "start": 167.075,
+     "end": 167.377
+    },
+    {
+     "text": "up.",
+     "start": 167.377,
+     "end": 167.737
+    }
+   ]
+  },
+  {
+   "id": "tides",
+   "text": "The Moon's gravity pulls the oceans into two tidal bulges. Earth spins underneath them, and the moving water drags on the planet, like a brake.",
+   "start": 168.237,
+   "end": 176.476,
+   "words": [
+    {
+     "text": "The",
+     "start": 168.237,
+     "end": 168.476
+    },
+    {
+     "text": "Moon's",
+     "start": 168.476,
+     "end": 168.886
+    },
+    {
+     "text": "gravity",
+     "start": 168.886,
+     "end": 169.353
+    },
+    {
+     "text": "pulls",
+     "start": 169.353,
+     "end": 169.706
+    },
+    {
+     "text": "the",
+     "start": 169.706,
+     "end": 169.945
+    },
+    {
+     "text": "oceans",
+     "start": 169.945,
+     "end": 170.355
+    },
+    {
+     "text": "into",
+     "start": 170.355,
+     "end": 170.651
+    },
+    {
+     "text": "two",
+     "start": 170.651,
+     "end": 170.89
+    },
+    {
+     "text": "tidal",
+     "start": 170.89,
+     "end": 171.243
+    },
+    {
+     "text": "bulges.",
+     "start": 171.243,
+     "end": 171.824
+    },
+    {
+     "text": "Earth",
+     "start": 172.024,
+     "end": 172.299
+    },
+    {
+     "text": "spins",
+     "start": 172.299,
+     "end": 172.575
+    },
+    {
+     "text": "underneath",
+     "start": 172.575,
+     "end": 173.072
+    },
+    {
+     "text": "them,",
+     "start": 173.072,
+     "end": 173.435
+    },
+    {
+     "text": "and",
+     "start": 173.585,
+     "end": 173.781
+    },
+    {
+     "text": "the",
+     "start": 173.781,
+     "end": 173.976
+    },
+    {
+     "text": "moving",
+     "start": 173.976,
+     "end": 174.31
+    },
+    {
+     "text": "water",
+     "start": 174.31,
+     "end": 174.599
+    },
+    {
+     "text": "drags",
+     "start": 174.599,
+     "end": 174.887
+    },
+    {
+     "text": "on",
+     "start": 174.887,
+     "end": 175.036
+    },
+    {
+     "text": "the",
+     "start": 175.036,
+     "end": 175.231
+    },
+    {
+     "text": "planet,",
+     "start": 175.231,
+     "end": 175.705
+    },
+    {
+     "text": "like",
+     "start": 175.705,
+     "end": 175.947
+    },
+    {
+     "text": "a",
+     "start": 175.947,
+     "end": 176.049
+    },
+    {
+     "text": "brake.",
+     "start": 176.049,
+     "end": 176.476
+    }
+   ]
+  },
+  {
+   "id": "bulge",
+   "text": "Here's the trick. Earth's spin drags those bulges slightly ahead of the Moon. The Moon pulls back on them, and that tug slows Earth down. The bulges pull the Moon forward too, and it swings into a wider orbit.",
+   "start": 176.876,
+   "end": 188.751,
+   "words": [
+    {
+     "text": "Here's",
+     "start": 176.876,
+     "end": 177.189
+    },
+    {
+     "text": "the",
+     "start": 177.189,
+     "end": 177.371
+    },
+    {
+     "text": "trick.",
+     "start": 177.371,
+     "end": 177.77
+    },
+    {
+     "text": "Earth's",
+     "start": 177.97,
+     "end": 178.362
+    },
+    {
+     "text": "spin",
+     "start": 178.362,
+     "end": 178.61
+    },
+    {
+     "text": "drags",
+     "start": 178.61,
+     "end": 178.907
+    },
+    {
+     "text": "those",
+     "start": 178.907,
+     "end": 179.203
+    },
+    {
+     "text": "bulges",
+     "start": 179.203,
+     "end": 179.547
+    },
+    {
+     "text": "slightly",
+     "start": 179.547,
+     "end": 179.987
+    },
+    {
+     "text": "ahead",
+     "start": 179.987,
+     "end": 180.283
+    },
+    {
+     "text": "of",
+     "start": 180.283,
+     "end": 180.436
+    },
+    {
+     "text": "the",
+     "start": 180.436,
+     "end": 180.637
+    },
+    {
+     "text": "Moon.",
+     "start": 180.637,
+     "end": 181.028
+    },
+    {
+     "text": "The",
+     "start": 181.228,
+     "end": 181.431
+    },
+    {
+     "text": "Moon",
+     "start": 181.431,
+     "end": 181.681
+    },
+    {
+     "text": "pulls",
+     "start": 181.681,
+     "end": 181.98
+    },
+    {
+     "text": "back",
+     "start": 181.98,
+     "end": 182.23
+    },
+    {
+     "text": "on",
+     "start": 182.23,
+     "end": 182.384
+    },
+    {
+     "text": "them,",
+     "start": 182.384,
+     "end": 182.779
+    },
+    {
+     "text": "and",
+     "start": 182.779,
+     "end": 182.981
+    },
+    {
+     "text": "that",
+     "start": 182.981,
+     "end": 183.232
+    },
+    {
+     "text": "tug",
+     "start": 183.232,
+     "end": 183.434
+    },
+    {
+     "text": "slows",
+     "start": 183.434,
+     "end": 183.732
+    },
+    {
+     "text": "Earth",
+     "start": 183.732,
+     "end": 184.031
+    },
+    {
+     "text": "down.",
+     "start": 184.031,
+     "end": 184.426
+    },
+    {
+     "text": "The",
+     "start": 184.626,
+     "end": 184.846
+    },
+    {
+     "text": "bulges",
+     "start": 184.846,
+     "end": 185.222
+    },
+    {
+     "text": "pull",
+     "start": 185.222,
+     "end": 185.495
+    },
+    {
+     "text": "the",
+     "start": 185.495,
+     "end": 185.714
+    },
+    {
+     "text": "Moon",
+     "start": 185.714,
+     "end": 185.987
+    },
+    {
+     "text": "forward",
+     "start": 185.987,
+     "end": 186.416
+    },
+    {
+     "text": "too,",
+     "start": 186.416,
+     "end": 186.793
+    },
+    {
+     "text": "and",
+     "start": 186.793,
+     "end": 187.013
+    },
+    {
+     "text": "it",
+     "start": 187.013,
+     "end": 187.18
+    },
+    {
+     "text": "swings",
+     "start": 187.18,
+     "end": 187.557
+    },
+    {
+     "text": "into",
+     "start": 187.557,
+     "end": 187.829
+    },
+    {
+     "text": "a",
+     "start": 187.829,
+     "end": 187.944
+    },
+    {
+     "text": "wider",
+     "start": 187.944,
+     "end": 188.269
+    },
+    {
+     "text": "orbit.",
+     "start": 188.269,
+     "end": 188.751
+    }
+   ]
+  },
+  {
+   "id": "rate",
+   "text": "Records of ancient eclipses show the day growing longer, by almost two thousandths of a second every century.",
+   "start": 189.151,
+   "end": 195.294,
+   "words": [
+    {
+     "text": "Records",
+     "start": 189.151,
+     "end": 189.583
+    },
+    {
+     "text": "of",
+     "start": 189.583,
+     "end": 189.752
+    },
+    {
+     "text": "ancient",
+     "start": 189.752,
+     "end": 190.184
+    },
+    {
+     "text": "eclipses",
+     "start": 190.184,
+     "end": 190.669
+    },
+    {
+     "text": "show",
+     "start": 190.669,
+     "end": 190.943
+    },
+    {
+     "text": "the",
+     "start": 190.943,
+     "end": 191.165
+    },
+    {
+     "text": "day",
+     "start": 191.165,
+     "end": 191.386
+    },
+    {
+     "text": "growing",
+     "start": 191.386,
+     "end": 191.819
+    },
+    {
+     "text": "longer,",
+     "start": 191.819,
+     "end": 192.357
+    },
+    {
+     "text": "by",
+     "start": 192.507,
+     "end": 192.664
+    },
+    {
+     "text": "almost",
+     "start": 192.664,
+     "end": 193.017
+    },
+    {
+     "text": "two",
+     "start": 193.017,
+     "end": 193.223
+    },
+    {
+     "text": "thousandths",
+     "start": 193.223,
+     "end": 193.822
+    },
+    {
+     "text": "of",
+     "start": 193.822,
+     "end": 193.979
+    },
+    {
+     "text": "a",
+     "start": 193.979,
+     "end": 194.087
+    },
+    {
+     "text": "second",
+     "start": 194.087,
+     "end": 194.44
+    },
+    {
+     "text": "every",
+     "start": 194.44,
+     "end": 194.744
+    },
+    {
+     "text": "century.",
+     "start": 194.744,
+     "end": 195.294
+    }
+   ]
+  },
+  {
+   "id": "moon",
+   "text": "And as Earth slows, the Moon drifts away, about as fast as your fingernails grow.",
+   "start": 195.694,
+   "end": 200.085,
+   "words": [
+    {
+     "text": "And",
+     "start": 195.694,
+     "end": 195.883
+    },
+    {
+     "text": "as",
+     "start": 195.883,
+     "end": 196.028
+    },
+    {
+     "text": "Earth",
+     "start": 196.028,
+     "end": 196.307
+    },
+    {
+     "text": "slows,",
+     "start": 196.307,
+     "end": 196.722
+    },
+    {
+     "text": "the",
+     "start": 196.722,
+     "end": 196.911
+    },
+    {
+     "text": "Moon",
+     "start": 196.911,
+     "end": 197.146
+    },
+    {
+     "text": "drifts",
+     "start": 197.146,
+     "end": 197.47
+    },
+    {
+     "text": "away,",
+     "start": 197.47,
+     "end": 197.84
+    },
+    {
+     "text": "about",
+     "start": 198.04,
+     "end": 198.332
+    },
+    {
+     "text": "as",
+     "start": 198.332,
+     "end": 198.483
+    },
+    {
+     "text": "fast",
+     "start": 198.483,
+     "end": 198.728
+    },
+    {
+     "text": "as",
+     "start": 198.728,
+     "end": 198.879
+    },
+    {
+     "text": "your",
+     "start": 198.879,
+     "end": 199.124
+    },
+    {
+     "text": "fingernails",
+     "start": 199.124,
+     "end": 199.699
+    },
+    {
+     "text": "grow.",
+     "start": 199.699,
+     "end": 200.085
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "text": "So what did that do to a year, long ago?",
+   "start": 200.535,
+   "end": 202.577,
+   "words": [
+    {
+     "text": "So",
+     "start": 200.535,
+     "end": 200.674
+    },
+    {
+     "text": "what",
+     "start": 200.674,
+     "end": 200.9
+    },
+    {
+     "text": "did",
+     "start": 200.9,
+     "end": 201.083
+    },
+    {
+     "text": "that",
+     "start": 201.083,
+     "end": 201.309
+    },
+    {
+     "text": "do",
+     "start": 201.309,
+     "end": 201.448
+    },
+    {
+     "text": "to",
+     "start": 201.448,
+     "end": 201.587
+    },
+    {
+     "text": "a",
+     "start": 201.587,
+     "end": 201.682
+    },
+    {
+     "text": "year,",
+     "start": 201.682,
+     "end": 202.038
+    },
+    {
+     "text": "long",
+     "start": 202.038,
+     "end": 202.264
+    },
+    {
+     "text": "ago?",
+     "start": 202.264,
+     "end": 202.577
+    }
+   ]
+  },
+  {
+   "id": "clam",
+   "text": "Seventy million years ago, a clam called a rudist grew its shell in tiny daily layers. Scientists read those layers with a laser, and counted three hundred and seventy-two days in one year.",
+   "start": 203.027,
+   "end": 213.993,
+   "words": [
+    {
+     "text": "Seventy",
+     "start": 203.027,
+     "end": 203.469
+    },
+    {
+     "text": "million",
+     "start": 203.469,
+     "end": 203.911
+    },
+    {
+     "text": "years",
+     "start": 203.911,
+     "end": 204.245
+    },
+    {
+     "text": "ago,",
+     "start": 204.245,
+     "end": 204.633
+    },
+    {
+     "text": "a",
+     "start": 204.633,
+     "end": 204.751
+    },
+    {
+     "text": "clam",
+     "start": 204.751,
+     "end": 205.032
+    },
+    {
+     "text": "called",
+     "start": 205.032,
+     "end": 205.42
+    },
+    {
+     "text": "a",
+     "start": 205.42,
+     "end": 205.538
+    },
+    {
+     "text": "rudist",
+     "start": 205.538,
+     "end": 205.926
+    },
+    {
+     "text": "grew",
+     "start": 205.926,
+     "end": 206.206
+    },
+    {
+     "text": "its",
+     "start": 206.206,
+     "end": 206.433
+    },
+    {
+     "text": "shell",
+     "start": 206.433,
+     "end": 206.767
+    },
+    {
+     "text": "in",
+     "start": 206.767,
+     "end": 206.939
+    },
+    {
+     "text": "tiny",
+     "start": 206.939,
+     "end": 207.219
+    },
+    {
+     "text": "daily",
+     "start": 207.219,
+     "end": 207.553
+    },
+    {
+     "text": "layers.",
+     "start": 207.553,
+     "end": 208.103
+    },
+    {
+     "text": "Scientists",
+     "start": 208.353,
+     "end": 208.874
+    },
+    {
+     "text": "read",
+     "start": 208.874,
+     "end": 209.116
+    },
+    {
+     "text": "those",
+     "start": 209.116,
+     "end": 209.404
+    },
+    {
+     "text": "layers",
+     "start": 209.404,
+     "end": 209.739
+    },
+    {
+     "text": "with",
+     "start": 209.739,
+     "end": 209.981
+    },
+    {
+     "text": "a",
+     "start": 209.981,
+     "end": 210.084
+    },
+    {
+     "text": "laser,",
+     "start": 210.084,
+     "end": 210.512
+    },
+    {
+     "text": "and",
+     "start": 210.662,
+     "end": 210.884
+    },
+    {
+     "text": "counted",
+     "start": 210.884,
+     "end": 211.317
+    },
+    {
+     "text": "three",
+     "start": 211.317,
+     "end": 211.645
+    },
+    {
+     "text": "hundred",
+     "start": 211.645,
+     "end": 212.079
+    },
+    {
+     "text": "and",
+     "start": 212.079,
+     "end": 212.301
+    },
+    {
+     "text": "seventy-two",
+     "start": 212.301,
+     "end": 212.893
+    },
+    {
+     "text": "days",
+     "start": 212.893,
+     "end": 213.168
+    },
+    {
+     "text": "in",
+     "start": 213.168,
+     "end": 213.337
+    },
+    {
+     "text": "one",
+     "start": 213.337,
+     "end": 213.559
+    },
+    {
+     "text": "year.",
+     "start": 213.559,
+     "end": 213.993
+    }
+   ]
+  },
+  {
+   "id": "reef",
+   "text": "Rudists built reefs in warm, shallow seas, and they died out in the same event as the dinosaurs. This one lived for over nine years, so its shell is a diary.",
+   "start": 214.393,
+   "end": 223.312,
+   "words": [
+    {
+     "text": "Rudists",
+     "start": 214.393,
+     "end": 214.801
+    },
+    {
+     "text": "built",
+     "start": 214.801,
+     "end": 215.11
+    },
+    {
+     "text": "reefs",
+     "start": 215.11,
+     "end": 215.419
+    },
+    {
+     "text": "in",
+     "start": 215.419,
+     "end": 215.579
+    },
+    {
+     "text": "warm,",
+     "start": 215.579,
+     "end": 215.987
+    },
+    {
+     "text": "shallow",
+     "start": 215.987,
+     "end": 216.396
+    },
+    {
+     "text": "seas,",
+     "start": 216.396,
+     "end": 216.805
+    },
+    {
+     "text": "and",
+     "start": 216.955,
+     "end": 217.161
+    },
+    {
+     "text": "they",
+     "start": 217.161,
+     "end": 217.416
+    },
+    {
+     "text": "died",
+     "start": 217.416,
+     "end": 217.671
+    },
+    {
+     "text": "out",
+     "start": 217.671,
+     "end": 217.877
+    },
+    {
+     "text": "in",
+     "start": 217.877,
+     "end": 218.034
+    },
+    {
+     "text": "the",
+     "start": 218.034,
+     "end": 218.241
+    },
+    {
+     "text": "same",
+     "start": 218.241,
+     "end": 218.496
+    },
+    {
+     "text": "event",
+     "start": 218.496,
+     "end": 218.8
+    },
+    {
+     "text": "as",
+     "start": 218.8,
+     "end": 218.957
+    },
+    {
+     "text": "the",
+     "start": 218.957,
+     "end": 219.163
+    },
+    {
+     "text": "dinosaurs.",
+     "start": 219.163,
+     "end": 219.811
+    },
+    {
+     "text": "This",
+     "start": 220.011,
+     "end": 220.265
+    },
+    {
+     "text": "one",
+     "start": 220.265,
+     "end": 220.47
+    },
+    {
+     "text": "lived",
+     "start": 220.47,
+     "end": 220.773
+    },
+    {
+     "text": "for",
+     "start": 220.773,
+     "end": 220.978
+    },
+    {
+     "text": "over",
+     "start": 220.978,
+     "end": 221.232
+    },
+    {
+     "text": "nine",
+     "start": 221.232,
+     "end": 221.486
+    },
+    {
+     "text": "years,",
+     "start": 221.486,
+     "end": 221.935
+    },
+    {
+     "text": "so",
+     "start": 221.935,
+     "end": 222.091
+    },
+    {
+     "text": "its",
+     "start": 222.091,
+     "end": 222.296
+    },
+    {
+     "text": "shell",
+     "start": 222.296,
+     "end": 222.599
+    },
+    {
+     "text": "is",
+     "start": 222.599,
+     "end": 222.755
+    },
+    {
+     "text": "a",
+     "start": 222.755,
+     "end": 222.863
+    },
+    {
+     "text": "diary.",
+     "start": 222.863,
+     "end": 223.312
+    }
+   ]
+  },
+  {
+   "id": "shorter",
+   "text": "The year was just as long. But each day was about half an hour shorter, so more of them fit.",
+   "start": 223.712,
+   "end": 228.962,
+   "words": [
+    {
+     "text": "The",
+     "start": 223.712,
+     "end": 223.917
+    },
+    {
+     "text": "year",
+     "start": 223.917,
+     "end": 224.172
+    },
+    {
+     "text": "was",
+     "start": 224.172,
+     "end": 224.377
+    },
+    {
+     "text": "just",
+     "start": 224.377,
+     "end": 224.631
+    },
+    {
+     "text": "as",
+     "start": 224.631,
+     "end": 224.788
+    },
+    {
+     "text": "long.",
+     "start": 224.788,
+     "end": 225.189
+    },
+    {
+     "text": "But",
+     "start": 225.389,
+     "end": 225.581
+    },
+    {
+     "text": "each",
+     "start": 225.581,
+     "end": 225.819
+    },
+    {
+     "text": "day",
+     "start": 225.819,
+     "end": 226.012
+    },
+    {
+     "text": "was",
+     "start": 226.012,
+     "end": 226.204
+    },
+    {
+     "text": "about",
+     "start": 226.204,
+     "end": 226.489
+    },
+    {
+     "text": "half",
+     "start": 226.489,
+     "end": 226.727
+    },
+    {
+     "text": "an",
+     "start": 226.727,
+     "end": 226.874
+    },
+    {
+     "text": "hour",
+     "start": 226.874,
+     "end": 227.112
+    },
+    {
+     "text": "shorter,",
+     "start": 227.112,
+     "end": 227.625
+    },
+    {
+     "text": "so",
+     "start": 227.775,
+     "end": 227.934
+    },
+    {
+     "text": "more",
+     "start": 227.934,
+     "end": 228.191
+    },
+    {
+     "text": "of",
+     "start": 228.191,
+     "end": 228.349
+    },
+    {
+     "text": "them",
+     "start": 228.349,
+     "end": 228.606
+    },
+    {
+     "text": "fit.",
+     "start": 228.606,
+     "end": 228.962
+    }
+   ]
+  },
+  {
+   "id": "climax",
+   "text": "Same orbit. More spins. The Moon has been stretching our days for as long as it has orbited us, and every leap day, every leap second, and that deleted October, is us trying to keep up.",
+   "start": 229.462,
+   "end": 240.839,
+   "words": [
+    {
+     "text": "Same",
+     "start": 229.462,
+     "end": 229.782
+    },
+    {
+     "text": "orbit.",
+     "start": 229.782,
+     "end": 230.347
+    },
+    {
+     "text": "More",
+     "start": 230.547,
+     "end": 230.881
+    },
+    {
+     "text": "spins.",
+     "start": 230.881,
+     "end": 231.472
+    },
+    {
+     "text": "The",
+     "start": 231.822,
+     "end": 232.02
+    },
+    {
+     "text": "Moon",
+     "start": 232.02,
+     "end": 232.265
+    },
+    {
+     "text": "has",
+     "start": 232.265,
+     "end": 232.463
+    },
+    {
+     "text": "been",
+     "start": 232.463,
+     "end": 232.708
+    },
+    {
+     "text": "stretching",
+     "start": 232.708,
+     "end": 233.236
+    },
+    {
+     "text": "our",
+     "start": 233.236,
+     "end": 233.434
+    },
+    {
+     "text": "days",
+     "start": 233.434,
+     "end": 233.679
+    },
+    {
+     "text": "for",
+     "start": 233.679,
+     "end": 233.877
+    },
+    {
+     "text": "as",
+     "start": 233.877,
+     "end": 234.028
+    },
+    {
+     "text": "long",
+     "start": 234.028,
+     "end": 234.273
+    },
+    {
+     "text": "as",
+     "start": 234.273,
+     "end": 234.424
+    },
+    {
+     "text": "it",
+     "start": 234.424,
+     "end": 234.574
+    },
+    {
+     "text": "has",
+     "start": 234.574,
+     "end": 234.772
+    },
+    {
+     "text": "orbited",
+     "start": 234.772,
+     "end": 235.159
+    },
+    {
+     "text": "us,",
+     "start": 235.159,
+     "end": 235.451
+    },
+    {
+     "text": "and",
+     "start": 235.651,
+     "end": 235.866
+    },
+    {
+     "text": "every",
+     "start": 235.866,
+     "end": 236.183
+    },
+    {
+     "text": "leap",
+     "start": 236.183,
+     "end": 236.449
+    },
+    {
+     "text": "day,",
+     "start": 236.449,
+     "end": 236.818
+    },
+    {
+     "text": "every",
+     "start": 236.818,
+     "end": 237.135
+    },
+    {
+     "text": "leap",
+     "start": 237.135,
+     "end": 237.401
+    },
+    {
+     "text": "second,",
+     "start": 237.401,
+     "end": 237.923
+    },
+    {
+     "text": "and",
+     "start": 237.923,
+     "end": 238.138
+    },
+    {
+     "text": "that",
+     "start": 238.138,
+     "end": 238.404
+    },
+    {
+     "text": "deleted",
+     "start": 238.404,
+     "end": 238.823
+    },
+    {
+     "text": "October,",
+     "start": 238.823,
+     "end": 239.396
+    },
+    {
+     "text": "is",
+     "start": 239.396,
+     "end": 239.56
+    },
+    {
+     "text": "us",
+     "start": 239.56,
+     "end": 239.724
+    },
+    {
+     "text": "trying",
+     "start": 239.724,
+     "end": 240.092
+    },
+    {
+     "text": "to",
+     "start": 240.092,
+     "end": 240.256
+    },
+    {
+     "text": "keep",
+     "start": 240.256,
+     "end": 240.522
+    },
+    {
+     "text": "up.",
+     "start": 240.522,
+     "end": 240.839
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "Ten days didn't vanish. We handed them back to Earth.",
+   "start": 241.439,
+   "end": 244.649,
+   "words": [
+    {
+     "text": "Ten",
+     "start": 241.439,
+     "end": 241.65
+    },
+    {
+     "text": "days",
+     "start": 241.65,
+     "end": 241.912
+    },
+    {
+     "text": "didn't",
+     "start": 241.912,
+     "end": 242.274
+    },
+    {
+     "text": "vanish.",
+     "start": 242.274,
+     "end": 242.787
+    },
+    {
+     "text": "We",
+     "start": 243.037,
+     "end": 243.193
+    },
+    {
+     "text": "handed",
+     "start": 243.193,
+     "end": 243.542
+    },
+    {
+     "text": "them",
+     "start": 243.542,
+     "end": 243.794
+    },
+    {
+     "text": "back",
+     "start": 243.794,
+     "end": 244.047
+    },
+    {
+     "text": "to",
+     "start": 244.047,
+     "end": 244.202
+    },
+    {
+     "text": "Earth.",
+     "start": 244.202,
+     "end": 244.649
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "text": "For the thirty-second version of more ideas like this, follow Why It Happens.",
+   "start": 245.448,
+   "end": 249.744,
+   "words": [
+    {
+     "text": "For",
+     "start": 245.448,
+     "end": 245.664
+    },
+    {
+     "text": "the",
+     "start": 245.664,
+     "end": 245.88
+    },
+    {
+     "text": "thirty-second",
+     "start": 245.88,
+     "end": 246.558
+    },
+    {
+     "text": "version",
+     "start": 246.558,
+     "end": 246.98
+    },
+    {
+     "text": "of",
+     "start": 246.98,
+     "end": 247.144
+    },
+    {
+     "text": "more",
+     "start": 247.144,
+     "end": 247.411
+    },
+    {
+     "text": "ideas",
+     "start": 247.411,
+     "end": 247.73
+    },
+    {
+     "text": "like",
+     "start": 247.73,
+     "end": 247.997
+    },
+    {
+     "text": "this,",
+     "start": 247.997,
+     "end": 248.418
+    },
+    {
+     "text": "follow",
+     "start": 248.418,
+     "end": 248.788
+    },
+    {
+     "text": "Why",
+     "start": 248.788,
+     "end": 249.004
+    },
+    {
+     "text": "It",
+     "start": 249.004,
+     "end": 249.169
+    },
+    {
+     "text": "Happens.",
+     "start": 249.169,
+     "end": 249.744
+    }
+   ]
+  }
+ ]
+}
