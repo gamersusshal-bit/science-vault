@@ -188,7 +188,8 @@ picture (a bar, a scale, a size comparison), and simplified models are labelled.
 
 Copy the shape of `videos/sun-vanishes/script.json`.
 
-- 60 to 85 spoken words, 7 lines at most, target 25 to 40 seconds.
+- 55 to 70 spoken words, 7 lines at most, target 20 to 28 seconds (tightened 2026-12-13, see 2f;
+  `make.sh` still accepts 20 to 58 s).
 - Voice (owner's choice, 2026-11-17, replaces the earlier fenrir/heart alternation):
   every video uses `"voice": "af_heart"`. The owner found it warm and expressive and
   the male voice (am_fenrir) bland. Do not use am_fenrir or any other voice unless the
@@ -283,6 +284,42 @@ rules against it.
 - sunflower-spirals: "This flower can't count. So how did it get these exact numbers?"
 - jet-engine-fan: "This engine burns fuel, but the fire barely pushes the plane. So what does?"
 - city-streaming: "This city is three times too big for your console. Watch it fit."
+
+### 2f. Retention rules (owner's decision, 2026-12-13: "choose what's best")
+
+Kept: two Shorts a day. Each Short is tested by YouTube on its own and almost every one gets its
+first batch of about 950-1,850 views, so a second daily Short roughly doubles views. Upload
+frequency is not a ranking signal. What pushes a Short past the first batch is retention, so
+these rules now apply to every Short, on top of 2a-2c.
+
+Evidence (Composio, 28 days to 2026-12-12, small samples):
+- Best average view %: runaway-ramp 252, coconut-water 160, sun-vanishes 145, doubling-giant 134,
+  red-fish-dark 109, moon-bullet 85 (3,783 views, the most of any Short).
+- Worst: shell-dissolving 44, fiber-light 52, spin-dizzy 52.
+- Over 100% means viewers rewatched. The winners are each one concrete, strange picture with
+  something at stake; the losers explain a process.
+
+Rules:
+1. **Picture, not process.** Score each topic candidate: can the first second show one strange,
+   concrete object or situation (a truck with no brakes, a sealed coconut with water inside, a
+   body doubling)? If the topic is a process with nothing to see failing (chemistry of shells,
+   light in a cable), reject it. Prefer What If and "you" situations.
+2. **Hook: 8 to 10 words, question complete by 2.5 s.** Something moves on screen by 1 s.
+3. **A physical meter.** The thing the viewer waits for is a real object closing in or filling up
+   (truck nearing the gravel, body reaching a door, light reaching Earth), not an abstract bar.
+   An abstract HUD bar may support it but never replaces it.
+4. **Biggest visual change by 8-10 s** (2e rule 3 still applies, and stronger: the frame at 9 s
+   must look dramatically different from the frame at 5 s).
+5. **One label at a time.** Captions plus at most one in-world label on screen at any moment;
+   the picture carries the explanation.
+6. **Loop ending.** The last line leads back into the first, and the last frame closely matches
+   frame 0 (same composition and camera), so a rewatch feels seamless. Check it on the contact
+   sheet: first and last tiles should look alike.
+7. **Thumbnail frame shows the strange thing,** not a diagram.
+
+Review these rules on each Monday check (1f): compare average view % of Shorts made under 2f with
+the earlier ones and keep, change or drop rules by the numbers. Say in the owner message which
+rules each new Short followed.
 
 ### 2d. Series (owner's decision, 2026-11-18: give viewers a reason to subscribe)
 
@@ -388,6 +425,8 @@ Rules:
   Also render 3 or 4 single frames at the key beats with
   `npx remotion still <slug> out/f.png --frame=N --browser-executable=$(command -v google-chrome)`
   and inspect them at full size.
+- Check the 2f rules on the contact sheet: one label at a time, a dramatic change by 9 s, and the
+  first and last tiles alike (loop).
 - At most two fix-and-rerender rounds per video. If it still fails, drop it.
 
 ### 4b. Thumbnail
