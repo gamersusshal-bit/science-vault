@@ -1,0 +1,417 @@
+{
+ "slug": "song-stars",
+ "fps": 30,
+ "duration": 26.953,
+ "beats": {
+  "drop": 0.2,
+  "hit": 20.625
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Noise everywhere. So how does your phone know this song?",
+   "start": 0.2,
+   "end": 2.983,
+   "words": [
+    {
+     "text": "Noise",
+     "start": 0.2,
+     "end": 0.493
+    },
+    {
+     "text": "everywhere.",
+     "start": 0.493,
+     "end": 1.163
+    },
+    {
+     "text": "So",
+     "start": 1.313,
+     "end": 1.439
+    },
+    {
+     "text": "how",
+     "start": 1.439,
+     "end": 1.603
+    },
+    {
+     "text": "does",
+     "start": 1.603,
+     "end": 1.807
+    },
+    {
+     "text": "your",
+     "start": 1.807,
+     "end": 2.011
+    },
+    {
+     "text": "phone",
+     "start": 2.011,
+     "end": 2.254
+    },
+    {
+     "text": "know",
+     "start": 2.254,
+     "end": 2.458
+    },
+    {
+     "text": "this",
+     "start": 2.458,
+     "end": 2.661
+    },
+    {
+     "text": "song?",
+     "start": 2.661,
+     "end": 2.983
+    }
+   ]
+  },
+  {
+   "id": "meter",
+   "text": "It's hunting for dots that fall into one straight line.",
+   "start": 3.383,
+   "end": 6.29,
+   "words": [
+    {
+     "text": "It's",
+     "start": 3.383,
+     "end": 3.652
+    },
+    {
+     "text": "hunting",
+     "start": 3.652,
+     "end": 4.077
+    },
+    {
+     "text": "for",
+     "start": 4.077,
+     "end": 4.295
+    },
+    {
+     "text": "dots",
+     "start": 4.295,
+     "end": 4.564
+    },
+    {
+     "text": "that",
+     "start": 4.644,
+     "end": 4.874
+    },
+    {
+     "text": "fall",
+     "start": 4.874,
+     "end": 5.105
+    },
+    {
+     "text": "into",
+     "start": 5.105,
+     "end": 5.335
+    },
+    {
+     "text": "one",
+     "start": 5.335,
+     "end": 5.52
+    },
+    {
+     "text": "straight",
+     "start": 5.52,
+     "end": 5.928
+    },
+    {
+     "text": "line.",
+     "start": 5.928,
+     "end": 6.29
+    }
+   ]
+  },
+  {
+   "id": "peaks",
+   "text": "First, it keeps only the loudest peaks. Like stars.",
+   "start": 6.69,
+   "end": 10.014,
+   "words": [
+    {
+     "text": "First,",
+     "start": 6.69,
+     "end": 7.144
+    },
+    {
+     "text": "it",
+     "start": 7.144,
+     "end": 7.301
+    },
+    {
+     "text": "keeps",
+     "start": 7.301,
+     "end": 7.607
+    },
+    {
+     "text": "only",
+     "start": 7.607,
+     "end": 7.863
+    },
+    {
+     "text": "the",
+     "start": 7.863,
+     "end": 8.07
+    },
+    {
+     "text": "loudest",
+     "start": 8.07,
+     "end": 8.473
+    },
+    {
+     "text": "peaks.",
+     "start": 8.473,
+     "end": 8.927
+    },
+    {
+     "text": "Like",
+     "start": 9.077,
+     "end": 9.415
+    },
+    {
+     "text": "stars.",
+     "start": 9.415,
+     "end": 10.014
+    }
+   ]
+  },
+  {
+   "id": "pairs",
+   "text": "Noise can't hide them. Pairs of stars become fingerprints.",
+   "start": 10.364,
+   "end": 13.567,
+   "words": [
+    {
+     "text": "Noise",
+     "start": 10.364,
+     "end": 10.636
+    },
+    {
+     "text": "can't",
+     "start": 10.636,
+     "end": 10.908
+    },
+    {
+     "text": "hide",
+     "start": 10.908,
+     "end": 11.136
+    },
+    {
+     "text": "them.",
+     "start": 11.136,
+     "end": 11.496
+    },
+    {
+     "text": "Pairs",
+     "start": 11.646,
+     "end": 11.951
+    },
+    {
+     "text": "of",
+     "start": 11.951,
+     "end": 12.109
+    },
+    {
+     "text": "stars",
+     "start": 12.109,
+     "end": 12.414
+    },
+    {
+     "text": "become",
+     "start": 12.414,
+     "end": 12.769
+    },
+    {
+     "text": "fingerprints.",
+     "start": 12.769,
+     "end": 13.567
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "text": "But millions of songs share fingerprints. So which?",
+   "start": 13.967,
+   "end": 17.002,
+   "words": [
+    {
+     "text": "But",
+     "start": 13.967,
+     "end": 14.162
+    },
+    {
+     "text": "millions",
+     "start": 14.162,
+     "end": 14.588
+    },
+    {
+     "text": "of",
+     "start": 14.588,
+     "end": 14.737
+    },
+    {
+     "text": "songs",
+     "start": 14.737,
+     "end": 15.024
+    },
+    {
+     "text": "share",
+     "start": 15.024,
+     "end": 15.311
+    },
+    {
+     "text": "fingerprints.",
+     "start": 15.311,
+     "end": 16.062
+    },
+    {
+     "text": "So",
+     "start": 16.182,
+     "end": 16.394
+    },
+    {
+     "text": "which?",
+     "start": 16.394,
+     "end": 17.002
+    }
+   ]
+  },
+  {
+   "id": "climax",
+   "text": "Only the right song matches in the same order, and the dots snap into line.",
+   "start": 17.402,
+   "end": 21.614,
+   "words": [
+    {
+     "text": "Only",
+     "start": 17.402,
+     "end": 17.645
+    },
+    {
+     "text": "the",
+     "start": 17.645,
+     "end": 17.842
+    },
+    {
+     "text": "right",
+     "start": 17.842,
+     "end": 18.133
+    },
+    {
+     "text": "song",
+     "start": 18.133,
+     "end": 18.376
+    },
+    {
+     "text": "matches",
+     "start": 18.376,
+     "end": 18.761
+    },
+    {
+     "text": "in",
+     "start": 18.761,
+     "end": 18.911
+    },
+    {
+     "text": "the",
+     "start": 18.911,
+     "end": 19.108
+    },
+    {
+     "text": "same",
+     "start": 19.108,
+     "end": 19.351
+    },
+    {
+     "text": "order,",
+     "start": 19.351,
+     "end": 19.782
+    },
+    {
+     "text": "and",
+     "start": 19.902,
+     "end": 20.126
+    },
+    {
+     "text": "the",
+     "start": 20.126,
+     "end": 20.349
+    },
+    {
+     "text": "dots",
+     "start": 20.349,
+     "end": 20.625
+    },
+    {
+     "text": "snap",
+     "start": 20.625,
+     "end": 20.902
+    },
+    {
+     "text": "into",
+     "start": 20.902,
+     "end": 21.178
+    },
+    {
+     "text": "line.",
+     "start": 21.178,
+     "end": 21.614
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "Through all that noise, just stars in a line.",
+   "start": 22.014,
+   "end": 25.153,
+   "words": [
+    {
+     "text": "Through",
+     "start": 22.014,
+     "end": 22.366
+    },
+    {
+     "text": "all",
+     "start": 22.366,
+     "end": 22.546
+    },
+    {
+     "text": "that",
+     "start": 22.546,
+     "end": 22.768
+    },
+    {
+     "text": "noise,",
+     "start": 22.768,
+     "end": 23.163
+    },
+    {
+     "text": "just",
+     "start": 23.363,
+     "end": 23.735
+    },
+    {
+     "text": "stars",
+     "start": 23.735,
+     "end": 24.179
+    },
+    {
+     "text": "in",
+     "start": 24.179,
+     "end": 24.408
+    },
+    {
+     "text": "a",
+     "start": 24.408,
+     "end": 24.566
+    },
+    {
+     "text": "line.",
+     "start": 24.566,
+     "end": 25.153
+    }
+   ]
+  }
+ ]
+}

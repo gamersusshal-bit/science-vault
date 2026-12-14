@@ -1,0 +1,422 @@
+{
+ "slug": "summer-hail",
+ "fps": 30,
+ "duration": 27.001,
+ "beats": {
+  "drop": 0.528,
+  "hit": 19.788
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Ice is falling in summer. So where did it freeze?",
+   "start": 0.2,
+   "end": 2.778,
+   "words": [
+    {
+     "text": "Ice",
+     "start": 0.2,
+     "end": 0.386
+    },
+    {
+     "text": "is",
+     "start": 0.386,
+     "end": 0.528
+    },
+    {
+     "text": "falling",
+     "start": 0.528,
+     "end": 0.891
+    },
+    {
+     "text": "in",
+     "start": 0.891,
+     "end": 1.032
+    },
+    {
+     "text": "summer.",
+     "start": 1.032,
+     "end": 1.484
+    },
+    {
+     "text": "So",
+     "start": 1.634,
+     "end": 1.769
+    },
+    {
+     "text": "where",
+     "start": 1.769,
+     "end": 2.032
+    },
+    {
+     "text": "did",
+     "start": 2.032,
+     "end": 2.21
+    },
+    {
+     "text": "it",
+     "start": 2.21,
+     "end": 2.346
+    },
+    {
+     "text": "freeze?",
+     "start": 2.346,
+     "end": 2.778
+    }
+   ]
+  },
+  {
+   "id": "meter",
+   "text": "Miles up, a storm's updraft holds it until it's too heavy.",
+   "start": 3.178,
+   "end": 6.526,
+   "words": [
+    {
+     "text": "Miles",
+     "start": 3.178,
+     "end": 3.503
+    },
+    {
+     "text": "up,",
+     "start": 3.503,
+     "end": 3.828
+    },
+    {
+     "text": "a",
+     "start": 3.828,
+     "end": 3.943
+    },
+    {
+     "text": "storm's",
+     "start": 3.943,
+     "end": 4.373
+    },
+    {
+     "text": "updraft",
+     "start": 4.373,
+     "end": 4.802
+    },
+    {
+     "text": "holds",
+     "start": 4.802,
+     "end": 5.127
+    },
+    {
+     "text": "it",
+     "start": 5.127,
+     "end": 5.295
+    },
+    {
+     "text": "until",
+     "start": 5.395,
+     "end": 5.678
+    },
+    {
+     "text": "it's",
+     "start": 5.678,
+     "end": 5.915
+    },
+    {
+     "text": "too",
+     "start": 5.915,
+     "end": 6.107
+    },
+    {
+     "text": "heavy.",
+     "start": 6.107,
+     "end": 6.526
+    }
+   ]
+  },
+  {
+   "id": "weak",
+   "text": "Weak updraft? The ice drops early and melts. Just rain.",
+   "start": 6.926,
+   "end": 10.691,
+   "words": [
+    {
+     "text": "Weak",
+     "start": 6.926,
+     "end": 7.235
+    },
+    {
+     "text": "updraft?",
+     "start": 7.235,
+     "end": 7.9
+    },
+    {
+     "text": "The",
+     "start": 8.05,
+     "end": 8.257
+    },
+    {
+     "text": "ice",
+     "start": 8.257,
+     "end": 8.464
+    },
+    {
+     "text": "drops",
+     "start": 8.464,
+     "end": 8.769
+    },
+    {
+     "text": "early",
+     "start": 8.769,
+     "end": 9.074
+    },
+    {
+     "text": "and",
+     "start": 9.074,
+     "end": 9.28
+    },
+    {
+     "text": "melts.",
+     "start": 9.28,
+     "end": 9.733
+    },
+    {
+     "text": "Just",
+     "start": 9.883,
+     "end": 10.197
+    },
+    {
+     "text": "rain.",
+     "start": 10.197,
+     "end": 10.691
+    }
+   ]
+  },
+  {
+   "id": "strong",
+   "text": "Strong updraft? Freezing droplets coat it, layer after layer.",
+   "start": 11.091,
+   "end": 14.97,
+   "words": [
+    {
+     "text": "Strong",
+     "start": 11.091,
+     "end": 11.508
+    },
+    {
+     "text": "updraft?",
+     "start": 11.508,
+     "end": 12.156
+    },
+    {
+     "text": "Freezing",
+     "start": 12.306,
+     "end": 12.783
+    },
+    {
+     "text": "droplets",
+     "start": 12.783,
+     "end": 13.26
+    },
+    {
+     "text": "coat",
+     "start": 13.26,
+     "end": 13.529
+    },
+    {
+     "text": "it,",
+     "start": 13.529,
+     "end": 13.851
+    },
+    {
+     "text": "layer",
+     "start": 13.851,
+     "end": 14.172
+    },
+    {
+     "text": "after",
+     "start": 14.172,
+     "end": 14.493
+    },
+    {
+     "text": "layer.",
+     "start": 14.493,
+     "end": 14.97
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "text": "So why does it ever fall?",
+   "start": 15.37,
+   "end": 16.719,
+   "words": [
+    {
+     "text": "So",
+     "start": 15.37,
+     "end": 15.518
+    },
+    {
+     "text": "why",
+     "start": 15.518,
+     "end": 15.712
+    },
+    {
+     "text": "does",
+     "start": 15.712,
+     "end": 15.952
+    },
+    {
+     "text": "it",
+     "start": 15.952,
+     "end": 16.1
+    },
+    {
+     "text": "ever",
+     "start": 16.1,
+     "end": 16.34
+    },
+    {
+     "text": "fall?",
+     "start": 16.34,
+     "end": 16.719
+    }
+   ]
+  },
+  {
+   "id": "climax",
+   "text": "Each layer adds weight. Once it beats the wind, it falls, too big to melt in time.",
+   "start": 17.119,
+   "end": 21.718,
+   "words": [
+    {
+     "text": "Each",
+     "start": 17.119,
+     "end": 17.358
+    },
+    {
+     "text": "layer",
+     "start": 17.358,
+     "end": 17.644
+    },
+    {
+     "text": "adds",
+     "start": 17.644,
+     "end": 17.883
+    },
+    {
+     "text": "weight.",
+     "start": 17.883,
+     "end": 18.353
+    },
+    {
+     "text": "Once",
+     "start": 18.503,
+     "end": 18.724
+    },
+    {
+     "text": "it",
+     "start": 18.724,
+     "end": 18.86
+    },
+    {
+     "text": "beats",
+     "start": 18.86,
+     "end": 19.124
+    },
+    {
+     "text": "the",
+     "start": 19.124,
+     "end": 19.303
+    },
+    {
+     "text": "wind,",
+     "start": 19.303,
+     "end": 19.652
+    },
+    {
+     "text": "it",
+     "start": 19.652,
+     "end": 19.788
+    },
+    {
+     "text": "falls,",
+     "start": 19.788,
+     "end": 20.18
+    },
+    {
+     "text": "too",
+     "start": 20.3,
+     "end": 20.511
+    },
+    {
+     "text": "big",
+     "start": 20.511,
+     "end": 20.722
+    },
+    {
+     "text": "to",
+     "start": 20.722,
+     "end": 20.883
+    },
+    {
+     "text": "melt",
+     "start": 20.883,
+     "end": 21.144
+    },
+    {
+     "text": "in",
+     "start": 21.144,
+     "end": 21.305
+    },
+    {
+     "text": "time.",
+     "start": 21.305,
+     "end": 21.718
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "It froze miles up, lifted by summer heat.",
+   "start": 22.118,
+   "end": 25.201,
+   "words": [
+    {
+     "text": "It",
+     "start": 22.118,
+     "end": 22.294
+    },
+    {
+     "text": "froze",
+     "start": 22.294,
+     "end": 22.637
+    },
+    {
+     "text": "miles",
+     "start": 22.637,
+     "end": 22.98
+    },
+    {
+     "text": "up,",
+     "start": 22.98,
+     "end": 23.322
+    },
+    {
+     "text": "lifted",
+     "start": 23.522,
+     "end": 23.991
+    },
+    {
+     "text": "by",
+     "start": 23.991,
+     "end": 24.199
+    },
+    {
+     "text": "summer",
+     "start": 24.199,
+     "end": 24.668
+    },
+    {
+     "text": "heat.",
+     "start": 24.668,
+     "end": 25.201
+    }
+   ]
+  }
+ ]
+}

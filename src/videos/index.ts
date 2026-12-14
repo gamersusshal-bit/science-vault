@@ -1,3 +1,9 @@
+import { SongStars } from "./songStars/SongStars";
+import songStarsTimeline from "../../videos/song-stars/timeline.json";
+import songStarsScript from "../../videos/song-stars/script.json";
+import { SummerHail } from "./summerHail/SummerHail";
+import summerHailTimeline from "../../videos/summer-hail/timeline.json";
+import summerHailScript from "../../videos/summer-hail/script.json";
 import { MoonOneFace } from "./moonOneFace/MoonOneFace";
 import moonOneFaceTimeline from "../../videos/moon-one-face/timeline.json";
 import moonOneFaceScript from "../../videos/moon-one-face/script.json";
@@ -255,4 +261,6 @@ export const VIDEOS: { id: string; component: React.FC; duration: number; timeli
   { id: "moon-one-face", component: MoonOneFace, duration: moonOneFaceTimeline.duration, thumb: moonOneFaceScript.thumb },
   { id: "smoke-alarm-current", component: SmokeAlarmCurrent, duration: smokeAlarmCurrentTimeline.duration, thumb: smokeAlarmCurrentScript.thumb },
   { id: "leap-day-long", component: LeapDayLong, duration: leapDayLongTimeline.duration, thumb: leapDayLongScript.thumb, width: 1920, height: 1080 },
+  { id: "summer-hail", component: SummerHail, duration: summerHailTimeline.duration, thumb: summerHailScript.thumb },
+  { id: "song-stars", component: SongStars, duration: songStarsTimeline.duration, thumb: songStarsScript.thumb },
 ];
