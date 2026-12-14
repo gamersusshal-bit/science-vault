@@ -1297,7 +1297,7 @@
    "revision": null,
    "upload_via": "composio",
    "url": "https://www.youtube.com/watch?v=hiI-byGbMAo",
-   "note": "vidIQ posting tools (vidiq_video_upload, vidiq_social_post_*) not exposed in this run, so uploaded with Composio (PLAYBOOK 5b) as PRIVATE at 2026-12-13T05:15Z. Setting publishAt 12:30Z and the thumbnail was refused with quotaExceeded (daily Shorts run used the quota). Retry scheduled for 08:06Z, after the 13:30 IST reset. Stays private if the retry fails. Retry at 08:07Z succeeded: status echo privacyStatus private, publishAt 2026-12-13T12:30:00Z, uploadStatus processed. 2026-12-14 start-of-run check: publishAt 2026-12-13T18:00+05:30 passed; status read refused (Data API quotaExceeded), so marked published on the confirmed publishAt, unverified.",
+   "note": "vidIQ posting tools (vidiq_video_upload, vidiq_social_post_*) not exposed in this run, so uploaded with Composio (PLAYBOOK 5b) as PRIVATE at 2026-12-13T05:15Z. Setting publishAt 12:30Z and the thumbnail was refused with quotaExceeded (daily Shorts run used the quota). Retry scheduled for 08:06Z, after the 13:30 IST reset. Stays private if the retry fails. Retry at 08:07Z succeeded: status echo privacyStatus private, publishAt 2026-12-13T12:30:00Z, uploadStatus processed. 2026-12-14 start-of-run check: publishAt 2026-12-13T18:00+05:30 passed; status read refused (Data API quotaExceeded), so marked published on the confirmed publishAt; verified public (uploadStatus processed) at 2026-12-14T08:05Z.",
    "thumbnail": "accepted: YOUTUBE_UPDATE_THUMBNAIL succeeded at 2026-12-13T08:07Z after the quota reset (first attempt 05:15Z refused with quotaExceeded)"
   },
   {
@@ -1310,7 +1310,7 @@
    "revision": null,
    "upload_via": "composio",
    "viral_evidence": "none: vidIQ research/posting tools (vidiq_outliers, vidiq_video_upload, vidiq_social_post_*) not exposed in this run; picked by field rotation (last two: space, everyday gadgets) and 2f rule 1",
-   "thumbnail": "refused: YOUTUBE_UPDATE_THUMBNAIL quotaExceeded right after upload (~04:17 UTC); retry after the 13:30 IST quota reset",
+   "thumbnail": "accepted on retry: YOUTUBE_UPDATE_THUMBNAIL succeeded at 2026-12-14T08:05Z after the quota reset (first attempt ~04:17 UTC refused with quotaExceeded)",
    "slug": "summer-hail",
    "field": "science: earth and weather",
    "series": "Why It Happens",
@@ -1334,7 +1334,7 @@
    "revision": null,
    "upload_via": "composio",
    "viral_evidence": "none: vidIQ research/posting tools (vidiq_outliers, vidiq_video_upload, vidiq_social_post_*) not exposed in this run; picked by field rotation (last two: space, everyday gadgets) and 2f rule 1",
-   "thumbnail": "refused: YOUTUBE_UPDATE_THUMBNAIL quotaExceeded right after upload (~04:17 UTC); retry after the 13:30 IST quota reset",
+   "thumbnail": "accepted on retry: YOUTUBE_UPDATE_THUMBNAIL succeeded at 2026-12-14T08:05Z after the quota reset (first attempt ~04:17 UTC refused with quotaExceeded)",
    "slug": "song-stars",
    "field": "tech: computing and AI",
    "series": "How It Works",
