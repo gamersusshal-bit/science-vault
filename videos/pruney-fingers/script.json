@@ -1,0 +1,211 @@
+{
+  "slug": "pruney-fingers",
+  "title": "Fingers Wrinkle in the Bath. Your Arm Doesn't. Why? | Why It Happens #23",
+  "voice": "af_heart",
+  "series": "Why It Happens",
+  "series_no": 23,
+  "format": "short",
+  "field": "science: the human body",
+  "simplified": "SIMPLIFIED: one cut-away fingertip; vessel sizes, ridge spacing and timing are illustrative. The test finger stands for patients whose finger nerve was damaged, who are known not to wrinkle. Exactly why wrinkling evolved is still debated, so the video does not say.",
+  "hook_candidates": [
+    {
+      "text": "Fingers wrinkle in the bath. Your arm doesn't. Why?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 12,
+      "note": "9 words; fingertip crinkles in the first second while the forearm stays smooth"
+    },
+    {
+      "text": "Your fingers just got pruney. The water didn't do it.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 11,
+      "note": "states half the answer"
+    },
+    {
+      "text": "Cut one nerve, and this finger never wrinkles again.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 1,
+        "question_open": 2,
+        "about_this": 1,
+        "concrete_start": 2,
+        "true_as_worded": 1
+      },
+      "total": 9,
+      "note": "'never' too strong; used as the break-it demo"
+    },
+    {
+      "text": "Five minutes in the bath. Watch this fingertip fold.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 11,
+      "note": "dare format; question weak; used as line 2 meter"
+    },
+    {
+      "text": "Same water, same skin. Only the fingertips crinkle.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 1,
+        "true_as_worded": 1
+      },
+      "total": 9,
+      "note": "'same skin' not quite true: fingertip skin is glabrous"
+    }
+  ],
+  "beats": {
+    "drop": {
+      "line": "hook",
+      "word": "wrinkle"
+    },
+    "hit": {
+      "line": "climax",
+      "word": "fold"
+    }
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "parts": [
+        {
+          "text": "Fingers wrinkle in the bath.",
+          "speed": 1.0,
+          "pause": 0.15
+        },
+        {
+          "text": "Your arm doesn't. Why?",
+          "speed": 0.9,
+          "pause": 0.4,
+          "tts": "Your arm doesn't. ... Why?"
+        }
+      ]
+    },
+    {
+      "id": "meter",
+      "parts": [
+        {
+          "text": "Watch the clock.",
+          "speed": 1.0,
+          "pause": 0.12
+        },
+        {
+          "text": "By about five minutes, the ridges arrive.",
+          "speed": 0.98,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "cut",
+      "parts": [
+        {
+          "text": "Now a finger whose nerve was damaged.",
+          "speed": 1.0,
+          "pause": 0.15
+        },
+        {
+          "text": "Same water.",
+          "speed": 0.95,
+          "pause": 0.15
+        },
+        {
+          "text": "It stays smooth.",
+          "speed": 0.9,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "mech",
+      "parts": [
+        {
+          "text": "So it's not just soaking.",
+          "speed": 1.0,
+          "pause": 0.12
+        },
+        {
+          "text": "Your nerves squeeze the tiny blood vessels inside.",
+          "speed": 0.98,
+          "pause": 0.38
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "parts": [
+        {
+          "text": "But why would that make wrinkles?",
+          "speed": 0.95,
+          "pause": 0.38
+        }
+      ]
+    },
+    {
+      "id": "climax",
+      "parts": [
+        {
+          "text": "The fingertip shrinks underneath,",
+          "speed": 1.0,
+          "pause": 0.12,
+          "tts": "The fingertip shrinks underneath,"
+        },
+        {
+          "text": "so the skin on top has to fold.",
+          "speed": 0.95,
+          "pause": 0.4,
+          "tts": "so the skin on top... has to fold!"
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "parts": [
+        {
+          "text": "Not the water.",
+          "speed": 0.9,
+          "pause": 0.15
+        },
+        {
+          "text": "Your nerves.",
+          "speed": 0.86,
+          "pause": 0
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "Water-immersion wrinkling happens on fingertips (glabrous skin of hands and feet), is driven by sympathetic-nerve-controlled vasoconstriction, and immersion causes digit vasoconstriction similar to EMLA cream: Wilder-Smith E. & Chow A., 'Water immersion and EMLA cause similar digit skin wrinkling and vasoconstriction', Muscle & Nerve 2003;27(3):307-311 https://pubmed.ncbi.nlm.nih.gov/12826076/ ; Wilder-Smith E., 'Water immersion wrinkling: physiology and use as an indicator of sympathetic function', Clinical Autonomic Research 2004;14(2):125-131 https://link.springer.com/doi/10.1007/s10286-004-0172-4",
+    "Fingers with damaged nerves do not wrinkle in water (used clinically as a nerve test): O'Riain S., 'New and simple test of nerve function in hand', British Medical Journal 1973;3(5881):615-616; summarised in The Scientist, 'The Science Behind Pruney Fingers' https://www.the-scientist.com/the-science-behind-pruney-fingers-71410 ; Binghamton University 2025 (Journal of the Mechanical Behavior of Biomedical Materials): blood vessels beneath the skin contract after prolonged immersion, and a person with median nerve damage formed no wrinkles https://www.binghamton.edu/news/story/5547/",
+    "'By about five minutes': skin wrinkles after more than about five minutes in the bath (about 3.5 minutes in water near 40 C): Bond University, 'Curious Kids: why do our toes and fingers get wrinkly in the bath?' https://research.bond.edu.au/en/publications/curious-kids-why-do-our-toes-and-fingers-get-wrinkly-in-the-bath/",
+    "Vessels constrict, the soft pulp under the skin loses volume, and the outer skin buckles into ridges: The Scientist (above: constricting vessels pull the skin into an uneven pattern) and Binghamton (above: wrinkles come from vessels contracting)."
+  ],
+  "thumb": {
+    "at": 6.9,
+    "text": [
+      "WHY ONLY",
+      "FINGERTIPS?"
+    ],
+    "accent": "#ff7aa8"
+  }
+}

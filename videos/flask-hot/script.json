@@ -1,0 +1,210 @@
+{
+  "slug": "flask-hot",
+  "title": "Same Coffee, Hours Later. Why Is Only One Hot? | How It Works #25",
+  "voice": "af_heart",
+  "series": "How It Works",
+  "series_no": 25,
+  "format": "short",
+  "field": "tech: engineering of everyday tech",
+  "simplified": "SIMPLIFIED: a generic, unbranded flask in cut-away; the clock, steam and glow arrows are illustrative. 'Up to twelve hours' is a maker's published figure for some double-wall vacuum bottles, not every flask. Heat still leaks slowly, mostly through the stopper.",
+  "hook_candidates": [
+    {
+      "text": "Same coffee, poured at dawn. Why is only one hot?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 12,
+      "note": "10 words; two cups poured with steam in the first second"
+    },
+    {
+      "text": "This flask has nothing inside its walls. That's the trick.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 1,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 10,
+      "note": "states the answer"
+    },
+    {
+      "text": "Your coffee goes cold in an hour. This one doesn't.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 1
+      },
+      "total": 10,
+      "note": "'an hour' varies by mug"
+    },
+    {
+      "text": "Watch both cups. Only one makes it to midnight.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 1
+      },
+      "total": 11,
+      "note": "dare; 'midnight' not sourced"
+    },
+    {
+      "text": "Heat can't cross nothing. So why does coffee cool?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 1,
+        "question_open": 2,
+        "about_this": 1,
+        "concrete_start": 1,
+        "true_as_worded": 2
+      },
+      "total": 9,
+      "note": "abstract opening; used as payoff"
+    }
+  ],
+  "beats": {
+    "drop": {
+      "line": "hook",
+      "word": "poured"
+    },
+    "hit": {
+      "line": "climax",
+      "word": "bounces"
+    }
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "parts": [
+        {
+          "text": "Same coffee, poured at dawn.",
+          "speed": 1.0,
+          "pause": 0.15
+        },
+        {
+          "text": "Why is only one hot?",
+          "speed": 0.9,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "meter",
+      "parts": [
+        {
+          "text": "Run the clock to twelve hours.",
+          "speed": 1.0,
+          "pause": 0.12
+        },
+        {
+          "text": "The mug leaks heat three ways.",
+          "speed": 0.98,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "leaks",
+      "parts": [
+        {
+          "text": "Touch carries it off.",
+          "speed": 1.0,
+          "pause": 0.1
+        },
+        {
+          "text": "Rising air too.",
+          "speed": 1.0,
+          "pause": 0.12
+        },
+        {
+          "text": "It glows away as invisible light.",
+          "speed": 0.95,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "flask",
+      "parts": [
+        {
+          "text": "The flask has two walls,",
+          "speed": 1.0,
+          "pause": 0.1
+        },
+        {
+          "text": "with the air pumped out between.",
+          "speed": 0.96,
+          "pause": 0.38
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "parts": [
+        {
+          "text": "Nothing there carries heat.",
+          "speed": 0.95,
+          "pause": 0.25
+        },
+        {
+          "text": "But light crosses a vacuum.",
+          "speed": 0.92,
+          "pause": 0.38,
+          "tts": "But light... crosses a vacuum."
+        }
+      ]
+    },
+    {
+      "id": "climax",
+      "parts": [
+        {
+          "text": "So a shiny wall bounces the glow back.",
+          "speed": 0.98,
+          "pause": 0.4,
+          "tts": "So a shiny wall... bounces the glow back!"
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "parts": [
+        {
+          "text": "Heat can't cross nothing.",
+          "speed": 0.9,
+          "pause": 0.15
+        },
+        {
+          "text": "So it stays.",
+          "speed": 0.86,
+          "pause": 0
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "A double-wall bottle has the air removed from the gap between its walls, leaving a near-vacuum that removes conduction and convection across the gap; the walls are polished to a reflective finish to cut radiation; drinks stay hot for up to 12 hours in a double-wall vacuum bottle (maker's published figure from standardised testing): Thermos, 'How Vacuum Insulation Works - The Science Behind Thermos Products' https://thermos.com/blogs/news/how-vacuum-insulation-works-the-science-behind-thermos%C2%AE-products",
+    "Heat leaves by conduction, convection and radiation; the vacuum prevents conduction; a reflective metal layer reflects infrared radiation back; some heat still escapes, mostly through the stopper; invented by James Dewar in the 1890s: Explain That Stuff, 'Vacuum flasks' https://explainthatstuff.com/vacuumflasks.html ; University of Sydney School of Physics, 'Thermos Flask' tutorial https://www.physics.usyd.edu.au/super/physics_tut/activities/Thermal_Physics/Thermos_Flask.doc",
+    "Hot objects emit infrared radiation, light the eye cannot see ('glows away as invisible light'): standard physics; NASA Science, 'Infrared Waves' https://science.nasa.gov/ems/07_infraredwaves/",
+    "Radiation (light, including infrared) travels through a vacuum, unlike conduction and convection, which need matter: standard physics; NASA Science 'Infrared Waves' (above) and University of Sydney tutorial (above)."
+  ],
+  "thumb": {
+    "at": 20.9,
+    "text": [
+      "NOTHING IN",
+      "THE WALLS"
+    ],
+    "accent": "#ffb347"
+  }
+}

@@ -1,0 +1,417 @@
+{
+ "slug": "flask-hot",
+ "fps": 30,
+ "duration": 26.693,
+ "beats": {
+  "drop": 0.951,
+  "hit": 20.45
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Same coffee, poured at dawn. Why is only one hot?",
+   "start": 0.2,
+   "end": 3.365,
+   "words": [
+    {
+     "text": "Same",
+     "start": 0.2,
+     "end": 0.454
+    },
+    {
+     "text": "coffee,",
+     "start": 0.454,
+     "end": 0.951
+    },
+    {
+     "text": "poured",
+     "start": 0.951,
+     "end": 1.303
+    },
+    {
+     "text": "at",
+     "start": 1.303,
+     "end": 1.459
+    },
+    {
+     "text": "dawn.",
+     "start": 1.459,
+     "end": 1.859
+    },
+    {
+     "text": "Why",
+     "start": 2.009,
+     "end": 2.246
+    },
+    {
+     "text": "is",
+     "start": 2.246,
+     "end": 2.427
+    },
+    {
+     "text": "only",
+     "start": 2.427,
+     "end": 2.721
+    },
+    {
+     "text": "one",
+     "start": 2.721,
+     "end": 2.958
+    },
+    {
+     "text": "hot?",
+     "start": 2.958,
+     "end": 3.365
+    }
+   ]
+  },
+  {
+   "id": "meter",
+   "text": "Run the clock to twelve hours. The mug leaks heat three ways.",
+   "start": 3.765,
+   "end": 7.058,
+   "words": [
+    {
+     "text": "Run",
+     "start": 3.765,
+     "end": 3.961
+    },
+    {
+     "text": "the",
+     "start": 3.961,
+     "end": 4.156
+    },
+    {
+     "text": "clock",
+     "start": 4.156,
+     "end": 4.444
+    },
+    {
+     "text": "to",
+     "start": 4.444,
+     "end": 4.593
+    },
+    {
+     "text": "twelve",
+     "start": 4.593,
+     "end": 4.928
+    },
+    {
+     "text": "hours.",
+     "start": 4.928,
+     "end": 5.356
+    },
+    {
+     "text": "The",
+     "start": 5.476,
+     "end": 5.67
+    },
+    {
+     "text": "mug",
+     "start": 5.67,
+     "end": 5.864
+    },
+    {
+     "text": "leaks",
+     "start": 5.864,
+     "end": 6.151
+    },
+    {
+     "text": "heat",
+     "start": 6.151,
+     "end": 6.392
+    },
+    {
+     "text": "three",
+     "start": 6.392,
+     "end": 6.679
+    },
+    {
+     "text": "ways.",
+     "start": 6.679,
+     "end": 7.058
+    }
+   ]
+  },
+  {
+   "id": "leaks",
+   "text": "Touch carries it off. Rising air too. It glows away as invisible light.",
+   "start": 7.408,
+   "end": 11.888,
+   "words": [
+    {
+     "text": "Touch",
+     "start": 7.408,
+     "end": 7.673
+    },
+    {
+     "text": "carries",
+     "start": 7.673,
+     "end": 8.022
+    },
+    {
+     "text": "it",
+     "start": 8.022,
+     "end": 8.159
+    },
+    {
+     "text": "off.",
+     "start": 8.159,
+     "end": 8.466
+    },
+    {
+     "text": "Rising",
+     "start": 8.566,
+     "end": 8.966
+    },
+    {
+     "text": "air",
+     "start": 8.966,
+     "end": 9.2
+    },
+    {
+     "text": "too.",
+     "start": 9.2,
+     "end": 9.6
+    },
+    {
+     "text": "It",
+     "start": 9.72,
+     "end": 9.907
+    },
+    {
+     "text": "glows",
+     "start": 9.907,
+     "end": 10.268
+    },
+    {
+     "text": "away",
+     "start": 10.268,
+     "end": 10.571
+    },
+    {
+     "text": "as",
+     "start": 10.571,
+     "end": 10.758
+    },
+    {
+     "text": "invisible",
+     "start": 10.758,
+     "end": 11.352
+    },
+    {
+     "text": "light.",
+     "start": 11.352,
+     "end": 11.888
+    }
+   ]
+  },
+  {
+   "id": "flask",
+   "text": "The flask has two walls, with the air pumped out between.",
+   "start": 12.288,
+   "end": 15.331,
+   "words": [
+    {
+     "text": "The",
+     "start": 12.288,
+     "end": 12.482
+    },
+    {
+     "text": "flask",
+     "start": 12.482,
+     "end": 12.768
+    },
+    {
+     "text": "has",
+     "start": 12.768,
+     "end": 12.962
+    },
+    {
+     "text": "two",
+     "start": 12.962,
+     "end": 13.155
+    },
+    {
+     "text": "walls,",
+     "start": 13.155,
+     "end": 13.579
+    },
+    {
+     "text": "with",
+     "start": 13.679,
+     "end": 13.917
+    },
+    {
+     "text": "the",
+     "start": 13.917,
+     "end": 14.108
+    },
+    {
+     "text": "air",
+     "start": 14.108,
+     "end": 14.3
+    },
+    {
+     "text": "pumped",
+     "start": 14.3,
+     "end": 14.628
+    },
+    {
+     "text": "out",
+     "start": 14.628,
+     "end": 14.82
+    },
+    {
+     "text": "between.",
+     "start": 14.82,
+     "end": 15.331
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "text": "Nothing there carries heat. But light crosses a vacuum.",
+   "start": 15.711,
+   "end": 19.096,
+   "words": [
+    {
+     "text": "Nothing",
+     "start": 15.711,
+     "end": 16.07
+    },
+    {
+     "text": "there",
+     "start": 16.07,
+     "end": 16.342
+    },
+    {
+     "text": "carries",
+     "start": 16.342,
+     "end": 16.701
+    },
+    {
+     "text": "heat.",
+     "start": 16.701,
+     "end": 17.061
+    },
+    {
+     "text": "But",
+     "start": 17.311,
+     "end": 17.553
+    },
+    {
+     "text": "light",
+     "start": 17.553,
+     "end": 17.91
+    },
+    {
+     "text": "crosses",
+     "start": 17.91,
+     "end": 18.382
+    },
+    {
+     "text": "a",
+     "start": 18.382,
+     "end": 18.509
+    },
+    {
+     "text": "vacuum.",
+     "start": 18.509,
+     "end": 19.096
+    }
+   ]
+  },
+  {
+   "id": "climax",
+   "text": "So a shiny wall bounces the glow back.",
+   "start": 19.476,
+   "end": 21.945,
+   "words": [
+    {
+     "text": "So",
+     "start": 19.476,
+     "end": 19.662
+    },
+    {
+     "text": "a",
+     "start": 19.662,
+     "end": 19.789
+    },
+    {
+     "text": "shiny",
+     "start": 19.789,
+     "end": 20.149
+    },
+    {
+     "text": "wall",
+     "start": 20.149,
+     "end": 20.45
+    },
+    {
+     "text": "bounces",
+     "start": 20.45,
+     "end": 20.925
+    },
+    {
+     "text": "the",
+     "start": 20.925,
+     "end": 21.168
+    },
+    {
+     "text": "glow",
+     "start": 21.168,
+     "end": 21.469
+    },
+    {
+     "text": "back.",
+     "start": 21.469,
+     "end": 21.945
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "Heat can't cross nothing. So it stays.",
+   "start": 22.345,
+   "end": 24.893,
+   "words": [
+    {
+     "text": "Heat",
+     "start": 22.345,
+     "end": 22.605
+    },
+    {
+     "text": "can't",
+     "start": 22.605,
+     "end": 22.915
+    },
+    {
+     "text": "cross",
+     "start": 22.915,
+     "end": 23.225
+    },
+    {
+     "text": "nothing.",
+     "start": 23.225,
+     "end": 23.785
+    },
+    {
+     "text": "So",
+     "start": 23.935,
+     "end": 24.131
+    },
+    {
+     "text": "it",
+     "start": 24.131,
+     "end": 24.328
+    },
+    {
+     "text": "stays.",
+     "start": 24.328,
+     "end": 24.893
+    }
+   ]
+  }
+ ]
+}

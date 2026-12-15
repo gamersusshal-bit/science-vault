@@ -1,3 +1,9 @@
+import { PruneyFingers } from "./pruneyFingers/PruneyFingers";
+import pruneyFingersTimeline from "../../videos/pruney-fingers/timeline.json";
+import pruneyFingersScript from "../../videos/pruney-fingers/script.json";
+import { FlaskHot } from "./flaskHot/FlaskHot";
+import flaskHotTimeline from "../../videos/flask-hot/timeline.json";
+import flaskHotScript from "../../videos/flask-hot/script.json";
 import { SongStars } from "./songStars/SongStars";
 import songStarsTimeline from "../../videos/song-stars/timeline.json";
 import songStarsScript from "../../videos/song-stars/script.json";
@@ -263,4 +269,6 @@ export const VIDEOS: { id: string; component: React.FC; duration: number; timeli
   { id: "leap-day-long", component: LeapDayLong, duration: leapDayLongTimeline.duration, thumb: leapDayLongScript.thumb, width: 1920, height: 1080 },
   { id: "summer-hail", component: SummerHail, duration: summerHailTimeline.duration, thumb: summerHailScript.thumb },
   { id: "song-stars", component: SongStars, duration: songStarsTimeline.duration, thumb: songStarsScript.thumb },
+  { id: "pruney-fingers", component: PruneyFingers, duration: pruneyFingersTimeline.duration, thumb: pruneyFingersScript.thumb },
+  { id: "flask-hot", component: FlaskHot, duration: flaskHotTimeline.duration, thumb: flaskHotScript.thumb },
 ];

@@ -1,0 +1,402 @@
+{
+ "slug": "pruney-fingers",
+ "fps": 30,
+ "duration": 26.407,
+ "beats": {
+  "drop": 0.575,
+  "hit": 21.806
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Fingers wrinkle in the bath. Your arm doesn't. Why?",
+   "start": 0.2,
+   "end": 3.396,
+   "words": [
+    {
+     "text": "Fingers",
+     "start": 0.2,
+     "end": 0.575
+    },
+    {
+     "text": "wrinkle",
+     "start": 0.575,
+     "end": 0.95
+    },
+    {
+     "text": "in",
+     "start": 0.95,
+     "end": 1.097
+    },
+    {
+     "text": "the",
+     "start": 1.097,
+     "end": 1.289
+    },
+    {
+     "text": "bath.",
+     "start": 1.289,
+     "end": 1.664
+    },
+    {
+     "text": "Your",
+     "start": 1.814,
+     "end": 2.11
+    },
+    {
+     "text": "arm",
+     "start": 2.11,
+     "end": 2.349
+    },
+    {
+     "text": "doesn't.",
+     "start": 2.349,
+     "end": 2.986
+    },
+    {
+     "text": "Why?",
+     "start": 2.986,
+     "end": 3.396
+    }
+   ]
+  },
+  {
+   "id": "meter",
+   "text": "Watch the clock. By about five minutes, the ridges arrive.",
+   "start": 3.796,
+   "end": 7.053,
+   "words": [
+    {
+     "text": "Watch",
+     "start": 3.796,
+     "end": 4.092
+    },
+    {
+     "text": "the",
+     "start": 4.092,
+     "end": 4.293
+    },
+    {
+     "text": "clock.",
+     "start": 4.293,
+     "end": 4.733
+    },
+    {
+     "text": "By",
+     "start": 4.853,
+     "end": 5.001
+    },
+    {
+     "text": "about",
+     "start": 5.001,
+     "end": 5.289
+    },
+    {
+     "text": "five",
+     "start": 5.289,
+     "end": 5.531
+    },
+    {
+     "text": "minutes,",
+     "start": 5.531,
+     "end": 6.051
+    },
+    {
+     "text": "the",
+     "start": 6.051,
+     "end": 6.246
+    },
+    {
+     "text": "ridges",
+     "start": 6.246,
+     "end": 6.58
+    },
+    {
+     "text": "arrive.",
+     "start": 6.58,
+     "end": 7.053
+    }
+   ]
+  },
+  {
+   "id": "cut",
+   "text": "Now a finger whose nerve was damaged. Same water. It stays smooth.",
+   "start": 7.403,
+   "end": 11.649,
+   "words": [
+    {
+     "text": "Now",
+     "start": 7.403,
+     "end": 7.611
+    },
+    {
+     "text": "a",
+     "start": 7.611,
+     "end": 7.719
+    },
+    {
+     "text": "finger",
+     "start": 7.719,
+     "end": 8.074
+    },
+    {
+     "text": "whose",
+     "start": 8.074,
+     "end": 8.38
+    },
+    {
+     "text": "nerve",
+     "start": 8.38,
+     "end": 8.686
+    },
+    {
+     "text": "was",
+     "start": 8.686,
+     "end": 8.893
+    },
+    {
+     "text": "damaged.",
+     "start": 8.893,
+     "end": 9.446
+    },
+    {
+     "text": "Same",
+     "start": 9.596,
+     "end": 9.882
+    },
+    {
+     "text": "water.",
+     "start": 9.882,
+     "end": 10.389
+    },
+    {
+     "text": "It",
+     "start": 10.539,
+     "end": 10.72
+    },
+    {
+     "text": "stays",
+     "start": 10.72,
+     "end": 11.071
+    },
+    {
+     "text": "smooth.",
+     "start": 11.071,
+     "end": 11.649
+    }
+   ]
+  },
+  {
+   "id": "mech",
+   "text": "So it's not just soaking. Your nerves squeeze the tiny blood vessels inside.",
+   "start": 12.049,
+   "end": 16.159,
+   "words": [
+    {
+     "text": "So",
+     "start": 12.049,
+     "end": 12.189
+    },
+    {
+     "text": "it's",
+     "start": 12.189,
+     "end": 12.415
+    },
+    {
+     "text": "not",
+     "start": 12.415,
+     "end": 12.598
+    },
+    {
+     "text": "just",
+     "start": 12.598,
+     "end": 12.825
+    },
+    {
+     "text": "soaking.",
+     "start": 12.825,
+     "end": 13.313
+    },
+    {
+     "text": "Your",
+     "start": 13.433,
+     "end": 13.693
+    },
+    {
+     "text": "nerves",
+     "start": 13.693,
+     "end": 14.052
+    },
+    {
+     "text": "squeeze",
+     "start": 14.052,
+     "end": 14.461
+    },
+    {
+     "text": "the",
+     "start": 14.461,
+     "end": 14.671
+    },
+    {
+     "text": "tiny",
+     "start": 14.671,
+     "end": 14.931
+    },
+    {
+     "text": "blood",
+     "start": 14.931,
+     "end": 15.24
+    },
+    {
+     "text": "vessels",
+     "start": 15.24,
+     "end": 15.65
+    },
+    {
+     "text": "inside.",
+     "start": 15.65,
+     "end": 16.159
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "text": "But why would that make wrinkles?",
+   "start": 16.539,
+   "end": 18.078,
+   "words": [
+    {
+     "text": "But",
+     "start": 16.539,
+     "end": 16.713
+    },
+    {
+     "text": "why",
+     "start": 16.713,
+     "end": 16.886
+    },
+    {
+     "text": "would",
+     "start": 16.886,
+     "end": 17.143
+    },
+    {
+     "text": "that",
+     "start": 17.143,
+     "end": 17.358
+    },
+    {
+     "text": "make",
+     "start": 17.358,
+     "end": 17.573
+    },
+    {
+     "text": "wrinkles?",
+     "start": 17.573,
+     "end": 18.078
+    }
+   ]
+  },
+  {
+   "id": "climax",
+   "text": "The fingertip shrinks underneath, so the skin on top has to fold.",
+   "start": 18.458,
+   "end": 22.311,
+   "words": [
+    {
+     "text": "The",
+     "start": 18.458,
+     "end": 18.634
+    },
+    {
+     "text": "fingertip",
+     "start": 18.634,
+     "end": 19.061
+    },
+    {
+     "text": "shrinks",
+     "start": 19.061,
+     "end": 19.404
+    },
+    {
+     "text": "underneath,",
+     "start": 19.404,
+     "end": 19.998
+    },
+    {
+     "text": "so",
+     "start": 20.118,
+     "end": 20.315
+    },
+    {
+     "text": "the",
+     "start": 20.315,
+     "end": 20.574
+    },
+    {
+     "text": "skin",
+     "start": 20.574,
+     "end": 20.894
+    },
+    {
+     "text": "on",
+     "start": 20.894,
+     "end": 21.091
+    },
+    {
+     "text": "top",
+     "start": 21.091,
+     "end": 21.35
+    },
+    {
+     "text": "has",
+     "start": 21.35,
+     "end": 21.609
+    },
+    {
+     "text": "to",
+     "start": 21.609,
+     "end": 21.806
+    },
+    {
+     "text": "fold.",
+     "start": 21.806,
+     "end": 22.311
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "Not the water. Your nerves.",
+   "start": 22.711,
+   "end": 24.607,
+   "words": [
+    {
+     "text": "Not",
+     "start": 22.711,
+     "end": 22.919
+    },
+    {
+     "text": "the",
+     "start": 22.919,
+     "end": 23.126
+    },
+    {
+     "text": "water.",
+     "start": 23.126,
+     "end": 23.581
+    },
+    {
+     "text": "Your",
+     "start": 23.731,
+     "end": 24.027
+    },
+    {
+     "text": "nerves.",
+     "start": 24.027,
+     "end": 24.607
+    }
+   ]
+  }
+ ]
+}
