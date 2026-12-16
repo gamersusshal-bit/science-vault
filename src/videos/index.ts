@@ -1,3 +1,9 @@
+import { BirdWire } from "./birdWire/BirdWire";
+import birdWireTimeline from "../../videos/bird-wire/timeline.json";
+import birdWireScript from "../../videos/bird-wire/script.json";
+import { FaceDark } from "./faceDark/FaceDark";
+import faceDarkTimeline from "../../videos/face-dark/timeline.json";
+import faceDarkScript from "../../videos/face-dark/script.json";
 import { PruneyFingers } from "./pruneyFingers/PruneyFingers";
 import pruneyFingersTimeline from "../../videos/pruney-fingers/timeline.json";
 import pruneyFingersScript from "../../videos/pruney-fingers/script.json";
@@ -271,4 +277,6 @@ export const VIDEOS: { id: string; component: React.FC; duration: number; timeli
   { id: "song-stars", component: SongStars, duration: songStarsTimeline.duration, thumb: songStarsScript.thumb },
   { id: "pruney-fingers", component: PruneyFingers, duration: pruneyFingersTimeline.duration, thumb: pruneyFingersScript.thumb },
   { id: "flask-hot", component: FlaskHot, duration: flaskHotTimeline.duration, thumb: flaskHotScript.thumb },
+  { id: "bird-wire", component: BirdWire, duration: birdWireTimeline.duration, thumb: birdWireScript.thumb },
+  { id: "face-dark", component: FaceDark, duration: faceDarkTimeline.duration, thumb: faceDarkScript.thumb },
 ];

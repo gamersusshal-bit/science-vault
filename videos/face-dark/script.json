@@ -1,0 +1,209 @@
+{
+  "slug": "face-dark",
+  "title": "Lights Off. How Did Your Phone Still See Your Face? | How It Works #26",
+  "voice": "af_heart",
+  "series": "How It Works",
+  "series_no": 26,
+  "format": "short",
+  "field": "tech: internet and phones",
+  "simplified": "SIMPLIFIED: a generic, unbranded phone and an illustrated face. Applies to phones with 3D face unlock (for example Apple's Face ID, whose documentation is the source); many phones unlock from a flat camera image instead. The dot pattern, the sweep and the colours are illustrative (infrared is invisible). How depth comes from where the dots land is the general structured-light principle, not a maker's published detail.",
+  "beats": {
+    "drop": {
+      "line": "hook",
+      "word": "lights"
+    },
+    "hit": {
+      "line": "climax",
+      "word": "unlocked"
+    }
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "parts": [
+        {
+          "text": "Lights off.",
+          "speed": 0.95,
+          "pause": 0.15
+        },
+        {
+          "text": "How did this phone still see your face?",
+          "speed": 0.92,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "meter",
+      "parts": [
+        {
+          "text": "First it has to map you,",
+          "speed": 1.0,
+          "pause": 0.08
+        },
+        {
+          "text": "forehead to chin.",
+          "speed": 0.95,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "dots",
+      "parts": [
+        {
+          "text": "It fires thousands of invisible infrared dots.",
+          "speed": 0.98,
+          "pause": 0.38
+        }
+      ]
+    },
+    {
+      "id": "photo",
+      "parts": [
+        {
+          "text": "Hold up a photo.",
+          "speed": 1.0,
+          "pause": 0.15
+        },
+        {
+          "text": "Every dot lands flat.",
+          "speed": 0.95,
+          "pause": 0.15
+        },
+        {
+          "text": "Locked.",
+          "speed": 0.88,
+          "pause": 0.42
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "parts": [
+        {
+          "text": "But a real face has depth.",
+          "speed": 0.95,
+          "pause": 0.2
+        },
+        {
+          "text": "Where each dot lands shows how far that skin is.",
+          "speed": 1.0,
+          "pause": 0.38
+        }
+      ]
+    },
+    {
+      "id": "climax",
+      "parts": [
+        {
+          "text": "Thousands of dots become a 3D map.",
+          "speed": 0.98,
+          "pause": 0.15,
+          "tts": "Thousands of dots become a three D map."
+        },
+        {
+          "text": "Match. Unlocked.",
+          "speed": 0.9,
+          "pause": 0.42,
+          "tts": "Match... Unlocked!"
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "parts": [
+        {
+          "text": "It never saw your face.",
+          "speed": 0.9,
+          "pause": 0.12
+        },
+        {
+          "text": "It measured it.",
+          "speed": 0.86,
+          "pause": 0
+        }
+      ]
+    }
+  ],
+  "hook_candidates": [
+    {
+      "text": "Lights off. How did this phone still see your face?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 12,
+      "note": "10 words; room light clicks off and the phone screen wakes in the first second"
+    },
+    {
+      "text": "Pitch black room. Your phone unlocks anyway. How?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 12,
+      "note": "8 words; tie, but its answer comes earlier (darkness alone)"
+    },
+    {
+      "text": "This is a photo of you. Why won't it unlock?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 1,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 11,
+      "note": "good break-it hook; used as line 4"
+    },
+    {
+      "text": "Your phone just threw thousands of dots at your face.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 1,
+        "true_as_worded": 2
+      },
+      "total": 10,
+      "note": "states the answer"
+    },
+    {
+      "text": "Face unlock works in total darkness.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 0,
+        "question_open": 0,
+        "about_this": 1,
+        "concrete_start": 0,
+        "true_as_worded": 1
+      },
+      "total": 4,
+      "note": "statement, no question"
+    }
+  ],
+  "sources": [
+    "Face ID works 'even in total darkness'; the TrueDepth camera captures face data by projecting and analysing thousands of invisible dots to create a depth map of the face and also captures an infrared image; Face ID always requires depth information, which isn't found in print or 2D digital photographs; the depth map and infrared image are transformed into a mathematical representation and compared to enrolled data: Apple Support, 'About Face ID advanced technology' https://support.apple.com/102381",
+    "'it projects and reads thousands of infrared dots to form a depth map of the face along with a 2D infrared image'; data transformed into a mathematical representation and compared with the enrolled facial data: Apple Platform Security guide, 'Face ID and Touch ID security' https://support.apple.com/guide/security/sec067eb0c9e",
+    "Structured light (active triangulation): a light emitter replaces one of a stereo pair of cameras; depth follows from the projection angle and where the projected spot appears in the camera image (general principle): University of Utah, CS6320 Computer Vision, 'Structured Light' lecture https://www.sci.utah.edu/~gerig/CS6320-S2013/Materials/CS6320-CV-S2012-StructuredLight.pdf"
+  ],
+  "thumb": {
+    "at": 19.5,
+    "text": [
+      "IT MEASURED",
+      "YOUR FACE"
+    ],
+    "accent": "#ff3d7f"
+  }
+}

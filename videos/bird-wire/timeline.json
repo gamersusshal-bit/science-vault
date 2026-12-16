@@ -1,0 +1,417 @@
+{
+ "slug": "bird-wire",
+ "fps": 30,
+ "duration": 26.41,
+ "beats": {
+  "drop": 1.495,
+  "hit": 19.732
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "This bird is standing on a live wire. Why no zap?",
+   "start": 0.2,
+   "end": 3.178,
+   "words": [
+    {
+     "text": "This",
+     "start": 0.2,
+     "end": 0.439
+    },
+    {
+     "text": "bird",
+     "start": 0.439,
+     "end": 0.678
+    },
+    {
+     "text": "is",
+     "start": 0.678,
+     "end": 0.825
+    },
+    {
+     "text": "standing",
+     "start": 0.825,
+     "end": 1.247
+    },
+    {
+     "text": "on",
+     "start": 1.247,
+     "end": 1.394
+    },
+    {
+     "text": "a",
+     "start": 1.394,
+     "end": 1.495
+    },
+    {
+     "text": "live",
+     "start": 1.495,
+     "end": 1.734
+    },
+    {
+     "text": "wire.",
+     "start": 1.734,
+     "end": 2.111
+    },
+    {
+     "text": "Why",
+     "start": 2.231,
+     "end": 2.503
+    },
+    {
+     "text": "no",
+     "start": 2.503,
+     "end": 2.711
+    },
+    {
+     "text": "zap?",
+     "start": 2.711,
+     "end": 3.178
+    }
+   ]
+  },
+  {
+   "id": "meter",
+   "text": "Watch its wingtip. If it touches the next wire, it's over.",
+   "start": 3.578,
+   "end": 6.79,
+   "words": [
+    {
+     "text": "Watch",
+     "start": 3.578,
+     "end": 3.883
+    },
+    {
+     "text": "its",
+     "start": 3.883,
+     "end": 4.089
+    },
+    {
+     "text": "wingtip.",
+     "start": 4.089,
+     "end": 4.638
+    },
+    {
+     "text": "If",
+     "start": 4.758,
+     "end": 4.901
+    },
+    {
+     "text": "it",
+     "start": 4.901,
+     "end": 5.043
+    },
+    {
+     "text": "touches",
+     "start": 5.043,
+     "end": 5.409
+    },
+    {
+     "text": "the",
+     "start": 5.409,
+     "end": 5.596
+    },
+    {
+     "text": "next",
+     "start": 5.596,
+     "end": 5.827
+    },
+    {
+     "text": "wire,",
+     "start": 5.827,
+     "end": 6.193
+    },
+    {
+     "text": "it's",
+     "start": 6.193,
+     "end": 6.424
+    },
+    {
+     "text": "over.",
+     "start": 6.424,
+     "end": 6.79
+    }
+   ]
+  },
+  {
+   "id": "push",
+   "text": "Current only flows across a difference in voltage.",
+   "start": 7.17,
+   "end": 9.952,
+   "words": [
+    {
+     "text": "Current",
+     "start": 7.17,
+     "end": 7.587
+    },
+    {
+     "text": "only",
+     "start": 7.587,
+     "end": 7.852
+    },
+    {
+     "text": "flows",
+     "start": 7.852,
+     "end": 8.168
+    },
+    {
+     "text": "across",
+     "start": 8.168,
+     "end": 8.535
+    },
+    {
+     "text": "a",
+     "start": 8.535,
+     "end": 8.647
+    },
+    {
+     "text": "difference",
+     "start": 8.647,
+     "end": 9.218
+    },
+    {
+     "text": "in",
+     "start": 9.218,
+     "end": 9.381
+    },
+    {
+     "text": "voltage.",
+     "start": 9.381,
+     "end": 9.952
+    }
+   ]
+  },
+  {
+   "id": "same",
+   "text": "Both feet grip the same wire. Same voltage. No push.",
+   "start": 10.302,
+   "end": 13.95,
+   "words": [
+    {
+     "text": "Both",
+     "start": 10.302,
+     "end": 10.561
+    },
+    {
+     "text": "feet",
+     "start": 10.561,
+     "end": 10.82
+    },
+    {
+     "text": "grip",
+     "start": 10.82,
+     "end": 11.08
+    },
+    {
+     "text": "the",
+     "start": 11.08,
+     "end": 11.289
+    },
+    {
+     "text": "same",
+     "start": 11.289,
+     "end": 11.548
+    },
+    {
+     "text": "wire.",
+     "start": 11.548,
+     "end": 11.957
+    },
+    {
+     "text": "Same",
+     "start": 12.057,
+     "end": 12.411
+    },
+    {
+     "text": "voltage.",
+     "start": 12.411,
+     "end": 13.174
+    },
+    {
+     "text": "No",
+     "start": 13.174,
+     "end": 13.392
+    },
+    {
+     "text": "push.",
+     "start": 13.392,
+     "end": 13.95
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "text": "But here's the danger. The next wire sits at a different voltage.",
+   "start": 14.37,
+   "end": 17.93,
+   "words": [
+    {
+     "text": "But",
+     "start": 14.37,
+     "end": 14.561
+    },
+    {
+     "text": "here's",
+     "start": 14.561,
+     "end": 14.887
+    },
+    {
+     "text": "the",
+     "start": 14.887,
+     "end": 15.077
+    },
+    {
+     "text": "danger.",
+     "start": 15.077,
+     "end": 15.538
+    },
+    {
+     "text": "The",
+     "start": 15.788,
+     "end": 15.981
+    },
+    {
+     "text": "next",
+     "start": 15.981,
+     "end": 16.22
+    },
+    {
+     "text": "wire",
+     "start": 16.22,
+     "end": 16.459
+    },
+    {
+     "text": "sits",
+     "start": 16.459,
+     "end": 16.698
+    },
+    {
+     "text": "at",
+     "start": 16.698,
+     "end": 16.845
+    },
+    {
+     "text": "a",
+     "start": 16.845,
+     "end": 16.946
+    },
+    {
+     "text": "different",
+     "start": 16.946,
+     "end": 17.415
+    },
+    {
+     "text": "voltage.",
+     "start": 17.415,
+     "end": 17.93
+    }
+   ]
+  },
+  {
+   "id": "climax",
+   "text": "Bridge the gap, and current rushes through the body.",
+   "start": 18.31,
+   "end": 21.007,
+   "words": [
+    {
+     "text": "Bridge",
+     "start": 18.31,
+     "end": 18.64
+    },
+    {
+     "text": "the",
+     "start": 18.64,
+     "end": 18.833
+    },
+    {
+     "text": "gap,",
+     "start": 18.833,
+     "end": 19.163
+    },
+    {
+     "text": "and",
+     "start": 19.163,
+     "end": 19.356
+    },
+    {
+     "text": "current",
+     "start": 19.356,
+     "end": 19.732
+    },
+    {
+     "text": "rushes",
+     "start": 19.732,
+     "end": 20.062
+    },
+    {
+     "text": "through",
+     "start": 20.062,
+     "end": 20.438
+    },
+    {
+     "text": "the",
+     "start": 20.438,
+     "end": 20.631
+    },
+    {
+     "text": "body.",
+     "start": 20.631,
+     "end": 21.007
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "One wire, it's a perch. Two wires, a circuit.",
+   "start": 21.427,
+   "end": 24.61,
+   "words": [
+    {
+     "text": "One",
+     "start": 21.427,
+     "end": 21.648
+    },
+    {
+     "text": "wire,",
+     "start": 21.648,
+     "end": 22.08
+    },
+    {
+     "text": "it's",
+     "start": 22.08,
+     "end": 22.354
+    },
+    {
+     "text": "a",
+     "start": 22.354,
+     "end": 22.47
+    },
+    {
+     "text": "perch.",
+     "start": 22.47,
+     "end": 22.954
+    },
+    {
+     "text": "Two",
+     "start": 23.104,
+     "end": 23.34
+    },
+    {
+     "text": "wires,",
+     "start": 23.34,
+     "end": 23.857
+    },
+    {
+     "text": "a",
+     "start": 23.857,
+     "end": 23.981
+    },
+    {
+     "text": "circuit.",
+     "start": 23.981,
+     "end": 24.61
+    }
+   ]
+  }
+ ]
+}
