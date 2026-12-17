@@ -1,0 +1,452 @@
+{
+ "slug": "elevator-fall",
+ "fps": 30,
+ "duration": 27.169,
+ "beats": {
+  "drop": 1.033,
+  "hit": 19.864
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Every cable just snapped. Why isn't this elevator falling?",
+   "start": 0.2,
+   "end": 3.411,
+   "words": [
+    {
+     "text": "Every",
+     "start": 0.2,
+     "end": 0.493
+    },
+    {
+     "text": "cable",
+     "start": 0.493,
+     "end": 0.787
+    },
+    {
+     "text": "just",
+     "start": 0.787,
+     "end": 1.033
+    },
+    {
+     "text": "snapped.",
+     "start": 1.033,
+     "end": 1.563
+    },
+    {
+     "text": "Why",
+     "start": 1.683,
+     "end": 1.885
+    },
+    {
+     "text": "isn't",
+     "start": 1.885,
+     "end": 2.182
+    },
+    {
+     "text": "this",
+     "start": 2.182,
+     "end": 2.432
+    },
+    {
+     "text": "elevator",
+     "start": 2.432,
+     "end": 2.874
+    },
+    {
+     "text": "falling?",
+     "start": 2.874,
+     "end": 3.411
+    }
+   ]
+  },
+  {
+   "id": "meter",
+   "text": "Watch the floors fly past. It has to stop in time.",
+   "start": 3.811,
+   "end": 6.804,
+   "words": [
+    {
+     "text": "Watch",
+     "start": 3.811,
+     "end": 4.132
+    },
+    {
+     "text": "the",
+     "start": 4.132,
+     "end": 4.348
+    },
+    {
+     "text": "floors",
+     "start": 4.348,
+     "end": 4.72
+    },
+    {
+     "text": "fly",
+     "start": 4.72,
+     "end": 4.937
+    },
+    {
+     "text": "past.",
+     "start": 4.937,
+     "end": 5.36
+    },
+    {
+     "text": "It",
+     "start": 5.46,
+     "end": 5.619
+    },
+    {
+     "text": "has",
+     "start": 5.619,
+     "end": 5.826
+    },
+    {
+     "text": "to",
+     "start": 5.826,
+     "end": 5.984
+    },
+    {
+     "text": "stop",
+     "start": 5.984,
+     "end": 6.241
+    },
+    {
+     "text": "in",
+     "start": 6.241,
+     "end": 6.399
+    },
+    {
+     "text": "time.",
+     "start": 6.399,
+     "end": 6.804
+    }
+   ]
+  },
+  {
+   "id": "break",
+   "text": "With no safety brake, it would just keep speeding up.",
+   "start": 7.184,
+   "end": 9.895,
+   "words": [
+    {
+     "text": "With",
+     "start": 7.184,
+     "end": 7.419
+    },
+    {
+     "text": "no",
+     "start": 7.419,
+     "end": 7.564
+    },
+    {
+     "text": "safety",
+     "start": 7.564,
+     "end": 7.889
+    },
+    {
+     "text": "brake,",
+     "start": 7.889,
+     "end": 8.305
+    },
+    {
+     "text": "it",
+     "start": 8.305,
+     "end": 8.449
+    },
+    {
+     "text": "would",
+     "start": 8.449,
+     "end": 8.729
+    },
+    {
+     "text": "just",
+     "start": 8.729,
+     "end": 8.964
+    },
+    {
+     "text": "keep",
+     "start": 8.964,
+     "end": 9.199
+    },
+    {
+     "text": "speeding",
+     "start": 9.199,
+     "end": 9.615
+    },
+    {
+     "text": "up.",
+     "start": 9.615,
+     "end": 9.895
+    }
+   ]
+  },
+  {
+   "id": "governor",
+   "text": "Up top, a governor spins with the car. Too fast, and its weights fly out.",
+   "start": 10.275,
+   "end": 14.533,
+   "words": [
+    {
+     "text": "Up",
+     "start": 10.275,
+     "end": 10.428
+    },
+    {
+     "text": "top,",
+     "start": 10.428,
+     "end": 10.771
+    },
+    {
+     "text": "a",
+     "start": 10.771,
+     "end": 10.875
+    },
+    {
+     "text": "governor",
+     "start": 10.875,
+     "end": 11.314
+    },
+    {
+     "text": "spins",
+     "start": 11.314,
+     "end": 11.609
+    },
+    {
+     "text": "with",
+     "start": 11.609,
+     "end": 11.857
+    },
+    {
+     "text": "the",
+     "start": 11.857,
+     "end": 12.057
+    },
+    {
+     "text": "car.",
+     "start": 12.057,
+     "end": 12.4
+    },
+    {
+     "text": "Too",
+     "start": 12.52,
+     "end": 12.73
+    },
+    {
+     "text": "fast,",
+     "start": 12.73,
+     "end": 13.138
+    },
+    {
+     "text": "and",
+     "start": 13.138,
+     "end": 13.347
+    },
+    {
+     "text": "its",
+     "start": 13.347,
+     "end": 13.557
+    },
+    {
+     "text": "weights",
+     "start": 13.557,
+     "end": 13.965
+    },
+    {
+     "text": "fly",
+     "start": 13.965,
+     "end": 14.174
+    },
+    {
+     "text": "out.",
+     "start": 14.174,
+     "end": 14.533
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "text": "Here's the trick. That locks a second rope, which pulls clamps onto the rails.",
+   "start": 14.883,
+   "end": 19.156,
+   "words": [
+    {
+     "text": "Here's",
+     "start": 14.883,
+     "end": 15.187
+    },
+    {
+     "text": "the",
+     "start": 15.187,
+     "end": 15.364
+    },
+    {
+     "text": "trick.",
+     "start": 15.364,
+     "end": 15.752
+    },
+    {
+     "text": "That",
+     "start": 15.952,
+     "end": 16.2
+    },
+    {
+     "text": "locks",
+     "start": 16.2,
+     "end": 16.496
+    },
+    {
+     "text": "a",
+     "start": 16.496,
+     "end": 16.6
+    },
+    {
+     "text": "second",
+     "start": 16.6,
+     "end": 16.944
+    },
+    {
+     "text": "rope,",
+     "start": 16.944,
+     "end": 17.335
+    },
+    {
+     "text": "which",
+     "start": 17.335,
+     "end": 17.63
+    },
+    {
+     "text": "pulls",
+     "start": 17.63,
+     "end": 17.926
+    },
+    {
+     "text": "clamps",
+     "start": 17.926,
+     "end": 18.269
+    },
+    {
+     "text": "onto",
+     "start": 18.269,
+     "end": 18.517
+    },
+    {
+     "text": "the",
+     "start": 18.517,
+     "end": 18.718
+    },
+    {
+     "text": "rails.",
+     "start": 18.718,
+     "end": 19.156
+    }
+   ]
+  },
+  {
+   "id": "climax",
+   "text": "Steel bites the rails, and the car grinds to a stop.",
+   "start": 19.536,
+   "end": 22.666,
+   "words": [
+    {
+     "text": "Steel",
+     "start": 19.536,
+     "end": 19.864
+    },
+    {
+     "text": "bites",
+     "start": 19.864,
+     "end": 20.192
+    },
+    {
+     "text": "the",
+     "start": 20.192,
+     "end": 20.414
+    },
+    {
+     "text": "rails,",
+     "start": 20.414,
+     "end": 20.9
+    },
+    {
+     "text": "and",
+     "start": 20.9,
+     "end": 21.122
+    },
+    {
+     "text": "the",
+     "start": 21.122,
+     "end": 21.344
+    },
+    {
+     "text": "car",
+     "start": 21.344,
+     "end": 21.566
+    },
+    {
+     "text": "grinds",
+     "start": 21.566,
+     "end": 21.947
+    },
+    {
+     "text": "to",
+     "start": 21.947,
+     "end": 22.116
+    },
+    {
+     "text": "a",
+     "start": 22.116,
+     "end": 22.232
+    },
+    {
+     "text": "stop.",
+     "start": 22.232,
+     "end": 22.666
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "The rails catch it. Not the cables.",
+   "start": 23.086,
+   "end": 25.369,
+   "words": [
+    {
+     "text": "The",
+     "start": 23.086,
+     "end": 23.288
+    },
+    {
+     "text": "rails",
+     "start": 23.288,
+     "end": 23.586
+    },
+    {
+     "text": "catch",
+     "start": 23.586,
+     "end": 23.884
+    },
+    {
+     "text": "it.",
+     "start": 23.884,
+     "end": 24.183
+    },
+    {
+     "text": "Not",
+     "start": 24.333,
+     "end": 24.567
+    },
+    {
+     "text": "the",
+     "start": 24.567,
+     "end": 24.801
+    },
+    {
+     "text": "cables.",
+     "start": 24.801,
+     "end": 25.369
+    }
+   ]
+  }
+ ]
+}

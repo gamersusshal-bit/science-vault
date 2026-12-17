@@ -1,3 +1,9 @@
+import { FrozenFrog } from "./frozenFrog/FrozenFrog";
+import frozenFrogTimeline from "../../videos/frozen-frog/timeline.json";
+import frozenFrogScript from "../../videos/frozen-frog/script.json";
+import { ElevatorFall } from "./elevatorFall/ElevatorFall";
+import elevatorFallTimeline from "../../videos/elevator-fall/timeline.json";
+import elevatorFallScript from "../../videos/elevator-fall/script.json";
 import { BirdWire } from "./birdWire/BirdWire";
 import birdWireTimeline from "../../videos/bird-wire/timeline.json";
 import birdWireScript from "../../videos/bird-wire/script.json";
@@ -279,4 +285,6 @@ export const VIDEOS: { id: string; component: React.FC; duration: number; timeli
   { id: "flask-hot", component: FlaskHot, duration: flaskHotTimeline.duration, thumb: flaskHotScript.thumb },
   { id: "bird-wire", component: BirdWire, duration: birdWireTimeline.duration, thumb: birdWireScript.thumb },
   { id: "face-dark", component: FaceDark, duration: faceDarkTimeline.duration, thumb: faceDarkScript.thumb },
+  { id: "frozen-frog", component: FrozenFrog, duration: frozenFrogTimeline.duration, thumb: frozenFrogScript.thumb },
+  { id: "elevator-fall", component: ElevatorFall, duration: elevatorFallTimeline.duration, thumb: elevatorFallScript.thumb },
 ];

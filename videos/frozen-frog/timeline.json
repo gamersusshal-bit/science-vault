@@ -1,0 +1,422 @@
+{
+ "slug": "frozen-frog",
+ "fps": 30,
+ "duration": 26.986,
+ "beats": {
+  "drop": 0.965,
+  "hit": 20.616
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "This frog just froze solid. How does it come back?",
+   "start": 0.2,
+   "end": 2.981,
+   "words": [
+    {
+     "text": "This",
+     "start": 0.2,
+     "end": 0.455
+    },
+    {
+     "text": "frog",
+     "start": 0.455,
+     "end": 0.71
+    },
+    {
+     "text": "just",
+     "start": 0.71,
+     "end": 0.965
+    },
+    {
+     "text": "froze",
+     "start": 0.965,
+     "end": 1.269
+    },
+    {
+     "text": "solid.",
+     "start": 1.269,
+     "end": 1.72
+    },
+    {
+     "text": "How",
+     "start": 1.84,
+     "end": 2.024
+    },
+    {
+     "text": "does",
+     "start": 2.024,
+     "end": 2.252
+    },
+    {
+     "text": "it",
+     "start": 2.252,
+     "end": 2.393
+    },
+    {
+     "text": "come",
+     "start": 2.393,
+     "end": 2.621
+    },
+    {
+     "text": "back?",
+     "start": 2.621,
+     "end": 2.981
+    }
+   ]
+  },
+  {
+   "id": "meter",
+   "text": "No heartbeat. No breath. It waits like this until spring.",
+   "start": 3.381,
+   "end": 7.038,
+   "words": [
+    {
+     "text": "No",
+     "start": 3.381,
+     "end": 3.571
+    },
+    {
+     "text": "heartbeat.",
+     "start": 3.571,
+     "end": 4.354
+    },
+    {
+     "text": "No",
+     "start": 4.354,
+     "end": 4.544
+    },
+    {
+     "text": "breath.",
+     "start": 4.544,
+     "end": 5.149
+    },
+    {
+     "text": "It",
+     "start": 5.269,
+     "end": 5.425
+    },
+    {
+     "text": "waits",
+     "start": 5.425,
+     "end": 5.728
+    },
+    {
+     "text": "like",
+     "start": 5.728,
+     "end": 5.982
+    },
+    {
+     "text": "this",
+     "start": 5.982,
+     "end": 6.236
+    },
+    {
+     "text": "until",
+     "start": 6.236,
+     "end": 6.539
+    },
+    {
+     "text": "spring.",
+     "start": 6.539,
+     "end": 7.038
+    }
+   ]
+  },
+  {
+   "id": "break",
+   "text": "Ice pulls water out of its cells. Plain cells shrivel and die.",
+   "start": 7.418,
+   "end": 10.783,
+   "words": [
+    {
+     "text": "Ice",
+     "start": 7.418,
+     "end": 7.609
+    },
+    {
+     "text": "pulls",
+     "start": 7.609,
+     "end": 7.893
+    },
+    {
+     "text": "water",
+     "start": 7.893,
+     "end": 8.176
+    },
+    {
+     "text": "out",
+     "start": 8.176,
+     "end": 8.368
+    },
+    {
+     "text": "of",
+     "start": 8.368,
+     "end": 8.514
+    },
+    {
+     "text": "its",
+     "start": 8.514,
+     "end": 8.706
+    },
+    {
+     "text": "cells.",
+     "start": 8.706,
+     "end": 9.127
+    },
+    {
+     "text": "Plain",
+     "start": 9.227,
+     "end": 9.528
+    },
+    {
+     "text": "cells",
+     "start": 9.528,
+     "end": 9.83
+    },
+    {
+     "text": "shrivel",
+     "start": 9.83,
+     "end": 10.229
+    },
+    {
+     "text": "and",
+     "start": 10.229,
+     "end": 10.433
+    },
+    {
+     "text": "die.",
+     "start": 10.433,
+     "end": 10.783
+    }
+   ]
+  },
+  {
+   "id": "sugar",
+   "text": "So its liver floods every cell with sugar.",
+   "start": 11.163,
+   "end": 13.323,
+   "words": [
+    {
+     "text": "So",
+     "start": 11.163,
+     "end": 11.312
+    },
+    {
+     "text": "its",
+     "start": 11.312,
+     "end": 11.506
+    },
+    {
+     "text": "liver",
+     "start": 11.506,
+     "end": 11.794
+    },
+    {
+     "text": "floods",
+     "start": 11.794,
+     "end": 12.127
+    },
+    {
+     "text": "every",
+     "start": 12.127,
+     "end": 12.414
+    },
+    {
+     "text": "cell",
+     "start": 12.414,
+     "end": 12.655
+    },
+    {
+     "text": "with",
+     "start": 12.655,
+     "end": 12.896
+    },
+    {
+     "text": "sugar.",
+     "start": 12.896,
+     "end": 13.323
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "text": "Here's the trick. Sugar holds the water in. The ice stays outside.",
+   "start": 13.673,
+   "end": 17.656,
+   "words": [
+    {
+     "text": "Here's",
+     "start": 13.673,
+     "end": 13.976
+    },
+    {
+     "text": "the",
+     "start": 13.976,
+     "end": 14.153
+    },
+    {
+     "text": "trick.",
+     "start": 14.153,
+     "end": 14.541
+    },
+    {
+     "text": "Sugar",
+     "start": 14.741,
+     "end": 15.071
+    },
+    {
+     "text": "holds",
+     "start": 15.071,
+     "end": 15.401
+    },
+    {
+     "text": "the",
+     "start": 15.401,
+     "end": 15.624
+    },
+    {
+     "text": "water",
+     "start": 15.624,
+     "end": 15.954
+    },
+    {
+     "text": "in.",
+     "start": 15.954,
+     "end": 16.284
+    },
+    {
+     "text": "The",
+     "start": 16.284,
+     "end": 16.507
+    },
+    {
+     "text": "ice",
+     "start": 16.507,
+     "end": 16.731
+    },
+    {
+     "text": "stays",
+     "start": 16.731,
+     "end": 17.061
+    },
+    {
+     "text": "outside.",
+     "start": 17.061,
+     "end": 17.656
+    }
+   ]
+  },
+  {
+   "id": "climax",
+   "text": "In spring, it thaws from the inside out. The heart beats first.",
+   "start": 18.036,
+   "end": 21.695,
+   "words": [
+    {
+     "text": "In",
+     "start": 18.036,
+     "end": 18.189
+    },
+    {
+     "text": "spring,",
+     "start": 18.189,
+     "end": 18.675
+    },
+    {
+     "text": "it",
+     "start": 18.675,
+     "end": 18.827
+    },
+    {
+     "text": "thaws",
+     "start": 18.827,
+     "end": 19.123
+    },
+    {
+     "text": "from",
+     "start": 19.123,
+     "end": 19.37
+    },
+    {
+     "text": "the",
+     "start": 19.37,
+     "end": 19.57
+    },
+    {
+     "text": "inside",
+     "start": 19.57,
+     "end": 19.914
+    },
+    {
+     "text": "out.",
+     "start": 19.914,
+     "end": 20.257
+    },
+    {
+     "text": "The",
+     "start": 20.407,
+     "end": 20.616
+    },
+    {
+     "text": "heart",
+     "start": 20.616,
+     "end": 20.926
+    },
+    {
+     "text": "beats",
+     "start": 20.926,
+     "end": 21.236
+    },
+    {
+     "text": "first.",
+     "start": 21.236,
+     "end": 21.695
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "Sugar inside, ice outside. Then it hops.",
+   "start": 22.115,
+   "end": 25.186,
+   "words": [
+    {
+     "text": "Sugar",
+     "start": 22.115,
+     "end": 22.495
+    },
+    {
+     "text": "inside,",
+     "start": 22.495,
+     "end": 23.12
+    },
+    {
+     "text": "ice",
+     "start": 23.12,
+     "end": 23.377
+    },
+    {
+     "text": "outside.",
+     "start": 23.377,
+     "end": 24.063
+    },
+    {
+     "text": "Then",
+     "start": 24.213,
+     "end": 24.518
+    },
+    {
+     "text": "it",
+     "start": 24.518,
+     "end": 24.705
+    },
+    {
+     "text": "hops.",
+     "start": 24.705,
+     "end": 25.186
+    }
+   ]
+  }
+ ]
+}

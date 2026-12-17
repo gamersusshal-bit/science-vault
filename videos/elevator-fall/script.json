@@ -1,0 +1,54 @@
+{
+  "slug": "elevator-fall",
+  "title": "Every Cable Snapped. Why Isn't It Falling? | How It Works #27",
+  "voice": "af_heart",
+  "series": "How It Works",
+  "series_no": 27,
+  "format": "short",
+  "field": "tech: engineering of everyday tech",
+  "simplified": "SIMULATION: real elevator cars hang on many hoist cables, far more than needed, so all of them snapping is a thought experiment. The governor, governor rope and safeties are drawn simplified; modern systems first cut power and apply the machine brake before the safeties.",
+  "beats": {
+    "drop": { "line": "hook", "word": "snapped" },
+    "hit": { "line": "climax", "word": "bites" }
+  },
+  "lines": [
+    { "id": "hook", "parts": [
+      { "text": "Every cable just snapped.", "speed": 1.0, "pause": 0.12 },
+      { "text": "Why isn't this elevator falling?", "speed": 0.9, "pause": 0.4 }
+    ]},
+    { "id": "meter", "parts": [
+      { "text": "Watch the floors fly past.", "speed": 1.0, "pause": 0.1 },
+      { "text": "It has to stop in time.", "speed": 0.95, "pause": 0.38 }
+    ]},
+    { "id": "break", "parts": [
+      { "text": "With no safety brake, it would just keep speeding up.", "speed": 1.0, "pause": 0.38 }
+    ]},
+    { "id": "governor", "parts": [
+      { "text": "Up top, a governor spins with the car.", "speed": 0.98, "pause": 0.12 },
+      { "text": "Too fast, and its weights fly out.", "speed": 0.95, "pause": 0.35 }
+    ]},
+    { "id": "twist", "parts": [
+      { "text": "Here's the trick.", "tts": "Here's the trick:", "speed": 0.95, "pause": 0.2 },
+      { "text": "That locks a second rope, which pulls clamps onto the rails.", "speed": 0.98, "pause": 0.38 }
+    ]},
+    { "id": "climax", "parts": [
+      { "text": "Steel bites the rails, and the car grinds to a stop.", "tts": "Steel bites the rails... and the car grinds to a stop!", "speed": 0.96, "pause": 0.42 }
+    ]},
+    { "id": "payoff", "parts": [
+      { "text": "The rails catch it.", "speed": 0.9, "pause": 0.15 },
+      { "text": "Not the cables.", "speed": 0.86, "pause": 0 }
+    ]}
+  ],
+  "hook_candidates": [
+    { "text": "Every cable just snapped. Why isn't this elevator falling?", "scores": {"under_12_words": 2, "visible_event": 2, "question_open": 2, "about_this": 2, "concrete_start": 2, "true_as_worded": 2}, "total": 12, "note": "9 words; cables whip apart in the first second; labelled SIMULATION on screen" },
+    { "text": "You're in this elevator. The cables just broke. Now what?", "scores": {"under_12_words": 2, "visible_event": 2, "question_open": 2, "about_this": 2, "concrete_start": 1, "true_as_worded": 2}, "total": 11, "note": "'you' format; slightly longer to the question" },
+    { "text": "Watch these floor numbers. This car has no cables left.", "scores": {"under_12_words": 2, "visible_event": 2, "question_open": 1, "about_this": 2, "concrete_start": 2, "true_as_worded": 2}, "total": 11, "note": "dare format; used as line 2 idea" },
+    { "text": "Elevators almost never fall. Here's the hidden reason.", "scores": {"under_12_words": 2, "visible_event": 0, "question_open": 1, "about_this": 1, "concrete_start": 0, "true_as_worded": 2}, "total": 6, "note": "abstract opening" },
+    { "text": "Cut the rope, and the inventor barely dropped. How?", "scores": {"under_12_words": 2, "visible_event": 2, "question_open": 2, "about_this": 1, "concrete_start": 1, "true_as_worded": 2}, "total": 10, "note": "history opener; avoid per 2c" }
+  ],
+  "sources": [
+    "High-rise elevators move on many cables, far more than needed to support a fully loaded car; the governor continuously monitors car speed, and if the car exceeds rated speed flyweights inside the governor spring outward; the governor rope pulls on the safeties ('emergency brakes on the car itself'), which clamp onto the hoistway rails and bring the car to a safe stop; Elisha Otis invented the elevator safety brake in 1852: Otis Elevator Company, 'High-rise safety systems' https://www.otis.com/tools-resources/high-rise-safety-systems",
+    "The governor senses overspeed through a rope attached to the car; first it cuts power and applies the machine brake; if the car keeps overspeeding, the governor rope is stopped, which activates the mechanical safeties; safety brakes clamp onto the rails and stop the cab if it travels too fast downward, need no electricity, and are required on all elevators; at the 1853 demonstration the cable was cut and the car dropped only a couple of feet: TK Elevator, 'Fear of Elevators: Are Elevators Safe?' https://tkelevator.com/us-en/company/insights/fear-of-elevators.html"
+  ],
+  "thumb": { "at": 20.2, "text": ["CABLES GONE.", "NO FALL?"], "accent": "#ff6a3d" }
+}
