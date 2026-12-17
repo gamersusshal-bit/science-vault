@@ -1450,13 +1450,15 @@
    "voice": "af_heart",
    "fizz": false,
    "category_id": 28,
-   "status": "pending_upload",
+   "status": "published",
    "revision": null,
    "upload_via": "composio",
    "viral_evidence": "none: vidIQ research/posting tools (vidiq_outliers, vidiq_video_upload, vidiq_social_post_*, vidiq_user_channels) not exposed in this run; viral_topics.json has one unused candidate (mosquitoes vanish), rejected as ecologically contested; picked by field rotation (last two: physics, internet and phones) and 2f rule 1",
-   "published_at": null,
+   "published_at": "2026-12-17T08:00:53Z",
    "upload_attempts": [
-    "2026-12-17T04:2xZ YOUTUBE_MULTIPART_UPLOAD_VIDEO refused: 429 quota 'Video Uploads per day' (defaultVideoInsertPerDayPerProject); no video created; retry after 08:00 UTC (13:30 India time)"
+    "2026-12-17T04:21Z YOUTUBE_MULTIPART_UPLOAD_VIDEO refused: 429 quota 'Video Uploads per day'; no video created",
+    "2026-12-17T07:31Z retry on owner's request refused: same 429",
+    "2026-12-17T08:00:53Z uploaded public after quota reset (late: after the 12:00 India time target)"
    ],
    "slug": "frozen-frog",
    "field": "science: biology",
@@ -1466,9 +1468,10 @@
    "duration_s": 27.1,
    "hero_visual": "winter night forest floor / frost blue-white / sugar gold / heart red: frog frosts over on 'froze', sun crawls along a season arc to a spring flower, flat ECG, zoom into a cell field (ice in the gaps pulls water out, plain cells shrivel grey), gold sugar streams in from the liver, ice regrows outside while water stays in, spring thaw from the inside out with the heart beating first, frog hops, back to winter (loop)",
    "rules_2f": "1 picture (a frozen frog), 2 hook 10 words (question complete ~2.9 s), 3 physical meter (sun moving along the winter-to-spring arc, target said at 6.5 s), 4 big change by 8-9 s (zoom into cells, cells shrivel), 5 one label at a time, 6 loop (back to winter night, same camera as frame 0), 7 thumbnail shows the frozen frog",
-   "postId": null,
-   "url": null,
-   "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/frozen-frog.mp4"
+   "postId": "9eCNybq1u84",
+   "url": "https://www.youtube.com/shorts/9eCNybq1u84",
+   "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/frozen-frog.mp4",
+   "thumbnail": "accepted: YOUTUBE_UPDATE_THUMBNAIL succeeded at 2026-12-17T08:01Z"
   },
   {
    "date": "2026-12-17",
@@ -1476,13 +1479,15 @@
    "voice": "af_heart",
    "fizz": false,
    "category_id": 28,
-   "status": "pending_upload",
+   "status": "published",
    "revision": null,
    "upload_via": "composio",
    "viral_evidence": "none: vidIQ research/posting tools (vidiq_outliers, vidiq_video_upload, vidiq_social_post_*, vidiq_user_channels) not exposed in this run; viral_topics.json has one unused candidate (mosquitoes vanish), rejected as ecologically contested; picked by field rotation (last two: physics, internet and phones) and 2f rule 1",
-   "published_at": null,
+   "published_at": "2026-12-17T08:00:54Z",
    "upload_attempts": [
-    "2026-12-17T04:2xZ YOUTUBE_MULTIPART_UPLOAD_VIDEO refused: 429 quota 'Video Uploads per day' (defaultVideoInsertPerDayPerProject); no video created; retry after 08:00 UTC (13:30 India time)"
+    "2026-12-17T04:21Z YOUTUBE_MULTIPART_UPLOAD_VIDEO refused: 429 quota 'Video Uploads per day'; no video created",
+    "2026-12-17T07:31Z retry on owner's request refused: same 429",
+    "2026-12-17T08:00:54Z uploaded public after quota reset (late: after the 12:00 India time target)"
    ],
    "slug": "elevator-fall",
    "field": "tech: engineering of everyday tech",
@@ -1492,9 +1497,10 @@
    "duration_s": 27.2,
    "hero_visual": "dark concrete shaft / brushed steel rails / safety orange / danger red ghost: six hoist cables snap with sparks, floor numbers fly past, wide shot with a red ghost car (no safety brake) crashing into the pit buffer, governor sheave with flyweights flying out and a pawl locking, camera follows the governor rope down, yellow clamps rise and bite the rails with sparks and scorch marks, car stopped (labelled SIMULATION, SLOW MOTION)",
    "rules_2f": "1 picture (an elevator with every cable snapped), 2 hook 9 words (question complete ~3.2 s), 3 physical meter (floor numbers counting down toward the pit, 'stop in time' at 6 s), 4 big change by 8-9 s (wide shot, ghost car crashes), 5 one label at a time, 6 loop (camera returns to frame-0 framing on the car; cables differ), 7 thumbnail shows clamps biting the rails",
-   "postId": null,
-   "url": null,
-   "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/elevator-fall.mp4"
+   "postId": "YMtgfp32cV4",
+   "url": "https://www.youtube.com/shorts/YMtgfp32cV4",
+   "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/elevator-fall.mp4",
+   "thumbnail": "accepted: YOUTUBE_UPDATE_THUMBNAIL succeeded at 2026-12-17T08:01Z"
   }
  ]
 }
