@@ -1,3 +1,9 @@
+import { CandleBall } from "./candleBall/CandleBall";
+import candleBallTimeline from "../../videos/candle-ball/timeline.json";
+import candleBallScript from "../../videos/candle-ball/script.json";
+import { RobotStairs } from "./robotStairs/RobotStairs";
+import robotStairsTimeline from "../../videos/robot-stairs/timeline.json";
+import robotStairsScript from "../../videos/robot-stairs/script.json";
 import { FrozenFrog } from "./frozenFrog/FrozenFrog";
 import frozenFrogTimeline from "../../videos/frozen-frog/timeline.json";
 import frozenFrogScript from "../../videos/frozen-frog/script.json";
@@ -287,4 +293,6 @@ export const VIDEOS: { id: string; component: React.FC; duration: number; timeli
   { id: "face-dark", component: FaceDark, duration: faceDarkTimeline.duration, thumb: faceDarkScript.thumb },
   { id: "frozen-frog", component: FrozenFrog, duration: frozenFrogTimeline.duration, thumb: frozenFrogScript.thumb },
   { id: "elevator-fall", component: ElevatorFall, duration: elevatorFallTimeline.duration, thumb: elevatorFallScript.thumb },
+  { id: "candle-ball", component: CandleBall, duration: candleBallTimeline.duration, thumb: candleBallScript.thumb },
+  { id: "robot-stairs", component: RobotStairs, duration: robotStairsTimeline.duration, thumb: robotStairsScript.thumb },
 ];
