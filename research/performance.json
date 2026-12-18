@@ -142,7 +142,7 @@
     },
     {
      "id": "L0TDYoAHhh0",
-     "title": "Why You Still Feel Like You\u2019re Spinning After You Stop?  #ear #humanbody #humanity #biology #science",
+     "title": "Why You Still Feel Like You’re Spinning After You Stop?  #ear #humanbody #humanity #biology #science",
      "published": "Nov 17, 2026",
      "duration_s": 35,
      "views": 1205,
@@ -5746,6 +5746,142 @@
     [
      "face-dark",
      "MLLktaHIPxs",
+     null,
+     null,
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "source": "composio YOUTUBE_QUERY_ANALYTICS, per-video 2026-11-20..12-17 and channel totals 2026-01-01..12-17. vidIQ snapshot tool not exposed; Data API reads skipped to save quota, so no subscriber total. frozen-frog and elevator-fall not yet in Analytics.",
+   "channel_totals_analytics_2026-01-01_to_12-17": {
+    "views": 72644,
+    "subscribersGained": 47,
+    "subscribersLost": 17,
+    "net_subscribers": 30
+   },
+   "change_since_2026-12-17": {
+    "views": 2010,
+    "net_subscribers": 0
+   },
+   "recent_shorts_columns": [
+    "slug",
+    "video",
+    "views",
+    "averageViewDuration",
+    "averageViewPercentage",
+    "subscribersGained"
+   ],
+   "recent_shorts": [
+    [
+     "salty-sea",
+     "VRRsZlrKB6k",
+     1163,
+     36,
+     114.03,
+     0
+    ],
+    [
+     "remote-glow",
+     "_GMomuylTTM",
+     1038,
+     22,
+     73.82,
+     2
+    ],
+    [
+     "honeycomb-hexagon",
+     "xy6V2uarQqs",
+     1015,
+     20,
+     63.21,
+     0
+    ],
+    [
+     "photos-unplugged",
+     "pCLJOfsUthg",
+     1091,
+     19,
+     57.39,
+     0
+    ],
+    [
+     "moon-one-face",
+     "EEKomJ7IMbM",
+     1415,
+     25,
+     78.68,
+     0
+    ],
+    [
+     "smoke-alarm-current",
+     "-wPXgwxmQN4",
+     1035,
+     17,
+     52.41,
+     0
+    ],
+    [
+     "summer-hail",
+     "SWGMLnfE4-A",
+     1014,
+     14,
+     50.58,
+     0
+    ],
+    [
+     "song-stars",
+     "oe204V8AYc4",
+     876,
+     26,
+     94.57,
+     0
+    ],
+    [
+     "pruney-fingers",
+     "jA7-j_617e4",
+     1127,
+     36,
+     134.92,
+     0
+    ],
+    [
+     "flask-hot",
+     "KVgDEwVc7po",
+     1052,
+     21,
+     80.42,
+     1
+    ],
+    [
+     "bird-wire",
+     "dX1lm7BPUII",
+     818,
+     20,
+     76.96,
+     0
+    ],
+    [
+     "face-dark",
+     "MLLktaHIPxs",
+     925,
+     26,
+     100.97,
+     0
+    ],
+    [
+     "frozen-frog",
+     "9eCNybq1u84",
+     null,
+     null,
+     null,
+     null
+    ],
+    [
+     "elevator-fall",
+     "YMtgfp32cV4",
      null,
      null,
      null,
