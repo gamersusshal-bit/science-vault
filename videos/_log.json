@@ -1508,13 +1508,14 @@
    "voice": "af_heart",
    "fizz": false,
    "category_id": 28,
-   "status": "pending_upload",
+   "status": "published",
    "revision": null,
    "upload_via": "composio",
    "viral_evidence": "none: vidIQ research/posting tools not exposed in this run; only unused cached candidate (mosquitoes vanish) rejected as contested; picked by field rotation and 2f rule 1",
-   "published_at": null,
+   "published_at": "2026-12-18T08:02:57Z",
    "upload_attempts": [
-    "2026-12-18T04:14Z YOUTUBE_MULTIPART_UPLOAD_VIDEO refused: 429 quota 'Video Uploads per day' (limit 8000/day on Composio's shared Google project 1068312718386); no video created. Retry set for 13:32 India time."
+    "2026-12-18T04:13Z YOUTUBE_MULTIPART_UPLOAD_VIDEO refused: 429 quota 'Video Uploads per day' (limit 8000/day on Composio's shared Google project 1068312718386); no video created.",
+    "2026-12-18T08:02:57Z uploaded public after quota reset (late: after the 12:00 India time target)"
    ],
    "slug": "candle-ball",
    "field": "science: physics",
@@ -1534,10 +1535,10 @@
    "duration_s": 26.8,
    "hero_visual": "indigo station cabin with a round porthole and Earth / electric blue ball flame / amber: weight on a spring sinks to the EARTH line, apple, bolt and water blob drop, ball stretches into a yellow teardrop, fresh air arrows, weight off, grey used air piles up, oxygen dots drift in from every side, candle turns a full circle while the flame stays a ball",
    "rules_2f": "1 picture (a ball-shaped flame), 2 hook 10 words (question complete 2.6 s), 3 physical meter (spring weight sinking to the EARTH line at 5.6 s), 4 big change by 8-9 s (blue ball becomes yellow teardrop), 5 one label at a time (plus the EARTH mark on the scale), 6 loop (last frame matches frame 0), 7 thumbnail shows the ball flame",
-   "postId": null,
-   "url": null,
+   "postId": "OyhAFHR_WoA",
+   "url": "https://www.youtube.com/shorts/OyhAFHR_WoA",
    "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/candle-ball.mp4",
-   "thumbnail": "pending upload"
+   "thumbnail": "accepted: YOUTUBE_UPDATE_THUMBNAIL succeeded at about 2026-12-18T08:03Z"
   },
   {
    "date": "2026-12-18",
@@ -1545,13 +1546,14 @@
    "voice": "af_heart",
    "fizz": false,
    "category_id": 28,
-   "status": "pending_upload",
+   "status": "published",
    "revision": null,
    "upload_via": "composio",
    "viral_evidence": "none: vidIQ research/posting tools not exposed in this run; only unused cached candidate (mosquitoes vanish) rejected as contested; picked by field rotation and 2f rule 1",
-   "published_at": null,
+   "published_at": "2026-12-18T08:02:57Z",
    "upload_attempts": [
-    "2026-12-18T04:14Z YOUTUBE_MULTIPART_UPLOAD_VIDEO refused: 429 quota 'Video Uploads per day' (limit 8000/day on Composio's shared Google project 1068312718386); no video created. Retry set for 13:32 India time."
+    "2026-12-18T04:13Z YOUTUBE_MULTIPART_UPLOAD_VIDEO refused: 429 quota 'Video Uploads per day' (limit 8000/day on Composio's shared Google project 1068312718386); no video created.",
+    "2026-12-18T08:02:57Z uploaded public after quota reset (late: after the 12:00 India time target)"
    ],
    "slug": "robot-stairs",
    "field": "tech: everyday gadgets",
@@ -1571,10 +1573,10 @@
    "duration_s": 26.3,
    "hero_visual": "terracotta evening house cross-section / mint and hot pink: robot vacuum skids with its nose over the stairs, toy ball tumbles down, red ghost robot without sensors falls down the stairs, belly close-up with light bouncing off the floor, beam lost over the edge, hard reverse, black rug swallows the beam and turns into an imagined pit, robot returns to the stairs",
    "rules_2f": "1 picture (robot hanging over the stairs), 2 hook 9 words (question complete 2.9 s), 3 physical meter (robot closing in on the edge), 4 big change by 8-9 s (wide ghost fall, then belly close-up), 5 one label at a time, 6 loop (returns to frame-0 pose and camera), 7 thumbnail shows the robot over the edge",
-   "postId": null,
-   "url": null,
+   "postId": "CjWXYsNxs24",
+   "url": "https://www.youtube.com/shorts/CjWXYsNxs24",
    "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/robot-stairs.mp4",
-   "thumbnail": "pending upload"
+   "thumbnail": "accepted: YOUTUBE_UPDATE_THUMBNAIL succeeded at about 2026-12-18T08:03Z"
   }
  ]
 }
