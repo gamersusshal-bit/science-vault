@@ -5991,7 +5991,13 @@
      57.39,
      0
     ]
-   ]
+   ],
+   "channel_statistics_data_api": {
+    "read": "2026-12-19T08:03Z",
+    "subscribers": 33,
+    "views": 76856,
+    "videos": 72
+   }
   }
  ]
 }

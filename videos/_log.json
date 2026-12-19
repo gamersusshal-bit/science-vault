@@ -1584,13 +1584,14 @@
    "voice": "af_heart",
    "fizz": false,
    "category_id": 28,
-   "status": "pending_upload",
+   "status": "published",
    "revision": null,
    "upload_via": "composio",
    "viral_evidence": "none: vidIQ research/posting tools not exposed in this run; only unused cached candidate (mosquitoes vanish) rejected as contested; picked by field rotation and 2f rule 1",
-   "published_at": null,
+   "published_at": "2026-12-19T08:02:05Z",
    "upload_attempts": [
-    "2026-12-19T04:09Z YOUTUBE_MULTIPART_UPLOAD_VIDEO (asteroid-jump) refused: 429 quota 'Video Uploads per day' (limit 8000/day on Composio's shared Google project 1068312718386); no video created. window-hole not attempted (same quota). Retry after 08:00 UTC."
+    "2026-12-19T04:09Z YOUTUBE_MULTIPART_UPLOAD_VIDEO (asteroid-jump) refused: 429 quota 'Video Uploads per day' (limit 8000/day on Composio's shared Google project 1068312718386); no video created. window-hole not attempted (same quota). Retry after 08:00 UTC.",
+    "2026-12-19T08:02:05Z uploaded public after quota reset (late: after the 12:00 India time target)"
    ],
    "slug": "asteroid-jump",
    "field": "science: space",
@@ -1610,10 +1611,10 @@
    "duration_s": 23.5,
    "hero_visual": "green-black space / violet-grey rock / lime: astronaut springs off a lumpy asteroid, same jump on a green Earth hill in real time, pull-back until she is one rock-width up, giant Earth with thick pull arrows against a pebble, one step floats her away, generic lander bounces off a comet, lime rope reels her back",
    "rules_2f": "1 picture (astronaut leaving a rock), 2 hook 10 words (question complete 2.8 s), 3 physical meter (climbing to one rock-width, named at 5.9-9 s), 4 big change (Earth hill at 3-5.5 s, whole rock small by 7-8 s), 5 one label at a time plus a small scale note, 6 loop (last frame matches frame 0), 7 thumbnail shows the launch",
-   "postId": null,
-   "url": null,
+   "postId": "EV3PSTQuHYY",
+   "url": "https://www.youtube.com/shorts/EV3PSTQuHYY",
    "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/asteroid-jump.mp4",
-   "thumbnail": "pending upload"
+   "thumbnail": "accepted: YOUTUBE_UPDATE_THUMBNAIL succeeded at about 2026-12-19T08:03Z"
   },
   {
    "date": "2026-12-19",
@@ -1621,13 +1622,14 @@
    "voice": "af_heart",
    "fizz": false,
    "category_id": 28,
-   "status": "pending_upload",
+   "status": "published",
    "revision": null,
    "upload_via": "composio",
    "viral_evidence": "none: vidIQ research/posting tools not exposed in this run; only unused cached candidate (mosquitoes vanish) rejected as contested; picked by field rotation and 2f rule 1",
-   "published_at": null,
+   "published_at": "2026-12-19T08:02:12Z",
    "upload_attempts": [
-    "2026-12-19T04:09Z YOUTUBE_MULTIPART_UPLOAD_VIDEO (asteroid-jump) refused: 429 quota 'Video Uploads per day' (limit 8000/day on Composio's shared Google project 1068312718386); no video created. window-hole not attempted (same quota). Retry after 08:00 UTC."
+    "2026-12-19T04:09Z YOUTUBE_MULTIPART_UPLOAD_VIDEO (asteroid-jump) refused: 429 quota 'Video Uploads per day' (limit 8000/day on Composio's shared Google project 1068312718386); no video created. window-hole not attempted (same quota). Retry after 08:00 UTC.",
+    "2026-12-19T08:02:12Z uploaded public after quota reset (late: after the 12:00 India time target)"
    ],
    "slug": "window-hole",
    "field": "tech: engineering of everyday tech",
@@ -1647,10 +1649,10 @@
    "duration_s": 24.5,
    "hero_visual": "cream cabin wall and bright sky / sunny yellow / coral: blind snaps up to show a frosted hole, window tips flat, six people land on the glass and bend it, panes separate, coral air slips through the hole, outer pane bows, cracks and shatters, middle pane catches the six people",
    "rules_2f": "1 picture (a hole in a plane window), 2 hook 10 words (question complete 2.9 s), 3 physical meter (six people landing on the glass, then the spreading crack), 4 big change by 8-9 s (window becomes a cutaway), 5 one label at a time plus a small simplified note, 6 loop (blind returns to its frame-0 position), 7 thumbnail shows the hole",
-   "postId": null,
-   "url": null,
+   "postId": "8uTbIjXLe74",
+   "url": "https://www.youtube.com/shorts/8uTbIjXLe74",
    "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/window-hole.mp4",
-   "thumbnail": "pending upload"
+   "thumbnail": "accepted: YOUTUBE_UPDATE_THUMBNAIL succeeded at about 2026-12-19T08:03Z"
   }
  ]
 }
