@@ -1,0 +1,392 @@
+{
+ "slug": "asteroid-jump",
+ "fps": 30,
+ "duration": 23.458,
+ "beats": {
+  "drop": 0.401,
+  "hit": 16.419
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "You jump off this asteroid. Why don't you come down?",
+   "start": 0.2,
+   "end": 2.976,
+   "words": [
+    {
+     "text": "You",
+     "start": 0.2,
+     "end": 0.401
+    },
+    {
+     "text": "jump",
+     "start": 0.401,
+     "end": 0.65
+    },
+    {
+     "text": "off",
+     "start": 0.65,
+     "end": 0.851
+    },
+    {
+     "text": "this",
+     "start": 0.851,
+     "end": 1.1
+    },
+    {
+     "text": "asteroid.",
+     "start": 1.1,
+     "end": 1.683
+    },
+    {
+     "text": "Why",
+     "start": 1.803,
+     "end": 1.979
+    },
+    {
+     "text": "don't",
+     "start": 1.979,
+     "end": 2.239
+    },
+    {
+     "text": "you",
+     "start": 2.239,
+     "end": 2.415
+    },
+    {
+     "text": "come",
+     "start": 2.415,
+     "end": 2.632
+    },
+    {
+     "text": "down?",
+     "start": 2.632,
+     "end": 2.976
+    }
+   ]
+  },
+  {
+   "id": "earth",
+   "text": "On Earth, that jump lasts half a second.",
+   "start": 3.326,
+   "end": 5.562,
+   "words": [
+    {
+     "text": "On",
+     "start": 3.326,
+     "end": 3.479
+    },
+    {
+     "text": "Earth,",
+     "start": 3.479,
+     "end": 3.921
+    },
+    {
+     "text": "that",
+     "start": 3.921,
+     "end": 4.17
+    },
+    {
+     "text": "jump",
+     "start": 4.17,
+     "end": 4.42
+    },
+    {
+     "text": "lasts",
+     "start": 4.42,
+     "end": 4.718
+    },
+    {
+     "text": "half",
+     "start": 4.718,
+     "end": 4.967
+    },
+    {
+     "text": "a",
+     "start": 4.967,
+     "end": 5.073
+    },
+    {
+     "text": "second.",
+     "start": 5.073,
+     "end": 5.562
+    }
+   ]
+  },
+  {
+   "id": "here",
+   "text": "Here, in four minutes, you're higher than this whole rock is wide.",
+   "start": 5.912,
+   "end": 9.308,
+   "words": [
+    {
+     "text": "Here,",
+     "start": 5.912,
+     "end": 6.288
+    },
+    {
+     "text": "in",
+     "start": 6.288,
+     "end": 6.434
+    },
+    {
+     "text": "four",
+     "start": 6.434,
+     "end": 6.672
+    },
+    {
+     "text": "minutes,",
+     "start": 6.672,
+     "end": 7.185
+    },
+    {
+     "text": "you're",
+     "start": 7.305,
+     "end": 7.608
+    },
+    {
+     "text": "higher",
+     "start": 7.608,
+     "end": 7.911
+    },
+    {
+     "text": "than",
+     "start": 7.911,
+     "end": 8.13
+    },
+    {
+     "text": "this",
+     "start": 8.13,
+     "end": 8.349
+    },
+    {
+     "text": "whole",
+     "start": 8.349,
+     "end": 8.61
+    },
+    {
+     "text": "rock",
+     "start": 8.61,
+     "end": 8.828
+    },
+    {
+     "text": "is",
+     "start": 8.828,
+     "end": 8.963
+    },
+    {
+     "text": "wide.",
+     "start": 8.963,
+     "end": 9.308
+    }
+   ]
+  },
+  {
+   "id": "pull",
+   "text": "This rock is so small, its gravity barely tugs.",
+   "start": 9.688,
+   "end": 12.581,
+   "words": [
+    {
+     "text": "This",
+     "start": 9.688,
+     "end": 9.968
+    },
+    {
+     "text": "rock",
+     "start": 9.968,
+     "end": 10.247
+    },
+    {
+     "text": "is",
+     "start": 10.247,
+     "end": 10.42
+    },
+    {
+     "text": "so",
+     "start": 10.42,
+     "end": 10.592
+    },
+    {
+     "text": "small,",
+     "start": 10.592,
+     "end": 11.086
+    },
+    {
+     "text": "its",
+     "start": 11.086,
+     "end": 11.312
+    },
+    {
+     "text": "gravity",
+     "start": 11.312,
+     "end": 11.753
+    },
+    {
+     "text": "barely",
+     "start": 11.753,
+     "end": 12.14
+    },
+    {
+     "text": "tugs.",
+     "start": 12.14,
+     "end": 12.581
+    }
+   ]
+  },
+  {
+   "id": "step",
+   "text": "Even one normal step could launch you.",
+   "start": 12.931,
+   "end": 14.946,
+   "words": [
+    {
+     "text": "Even",
+     "start": 12.931,
+     "end": 13.178
+    },
+    {
+     "text": "one",
+     "start": 13.178,
+     "end": 13.377
+    },
+    {
+     "text": "normal",
+     "start": 13.377,
+     "end": 13.72
+    },
+    {
+     "text": "step",
+     "start": 13.72,
+     "end": 13.967
+    },
+    {
+     "text": "could",
+     "start": 13.967,
+     "end": 14.261
+    },
+    {
+     "text": "launch",
+     "start": 14.261,
+     "end": 14.603
+    },
+    {
+     "text": "you.",
+     "start": 14.603,
+     "end": 14.946
+    }
+   ]
+  },
+  {
+   "id": "lander",
+   "text": "A real comet lander bounced once, and stayed up almost two hours.",
+   "start": 15.346,
+   "end": 19.07,
+   "words": [
+    {
+     "text": "A",
+     "start": 15.346,
+     "end": 15.459
+    },
+    {
+     "text": "real",
+     "start": 15.459,
+     "end": 15.727
+    },
+    {
+     "text": "comet",
+     "start": 15.727,
+     "end": 16.047
+    },
+    {
+     "text": "lander",
+     "start": 16.047,
+     "end": 16.419
+    },
+    {
+     "text": "bounced",
+     "start": 16.419,
+     "end": 16.842
+    },
+    {
+     "text": "once,",
+     "start": 16.842,
+     "end": 17.265
+    },
+    {
+     "text": "and",
+     "start": 17.465,
+     "end": 17.657
+    },
+    {
+     "text": "stayed",
+     "start": 17.657,
+     "end": 17.985
+    },
+    {
+     "text": "up",
+     "start": 17.985,
+     "end": 18.131
+    },
+    {
+     "text": "almost",
+     "start": 18.131,
+     "end": 18.459
+    },
+    {
+     "text": "two",
+     "start": 18.459,
+     "end": 18.651
+    },
+    {
+     "text": "hours.",
+     "start": 18.651,
+     "end": 19.07
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "So before you jump, tie a rope.",
+   "start": 19.49,
+   "end": 21.658,
+   "words": [
+    {
+     "text": "So",
+     "start": 19.49,
+     "end": 19.649
+    },
+    {
+     "text": "before",
+     "start": 19.649,
+     "end": 20.006
+    },
+    {
+     "text": "you",
+     "start": 20.006,
+     "end": 20.214
+    },
+    {
+     "text": "jump,",
+     "start": 20.214,
+     "end": 20.621
+    },
+    {
+     "text": "tie",
+     "start": 20.801,
+     "end": 21.048
+    },
+    {
+     "text": "a",
+     "start": 21.048,
+     "end": 21.177
+    },
+    {
+     "text": "rope.",
+     "start": 21.177,
+     "end": 21.658
+    }
+   ]
+  }
+ ]
+}

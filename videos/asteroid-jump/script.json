@@ -1,0 +1,194 @@
+{
+  "slug": "asteroid-jump",
+  "title": "You Jump Off an Asteroid. Why Don't You Land? | What If #11",
+  "voice": "af_heart",
+  "series": "What If",
+  "series_no": 11,
+  "format": "short",
+  "field": "science: space",
+  "simplified": "THOUGHT EXPERIMENT, NOT TO SCALE: the astronaut is drawn far too large so you can see them; time runs fast; a stiff real suit would weaken the jump, but the margin is more than tenfold. The rock is generic, with the size and gravity of asteroid Bennu (about 500 m wide). The lander is a generic shape, not a copy of Philae.",
+  "beats": {
+    "drop": {
+      "line": "hook",
+      "word": "jump"
+    },
+    "hit": {
+      "line": "lander",
+      "word": "bounced"
+    }
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "parts": [
+        {
+          "text": "You jump off this asteroid.",
+          "speed": 1.0,
+          "pause": 0.12
+        },
+        {
+          "text": "Why don't you come down?",
+          "speed": 0.92,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "earth",
+      "parts": [
+        {
+          "text": "On Earth, that jump lasts half a second.",
+          "speed": 1.0,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "here",
+      "parts": [
+        {
+          "text": "Here, in four minutes,",
+          "speed": 0.96,
+          "pause": 0.12
+        },
+        {
+          "text": "you're higher than this whole rock is wide.",
+          "speed": 0.96,
+          "pause": 0.38
+        }
+      ]
+    },
+    {
+      "id": "pull",
+      "parts": [
+        {
+          "text": "This rock is so small, its gravity barely tugs.",
+          "speed": 0.96,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "step",
+      "parts": [
+        {
+          "text": "Even one normal step could launch you.",
+          "speed": 0.95,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "lander",
+      "parts": [
+        {
+          "text": "A real comet lander bounced once,",
+          "speed": 0.98,
+          "pause": 0.2
+        },
+        {
+          "text": "and stayed up almost two hours.",
+          "speed": 0.92,
+          "pause": 0.42
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "parts": [
+        {
+          "text": "So before you jump,",
+          "speed": 0.94,
+          "pause": 0.18
+        },
+        {
+          "text": "tie a rope.",
+          "speed": 0.86,
+          "pause": 0
+        }
+      ]
+    }
+  ],
+  "hook_candidates": [
+    {
+      "text": "You jump off this asteroid. Why don't you come down?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 12,
+      "note": "10 words; the jump happens in the first second"
+    },
+    {
+      "text": "One small step, and you are gone forever. Why?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 1,
+        "true_as_worded": 2
+      },
+      "total": 11,
+      "note": "gives away the twist"
+    },
+    {
+      "text": "This rock is half a kilometre wide. You can leave it by jumping.",
+      "scores": {
+        "under_12_words": 0,
+        "visible_event": 2,
+        "question_open": 0,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 8,
+      "note": "states the answer"
+    },
+    {
+      "text": "Watch this astronaut jump. Guess when she lands.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 1,
+        "true_as_worded": 2
+      },
+      "total": 11,
+      "note": "dare format, new for the channel"
+    },
+    {
+      "text": "You just jumped. Four minutes later, you're still going up.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 11,
+      "note": "'you' format; gives away line 3"
+    }
+  ],
+  "sources": [
+    "Bennu: direct-escape speeds range from more than 20 cm/s at the poles down to 10 cm/s at the equator; GM 4.892 m3/s2; surface acceleration 26-80 micrometres/s2: Scheeres et al. 2019, Nature Astronomy https://pmc.ncbi.nlm.nih.gov/articles/PMC7323631",
+    "Jump take-off speed 2.4-2.6 m/s, jump height about 0.42-0.46 m (countermovement jump): https://pmc.ncbi.nlm.nih.gov/articles/PMC6316300 . Airborne time 2v/g = about 0.5 s on Earth. At 2.5 m/s, 4 minutes = about 600 m, more than Bennu's width of about 500 m (calculation; gravity slows you by less than 1%).",
+    "On an asteroid as small as Dimorphos, if you jump too fast you may exceed the escape velocity and 'might never come down again'; on a hard body about 6 cm/s of upward motion might be enough to leave the surface: ESA Hera, 'Imagine walking on Hera's asteroid' https://esa.int/Space_Safety/Hera/Imagine_walking_on_Hera_s_asteroid",
+    "An astronaut stepping on a small asteroid would likely fly off; on bodies under about 8 km a jumper may float away; a rope around the asteroid is the proposed fix: MIT News 2007 https://news.mit.edu/2007/asteroid-tt0926",
+    "Philae's harpoons did not fire; it lifted off again for 1 h 50 min, travelling about 1 km at about 38 cm/s (November 2014, comet 67P): ESA, 'Three touchdowns for Rosetta's lander' https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Three_touchdowns_for_Rosetta_s_lander"
+  ],
+  "thumb": {
+    "at": 14.35,
+    "text": [
+      "ONE JUMP.",
+      "NO LANDING."
+    ],
+    "accent": "#c6ff4a"
+  }
+}

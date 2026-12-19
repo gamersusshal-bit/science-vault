@@ -1,0 +1,422 @@
+{
+ "slug": "window-hole",
+ "fps": 30,
+ "duration": 24.37,
+ "beats": {
+  "drop": 1.311,
+  "hit": 15.358
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "This plane window has a hole. Why isn't air escaping?",
+   "start": 0.2,
+   "end": 3.167,
+   "words": [
+    {
+     "text": "This",
+     "start": 0.2,
+     "end": 0.431
+    },
+    {
+     "text": "plane",
+     "start": 0.431,
+     "end": 0.707
+    },
+    {
+     "text": "window",
+     "start": 0.707,
+     "end": 1.027
+    },
+    {
+     "text": "has",
+     "start": 1.027,
+     "end": 1.213
+    },
+    {
+     "text": "a",
+     "start": 1.213,
+     "end": 1.311
+    },
+    {
+     "text": "hole.",
+     "start": 1.311,
+     "end": 1.676
+    },
+    {
+     "text": "Why",
+     "start": 1.796,
+     "end": 2.011
+    },
+    {
+     "text": "isn't",
+     "start": 2.011,
+     "end": 2.328
+    },
+    {
+     "text": "air",
+     "start": 2.328,
+     "end": 2.543
+    },
+    {
+     "text": "escaping?",
+     "start": 2.543,
+     "end": 3.167
+    }
+   ]
+  },
+  {
+   "id": "push",
+   "text": "Cabin air pushes on it like six people standing on the glass.",
+   "start": 3.517,
+   "end": 7.09,
+   "words": [
+    {
+     "text": "Cabin",
+     "start": 3.517,
+     "end": 3.851
+    },
+    {
+     "text": "air",
+     "start": 3.851,
+     "end": 4.077
+    },
+    {
+     "text": "pushes",
+     "start": 4.077,
+     "end": 4.464
+    },
+    {
+     "text": "on",
+     "start": 4.464,
+     "end": 4.636
+    },
+    {
+     "text": "it",
+     "start": 4.636,
+     "end": 4.809
+    },
+    {
+     "text": "like",
+     "start": 4.809,
+     "end": 5.088
+    },
+    {
+     "text": "six",
+     "start": 5.088,
+     "end": 5.314
+    },
+    {
+     "text": "people",
+     "start": 5.314,
+     "end": 5.702
+    },
+    {
+     "text": "standing",
+     "start": 5.702,
+     "end": 6.197
+    },
+    {
+     "text": "on",
+     "start": 6.197,
+     "end": 6.369
+    },
+    {
+     "text": "the",
+     "start": 6.369,
+     "end": 6.595
+    },
+    {
+     "text": "glass.",
+     "start": 6.595,
+     "end": 7.09
+    }
+   ]
+  },
+  {
+   "id": "seal",
+   "text": "But that hole is in the middle pane. The outer one is sealed.",
+   "start": 7.44,
+   "end": 10.503,
+   "words": [
+    {
+     "text": "But",
+     "start": 7.44,
+     "end": 7.622
+    },
+    {
+     "text": "that",
+     "start": 7.622,
+     "end": 7.846
+    },
+    {
+     "text": "hole",
+     "start": 7.846,
+     "end": 8.071
+    },
+    {
+     "text": "is",
+     "start": 8.071,
+     "end": 8.209
+    },
+    {
+     "text": "in",
+     "start": 8.209,
+     "end": 8.347
+    },
+    {
+     "text": "the",
+     "start": 8.347,
+     "end": 8.529
+    },
+    {
+     "text": "middle",
+     "start": 8.529,
+     "end": 8.84
+    },
+    {
+     "text": "pane.",
+     "start": 8.84,
+     "end": 9.194
+    },
+    {
+     "text": "The",
+     "start": 9.344,
+     "end": 9.518
+    },
+    {
+     "text": "outer",
+     "start": 9.518,
+     "end": 9.775
+    },
+    {
+     "text": "one",
+     "start": 9.775,
+     "end": 9.948
+    },
+    {
+     "text": "is",
+     "start": 9.948,
+     "end": 10.081
+    },
+    {
+     "text": "sealed.",
+     "start": 10.081,
+     "end": 10.503
+    }
+   ]
+  },
+  {
+   "id": "gap",
+   "text": "Air slips through and fills the gap, so only the outer pane feels the push.",
+   "start": 10.853,
+   "end": 14.718,
+   "words": [
+    {
+     "text": "Air",
+     "start": 10.853,
+     "end": 11.028
+    },
+    {
+     "text": "slips",
+     "start": 11.028,
+     "end": 11.288
+    },
+    {
+     "text": "through",
+     "start": 11.288,
+     "end": 11.631
+    },
+    {
+     "text": "and",
+     "start": 11.631,
+     "end": 11.806
+    },
+    {
+     "text": "fills",
+     "start": 11.806,
+     "end": 12.066
+    },
+    {
+     "text": "the",
+     "start": 12.066,
+     "end": 12.241
+    },
+    {
+     "text": "gap,",
+     "start": 12.241,
+     "end": 12.542
+    },
+    {
+     "text": "so",
+     "start": 12.662,
+     "end": 12.817
+    },
+    {
+     "text": "only",
+     "start": 12.817,
+     "end": 13.068
+    },
+    {
+     "text": "the",
+     "start": 13.068,
+     "end": 13.271
+    },
+    {
+     "text": "outer",
+     "start": 13.271,
+     "end": 13.57
+    },
+    {
+     "text": "pane",
+     "start": 13.57,
+     "end": 13.821
+    },
+    {
+     "text": "feels",
+     "start": 13.821,
+     "end": 14.12
+    },
+    {
+     "text": "the",
+     "start": 14.12,
+     "end": 14.323
+    },
+    {
+     "text": "push.",
+     "start": 14.323,
+     "end": 14.718
+    }
+   ]
+  },
+  {
+   "id": "crack",
+   "text": "Now crack it.",
+   "start": 15.118,
+   "end": 16.067,
+   "words": [
+    {
+     "text": "Now",
+     "start": 15.118,
+     "end": 15.358
+    },
+    {
+     "text": "crack",
+     "start": 15.358,
+     "end": 15.713
+    },
+    {
+     "text": "it.",
+     "start": 15.713,
+     "end": 16.067
+    }
+   ]
+  },
+  {
+   "id": "catch",
+   "text": "The middle pane catches the load. It's happened dozens of times.",
+   "start": 16.567,
+   "end": 20.028,
+   "words": [
+    {
+     "text": "The",
+     "start": 16.567,
+     "end": 16.75
+    },
+    {
+     "text": "middle",
+     "start": 16.75,
+     "end": 17.063
+    },
+    {
+     "text": "pane",
+     "start": 17.063,
+     "end": 17.289
+    },
+    {
+     "text": "catches",
+     "start": 17.289,
+     "end": 17.646
+    },
+    {
+     "text": "the",
+     "start": 17.646,
+     "end": 17.829
+    },
+    {
+     "text": "load.",
+     "start": 17.829,
+     "end": 18.186
+    },
+    {
+     "text": "It's",
+     "start": 18.406,
+     "end": 18.654
+    },
+    {
+     "text": "happened",
+     "start": 18.654,
+     "end": 19.093
+    },
+    {
+     "text": "dozens",
+     "start": 19.093,
+     "end": 19.436
+    },
+    {
+     "text": "of",
+     "start": 19.436,
+     "end": 19.589
+    },
+    {
+     "text": "times.",
+     "start": 19.589,
+     "end": 20.028
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "That tiny hole saves your spare window.",
+   "start": 20.428,
+   "end": 22.57,
+   "words": [
+    {
+     "text": "That",
+     "start": 20.428,
+     "end": 20.685
+    },
+    {
+     "text": "tiny",
+     "start": 20.685,
+     "end": 20.941
+    },
+    {
+     "text": "hole",
+     "start": 20.941,
+     "end": 21.198
+    },
+    {
+     "text": "saves",
+     "start": 21.198,
+     "end": 21.504
+    },
+    {
+     "text": "your",
+     "start": 21.504,
+     "end": 21.761
+    },
+    {
+     "text": "spare",
+     "start": 21.761,
+     "end": 22.067
+    },
+    {
+     "text": "window.",
+     "start": 22.067,
+     "end": 22.57
+    }
+   ]
+  }
+ ]
+}

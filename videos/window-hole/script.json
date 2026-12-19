@@ -1,0 +1,194 @@
+{
+  "slug": "window-hole",
+  "title": "This Plane Window Has a Hole. On Purpose. | How It Works #29",
+  "voice": "af_heart",
+  "series": "How It Works",
+  "series_no": 29,
+  "format": "short",
+  "field": "tech: engineering of everyday tech",
+  "simplified": "SIMPLIFIED: the window is tipped flat so cabin air pushes down; the gap between panes, the bending and the hole are enlarged; the thin plastic panel on the passenger side, which carries no pressure, is left out. Designs differ between aircraft.",
+  "beats": {
+    "drop": {
+      "line": "hook",
+      "word": "hole"
+    },
+    "hit": {
+      "line": "crack",
+      "word": "crack"
+    }
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "parts": [
+        {
+          "text": "This plane window has a hole.",
+          "speed": 1.0,
+          "pause": 0.12
+        },
+        {
+          "text": "Why isn't air escaping?",
+          "speed": 0.92,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "push",
+      "parts": [
+        {
+          "text": "Cabin air pushes on it like six people standing on the glass.",
+          "speed": 0.98,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "seal",
+      "parts": [
+        {
+          "text": "But that hole is in the middle pane.",
+          "speed": 0.98,
+          "pause": 0.15
+        },
+        {
+          "text": "The outer one is sealed.",
+          "speed": 0.94,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "gap",
+      "parts": [
+        {
+          "text": "Air slips through and fills the gap,",
+          "speed": 0.98,
+          "pause": 0.12
+        },
+        {
+          "text": "so only the outer pane feels the push.",
+          "speed": 0.96,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "crack",
+      "parts": [
+        {
+          "text": "Now crack it.",
+          "speed": 0.88,
+          "pause": 0.5
+        }
+      ]
+    },
+    {
+      "id": "catch",
+      "parts": [
+        {
+          "text": "The middle pane catches the load.",
+          "speed": 0.95,
+          "pause": 0.22
+        },
+        {
+          "text": "It's happened dozens of times.",
+          "speed": 0.95,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "parts": [
+        {
+          "text": "That tiny hole saves your spare window.",
+          "speed": 0.88,
+          "pause": 0
+        }
+      ]
+    }
+  ],
+  "hook_candidates": [
+    {
+      "text": "This plane window has a hole. Why isn't air escaping?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 12,
+      "note": "10 words; the blind snaps up to reveal the hole in the first second"
+    },
+    {
+      "text": "Your window seat has a hole in it. On purpose.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 11,
+      "note": "statement; used for the title"
+    },
+    {
+      "text": "Look at the bottom of your plane window. See that hole?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 0,
+        "true_as_worded": 2
+      },
+      "total": 9,
+      "note": "instruction format; slow"
+    },
+    {
+      "text": "Six people are standing on your plane window right now.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 0
+      },
+      "total": 9,
+      "note": "false as worded; used as a picture in line 2"
+    },
+    {
+      "text": "Watch this plane window crack. Guess what happens to you.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 1,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 1,
+        "true_as_worded": 2
+      },
+      "total": 10,
+      "note": "dare format; crack comes too late for the hook"
+    }
+  ],
+  "sources": [
+    "Outer and middle acrylic panes are the structural parts that carry the pressure load; the innermost panel provides no pressurization capability; the middle pane has a vent hole that relieves pressure between the outer and middle panes and lets moisture vent; window 10.5 in by 14.375 in: NTSB AAR-19/03 section 1.7.1 https://libraryonline.erau.edu/online-full-text/ntsb/aircraft-accident-reports/AAR19-03.pdf",
+    "Boeing reported 33 outer pane fractures in the 737 fleet and 16 in the 757 fleet as of 29 August 2019; in all of them the middle pane carried the pressure load: NTSB AAR-19/03 section 1.7.1 (same report). That report is about the first complete passenger window loss on a 737, caused by an engine failure, so 'dozens' refers only to outer pane fractures.",
+    "The outer pane carries the cabin pressure; the breather hole equalises pressure so the middle pane is kept for emergencies: Marlowe Moncur, GKN Aerospace, quoted in Gizmodo https://gizmodo.com/why-is-there-a-hole-in-airplane-windows-1703660371",
+    "Windows must withstand the maximum cabin pressure differential after any single failure: 14 CFR 25.775(d) https://www.law.cornell.edu/cfr/text/14/25.775",
+    "Six people: cabin at most 8,000 ft equivalent (14 CFR 25.841) = 10.9 psi; standard atmosphere at 35,000 ft = 3.5 psi; difference about 7.4 psi on about 135 square inches = about 1,000 lb (450 kg) = six people of about 75 kg (calculation)."
+  ],
+  "thumb": {
+    "at": 3.24,
+    "text": [
+      "A HOLE IN",
+      "YOUR WINDOW"
+    ],
+    "accent": "#ffd23f"
+  }
+}

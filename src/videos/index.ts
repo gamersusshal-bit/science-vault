@@ -1,6 +1,12 @@
 import { CandleBall } from "./candleBall/CandleBall";
 import candleBallTimeline from "../../videos/candle-ball/timeline.json";
 import candleBallScript from "../../videos/candle-ball/script.json";
+import { WindowHole } from "./windowHole/WindowHole";
+import windowHoleTimeline from "../../videos/window-hole/timeline.json";
+import windowHoleScript from "../../videos/window-hole/script.json";
+import { AsteroidJump } from "./asteroidJump/AsteroidJump";
+import asteroidJumpTimeline from "../../videos/asteroid-jump/timeline.json";
+import asteroidJumpScript from "../../videos/asteroid-jump/script.json";
 import { RobotStairs } from "./robotStairs/RobotStairs";
 import robotStairsTimeline from "../../videos/robot-stairs/timeline.json";
 import robotStairsScript from "../../videos/robot-stairs/script.json";
@@ -295,4 +301,6 @@ export const VIDEOS: { id: string; component: React.FC; duration: number; timeli
   { id: "elevator-fall", component: ElevatorFall, duration: elevatorFallTimeline.duration, thumb: elevatorFallScript.thumb },
   { id: "candle-ball", component: CandleBall, duration: candleBallTimeline.duration, thumb: candleBallScript.thumb },
   { id: "robot-stairs", component: RobotStairs, duration: robotStairsTimeline.duration, thumb: robotStairsScript.thumb },
+  { id: "asteroid-jump", component: AsteroidJump, duration: asteroidJumpTimeline.duration, thumb: asteroidJumpScript.thumb },
+  { id: "window-hole", component: WindowHole, duration: windowHoleTimeline.duration, thumb: windowHoleScript.thumb },
 ];
