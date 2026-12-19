@@ -1577,6 +1577,80 @@
    "url": "https://www.youtube.com/shorts/CjWXYsNxs24",
    "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/robot-stairs.mp4",
    "thumbnail": "accepted: YOUTUBE_UPDATE_THUMBNAIL succeeded at about 2026-12-18T08:03Z"
+  },
+  {
+   "date": "2026-12-19",
+   "format": "short",
+   "voice": "af_heart",
+   "fizz": false,
+   "category_id": 28,
+   "status": "pending_upload",
+   "revision": null,
+   "upload_via": "composio",
+   "viral_evidence": "none: vidIQ research/posting tools not exposed in this run; only unused cached candidate (mosquitoes vanish) rejected as contested; picked by field rotation and 2f rule 1",
+   "published_at": null,
+   "upload_attempts": [
+    "2026-12-19T04:09Z YOUTUBE_MULTIPART_UPLOAD_VIDEO (asteroid-jump) refused: 429 quota 'Video Uploads per day' (limit 8000/day on Composio's shared Google project 1068312718386); no video created. window-hole not attempted (same quota). Retry after 08:00 UTC."
+   ],
+   "slug": "asteroid-jump",
+   "field": "science: space",
+   "series": "What If",
+   "series_no": 11,
+   "title": "You Jump Off an Asteroid. Why Don't You Land? | What If #11",
+   "description": "On Earth a jump lasts about half a second. On an asteroid about 500 metres wide, like Bennu, gravity is so weak that the same push sends you away for good, and even a walking step could do it. This is a thought experiment, not to scale: the astronaut is drawn far too big and time is sped up. The bouncing lander is real: Philae, on comet 67P in 2014.\n\nWould you jump if you had a rope?\n\nSources: Scheeres et al. 2019 (Bennu's gravity, Nature Astronomy); ESA (Hera, Rosetta); MIT News.\n\n#shorts #space #asteroid #whatif",
+   "tags": [
+    "asteroid",
+    "what if",
+    "escape velocity",
+    "gravity",
+    "space",
+    "Philae lander",
+    "science explained"
+   ],
+   "duration_s": 23.5,
+   "hero_visual": "green-black space / violet-grey rock / lime: astronaut springs off a lumpy asteroid, same jump on a green Earth hill in real time, pull-back until she is one rock-width up, giant Earth with thick pull arrows against a pebble, one step floats her away, generic lander bounces off a comet, lime rope reels her back",
+   "rules_2f": "1 picture (astronaut leaving a rock), 2 hook 10 words (question complete 2.8 s), 3 physical meter (climbing to one rock-width, named at 5.9-9 s), 4 big change (Earth hill at 3-5.5 s, whole rock small by 7-8 s), 5 one label at a time plus a small scale note, 6 loop (last frame matches frame 0), 7 thumbnail shows the launch",
+   "postId": null,
+   "url": null,
+   "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/asteroid-jump.mp4",
+   "thumbnail": "pending upload"
+  },
+  {
+   "date": "2026-12-19",
+   "format": "short",
+   "voice": "af_heart",
+   "fizz": false,
+   "category_id": 28,
+   "status": "pending_upload",
+   "revision": null,
+   "upload_via": "composio",
+   "viral_evidence": "none: vidIQ research/posting tools not exposed in this run; only unused cached candidate (mosquitoes vanish) rejected as contested; picked by field rotation and 2f rule 1",
+   "published_at": null,
+   "upload_attempts": [
+    "2026-12-19T04:09Z YOUTUBE_MULTIPART_UPLOAD_VIDEO (asteroid-jump) refused: 429 quota 'Video Uploads per day' (limit 8000/day on Composio's shared Google project 1068312718386); no video created. window-hole not attempted (same quota). Retry after 08:00 UTC."
+   ],
+   "slug": "window-hole",
+   "field": "tech: engineering of everyday tech",
+   "series": "How It Works",
+   "series_no": 29,
+   "title": "This Plane Window Has a Hole. On Purpose. | How It Works #29",
+   "description": "Many airliner windows have a tiny hole near the bottom. It sits in the middle pane and lets cabin air into the gap, so the sealed outer pane takes the push and the middle pane stays in reserve. US crash investigators counted 49 broken outer panes on two Boeing jet families up to August 2019, and the middle pane carried the load in all of them. Simplified animation; designs differ between aircraft.\n\nHave you ever spotted the hole in your window seat?\n\nSources: NTSB report AAR-19/03; 14 CFR 25.775 and 25.841; GKN Aerospace, quoted in Gizmodo.\n\n#shorts #airplane #engineering #howitworks",
+   "tags": [
+    "airplane window",
+    "breather hole",
+    "how it works",
+    "aviation",
+    "engineering",
+    "plane facts",
+    "technology explained"
+   ],
+   "duration_s": 24.5,
+   "hero_visual": "cream cabin wall and bright sky / sunny yellow / coral: blind snaps up to show a frosted hole, window tips flat, six people land on the glass and bend it, panes separate, coral air slips through the hole, outer pane bows, cracks and shatters, middle pane catches the six people",
+   "rules_2f": "1 picture (a hole in a plane window), 2 hook 10 words (question complete 2.9 s), 3 physical meter (six people landing on the glass, then the spreading crack), 4 big change by 8-9 s (window becomes a cutaway), 5 one label at a time plus a small simplified note, 6 loop (blind returns to its frame-0 position), 7 thumbnail shows the hole",
+   "postId": null,
+   "url": null,
+   "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/window-hole.mp4",
+   "thumbnail": "pending upload"
   }
  ]
 }

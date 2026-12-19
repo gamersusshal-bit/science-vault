@@ -5888,6 +5888,110 @@
      null
     ]
    ]
+  },
+  {
+   "date": "2026-12-19",
+   "source": "composio YOUTUBE_QUERY_ANALYTICS, per-video from 2026-11-21 and channel totals from 2026-01-01, read 2026-12-19 03:56 UTC (data lags 1-2 days). vidIQ snapshot tool not exposed; Data API reads skipped to save quota, so no subscriber total. frozen-frog, elevator-fall, candle-ball and robot-stairs not yet in Analytics.",
+   "channel_totals_analytics": {
+    "views": 72969,
+    "subscribersGained": 47,
+    "subscribersLost": 17,
+    "net_subscribers": 30
+   },
+   "change_since_2026_12_18": {
+    "views": 325,
+    "net_subscribers": 0
+   },
+   "recent_shorts_columns": [
+    "slug",
+    "video",
+    "views",
+    "averageViewDuration",
+    "averageViewPercentage",
+    "subscribersGained"
+   ],
+   "recent_shorts": [
+    [
+     "pruney-fingers",
+     "jA7-j_617e4",
+     1125,
+     36,
+     134.79,
+     0
+    ],
+    [
+     "flask-hot",
+     "KVgDEwVc7po",
+     1049,
+     21,
+     80.17,
+     1
+    ],
+    [
+     "bird-wire",
+     "dX1lm7BPUII",
+     1013,
+     20,
+     74.15,
+     0
+    ],
+    [
+     "face-dark",
+     "MLLktaHIPxs",
+     1019,
+     26,
+     100.54,
+     0
+    ],
+    [
+     "summer-hail",
+     "SWGMLnfE4-A",
+     1003,
+     14,
+     50.52,
+     0
+    ],
+    [
+     "song-stars",
+     "oe204V8AYc4",
+     878,
+     26,
+     94.34,
+     0
+    ],
+    [
+     "moon-one-face",
+     "EEKomJ7IMbM",
+     1426,
+     25,
+     78.73,
+     0
+    ],
+    [
+     "smoke-alarm-current",
+     "-wPXgwxmQN4",
+     1035,
+     17,
+     52.41,
+     0
+    ],
+    [
+     "honeycomb-hexagon",
+     "xy6V2uarQqs",
+     1015,
+     20,
+     63.21,
+     0
+    ],
+    [
+     "photos-unplugged",
+     "pCLJOfsUthg",
+     1091,
+     19,
+     57.39,
+     0
+    ]
+   ]
   }
  ]
 }
