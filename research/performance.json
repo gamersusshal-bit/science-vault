@@ -5998,6 +5998,126 @@
     "views": 76856,
     "videos": 72
    }
+  },
+  {
+   "date": "2026-12-20",
+   "source": "composio YOUTUBE_QUERY_ANALYTICS, per-video 2026-11-22..12-20 and channel totals from 2026-01-01, read 2026-12-20 about 03:56 UTC (data lags 1-2 days). vidIQ snapshot tool not exposed; Data API reads skipped to save quota. candle-ball, robot-stairs, asteroid-jump and window-hole not yet in Analytics.",
+   "channel_totals_analytics": {
+    "views": 75030,
+    "subscribersGained": 49,
+    "subscribersLost": 17,
+    "net_subscribers": 32
+   },
+   "change_since_2026_12_19": {
+    "views": 2061,
+    "net_subscribers": 2
+   },
+   "recent_shorts_columns": [
+    "slug",
+    "video",
+    "views",
+    "averageViewDuration",
+    "averageViewPercentage",
+    "subscribersGained"
+   ],
+   "recent_shorts": [
+    [
+     "honeycomb-hexagon",
+     "xy6V2uarQqs",
+     1015,
+     20,
+     63.21,
+     0
+    ],
+    [
+     "photos-unplugged",
+     "pCLJOfsUthg",
+     1091,
+     19,
+     57.39,
+     0
+    ],
+    [
+     "moon-one-face",
+     "EEKomJ7IMbM",
+     1426,
+     25,
+     78.73,
+     0
+    ],
+    [
+     "smoke-alarm-current",
+     "-wPXgwxmQN4",
+     1035,
+     17,
+     52.41,
+     0
+    ],
+    [
+     "summer-hail",
+     "SWGMLnfE4-A",
+     1005,
+     14,
+     50.43,
+     0
+    ],
+    [
+     "song-stars",
+     "oe204V8AYc4",
+     884,
+     26,
+     94.34,
+     0
+    ],
+    [
+     "pruney-fingers",
+     "jA7-j_617e4",
+     1129,
+     36,
+     134.74,
+     0
+    ],
+    [
+     "flask-hot",
+     "KVgDEwVc7po",
+     1061,
+     21,
+     80.32,
+     1
+    ],
+    [
+     "bird-wire",
+     "dX1lm7BPUII",
+     1018,
+     20,
+     74.15,
+     0
+    ],
+    [
+     "face-dark",
+     "MLLktaHIPxs",
+     1051,
+     25,
+     99.05,
+     0
+    ],
+    [
+     "frozen-frog",
+     "9eCNybq1u84",
+     1012,
+     43,
+     155.51,
+     2
+    ],
+    [
+     "elevator-fall",
+     "YMtgfp32cV4",
+     999,
+     21,
+     78.23,
+     0
+    ]
+   ]
   }
  ]
 }

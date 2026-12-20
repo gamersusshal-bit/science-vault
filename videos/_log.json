@@ -1653,6 +1653,76 @@
    "url": "https://www.youtube.com/shorts/8uTbIjXLe74",
    "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/window-hole.mp4",
    "thumbnail": "accepted: YOUTUBE_UPDATE_THUMBNAIL succeeded at about 2026-12-19T08:03Z"
+  },
+  {
+   "date": "2026-12-20",
+   "format": "short",
+   "voice": "af_heart",
+   "fizz": false,
+   "category_id": 28,
+   "status": "pending_upload",
+   "revision": null,
+   "upload_via": "composio",
+   "viral_evidence": "none: vidIQ research/posting tools not exposed in this run; only unused cached candidate (mosquitoes vanish) rejected as contested; picked by field rotation and 2f rule 1",
+   "upload_attempts": [
+    "2026-12-20T04:17Z approx: YOUTUBE_MULTIPART_UPLOAD_VIDEO (flamingo-leg) refused: 429 quota 'Video Uploads per day' (shared Composio Google project 1068312718386); no video created. cable-snap not attempted (same quota). Retry after 08:00 UTC."
+   ],
+   "slug": "flamingo-leg",
+   "field": "science: biology",
+   "series": "Why It Happens",
+   "series_no": 27,
+   "title": "Asleep on One Leg. Why Doesn't It Fall? | Why It Happens #27",
+   "description": "A flamingo can doze on one leg, and the joint you see halfway up is its ankle, not its knee. Its weight sits in front of the hidden knee and helps hold the leg in place. In a 2017 study, two dead flamingos clamped by the lower leg held the one-legged pose with no muscle activity, but not with the leg set as if standing on two. Simplified animation; muscle effort in living birds was not measured.\n\nHow long can you stand on one leg?\n\nSources: Chang & Ting 2017 (Biology Letters); Georgia Tech; NPR; Springer et al. 2007 (balance times).\n\n#shorts #flamingo #biology #animals",
+   "tags": [
+    "flamingo",
+    "why flamingos stand on one leg",
+    "animal facts",
+    "biology",
+    "balance",
+    "why it happens",
+    "science explained"
+   ],
+   "duration_s": 26.4,
+   "hero_visual": "lagoon dawn (peach/rose/teal) / flamingo pink / aqua: gust tips a sleeping flamingo, person on one leg topples into the water at ten on a clock, X-ray zoom to ankle and hidden knee, gold weight arrow in front of the knee, limp dead bird swung on a lab clamp, front view folds in two-leg stance",
+   "rules_2f": "1 picture (sleeping bird on one leg), 2 hook 10 words (3.2 s, slightly over 2.5 s), 3 physical meter (person toppling as a clock hits ten), 4 big change by 7-8 s (X-ray zoom), 5 one label at a time, 6 loop (last frame matches frame 0), 7 thumbnail shows the bird",
+   "postId": null,
+   "url": null,
+   "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/flamingo-leg.mp4"
+  },
+  {
+   "date": "2026-12-20",
+   "format": "short",
+   "voice": "af_heart",
+   "fizz": false,
+   "category_id": 28,
+   "status": "pending_upload",
+   "revision": null,
+   "upload_via": "composio",
+   "viral_evidence": "none: vidIQ research/posting tools not exposed in this run; only unused cached candidate (mosquitoes vanish) rejected as contested; picked by field rotation and 2f rule 1",
+   "upload_attempts": [
+    "2026-12-20T04:17Z approx: YOUTUBE_MULTIPART_UPLOAD_VIDEO (flamingo-leg) refused: 429 quota 'Video Uploads per day' (shared Composio Google project 1068312718386); no video created. cable-snap not attempted (same quota). Retry after 08:00 UTC."
+   ],
+   "slug": "cable-snap",
+   "field": "tech: internet and phones",
+   "series": "How It Works",
+   "series_no": 30,
+   "title": "This Cable Just Snapped. Why Are You Still Online? | How It Works #30",
+   "description": "Undersea cables carry nearly all international internet traffic, and they break about three times a week, mostly because of fishing and ships' anchors. Networks spread their traffic over several cables, so routers can pass each piece along a different one. Tonga had only one international cable when the January 2022 eruption broke it, and the repair took more than five weeks. Simplified animation with an invented map; big video services also keep copies close to viewers.\n\nHas your internet ever gone out for days?\n\nSources: International Cable Protection Committee; ITU; TeleGeography; APNIC; NPR; Slate.\n\n#shorts #internet #technology #howitworks",
+   "tags": [
+    "undersea cable",
+    "submarine cable",
+    "how the internet works",
+    "internet",
+    "Tonga",
+    "how it works",
+    "technology explained"
+   ],
+   "duration_s": 25.6,
+   "hero_visual": "abyss blue / cable orange / packet mint / break red: anchor tears a sea-bed cable while a phone keeps playing, packets pile up at the break on a map, camera follows packets along another cable, Tonga volcano breaks the only cable, ship hooks and hauls it, glass fibres fuse",
+   "rules_2f": "1 picture (anchor tearing a cable), 2 hook 10 words (3.1 s, slightly over 2.5 s), 3 physical meter (packets travelling to your phone), 4 big change by 9 s (follow-cam detour; volcano at 12 s), 5 one label at a time, 6 loop (last frame matches frame 0), 7 thumbnail shows the snapped cable and playing phone",
+   "postId": null,
+   "url": null,
+   "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/cable-snap.mp4"
   }
  ]
 }
