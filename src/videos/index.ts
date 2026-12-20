@@ -4,6 +4,9 @@ import flamingoLegScript from "../../videos/flamingo-leg/script.json";
 import { CableSnap } from "./cableSnap/CableSnap";
 import cableSnapTimeline from "../../videos/cable-snap/timeline.json";
 import cableSnapScript from "../../videos/cable-snap/script.json";
+import { CandleBallLong } from "./candleBallLong/CandleBallLong";
+import candleBallLongTimeline from "../../videos/candle-ball-long/timeline.json";
+import candleBallLongScript from "../../videos/candle-ball-long/script.json";
 import { CandleBall } from "./candleBall/CandleBall";
 import candleBallTimeline from "../../videos/candle-ball/timeline.json";
 import candleBallScript from "../../videos/candle-ball/script.json";
@@ -311,4 +314,5 @@ export const VIDEOS: { id: string; component: React.FC; duration: number; timeli
   { id: "window-hole", component: WindowHole, duration: windowHoleTimeline.duration, thumb: windowHoleScript.thumb },
   { id: "flamingo-leg", component: FlamingoLeg, duration: flamingoLegTimeline.duration, thumb: flamingoLegScript.thumb },
   { id: "cable-snap", component: CableSnap, duration: cableSnapTimeline.duration, thumb: cableSnapScript.thumb },
+  { id: "candle-ball-long", component: CandleBallLong, duration: candleBallLongTimeline.duration, thumb: candleBallLongScript.thumb, width: 1920, height: 1080 },
 ];

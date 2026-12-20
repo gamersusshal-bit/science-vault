@@ -1,0 +1,4478 @@
+{
+ "slug": "candle-ball-long",
+ "fps": 30,
+ "duration": 275.135,
+ "beats": {
+  "drop": 1.196,
+  "hit": 264.553
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "This flame just went out. So why is it still burning?",
+   "start": 0.2,
+   "end": 3.353,
+   "words": [
+    {
+     "text": "This",
+     "start": 0.2,
+     "end": 0.437
+    },
+    {
+     "text": "flame",
+     "start": 0.437,
+     "end": 0.721
+    },
+    {
+     "text": "just",
+     "start": 0.721,
+     "end": 0.958
+    },
+    {
+     "text": "went",
+     "start": 0.958,
+     "end": 1.196
+    },
+    {
+     "text": "out.",
+     "start": 1.196,
+     "end": 1.524
+    },
+    {
+     "text": "So",
+     "start": 1.824,
+     "end": 1.981
+    },
+    {
+     "text": "why",
+     "start": 1.981,
+     "end": 2.187
+    },
+    {
+     "text": "is",
+     "start": 2.187,
+     "end": 2.344
+    },
+    {
+     "text": "it",
+     "start": 2.344,
+     "end": 2.5
+    },
+    {
+     "text": "still",
+     "start": 2.5,
+     "end": 2.804
+    },
+    {
+     "text": "burning?",
+     "start": 2.804,
+     "end": 3.353
+    }
+   ]
+  },
+  {
+   "id": "meter",
+   "text": "Fire follows four rules you've known since you were a kid. It points up. It glows yellow. Blow on it, and it dies. And no flame means no fire.",
+   "start": 3.953,
+   "end": 12.613,
+   "words": [
+    {
+     "text": "Fire",
+     "start": 3.953,
+     "end": 4.196
+    },
+    {
+     "text": "follows",
+     "start": 4.196,
+     "end": 4.58
+    },
+    {
+     "text": "four",
+     "start": 4.58,
+     "end": 4.823
+    },
+    {
+     "text": "rules",
+     "start": 4.823,
+     "end": 5.113
+    },
+    {
+     "text": "you've",
+     "start": 5.113,
+     "end": 5.45
+    },
+    {
+     "text": "known",
+     "start": 5.45,
+     "end": 5.74
+    },
+    {
+     "text": "since",
+     "start": 5.74,
+     "end": 6.03
+    },
+    {
+     "text": "you",
+     "start": 6.03,
+     "end": 6.226
+    },
+    {
+     "text": "were",
+     "start": 6.226,
+     "end": 6.47
+    },
+    {
+     "text": "a",
+     "start": 6.47,
+     "end": 6.573
+    },
+    {
+     "text": "kid.",
+     "start": 6.573,
+     "end": 6.909
+    },
+    {
+     "text": "It",
+     "start": 7.159,
+     "end": 7.322
+    },
+    {
+     "text": "points",
+     "start": 7.322,
+     "end": 7.686
+    },
+    {
+     "text": "up.",
+     "start": 7.686,
+     "end": 8.0
+    },
+    {
+     "text": "It",
+     "start": 8.2,
+     "end": 8.357
+    },
+    {
+     "text": "glows",
+     "start": 8.357,
+     "end": 8.66
+    },
+    {
+     "text": "yellow.",
+     "start": 8.66,
+     "end": 9.159
+    },
+    {
+     "text": "Blow",
+     "start": 9.359,
+     "end": 9.597
+    },
+    {
+     "text": "on",
+     "start": 9.597,
+     "end": 9.743
+    },
+    {
+     "text": "it,",
+     "start": 9.743,
+     "end": 10.027
+    },
+    {
+     "text": "and",
+     "start": 10.027,
+     "end": 10.219
+    },
+    {
+     "text": "it",
+     "start": 10.219,
+     "end": 10.365
+    },
+    {
+     "text": "dies.",
+     "start": 10.365,
+     "end": 10.74
+    },
+    {
+     "text": "And",
+     "start": 10.94,
+     "end": 11.165
+    },
+    {
+     "text": "no",
+     "start": 11.165,
+     "end": 11.337
+    },
+    {
+     "text": "flame",
+     "start": 11.337,
+     "end": 11.669
+    },
+    {
+     "text": "means",
+     "start": 11.669,
+     "end": 12.002
+    },
+    {
+     "text": "no",
+     "start": 12.002,
+     "end": 12.174
+    },
+    {
+     "text": "fire.",
+     "start": 12.174,
+     "end": 12.613
+    }
+   ]
+  },
+  {
+   "id": "promise",
+   "text": "In space, all four of them break. And by the end, you'll see the fire that nobody could see.",
+   "start": 13.063,
+   "end": 18.199,
+   "words": [
+    {
+     "text": "In",
+     "start": 13.063,
+     "end": 13.215
+    },
+    {
+     "text": "space,",
+     "start": 13.215,
+     "end": 13.651
+    },
+    {
+     "text": "all",
+     "start": 13.651,
+     "end": 13.85
+    },
+    {
+     "text": "four",
+     "start": 13.85,
+     "end": 14.097
+    },
+    {
+     "text": "of",
+     "start": 14.097,
+     "end": 14.248
+    },
+    {
+     "text": "them",
+     "start": 14.248,
+     "end": 14.495
+    },
+    {
+     "text": "break.",
+     "start": 14.495,
+     "end": 14.931
+    },
+    {
+     "text": "And",
+     "start": 15.181,
+     "end": 15.375
+    },
+    {
+     "text": "by",
+     "start": 15.375,
+     "end": 15.523
+    },
+    {
+     "text": "the",
+     "start": 15.523,
+     "end": 15.716
+    },
+    {
+     "text": "end,",
+     "start": 15.716,
+     "end": 16.048
+    },
+    {
+     "text": "you'll",
+     "start": 16.048,
+     "end": 16.381
+    },
+    {
+     "text": "see",
+     "start": 16.381,
+     "end": 16.574
+    },
+    {
+     "text": "the",
+     "start": 16.574,
+     "end": 16.768
+    },
+    {
+     "text": "fire",
+     "start": 16.768,
+     "end": 17.008
+    },
+    {
+     "text": "that",
+     "start": 17.008,
+     "end": 17.248
+    },
+    {
+     "text": "nobody",
+     "start": 17.248,
+     "end": 17.58
+    },
+    {
+     "text": "could",
+     "start": 17.58,
+     "end": 17.866
+    },
+    {
+     "text": "see.",
+     "start": 17.866,
+     "end": 18.199
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "text": "First: why does fire point up at all?",
+   "start": 18.849,
+   "end": 20.973,
+   "words": [
+    {
+     "text": "First:",
+     "start": 18.849,
+     "end": 19.297
+    },
+    {
+     "text": "why",
+     "start": 19.297,
+     "end": 19.502
+    },
+    {
+     "text": "does",
+     "start": 19.502,
+     "end": 19.755
+    },
+    {
+     "text": "fire",
+     "start": 19.755,
+     "end": 20.008
+    },
+    {
+     "text": "point",
+     "start": 20.008,
+     "end": 20.311
+    },
+    {
+     "text": "up",
+     "start": 20.311,
+     "end": 20.466
+    },
+    {
+     "text": "at",
+     "start": 20.466,
+     "end": 20.622
+    },
+    {
+     "text": "all?",
+     "start": 20.622,
+     "end": 20.973
+    }
+   ]
+  },
+  {
+   "id": "wax",
+   "text": "A candle flame doesn't burn solid wax. Heat melts it, the wick draws it up, and it turns into vapor. That vapor is what burns.",
+   "start": 21.573,
+   "end": 29.026,
+   "words": [
+    {
+     "text": "A",
+     "start": 21.573,
+     "end": 21.698
+    },
+    {
+     "text": "candle",
+     "start": 21.698,
+     "end": 22.108
+    },
+    {
+     "text": "flame",
+     "start": 22.108,
+     "end": 22.46
+    },
+    {
+     "text": "doesn't",
+     "start": 22.46,
+     "end": 22.926
+    },
+    {
+     "text": "burn",
+     "start": 22.926,
+     "end": 23.222
+    },
+    {
+     "text": "solid",
+     "start": 23.222,
+     "end": 23.575
+    },
+    {
+     "text": "wax.",
+     "start": 23.575,
+     "end": 23.984
+    },
+    {
+     "text": "Heat",
+     "start": 24.184,
+     "end": 24.417
+    },
+    {
+     "text": "melts",
+     "start": 24.417,
+     "end": 24.695
+    },
+    {
+     "text": "it,",
+     "start": 24.695,
+     "end": 24.972
+    },
+    {
+     "text": "the",
+     "start": 24.972,
+     "end": 25.16
+    },
+    {
+     "text": "wick",
+     "start": 25.16,
+     "end": 25.393
+    },
+    {
+     "text": "draws",
+     "start": 25.393,
+     "end": 25.671
+    },
+    {
+     "text": "it",
+     "start": 25.671,
+     "end": 25.814
+    },
+    {
+     "text": "up,",
+     "start": 25.814,
+     "end": 26.092
+    },
+    {
+     "text": "and",
+     "start": 26.092,
+     "end": 26.28
+    },
+    {
+     "text": "it",
+     "start": 26.28,
+     "end": 26.423
+    },
+    {
+     "text": "turns",
+     "start": 26.423,
+     "end": 26.701
+    },
+    {
+     "text": "into",
+     "start": 26.701,
+     "end": 26.934
+    },
+    {
+     "text": "vapor.",
+     "start": 26.934,
+     "end": 27.346
+    },
+    {
+     "text": "That",
+     "start": 27.546,
+     "end": 27.811
+    },
+    {
+     "text": "vapor",
+     "start": 27.811,
+     "end": 28.128
+    },
+    {
+     "text": "is",
+     "start": 28.128,
+     "end": 28.291
+    },
+    {
+     "text": "what",
+     "start": 28.291,
+     "end": 28.556
+    },
+    {
+     "text": "burns.",
+     "start": 28.556,
+     "end": 29.026
+    }
+   ]
+  },
+  {
+   "id": "rise",
+   "text": "The hot gas it makes is lighter than the air around it. So cool, heavy air sinks in below, and shoves the hot gas upward.",
+   "start": 29.426,
+   "end": 36.373,
+   "words": [
+    {
+     "text": "The",
+     "start": 29.426,
+     "end": 29.618
+    },
+    {
+     "text": "hot",
+     "start": 29.618,
+     "end": 29.811
+    },
+    {
+     "text": "gas",
+     "start": 29.811,
+     "end": 30.004
+    },
+    {
+     "text": "it",
+     "start": 30.004,
+     "end": 30.151
+    },
+    {
+     "text": "makes",
+     "start": 30.151,
+     "end": 30.435
+    },
+    {
+     "text": "is",
+     "start": 30.435,
+     "end": 30.582
+    },
+    {
+     "text": "lighter",
+     "start": 30.582,
+     "end": 30.959
+    },
+    {
+     "text": "than",
+     "start": 30.959,
+     "end": 31.197
+    },
+    {
+     "text": "the",
+     "start": 31.197,
+     "end": 31.39
+    },
+    {
+     "text": "air",
+     "start": 31.39,
+     "end": 31.583
+    },
+    {
+     "text": "around",
+     "start": 31.583,
+     "end": 31.913
+    },
+    {
+     "text": "it.",
+     "start": 31.913,
+     "end": 32.198
+    },
+    {
+     "text": "So",
+     "start": 32.398,
+     "end": 32.568
+    },
+    {
+     "text": "cool,",
+     "start": 32.568,
+     "end": 33.005
+    },
+    {
+     "text": "heavy",
+     "start": 33.005,
+     "end": 33.336
+    },
+    {
+     "text": "air",
+     "start": 33.336,
+     "end": 33.56
+    },
+    {
+     "text": "sinks",
+     "start": 33.56,
+     "end": 33.89
+    },
+    {
+     "text": "in",
+     "start": 33.89,
+     "end": 34.061
+    },
+    {
+     "text": "below,",
+     "start": 34.061,
+     "end": 34.551
+    },
+    {
+     "text": "and",
+     "start": 34.551,
+     "end": 34.775
+    },
+    {
+     "text": "shoves",
+     "start": 34.775,
+     "end": 35.158
+    },
+    {
+     "text": "the",
+     "start": 35.158,
+     "end": 35.382
+    },
+    {
+     "text": "hot",
+     "start": 35.382,
+     "end": 35.606
+    },
+    {
+     "text": "gas",
+     "start": 35.606,
+     "end": 35.83
+    },
+    {
+     "text": "upward.",
+     "start": 35.83,
+     "end": 36.373
+    }
+   ]
+  },
+  {
+   "id": "wind",
+   "text": "That stream stretches the flame into a point, and keeps pulling in fresh oxygen. Your candle makes its own wind.",
+   "start": 36.773,
+   "end": 43.054,
+   "words": [
+    {
+     "text": "That",
+     "start": 36.773,
+     "end": 37.031
+    },
+    {
+     "text": "stream",
+     "start": 37.031,
+     "end": 37.388
+    },
+    {
+     "text": "stretches",
+     "start": 37.388,
+     "end": 37.894
+    },
+    {
+     "text": "the",
+     "start": 37.894,
+     "end": 38.102
+    },
+    {
+     "text": "flame",
+     "start": 38.102,
+     "end": 38.409
+    },
+    {
+     "text": "into",
+     "start": 38.409,
+     "end": 38.667
+    },
+    {
+     "text": "a",
+     "start": 38.667,
+     "end": 38.776
+    },
+    {
+     "text": "point,",
+     "start": 38.776,
+     "end": 39.232
+    },
+    {
+     "text": "and",
+     "start": 39.232,
+     "end": 39.44
+    },
+    {
+     "text": "keeps",
+     "start": 39.44,
+     "end": 39.748
+    },
+    {
+     "text": "pulling",
+     "start": 39.748,
+     "end": 40.154
+    },
+    {
+     "text": "in",
+     "start": 40.154,
+     "end": 40.313
+    },
+    {
+     "text": "fresh",
+     "start": 40.313,
+     "end": 40.62
+    },
+    {
+     "text": "oxygen.",
+     "start": 40.62,
+     "end": 41.126
+    },
+    {
+     "text": "Your",
+     "start": 41.376,
+     "end": 41.623
+    },
+    {
+     "text": "candle",
+     "start": 41.623,
+     "end": 41.967
+    },
+    {
+     "text": "makes",
+     "start": 41.967,
+     "end": 42.262
+    },
+    {
+     "text": "its",
+     "start": 42.262,
+     "end": 42.462
+    },
+    {
+     "text": "own",
+     "start": 42.462,
+     "end": 42.663
+    },
+    {
+     "text": "wind.",
+     "start": 42.663,
+     "end": 43.054
+    }
+   ]
+  },
+  {
+   "id": "noup",
+   "text": "But light and heavy only mean something when things have weight. Take weight away, and nothing rises. The wind stops.",
+   "start": 43.554,
+   "end": 50.26,
+   "words": [
+    {
+     "text": "But",
+     "start": 43.554,
+     "end": 43.74
+    },
+    {
+     "text": "light",
+     "start": 43.74,
+     "end": 44.015
+    },
+    {
+     "text": "and",
+     "start": 44.015,
+     "end": 44.202
+    },
+    {
+     "text": "heavy",
+     "start": 44.202,
+     "end": 44.477
+    },
+    {
+     "text": "only",
+     "start": 44.477,
+     "end": 44.708
+    },
+    {
+     "text": "mean",
+     "start": 44.708,
+     "end": 44.939
+    },
+    {
+     "text": "something",
+     "start": 44.939,
+     "end": 45.392
+    },
+    {
+     "text": "when",
+     "start": 45.392,
+     "end": 45.623
+    },
+    {
+     "text": "things",
+     "start": 45.623,
+     "end": 45.943
+    },
+    {
+     "text": "have",
+     "start": 45.943,
+     "end": 46.174
+    },
+    {
+     "text": "weight.",
+     "start": 46.174,
+     "end": 46.627
+    },
+    {
+     "text": "Take",
+     "start": 46.877,
+     "end": 47.131
+    },
+    {
+     "text": "weight",
+     "start": 47.131,
+     "end": 47.483
+    },
+    {
+     "text": "away,",
+     "start": 47.483,
+     "end": 47.884
+    },
+    {
+     "text": "and",
+     "start": 47.884,
+     "end": 48.089
+    },
+    {
+     "text": "nothing",
+     "start": 48.089,
+     "end": 48.49
+    },
+    {
+     "text": "rises.",
+     "start": 48.49,
+     "end": 48.94
+    },
+    {
+     "text": "The",
+     "start": 49.19,
+     "end": 49.432
+    },
+    {
+     "text": "wind",
+     "start": 49.432,
+     "end": 49.731
+    },
+    {
+     "text": "stops.",
+     "start": 49.731,
+     "end": 50.26
+    }
+   ]
+  },
+  {
+   "id": "ball",
+   "text": "Now oxygen can only drift in, from every side at once. So the flame closes up into a ball. Rule one, broken.",
+   "start": 50.71,
+   "end": 57.832,
+   "words": [
+    {
+     "text": "Now",
+     "start": 50.71,
+     "end": 50.945
+    },
+    {
+     "text": "oxygen",
+     "start": 50.945,
+     "end": 51.348
+    },
+    {
+     "text": "can",
+     "start": 51.348,
+     "end": 51.584
+    },
+    {
+     "text": "only",
+     "start": 51.584,
+     "end": 51.875
+    },
+    {
+     "text": "drift",
+     "start": 51.875,
+     "end": 52.222
+    },
+    {
+     "text": "in,",
+     "start": 52.222,
+     "end": 52.569
+    },
+    {
+     "text": "from",
+     "start": 52.569,
+     "end": 52.86
+    },
+    {
+     "text": "every",
+     "start": 52.86,
+     "end": 53.208
+    },
+    {
+     "text": "side",
+     "start": 53.208,
+     "end": 53.499
+    },
+    {
+     "text": "at",
+     "start": 53.499,
+     "end": 53.678
+    },
+    {
+     "text": "once.",
+     "start": 53.678,
+     "end": 54.137
+    },
+    {
+     "text": "So",
+     "start": 54.387,
+     "end": 54.543
+    },
+    {
+     "text": "the",
+     "start": 54.543,
+     "end": 54.747
+    },
+    {
+     "text": "flame",
+     "start": 54.747,
+     "end": 55.049
+    },
+    {
+     "text": "closes",
+     "start": 55.049,
+     "end": 55.399
+    },
+    {
+     "text": "up",
+     "start": 55.399,
+     "end": 55.554
+    },
+    {
+     "text": "into",
+     "start": 55.554,
+     "end": 55.807
+    },
+    {
+     "text": "a",
+     "start": 55.807,
+     "end": 55.914
+    },
+    {
+     "text": "ball.",
+     "start": 55.914,
+     "end": 56.313
+    },
+    {
+     "text": "Rule",
+     "start": 56.613,
+     "end": 56.894
+    },
+    {
+     "text": "one,",
+     "start": 56.894,
+     "end": 57.282
+    },
+    {
+     "text": "broken.",
+     "start": 57.282,
+     "end": 57.832
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "But how do you take weight away without leaving Earth?",
+   "start": 58.482,
+   "end": 61.044,
+   "words": [
+    {
+     "text": "But",
+     "start": 58.482,
+     "end": 58.664
+    },
+    {
+     "text": "how",
+     "start": 58.664,
+     "end": 58.847
+    },
+    {
+     "text": "do",
+     "start": 58.847,
+     "end": 58.986
+    },
+    {
+     "text": "you",
+     "start": 58.986,
+     "end": 59.168
+    },
+    {
+     "text": "take",
+     "start": 59.168,
+     "end": 59.394
+    },
+    {
+     "text": "weight",
+     "start": 59.394,
+     "end": 59.707
+    },
+    {
+     "text": "away",
+     "start": 59.707,
+     "end": 59.932
+    },
+    {
+     "text": "without",
+     "start": 59.932,
+     "end": 60.289
+    },
+    {
+     "text": "leaving",
+     "start": 60.289,
+     "end": 60.645
+    },
+    {
+     "text": "Earth?",
+     "start": 60.645,
+     "end": 61.044
+    }
+   ]
+  },
+  {
+   "id": "tower",
+   "text": "In Ohio, NASA has a shaft that goes a hundred and fifty-five meters into the ground. They put a fire in a box, and they drop it.",
+   "start": 61.644,
+   "end": 69.003,
+   "words": [
+    {
+     "text": "In",
+     "start": 61.644,
+     "end": 61.815
+    },
+    {
+     "text": "Ohio,",
+     "start": 61.815,
+     "end": 62.251
+    },
+    {
+     "text": "NASA",
+     "start": 62.251,
+     "end": 62.528
+    },
+    {
+     "text": "has",
+     "start": 62.528,
+     "end": 62.752
+    },
+    {
+     "text": "a",
+     "start": 62.752,
+     "end": 62.869
+    },
+    {
+     "text": "shaft",
+     "start": 62.869,
+     "end": 63.199
+    },
+    {
+     "text": "that",
+     "start": 63.199,
+     "end": 63.476
+    },
+    {
+     "text": "goes",
+     "start": 63.476,
+     "end": 63.753
+    },
+    {
+     "text": "a",
+     "start": 63.753,
+     "end": 63.87
+    },
+    {
+     "text": "hundred",
+     "start": 63.87,
+     "end": 64.306
+    },
+    {
+     "text": "and",
+     "start": 64.306,
+     "end": 64.53
+    },
+    {
+     "text": "fifty-five",
+     "start": 64.53,
+     "end": 65.073
+    },
+    {
+     "text": "meters",
+     "start": 65.073,
+     "end": 65.456
+    },
+    {
+     "text": "into",
+     "start": 65.456,
+     "end": 65.733
+    },
+    {
+     "text": "the",
+     "start": 65.733,
+     "end": 65.957
+    },
+    {
+     "text": "ground.",
+     "start": 65.957,
+     "end": 66.5
+    },
+    {
+     "text": "They",
+     "start": 66.75,
+     "end": 66.983
+    },
+    {
+     "text": "put",
+     "start": 66.983,
+     "end": 67.172
+    },
+    {
+     "text": "a",
+     "start": 67.172,
+     "end": 67.27
+    },
+    {
+     "text": "fire",
+     "start": 67.27,
+     "end": 67.504
+    },
+    {
+     "text": "in",
+     "start": 67.504,
+     "end": 67.647
+    },
+    {
+     "text": "a",
+     "start": 67.647,
+     "end": 67.746
+    },
+    {
+     "text": "box,",
+     "start": 67.746,
+     "end": 68.069
+    },
+    {
+     "text": "and",
+     "start": 68.069,
+     "end": 68.258
+    },
+    {
+     "text": "they",
+     "start": 68.258,
+     "end": 68.491
+    },
+    {
+     "text": "drop",
+     "start": 68.491,
+     "end": 68.724
+    },
+    {
+     "text": "it.",
+     "start": 68.724,
+     "end": 69.003
+    }
+   ]
+  },
+  {
+   "id": "fall",
+   "text": "The box, the flame, and the air inside all fall together. So inside the box, nothing weighs anything, for just over five seconds.",
+   "start": 69.453,
+   "end": 77.229,
+   "words": [
+    {
+     "text": "The",
+     "start": 69.453,
+     "end": 69.664
+    },
+    {
+     "text": "box,",
+     "start": 69.664,
+     "end": 70.027
+    },
+    {
+     "text": "the",
+     "start": 70.027,
+     "end": 70.238
+    },
+    {
+     "text": "flame,",
+     "start": 70.238,
+     "end": 70.701
+    },
+    {
+     "text": "and",
+     "start": 70.701,
+     "end": 70.913
+    },
+    {
+     "text": "the",
+     "start": 70.913,
+     "end": 71.124
+    },
+    {
+     "text": "air",
+     "start": 71.124,
+     "end": 71.335
+    },
+    {
+     "text": "inside",
+     "start": 71.335,
+     "end": 71.698
+    },
+    {
+     "text": "all",
+     "start": 71.698,
+     "end": 71.909
+    },
+    {
+     "text": "fall",
+     "start": 71.909,
+     "end": 72.171
+    },
+    {
+     "text": "together.",
+     "start": 72.171,
+     "end": 72.785
+    },
+    {
+     "text": "So",
+     "start": 72.985,
+     "end": 73.151
+    },
+    {
+     "text": "inside",
+     "start": 73.151,
+     "end": 73.524
+    },
+    {
+     "text": "the",
+     "start": 73.524,
+     "end": 73.742
+    },
+    {
+     "text": "box,",
+     "start": 73.742,
+     "end": 74.115
+    },
+    {
+     "text": "nothing",
+     "start": 74.115,
+     "end": 74.54
+    },
+    {
+     "text": "weighs",
+     "start": 74.54,
+     "end": 74.913
+    },
+    {
+     "text": "anything,",
+     "start": 74.913,
+     "end": 75.545
+    },
+    {
+     "text": "for",
+     "start": 75.695,
+     "end": 75.903
+    },
+    {
+     "text": "just",
+     "start": 75.903,
+     "end": 76.16
+    },
+    {
+     "text": "over",
+     "start": 76.16,
+     "end": 76.418
+    },
+    {
+     "text": "five",
+     "start": 76.418,
+     "end": 76.675
+    },
+    {
+     "text": "seconds.",
+     "start": 76.675,
+     "end": 77.229
+    }
+   ]
+  },
+  {
+   "id": "catch",
+   "text": "Then it hits the catcher at a hundred and eighty kilometers an hour.",
+   "start": 77.629,
+   "end": 81.08,
+   "words": [
+    {
+     "text": "Then",
+     "start": 77.629,
+     "end": 77.873
+    },
+    {
+     "text": "it",
+     "start": 77.873,
+     "end": 78.023
+    },
+    {
+     "text": "hits",
+     "start": 78.023,
+     "end": 78.267
+    },
+    {
+     "text": "the",
+     "start": 78.267,
+     "end": 78.463
+    },
+    {
+     "text": "catcher",
+     "start": 78.463,
+     "end": 78.848
+    },
+    {
+     "text": "at",
+     "start": 78.848,
+     "end": 78.998
+    },
+    {
+     "text": "a",
+     "start": 78.998,
+     "end": 79.101
+    },
+    {
+     "text": "hundred",
+     "start": 79.101,
+     "end": 79.486
+    },
+    {
+     "text": "and",
+     "start": 79.486,
+     "end": 79.683
+    },
+    {
+     "text": "eighty",
+     "start": 79.683,
+     "end": 80.02
+    },
+    {
+     "text": "kilometers",
+     "start": 80.02,
+     "end": 80.545
+    },
+    {
+     "text": "an",
+     "start": 80.545,
+     "end": 80.695
+    },
+    {
+     "text": "hour.",
+     "start": 80.695,
+     "end": 81.08
+    }
+   ]
+  },
+  {
+   "id": "orbit",
+   "text": "Five seconds shows you the shape. To see what the flame does next, you need longer. So astronauts lit candles in orbit, where everything is falling, all the time.",
+   "start": 81.58,
+   "end": 90.487,
+   "words": [
+    {
+     "text": "Five",
+     "start": 81.58,
+     "end": 81.792
+    },
+    {
+     "text": "seconds",
+     "start": 81.792,
+     "end": 82.128
+    },
+    {
+     "text": "shows",
+     "start": 82.128,
+     "end": 82.381
+    },
+    {
+     "text": "you",
+     "start": 82.381,
+     "end": 82.553
+    },
+    {
+     "text": "the",
+     "start": 82.553,
+     "end": 82.724
+    },
+    {
+     "text": "shape.",
+     "start": 82.724,
+     "end": 83.1
+    },
+    {
+     "text": "To",
+     "start": 83.3,
+     "end": 83.44
+    },
+    {
+     "text": "see",
+     "start": 83.44,
+     "end": 83.623
+    },
+    {
+     "text": "what",
+     "start": 83.623,
+     "end": 83.85
+    },
+    {
+     "text": "the",
+     "start": 83.85,
+     "end": 84.033
+    },
+    {
+     "text": "flame",
+     "start": 84.033,
+     "end": 84.304
+    },
+    {
+     "text": "does",
+     "start": 84.304,
+     "end": 84.531
+    },
+    {
+     "text": "next,",
+     "start": 84.531,
+     "end": 84.888
+    },
+    {
+     "text": "you",
+     "start": 84.888,
+     "end": 85.072
+    },
+    {
+     "text": "need",
+     "start": 85.072,
+     "end": 85.299
+    },
+    {
+     "text": "longer.",
+     "start": 85.299,
+     "end": 85.744
+    },
+    {
+     "text": "So",
+     "start": 85.994,
+     "end": 86.158
+    },
+    {
+     "text": "astronauts",
+     "start": 86.158,
+     "end": 86.732
+    },
+    {
+     "text": "lit",
+     "start": 86.732,
+     "end": 86.948
+    },
+    {
+     "text": "candles",
+     "start": 86.948,
+     "end": 87.368
+    },
+    {
+     "text": "in",
+     "start": 87.368,
+     "end": 87.533
+    },
+    {
+     "text": "orbit,",
+     "start": 87.533,
+     "end": 88.004
+    },
+    {
+     "text": "where",
+     "start": 88.004,
+     "end": 88.323
+    },
+    {
+     "text": "everything",
+     "start": 88.323,
+     "end": 88.897
+    },
+    {
+     "text": "is",
+     "start": 88.897,
+     "end": 89.061
+    },
+    {
+     "text": "falling,",
+     "start": 89.061,
+     "end": 89.636
+    },
+    {
+     "text": "all",
+     "start": 89.636,
+     "end": 89.851
+    },
+    {
+     "text": "the",
+     "start": 89.851,
+     "end": 90.067
+    },
+    {
+     "text": "time.",
+     "start": 90.067,
+     "end": 90.487
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "And up there, rule two broke. Why is a candle yellow?",
+   "start": 91.087,
+   "end": 94.234,
+   "words": [
+    {
+     "text": "And",
+     "start": 91.087,
+     "end": 91.3
+    },
+    {
+     "text": "up",
+     "start": 91.3,
+     "end": 91.462
+    },
+    {
+     "text": "there,",
+     "start": 91.462,
+     "end": 91.927
+    },
+    {
+     "text": "rule",
+     "start": 91.927,
+     "end": 92.19
+    },
+    {
+     "text": "two",
+     "start": 92.19,
+     "end": 92.403
+    },
+    {
+     "text": "broke.",
+     "start": 92.403,
+     "end": 92.868
+    },
+    {
+     "text": "Why",
+     "start": 92.868,
+     "end": 93.081
+    },
+    {
+     "text": "is",
+     "start": 93.081,
+     "end": 93.242
+    },
+    {
+     "text": "a",
+     "start": 93.242,
+     "end": 93.354
+    },
+    {
+     "text": "candle",
+     "start": 93.354,
+     "end": 93.718
+    },
+    {
+     "text": "yellow?",
+     "start": 93.718,
+     "end": 94.234
+    }
+   ]
+  },
+  {
+   "id": "soot",
+   "text": "The yellow is soot: tiny specks of carbon, so hot that they glow. On Earth, the rising wind sweeps them up through the flame, and lights the whole tip.",
+   "start": 94.834,
+   "end": 103.405,
+   "words": [
+    {
+     "text": "The",
+     "start": 94.834,
+     "end": 95.053
+    },
+    {
+     "text": "yellow",
+     "start": 95.053,
+     "end": 95.429
+    },
+    {
+     "text": "is",
+     "start": 95.429,
+     "end": 95.596
+    },
+    {
+     "text": "soot:",
+     "start": 95.596,
+     "end": 96.023
+    },
+    {
+     "text": "tiny",
+     "start": 96.023,
+     "end": 96.295
+    },
+    {
+     "text": "specks",
+     "start": 96.295,
+     "end": 96.67
+    },
+    {
+     "text": "of",
+     "start": 96.67,
+     "end": 96.837
+    },
+    {
+     "text": "carbon,",
+     "start": 96.837,
+     "end": 97.369
+    },
+    {
+     "text": "so",
+     "start": 97.369,
+     "end": 97.536
+    },
+    {
+     "text": "hot",
+     "start": 97.536,
+     "end": 97.755
+    },
+    {
+     "text": "that",
+     "start": 97.755,
+     "end": 98.026
+    },
+    {
+     "text": "they",
+     "start": 98.026,
+     "end": 98.298
+    },
+    {
+     "text": "glow.",
+     "start": 98.298,
+     "end": 98.725
+    },
+    {
+     "text": "On",
+     "start": 98.975,
+     "end": 99.124
+    },
+    {
+     "text": "Earth,",
+     "start": 99.124,
+     "end": 99.552
+    },
+    {
+     "text": "the",
+     "start": 99.552,
+     "end": 99.748
+    },
+    {
+     "text": "rising",
+     "start": 99.748,
+     "end": 100.083
+    },
+    {
+     "text": "wind",
+     "start": 100.083,
+     "end": 100.325
+    },
+    {
+     "text": "sweeps",
+     "start": 100.325,
+     "end": 100.66
+    },
+    {
+     "text": "them",
+     "start": 100.66,
+     "end": 100.902
+    },
+    {
+     "text": "up",
+     "start": 100.902,
+     "end": 101.051
+    },
+    {
+     "text": "through",
+     "start": 101.051,
+     "end": 101.432
+    },
+    {
+     "text": "the",
+     "start": 101.432,
+     "end": 101.628
+    },
+    {
+     "text": "flame,",
+     "start": 101.628,
+     "end": 102.056
+    },
+    {
+     "text": "and",
+     "start": 102.056,
+     "end": 102.251
+    },
+    {
+     "text": "lights",
+     "start": 102.251,
+     "end": 102.586
+    },
+    {
+     "text": "the",
+     "start": 102.586,
+     "end": 102.782
+    },
+    {
+     "text": "whole",
+     "start": 102.782,
+     "end": 103.07
+    },
+    {
+     "text": "tip.",
+     "start": 103.07,
+     "end": 103.405
+    }
+   ]
+  },
+  {
+   "id": "blue",
+   "text": "In orbit, the candles started out yellow too. But within about ten seconds, the yellow faded. What was left was dim, and blue, and only as wide as a fingertip.",
+   "start": 103.855,
+   "end": 113.211,
+   "words": [
+    {
+     "text": "In",
+     "start": 103.855,
+     "end": 104.008
+    },
+    {
+     "text": "orbit,",
+     "start": 104.008,
+     "end": 104.446
+    },
+    {
+     "text": "the",
+     "start": 104.446,
+     "end": 104.646
+    },
+    {
+     "text": "candles",
+     "start": 104.646,
+     "end": 105.036
+    },
+    {
+     "text": "started",
+     "start": 105.036,
+     "end": 105.427
+    },
+    {
+     "text": "out",
+     "start": 105.427,
+     "end": 105.627
+    },
+    {
+     "text": "yellow",
+     "start": 105.627,
+     "end": 105.97
+    },
+    {
+     "text": "too.",
+     "start": 105.97,
+     "end": 106.313
+    },
+    {
+     "text": "But",
+     "start": 106.513,
+     "end": 106.708
+    },
+    {
+     "text": "within",
+     "start": 106.708,
+     "end": 107.042
+    },
+    {
+     "text": "about",
+     "start": 107.042,
+     "end": 107.33
+    },
+    {
+     "text": "ten",
+     "start": 107.33,
+     "end": 107.525
+    },
+    {
+     "text": "seconds,",
+     "start": 107.525,
+     "end": 108.046
+    },
+    {
+     "text": "the",
+     "start": 108.046,
+     "end": 108.241
+    },
+    {
+     "text": "yellow",
+     "start": 108.241,
+     "end": 108.575
+    },
+    {
+     "text": "faded.",
+     "start": 108.575,
+     "end": 109.003
+    },
+    {
+     "text": "What",
+     "start": 109.253,
+     "end": 109.528
+    },
+    {
+     "text": "was",
+     "start": 109.528,
+     "end": 109.75
+    },
+    {
+     "text": "left",
+     "start": 109.75,
+     "end": 110.025
+    },
+    {
+     "text": "was",
+     "start": 110.025,
+     "end": 110.248
+    },
+    {
+     "text": "dim,",
+     "start": 110.248,
+     "end": 110.629
+    },
+    {
+     "text": "and",
+     "start": 110.629,
+     "end": 110.851
+    },
+    {
+     "text": "blue,",
+     "start": 110.851,
+     "end": 111.285
+    },
+    {
+     "text": "and",
+     "start": 111.285,
+     "end": 111.507
+    },
+    {
+     "text": "only",
+     "start": 111.507,
+     "end": 111.782
+    },
+    {
+     "text": "as",
+     "start": 111.782,
+     "end": 111.952
+    },
+    {
+     "text": "wide",
+     "start": 111.952,
+     "end": 112.227
+    },
+    {
+     "text": "as",
+     "start": 112.227,
+     "end": 112.396
+    },
+    {
+     "text": "a",
+     "start": 112.396,
+     "end": 112.513
+    },
+    {
+     "text": "fingertip.",
+     "start": 112.513,
+     "end": 113.211
+    }
+   ]
+  },
+  {
+   "id": "box",
+   "text": "On the Space Shuttle, most of them died in about a minute. They sat inside a box, and oxygen couldn't drift in fast enough.",
+   "start": 113.711,
+   "end": 120.466,
+   "words": [
+    {
+     "text": "On",
+     "start": 113.711,
+     "end": 113.855
+    },
+    {
+     "text": "the",
+     "start": 113.855,
+     "end": 114.042
+    },
+    {
+     "text": "Space",
+     "start": 114.042,
+     "end": 114.32
+    },
+    {
+     "text": "Shuttle,",
+     "start": 114.32,
+     "end": 114.821
+    },
+    {
+     "text": "most",
+     "start": 114.821,
+     "end": 115.054
+    },
+    {
+     "text": "of",
+     "start": 115.054,
+     "end": 115.197
+    },
+    {
+     "text": "them",
+     "start": 115.197,
+     "end": 115.429
+    },
+    {
+     "text": "died",
+     "start": 115.429,
+     "end": 115.662
+    },
+    {
+     "text": "in",
+     "start": 115.662,
+     "end": 115.805
+    },
+    {
+     "text": "about",
+     "start": 115.805,
+     "end": 116.083
+    },
+    {
+     "text": "a",
+     "start": 116.083,
+     "end": 116.181
+    },
+    {
+     "text": "minute.",
+     "start": 116.181,
+     "end": 116.637
+    },
+    {
+     "text": "They",
+     "start": 116.837,
+     "end": 117.102
+    },
+    {
+     "text": "sat",
+     "start": 117.102,
+     "end": 117.315
+    },
+    {
+     "text": "inside",
+     "start": 117.315,
+     "end": 117.681
+    },
+    {
+     "text": "a",
+     "start": 117.681,
+     "end": 117.793
+    },
+    {
+     "text": "box,",
+     "start": 117.793,
+     "end": 118.159
+    },
+    {
+     "text": "and",
+     "start": 118.159,
+     "end": 118.372
+    },
+    {
+     "text": "oxygen",
+     "start": 118.372,
+     "end": 118.738
+    },
+    {
+     "text": "couldn't",
+     "start": 118.738,
+     "end": 119.206
+    },
+    {
+     "text": "drift",
+     "start": 119.206,
+     "end": 119.521
+    },
+    {
+     "text": "in",
+     "start": 119.521,
+     "end": 119.683
+    },
+    {
+     "text": "fast",
+     "start": 119.683,
+     "end": 119.948
+    },
+    {
+     "text": "enough.",
+     "start": 119.948,
+     "end": 120.466
+    }
+   ]
+  },
+  {
+   "id": "mir",
+   "text": "On the Mir station, inside an open wire cage, a candle could burn for forty-five minutes.",
+   "start": 120.866,
+   "end": 126.674,
+   "words": [
+    {
+     "text": "On",
+     "start": 120.866,
+     "end": 121.055
+    },
+    {
+     "text": "the",
+     "start": 121.055,
+     "end": 121.304
+    },
+    {
+     "text": "Mir",
+     "start": 121.304,
+     "end": 121.552
+    },
+    {
+     "text": "station,",
+     "start": 121.552,
+     "end": 122.214
+    },
+    {
+     "text": "inside",
+     "start": 122.214,
+     "end": 122.64
+    },
+    {
+     "text": "an",
+     "start": 122.64,
+     "end": 122.83
+    },
+    {
+     "text": "open",
+     "start": 122.83,
+     "end": 123.137
+    },
+    {
+     "text": "wire",
+     "start": 123.137,
+     "end": 123.445
+    },
+    {
+     "text": "cage,",
+     "start": 123.445,
+     "end": 123.93
+    },
+    {
+     "text": "a",
+     "start": 123.93,
+     "end": 124.06
+    },
+    {
+     "text": "candle",
+     "start": 124.06,
+     "end": 124.486
+    },
+    {
+     "text": "could",
+     "start": 124.486,
+     "end": 124.852
+    },
+    {
+     "text": "burn",
+     "start": 124.852,
+     "end": 125.16
+    },
+    {
+     "text": "for",
+     "start": 125.16,
+     "end": 125.408
+    },
+    {
+     "text": "forty-five",
+     "start": 125.408,
+     "end": 126.012
+    },
+    {
+     "text": "minutes.",
+     "start": 126.012,
+     "end": 126.674
+    }
+   ]
+  },
+  {
+   "id": "hungry",
+   "text": "So a flame in space is small, quiet, and always short of air. That sounds safe. It isn't.",
+   "start": 127.124,
+   "end": 133.045,
+   "words": [
+    {
+     "text": "So",
+     "start": 127.124,
+     "end": 127.285
+    },
+    {
+     "text": "a",
+     "start": 127.285,
+     "end": 127.396
+    },
+    {
+     "text": "flame",
+     "start": 127.396,
+     "end": 127.709
+    },
+    {
+     "text": "in",
+     "start": 127.709,
+     "end": 127.87
+    },
+    {
+     "text": "space",
+     "start": 127.87,
+     "end": 128.183
+    },
+    {
+     "text": "is",
+     "start": 128.183,
+     "end": 128.344
+    },
+    {
+     "text": "small,",
+     "start": 128.344,
+     "end": 128.808
+    },
+    {
+     "text": "quiet,",
+     "start": 128.808,
+     "end": 129.271
+    },
+    {
+     "text": "and",
+     "start": 129.271,
+     "end": 129.483
+    },
+    {
+     "text": "always",
+     "start": 129.483,
+     "end": 129.846
+    },
+    {
+     "text": "short",
+     "start": 129.846,
+     "end": 130.159
+    },
+    {
+     "text": "of",
+     "start": 130.159,
+     "end": 130.32
+    },
+    {
+     "text": "air.",
+     "start": 130.32,
+     "end": 130.683
+    },
+    {
+     "text": "That",
+     "start": 130.983,
+     "end": 131.229
+    },
+    {
+     "text": "sounds",
+     "start": 131.229,
+     "end": 131.569
+    },
+    {
+     "text": "safe.",
+     "start": 131.569,
+     "end": 131.956
+    },
+    {
+     "text": "It",
+     "start": 132.256,
+     "end": 132.46
+    },
+    {
+     "text": "isn't.",
+     "start": 132.46,
+     "end": 133.045
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "text": "So what happens when a fire starts for real?",
+   "start": 133.695,
+   "end": 136.039,
+   "words": [
+    {
+     "text": "So",
+     "start": 133.695,
+     "end": 133.849
+    },
+    {
+     "text": "what",
+     "start": 133.849,
+     "end": 134.099
+    },
+    {
+     "text": "happens",
+     "start": 134.099,
+     "end": 134.493
+    },
+    {
+     "text": "when",
+     "start": 134.493,
+     "end": 134.743
+    },
+    {
+     "text": "a",
+     "start": 134.743,
+     "end": 134.848
+    },
+    {
+     "text": "fire",
+     "start": 134.848,
+     "end": 135.098
+    },
+    {
+     "text": "starts",
+     "start": 135.098,
+     "end": 135.444
+    },
+    {
+     "text": "for",
+     "start": 135.444,
+     "end": 135.646
+    },
+    {
+     "text": "real?",
+     "start": 135.646,
+     "end": 136.039
+    }
+   ]
+  },
+  {
+   "id": "canister",
+   "text": "In nineteen ninety-seven, a canister on Mir caught fire. Its job was to make oxygen, so this flame was never short of air. It shot out about three feet, with six people on board.",
+   "start": 136.639,
+   "end": 147.313,
+   "words": [
+    {
+     "text": "In",
+     "start": 136.639,
+     "end": 136.808
+    },
+    {
+     "text": "nineteen",
+     "start": 136.808,
+     "end": 137.293
+    },
+    {
+     "text": "ninety-seven,",
+     "start": 137.293,
+     "end": 138.094
+    },
+    {
+     "text": "a",
+     "start": 138.094,
+     "end": 138.21
+    },
+    {
+     "text": "canister",
+     "start": 138.21,
+     "end": 138.695
+    },
+    {
+     "text": "on",
+     "start": 138.695,
+     "end": 138.864
+    },
+    {
+     "text": "Mir",
+     "start": 138.864,
+     "end": 139.085
+    },
+    {
+     "text": "caught",
+     "start": 139.085,
+     "end": 139.465
+    },
+    {
+     "text": "fire.",
+     "start": 139.465,
+     "end": 139.897
+    },
+    {
+     "text": "Its",
+     "start": 140.097,
+     "end": 140.323
+    },
+    {
+     "text": "job",
+     "start": 140.323,
+     "end": 140.549
+    },
+    {
+     "text": "was",
+     "start": 140.549,
+     "end": 140.775
+    },
+    {
+     "text": "to",
+     "start": 140.775,
+     "end": 140.947
+    },
+    {
+     "text": "make",
+     "start": 140.947,
+     "end": 141.226
+    },
+    {
+     "text": "oxygen,",
+     "start": 141.226,
+     "end": 141.775
+    },
+    {
+     "text": "so",
+     "start": 141.775,
+     "end": 141.947
+    },
+    {
+     "text": "this",
+     "start": 141.947,
+     "end": 142.226
+    },
+    {
+     "text": "flame",
+     "start": 142.226,
+     "end": 142.56
+    },
+    {
+     "text": "was",
+     "start": 142.56,
+     "end": 142.786
+    },
+    {
+     "text": "never",
+     "start": 142.786,
+     "end": 143.119
+    },
+    {
+     "text": "short",
+     "start": 143.119,
+     "end": 143.452
+    },
+    {
+     "text": "of",
+     "start": 143.452,
+     "end": 143.624
+    },
+    {
+     "text": "air.",
+     "start": 143.624,
+     "end": 144.011
+    },
+    {
+     "text": "It",
+     "start": 144.261,
+     "end": 144.418
+    },
+    {
+     "text": "shot",
+     "start": 144.418,
+     "end": 144.674
+    },
+    {
+     "text": "out",
+     "start": 144.674,
+     "end": 144.88
+    },
+    {
+     "text": "about",
+     "start": 144.88,
+     "end": 145.184
+    },
+    {
+     "text": "three",
+     "start": 145.184,
+     "end": 145.488
+    },
+    {
+     "text": "feet,",
+     "start": 145.488,
+     "end": 145.89
+    },
+    {
+     "text": "with",
+     "start": 145.89,
+     "end": 146.145
+    },
+    {
+     "text": "six",
+     "start": 146.145,
+     "end": 146.351
+    },
+    {
+     "text": "people",
+     "start": 146.351,
+     "end": 146.705
+    },
+    {
+     "text": "on",
+     "start": 146.705,
+     "end": 146.862
+    },
+    {
+     "text": "board.",
+     "start": 146.862,
+     "end": 147.313
+    }
+   ]
+  },
+  {
+   "id": "smoke",
+   "text": "And in orbit, smoke doesn't climb to the ceiling. It goes wherever the fans push it.",
+   "start": 147.813,
+   "end": 152.174,
+   "words": [
+    {
+     "text": "And",
+     "start": 147.813,
+     "end": 148.004
+    },
+    {
+     "text": "in",
+     "start": 148.004,
+     "end": 148.15
+    },
+    {
+     "text": "orbit,",
+     "start": 148.15,
+     "end": 148.568
+    },
+    {
+     "text": "smoke",
+     "start": 148.568,
+     "end": 148.851
+    },
+    {
+     "text": "doesn't",
+     "start": 148.851,
+     "end": 149.224
+    },
+    {
+     "text": "climb",
+     "start": 149.224,
+     "end": 149.506
+    },
+    {
+     "text": "to",
+     "start": 149.506,
+     "end": 149.652
+    },
+    {
+     "text": "the",
+     "start": 149.652,
+     "end": 149.843
+    },
+    {
+     "text": "ceiling.",
+     "start": 149.843,
+     "end": 150.353
+    },
+    {
+     "text": "It",
+     "start": 150.553,
+     "end": 150.688
+    },
+    {
+     "text": "goes",
+     "start": 150.688,
+     "end": 150.908
+    },
+    {
+     "text": "wherever",
+     "start": 150.908,
+     "end": 151.296
+    },
+    {
+     "text": "the",
+     "start": 151.296,
+     "end": 151.473
+    },
+    {
+     "text": "fans",
+     "start": 151.473,
+     "end": 151.693
+    },
+    {
+     "text": "push",
+     "start": 151.693,
+     "end": 151.912
+    },
+    {
+     "text": "it.",
+     "start": 151.912,
+     "end": 152.174
+    }
+   ]
+  },
+  {
+   "id": "fans",
+   "text": "A space station needs those fans, to keep its air moving. But to a starving flame, a gentle breeze is food.",
+   "start": 152.574,
+   "end": 158.959,
+   "words": [
+    {
+     "text": "A",
+     "start": 152.574,
+     "end": 152.685
+    },
+    {
+     "text": "space",
+     "start": 152.685,
+     "end": 152.998
+    },
+    {
+     "text": "station",
+     "start": 152.998,
+     "end": 153.412
+    },
+    {
+     "text": "needs",
+     "start": 153.412,
+     "end": 153.725
+    },
+    {
+     "text": "those",
+     "start": 153.725,
+     "end": 154.038
+    },
+    {
+     "text": "fans,",
+     "start": 154.038,
+     "end": 154.451
+    },
+    {
+     "text": "to",
+     "start": 154.451,
+     "end": 154.613
+    },
+    {
+     "text": "keep",
+     "start": 154.613,
+     "end": 154.875
+    },
+    {
+     "text": "its",
+     "start": 154.875,
+     "end": 155.087
+    },
+    {
+     "text": "air",
+     "start": 155.087,
+     "end": 155.299
+    },
+    {
+     "text": "moving.",
+     "start": 155.299,
+     "end": 155.814
+    },
+    {
+     "text": "But",
+     "start": 156.064,
+     "end": 156.281
+    },
+    {
+     "text": "to",
+     "start": 156.281,
+     "end": 156.447
+    },
+    {
+     "text": "a",
+     "start": 156.447,
+     "end": 156.56
+    },
+    {
+     "text": "starving",
+     "start": 156.56,
+     "end": 157.036
+    },
+    {
+     "text": "flame,",
+     "start": 157.036,
+     "end": 157.511
+    },
+    {
+     "text": "a",
+     "start": 157.511,
+     "end": 157.625
+    },
+    {
+     "text": "gentle",
+     "start": 157.625,
+     "end": 157.997
+    },
+    {
+     "text": "breeze",
+     "start": 157.997,
+     "end": 158.369
+    },
+    {
+     "text": "is",
+     "start": 158.369,
+     "end": 158.535
+    },
+    {
+     "text": "food.",
+     "start": 158.535,
+     "end": 158.959
+    }
+   ]
+  },
+  {
+   "id": "blow",
+   "text": "So here's rule three, turned upside down. On Earth, a puff of air kills a candle. In orbit, a light breeze keeps the flame alive. And when scientists shut the air off completely, it went out.",
+   "start": 159.409,
+   "end": 170.637,
+   "words": [
+    {
+     "text": "So",
+     "start": 159.409,
+     "end": 159.569
+    },
+    {
+     "text": "here's",
+     "start": 159.569,
+     "end": 159.929
+    },
+    {
+     "text": "rule",
+     "start": 159.929,
+     "end": 160.189
+    },
+    {
+     "text": "three,",
+     "start": 160.189,
+     "end": 160.649
+    },
+    {
+     "text": "turned",
+     "start": 160.649,
+     "end": 161.009
+    },
+    {
+     "text": "upside",
+     "start": 161.009,
+     "end": 161.368
+    },
+    {
+     "text": "down.",
+     "start": 161.368,
+     "end": 161.778
+    },
+    {
+     "text": "On",
+     "start": 161.978,
+     "end": 162.126
+    },
+    {
+     "text": "Earth,",
+     "start": 162.126,
+     "end": 162.552
+    },
+    {
+     "text": "a",
+     "start": 162.552,
+     "end": 162.654
+    },
+    {
+     "text": "puff",
+     "start": 162.654,
+     "end": 162.894
+    },
+    {
+     "text": "of",
+     "start": 162.894,
+     "end": 163.042
+    },
+    {
+     "text": "air",
+     "start": 163.042,
+     "end": 163.237
+    },
+    {
+     "text": "kills",
+     "start": 163.237,
+     "end": 163.523
+    },
+    {
+     "text": "a",
+     "start": 163.523,
+     "end": 163.625
+    },
+    {
+     "text": "candle.",
+     "start": 163.625,
+     "end": 164.097
+    },
+    {
+     "text": "In",
+     "start": 164.347,
+     "end": 164.511
+    },
+    {
+     "text": "orbit,",
+     "start": 164.511,
+     "end": 164.983
+    },
+    {
+     "text": "a",
+     "start": 164.983,
+     "end": 165.095
+    },
+    {
+     "text": "light",
+     "start": 165.095,
+     "end": 165.413
+    },
+    {
+     "text": "breeze",
+     "start": 165.413,
+     "end": 165.782
+    },
+    {
+     "text": "keeps",
+     "start": 165.782,
+     "end": 166.1
+    },
+    {
+     "text": "the",
+     "start": 166.1,
+     "end": 166.315
+    },
+    {
+     "text": "flame",
+     "start": 166.315,
+     "end": 166.633
+    },
+    {
+     "text": "alive.",
+     "start": 166.633,
+     "end": 167.105
+    },
+    {
+     "text": "And",
+     "start": 167.355,
+     "end": 167.557
+    },
+    {
+     "text": "when",
+     "start": 167.557,
+     "end": 167.807
+    },
+    {
+     "text": "scientists",
+     "start": 167.807,
+     "end": 168.346
+    },
+    {
+     "text": "shut",
+     "start": 168.346,
+     "end": 168.596
+    },
+    {
+     "text": "the",
+     "start": 168.596,
+     "end": 168.798
+    },
+    {
+     "text": "air",
+     "start": 168.798,
+     "end": 169.001
+    },
+    {
+     "text": "off",
+     "start": 169.001,
+     "end": 169.203
+    },
+    {
+     "text": "completely,",
+     "start": 169.203,
+     "end": 169.886
+    },
+    {
+     "text": "it",
+     "start": 169.886,
+     "end": 170.04
+    },
+    {
+     "text": "went",
+     "start": 170.04,
+     "end": 170.29
+    },
+    {
+     "text": "out.",
+     "start": 170.29,
+     "end": 170.637
+    }
+   ]
+  },
+  {
+   "id": "first",
+   "text": "That's why, in a station fire, the first step isn't the extinguisher. It's cutting the airflow.",
+   "start": 171.087,
+   "end": 176.267,
+   "words": [
+    {
+     "text": "That's",
+     "start": 171.087,
+     "end": 171.429
+    },
+    {
+     "text": "why,",
+     "start": 171.429,
+     "end": 171.771
+    },
+    {
+     "text": "in",
+     "start": 171.771,
+     "end": 171.923
+    },
+    {
+     "text": "a",
+     "start": 171.923,
+     "end": 172.028
+    },
+    {
+     "text": "station",
+     "start": 172.028,
+     "end": 172.418
+    },
+    {
+     "text": "fire,",
+     "start": 172.418,
+     "end": 172.807
+    },
+    {
+     "text": "the",
+     "start": 172.807,
+     "end": 173.007
+    },
+    {
+     "text": "first",
+     "start": 173.007,
+     "end": 173.302
+    },
+    {
+     "text": "step",
+     "start": 173.302,
+     "end": 173.549
+    },
+    {
+     "text": "isn't",
+     "start": 173.549,
+     "end": 173.843
+    },
+    {
+     "text": "the",
+     "start": 173.843,
+     "end": 174.043
+    },
+    {
+     "text": "extinguisher.",
+     "start": 174.043,
+     "end": 174.813
+    },
+    {
+     "text": "It's",
+     "start": 175.013,
+     "end": 175.24
+    },
+    {
+     "text": "cutting",
+     "start": 175.24,
+     "end": 175.597
+    },
+    {
+     "text": "the",
+     "start": 175.597,
+     "end": 175.779
+    },
+    {
+     "text": "airflow.",
+     "start": 175.779,
+     "end": 176.267
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "text": "So which world is the best at burning?",
+   "start": 176.917,
+   "end": 178.732,
+   "words": [
+    {
+     "text": "So",
+     "start": 176.917,
+     "end": 177.053
+    },
+    {
+     "text": "which",
+     "start": 177.053,
+     "end": 177.318
+    },
+    {
+     "text": "world",
+     "start": 177.318,
+     "end": 177.582
+    },
+    {
+     "text": "is",
+     "start": 177.582,
+     "end": 177.718
+    },
+    {
+     "text": "the",
+     "start": 177.718,
+     "end": 177.897
+    },
+    {
+     "text": "best",
+     "start": 177.897,
+     "end": 178.119
+    },
+    {
+     "text": "at",
+     "start": 178.119,
+     "end": 178.255
+    },
+    {
+     "text": "burning?",
+     "start": 178.255,
+     "end": 178.732
+    }
+   ]
+  },
+  {
+   "id": "between",
+   "text": "Earth's wind can be too strong. Hot gas rushes up so fast that a weak flame gets torn off its fuel. In orbit, there's no rising wind at all. And the Moon sits right in between.",
+   "start": 179.332,
+   "end": 190.018,
+   "words": [
+    {
+     "text": "Earth's",
+     "start": 179.332,
+     "end": 179.798
+    },
+    {
+     "text": "wind",
+     "start": 179.798,
+     "end": 180.093
+    },
+    {
+     "text": "can",
+     "start": 180.093,
+     "end": 180.331
+    },
+    {
+     "text": "be",
+     "start": 180.331,
+     "end": 180.513
+    },
+    {
+     "text": "too",
+     "start": 180.513,
+     "end": 180.751
+    },
+    {
+     "text": "strong.",
+     "start": 180.751,
+     "end": 181.33
+    },
+    {
+     "text": "Hot",
+     "start": 181.33,
+     "end": 181.568
+    },
+    {
+     "text": "gas",
+     "start": 181.568,
+     "end": 181.806
+    },
+    {
+     "text": "rushes",
+     "start": 181.806,
+     "end": 182.215
+    },
+    {
+     "text": "up",
+     "start": 182.215,
+     "end": 182.396
+    },
+    {
+     "text": "so",
+     "start": 182.396,
+     "end": 182.578
+    },
+    {
+     "text": "fast",
+     "start": 182.578,
+     "end": 182.873
+    },
+    {
+     "text": "that",
+     "start": 182.873,
+     "end": 183.168
+    },
+    {
+     "text": "a",
+     "start": 183.168,
+     "end": 183.293
+    },
+    {
+     "text": "weak",
+     "start": 183.293,
+     "end": 183.588
+    },
+    {
+     "text": "flame",
+     "start": 183.588,
+     "end": 183.939
+    },
+    {
+     "text": "gets",
+     "start": 183.939,
+     "end": 184.234
+    },
+    {
+     "text": "torn",
+     "start": 184.234,
+     "end": 184.53
+    },
+    {
+     "text": "off",
+     "start": 184.53,
+     "end": 184.768
+    },
+    {
+     "text": "its",
+     "start": 184.768,
+     "end": 185.006
+    },
+    {
+     "text": "fuel.",
+     "start": 185.006,
+     "end": 185.471
+    },
+    {
+     "text": "In",
+     "start": 185.771,
+     "end": 185.927
+    },
+    {
+     "text": "orbit,",
+     "start": 185.927,
+     "end": 186.374
+    },
+    {
+     "text": "there's",
+     "start": 186.374,
+     "end": 186.773
+    },
+    {
+     "text": "no",
+     "start": 186.773,
+     "end": 186.928
+    },
+    {
+     "text": "rising",
+     "start": 186.928,
+     "end": 187.278
+    },
+    {
+     "text": "wind",
+     "start": 187.278,
+     "end": 187.531
+    },
+    {
+     "text": "at",
+     "start": 187.531,
+     "end": 187.687
+    },
+    {
+     "text": "all.",
+     "start": 187.687,
+     "end": 188.037
+    },
+    {
+     "text": "And",
+     "start": 188.287,
+     "end": 188.471
+    },
+    {
+     "text": "the",
+     "start": 188.471,
+     "end": 188.656
+    },
+    {
+     "text": "Moon",
+     "start": 188.656,
+     "end": 188.884
+    },
+    {
+     "text": "sits",
+     "start": 188.884,
+     "end": 189.113
+    },
+    {
+     "text": "right",
+     "start": 189.113,
+     "end": 189.385
+    },
+    {
+     "text": "in",
+     "start": 189.385,
+     "end": 189.526
+    },
+    {
+     "text": "between.",
+     "start": 189.526,
+     "end": 190.018
+    }
+   ]
+  },
+  {
+   "id": "moon",
+   "text": "With a sixth of Earth's gravity, hot gas still rises, but slowly. Enough to feed the flame. Not enough to blow it away. So some things that won't burn on Earth might burn on the Moon.",
+   "start": 190.468,
+   "end": 200.882,
+   "words": [
+    {
+     "text": "With",
+     "start": 190.468,
+     "end": 190.744
+    },
+    {
+     "text": "a",
+     "start": 190.744,
+     "end": 190.86
+    },
+    {
+     "text": "sixth",
+     "start": 190.86,
+     "end": 191.189
+    },
+    {
+     "text": "of",
+     "start": 191.189,
+     "end": 191.359
+    },
+    {
+     "text": "Earth's",
+     "start": 191.359,
+     "end": 191.795
+    },
+    {
+     "text": "gravity,",
+     "start": 191.795,
+     "end": 192.389
+    },
+    {
+     "text": "hot",
+     "start": 192.389,
+     "end": 192.612
+    },
+    {
+     "text": "gas",
+     "start": 192.612,
+     "end": 192.835
+    },
+    {
+     "text": "still",
+     "start": 192.835,
+     "end": 193.164
+    },
+    {
+     "text": "rises,",
+     "start": 193.164,
+     "end": 193.652
+    },
+    {
+     "text": "but",
+     "start": 193.652,
+     "end": 193.875
+    },
+    {
+     "text": "slowly.",
+     "start": 193.875,
+     "end": 194.417
+    },
+    {
+     "text": "Enough",
+     "start": 194.617,
+     "end": 194.955
+    },
+    {
+     "text": "to",
+     "start": 194.955,
+     "end": 195.105
+    },
+    {
+     "text": "feed",
+     "start": 195.105,
+     "end": 195.35
+    },
+    {
+     "text": "the",
+     "start": 195.35,
+     "end": 195.547
+    },
+    {
+     "text": "flame.",
+     "start": 195.547,
+     "end": 195.98
+    },
+    {
+     "text": "Not",
+     "start": 195.98,
+     "end": 196.177
+    },
+    {
+     "text": "enough",
+     "start": 196.177,
+     "end": 196.516
+    },
+    {
+     "text": "to",
+     "start": 196.516,
+     "end": 196.666
+    },
+    {
+     "text": "blow",
+     "start": 196.666,
+     "end": 196.91
+    },
+    {
+     "text": "it",
+     "start": 196.91,
+     "end": 197.061
+    },
+    {
+     "text": "away.",
+     "start": 197.061,
+     "end": 197.446
+    },
+    {
+     "text": "So",
+     "start": 197.746,
+     "end": 197.893
+    },
+    {
+     "text": "some",
+     "start": 197.893,
+     "end": 198.13
+    },
+    {
+     "text": "things",
+     "start": 198.13,
+     "end": 198.459
+    },
+    {
+     "text": "that",
+     "start": 198.459,
+     "end": 198.697
+    },
+    {
+     "text": "won't",
+     "start": 198.697,
+     "end": 198.981
+    },
+    {
+     "text": "burn",
+     "start": 198.981,
+     "end": 199.218
+    },
+    {
+     "text": "on",
+     "start": 199.218,
+     "end": 199.364
+    },
+    {
+     "text": "Earth",
+     "start": 199.364,
+     "end": 199.648
+    },
+    {
+     "text": "might",
+     "start": 199.648,
+     "end": 199.931
+    },
+    {
+     "text": "burn",
+     "start": 199.931,
+     "end": 200.169
+    },
+    {
+     "text": "on",
+     "start": 200.169,
+     "end": 200.315
+    },
+    {
+     "text": "the",
+     "start": 200.315,
+     "end": 200.507
+    },
+    {
+     "text": "Moon.",
+     "start": 200.507,
+     "end": 200.882
+    }
+   ]
+  },
+  {
+   "id": "samples",
+   "text": "NASA has built an experiment to find out: four small samples, to be set on fire in a sealed chamber, on the Moon.",
+   "start": 201.332,
+   "end": 208.144,
+   "words": [
+    {
+     "text": "NASA",
+     "start": 201.332,
+     "end": 201.606
+    },
+    {
+     "text": "has",
+     "start": 201.606,
+     "end": 201.827
+    },
+    {
+     "text": "built",
+     "start": 201.827,
+     "end": 202.154
+    },
+    {
+     "text": "an",
+     "start": 202.154,
+     "end": 202.322
+    },
+    {
+     "text": "experiment",
+     "start": 202.322,
+     "end": 202.912
+    },
+    {
+     "text": "to",
+     "start": 202.912,
+     "end": 203.081
+    },
+    {
+     "text": "find",
+     "start": 203.081,
+     "end": 203.355
+    },
+    {
+     "text": "out:",
+     "start": 203.355,
+     "end": 203.734
+    },
+    {
+     "text": "four",
+     "start": 203.884,
+     "end": 204.157
+    },
+    {
+     "text": "small",
+     "start": 204.157,
+     "end": 204.483
+    },
+    {
+     "text": "samples,",
+     "start": 204.483,
+     "end": 205.073
+    },
+    {
+     "text": "to",
+     "start": 205.073,
+     "end": 205.241
+    },
+    {
+     "text": "be",
+     "start": 205.241,
+     "end": 205.409
+    },
+    {
+     "text": "set",
+     "start": 205.409,
+     "end": 205.63
+    },
+    {
+     "text": "on",
+     "start": 205.63,
+     "end": 205.798
+    },
+    {
+     "text": "fire",
+     "start": 205.798,
+     "end": 206.072
+    },
+    {
+     "text": "in",
+     "start": 206.072,
+     "end": 206.24
+    },
+    {
+     "text": "a",
+     "start": 206.24,
+     "end": 206.356
+    },
+    {
+     "text": "sealed",
+     "start": 206.356,
+     "end": 206.734
+    },
+    {
+     "text": "chamber,",
+     "start": 206.734,
+     "end": 207.323
+    },
+    {
+     "text": "on",
+     "start": 207.323,
+     "end": 207.492
+    },
+    {
+     "text": "the",
+     "start": 207.492,
+     "end": 207.713
+    },
+    {
+     "text": "Moon.",
+     "start": 207.713,
+     "end": 208.144
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "text": "One rule left. No flame, no fire.",
+   "start": 208.794,
+   "end": 211.431,
+   "words": [
+    {
+     "text": "One",
+     "start": 208.794,
+     "end": 209.029
+    },
+    {
+     "text": "rule",
+     "start": 209.029,
+     "end": 209.319
+    },
+    {
+     "text": "left.",
+     "start": 209.319,
+     "end": 209.777
+    },
+    {
+     "text": "No",
+     "start": 210.027,
+     "end": 210.216
+    },
+    {
+     "text": "flame,",
+     "start": 210.216,
+     "end": 210.759
+    },
+    {
+     "text": "no",
+     "start": 210.759,
+     "end": 210.948
+    },
+    {
+     "text": "fire.",
+     "start": 210.948,
+     "end": 211.431
+    }
+   ]
+  },
+  {
+   "id": "drop",
+   "text": "On the International Space Station, scientists burned floating drops of fuel, one at a time. The flame glowed. Then it faded out. It looked like the end.",
+   "start": 212.031,
+   "end": 221.475,
+   "words": [
+    {
+     "text": "On",
+     "start": 212.031,
+     "end": 212.208
+    },
+    {
+     "text": "the",
+     "start": 212.208,
+     "end": 212.439
+    },
+    {
+     "text": "International",
+     "start": 212.439,
+     "end": 213.222
+    },
+    {
+     "text": "Space",
+     "start": 213.222,
+     "end": 213.564
+    },
+    {
+     "text": "Station,",
+     "start": 213.564,
+     "end": 214.181
+    },
+    {
+     "text": "scientists",
+     "start": 214.181,
+     "end": 214.798
+    },
+    {
+     "text": "burned",
+     "start": 214.798,
+     "end": 215.195
+    },
+    {
+     "text": "floating",
+     "start": 215.195,
+     "end": 215.702
+    },
+    {
+     "text": "drops",
+     "start": 215.702,
+     "end": 216.044
+    },
+    {
+     "text": "of",
+     "start": 216.044,
+     "end": 216.22
+    },
+    {
+     "text": "fuel,",
+     "start": 216.22,
+     "end": 216.672
+    },
+    {
+     "text": "one",
+     "start": 216.672,
+     "end": 216.904
+    },
+    {
+     "text": "at",
+     "start": 216.904,
+     "end": 217.08
+    },
+    {
+     "text": "a",
+     "start": 217.08,
+     "end": 217.201
+    },
+    {
+     "text": "time.",
+     "start": 217.201,
+     "end": 217.653
+    },
+    {
+     "text": "The",
+     "start": 217.903,
+     "end": 218.119
+    },
+    {
+     "text": "flame",
+     "start": 218.119,
+     "end": 218.436
+    },
+    {
+     "text": "glowed.",
+     "start": 218.436,
+     "end": 218.959
+    },
+    {
+     "text": "Then",
+     "start": 218.959,
+     "end": 219.226
+    },
+    {
+     "text": "it",
+     "start": 219.226,
+     "end": 219.39
+    },
+    {
+     "text": "faded",
+     "start": 219.39,
+     "end": 219.708
+    },
+    {
+     "text": "out.",
+     "start": 219.708,
+     "end": 220.077
+    },
+    {
+     "text": "It",
+     "start": 220.377,
+     "end": 220.507
+    },
+    {
+     "text": "looked",
+     "start": 220.507,
+     "end": 220.8
+    },
+    {
+     "text": "like",
+     "start": 220.8,
+     "end": 221.011
+    },
+    {
+     "text": "the",
+     "start": 221.011,
+     "end": 221.182
+    },
+    {
+     "text": "end.",
+     "start": 221.182,
+     "end": 221.475
+    }
+   ]
+  },
+  {
+   "id": "shrink",
+   "text": "But the drop kept shrinking. The sensors said it was still burning, with a flame no eye could see.",
+   "start": 221.925,
+   "end": 227.243,
+   "words": [
+    {
+     "text": "But",
+     "start": 221.925,
+     "end": 222.114
+    },
+    {
+     "text": "the",
+     "start": 222.114,
+     "end": 222.304
+    },
+    {
+     "text": "drop",
+     "start": 222.304,
+     "end": 222.538
+    },
+    {
+     "text": "kept",
+     "start": 222.538,
+     "end": 222.773
+    },
+    {
+     "text": "shrinking.",
+     "start": 222.773,
+     "end": 223.368
+    },
+    {
+     "text": "The",
+     "start": 223.618,
+     "end": 223.816
+    },
+    {
+     "text": "sensors",
+     "start": 223.816,
+     "end": 224.203
+    },
+    {
+     "text": "said",
+     "start": 224.203,
+     "end": 224.449
+    },
+    {
+     "text": "it",
+     "start": 224.449,
+     "end": 224.6
+    },
+    {
+     "text": "was",
+     "start": 224.6,
+     "end": 224.798
+    },
+    {
+     "text": "still",
+     "start": 224.798,
+     "end": 225.091
+    },
+    {
+     "text": "burning,",
+     "start": 225.091,
+     "end": 225.619
+    },
+    {
+     "text": "with",
+     "start": 225.619,
+     "end": 225.865
+    },
+    {
+     "text": "a",
+     "start": 225.865,
+     "end": 225.969
+    },
+    {
+     "text": "flame",
+     "start": 225.969,
+     "end": 226.261
+    },
+    {
+     "text": "no",
+     "start": 226.261,
+     "end": 226.412
+    },
+    {
+     "text": "eye",
+     "start": 226.412,
+     "end": 226.611
+    },
+    {
+     "text": "could",
+     "start": 226.611,
+     "end": 226.903
+    },
+    {
+     "text": "see.",
+     "start": 226.903,
+     "end": 227.243
+    }
+   ]
+  },
+  {
+   "id": "cool",
+   "text": "It's called a cool flame. Cool, for a fire. Around five hundred degrees Celsius, when a gas stove can reach about seventeen hundred.",
+   "start": 227.743,
+   "end": 235.247,
+   "words": [
+    {
+     "text": "It's",
+     "start": 227.743,
+     "end": 227.98
+    },
+    {
+     "text": "called",
+     "start": 227.98,
+     "end": 228.307
+    },
+    {
+     "text": "a",
+     "start": 228.307,
+     "end": 228.407
+    },
+    {
+     "text": "cool",
+     "start": 228.407,
+     "end": 228.643
+    },
+    {
+     "text": "flame.",
+     "start": 228.643,
+     "end": 229.061
+    },
+    {
+     "text": "Cool,",
+     "start": 229.261,
+     "end": 229.689
+    },
+    {
+     "text": "for",
+     "start": 229.689,
+     "end": 229.907
+    },
+    {
+     "text": "a",
+     "start": 229.907,
+     "end": 230.022
+    },
+    {
+     "text": "fire.",
+     "start": 230.022,
+     "end": 230.449
+    },
+    {
+     "text": "Around",
+     "start": 230.449,
+     "end": 230.824
+    },
+    {
+     "text": "five",
+     "start": 230.824,
+     "end": 231.095
+    },
+    {
+     "text": "hundred",
+     "start": 231.095,
+     "end": 231.522
+    },
+    {
+     "text": "degrees",
+     "start": 231.522,
+     "end": 231.949
+    },
+    {
+     "text": "Celsius,",
+     "start": 231.949,
+     "end": 232.532
+    },
+    {
+     "text": "when",
+     "start": 232.682,
+     "end": 232.921
+    },
+    {
+     "text": "a",
+     "start": 232.921,
+     "end": 233.022
+    },
+    {
+     "text": "gas",
+     "start": 233.022,
+     "end": 233.215
+    },
+    {
+     "text": "stove",
+     "start": 233.215,
+     "end": 233.5
+    },
+    {
+     "text": "can",
+     "start": 233.5,
+     "end": 233.693
+    },
+    {
+     "text": "reach",
+     "start": 233.693,
+     "end": 233.978
+    },
+    {
+     "text": "about",
+     "start": 233.978,
+     "end": 234.264
+    },
+    {
+     "text": "seventeen",
+     "start": 234.264,
+     "end": 234.733
+    },
+    {
+     "text": "hundred.",
+     "start": 234.733,
+     "end": 235.247
+    }
+   ]
+  },
+  {
+   "id": "flicker",
+   "text": "On Earth, cool flames flicker out fast, because the rising gas leaves before the chemistry has time to settle in.",
+   "start": 235.697,
+   "end": 242.229,
+   "words": [
+    {
+     "text": "On",
+     "start": 235.697,
+     "end": 235.851
+    },
+    {
+     "text": "Earth,",
+     "start": 235.851,
+     "end": 236.292
+    },
+    {
+     "text": "cool",
+     "start": 236.292,
+     "end": 236.541
+    },
+    {
+     "text": "flames",
+     "start": 236.541,
+     "end": 236.886
+    },
+    {
+     "text": "flicker",
+     "start": 236.886,
+     "end": 237.279
+    },
+    {
+     "text": "out",
+     "start": 237.279,
+     "end": 237.48
+    },
+    {
+     "text": "fast,",
+     "start": 237.48,
+     "end": 237.873
+    },
+    {
+     "text": "because",
+     "start": 238.023,
+     "end": 238.462
+    },
+    {
+     "text": "the",
+     "start": 238.462,
+     "end": 238.687
+    },
+    {
+     "text": "rising",
+     "start": 238.687,
+     "end": 239.072
+    },
+    {
+     "text": "gas",
+     "start": 239.072,
+     "end": 239.297
+    },
+    {
+     "text": "leaves",
+     "start": 239.297,
+     "end": 239.682
+    },
+    {
+     "text": "before",
+     "start": 239.682,
+     "end": 240.068
+    },
+    {
+     "text": "the",
+     "start": 240.068,
+     "end": 240.292
+    },
+    {
+     "text": "chemistry",
+     "start": 240.292,
+     "end": 240.838
+    },
+    {
+     "text": "has",
+     "start": 240.838,
+     "end": 241.063
+    },
+    {
+     "text": "time",
+     "start": 241.063,
+     "end": 241.341
+    },
+    {
+     "text": "to",
+     "start": 241.341,
+     "end": 241.512
+    },
+    {
+     "text": "settle",
+     "start": 241.512,
+     "end": 241.898
+    },
+    {
+     "text": "in.",
+     "start": 241.898,
+     "end": 242.229
+    }
+   ]
+  },
+  {
+   "id": "diesel",
+   "text": "But you may have ridden right behind one. In a diesel engine, a cool flame can light first, and trigger the hot one. Understand it, and engines could burn cleaner.",
+   "start": 242.629,
+   "end": 251.686,
+   "words": [
+    {
+     "text": "But",
+     "start": 242.629,
+     "end": 242.808
+    },
+    {
+     "text": "you",
+     "start": 242.808,
+     "end": 242.988
+    },
+    {
+     "text": "may",
+     "start": 242.988,
+     "end": 243.167
+    },
+    {
+     "text": "have",
+     "start": 243.167,
+     "end": 243.388
+    },
+    {
+     "text": "ridden",
+     "start": 243.388,
+     "end": 243.696
+    },
+    {
+     "text": "right",
+     "start": 243.696,
+     "end": 243.96
+    },
+    {
+     "text": "behind",
+     "start": 243.96,
+     "end": 244.267
+    },
+    {
+     "text": "one.",
+     "start": 244.267,
+     "end": 244.574
+    },
+    {
+     "text": "In",
+     "start": 244.774,
+     "end": 244.935
+    },
+    {
+     "text": "a",
+     "start": 244.935,
+     "end": 245.046
+    },
+    {
+     "text": "diesel",
+     "start": 245.046,
+     "end": 245.41
+    },
+    {
+     "text": "engine,",
+     "start": 245.41,
+     "end": 245.924
+    },
+    {
+     "text": "a",
+     "start": 245.924,
+     "end": 246.035
+    },
+    {
+     "text": "cool",
+     "start": 246.035,
+     "end": 246.298
+    },
+    {
+     "text": "flame",
+     "start": 246.298,
+     "end": 246.61
+    },
+    {
+     "text": "can",
+     "start": 246.61,
+     "end": 246.822
+    },
+    {
+     "text": "light",
+     "start": 246.822,
+     "end": 247.135
+    },
+    {
+     "text": "first,",
+     "start": 247.135,
+     "end": 247.599
+    },
+    {
+     "text": "and",
+     "start": 247.599,
+     "end": 247.811
+    },
+    {
+     "text": "trigger",
+     "start": 247.811,
+     "end": 248.225
+    },
+    {
+     "text": "the",
+     "start": 248.225,
+     "end": 248.437
+    },
+    {
+     "text": "hot",
+     "start": 248.437,
+     "end": 248.649
+    },
+    {
+     "text": "one.",
+     "start": 248.649,
+     "end": 249.012
+    },
+    {
+     "text": "Understand",
+     "start": 249.262,
+     "end": 249.78
+    },
+    {
+     "text": "it,",
+     "start": 249.78,
+     "end": 250.067
+    },
+    {
+     "text": "and",
+     "start": 250.067,
+     "end": 250.261
+    },
+    {
+     "text": "engines",
+     "start": 250.261,
+     "end": 250.641
+    },
+    {
+     "text": "could",
+     "start": 250.641,
+     "end": 250.927
+    },
+    {
+     "text": "burn",
+     "start": 250.927,
+     "end": 251.168
+    },
+    {
+     "text": "cleaner.",
+     "start": 251.168,
+     "end": 251.686
+    }
+   ]
+  },
+  {
+   "id": "climax",
+   "text": "So, fire points up, because hot gas rises. It's yellow, because soot glows. A puff can kill it, because here, it already has all the air it needs. Those were never the rules of fire. They were the rules of Earth.",
+   "start": 252.286,
+   "end": 264.949,
+   "words": [
+    {
+     "text": "So,",
+     "start": 252.286,
+     "end": 252.642
+    },
+    {
+     "text": "fire",
+     "start": 252.642,
+     "end": 252.94
+    },
+    {
+     "text": "points",
+     "start": 252.94,
+     "end": 253.352
+    },
+    {
+     "text": "up,",
+     "start": 253.352,
+     "end": 253.708
+    },
+    {
+     "text": "because",
+     "start": 253.708,
+     "end": 254.178
+    },
+    {
+     "text": "hot",
+     "start": 254.178,
+     "end": 254.418
+    },
+    {
+     "text": "gas",
+     "start": 254.418,
+     "end": 254.659
+    },
+    {
+     "text": "rises.",
+     "start": 254.659,
+     "end": 255.187
+    },
+    {
+     "text": "It's",
+     "start": 255.437,
+     "end": 255.659
+    },
+    {
+     "text": "yellow,",
+     "start": 255.659,
+     "end": 256.095
+    },
+    {
+     "text": "because",
+     "start": 256.095,
+     "end": 256.446
+    },
+    {
+     "text": "soot",
+     "start": 256.446,
+     "end": 256.668
+    },
+    {
+     "text": "glows.",
+     "start": 256.668,
+     "end": 257.062
+    },
+    {
+     "text": "A",
+     "start": 257.312,
+     "end": 257.413
+    },
+    {
+     "text": "puff",
+     "start": 257.413,
+     "end": 257.653
+    },
+    {
+     "text": "can",
+     "start": 257.653,
+     "end": 257.846
+    },
+    {
+     "text": "kill",
+     "start": 257.846,
+     "end": 258.086
+    },
+    {
+     "text": "it,",
+     "start": 258.086,
+     "end": 258.372
+    },
+    {
+     "text": "because",
+     "start": 258.372,
+     "end": 258.75
+    },
+    {
+     "text": "here,",
+     "start": 258.75,
+     "end": 259.127
+    },
+    {
+     "text": "it",
+     "start": 259.127,
+     "end": 259.275
+    },
+    {
+     "text": "already",
+     "start": 259.275,
+     "end": 259.653
+    },
+    {
+     "text": "has",
+     "start": 259.653,
+     "end": 259.846
+    },
+    {
+     "text": "all",
+     "start": 259.846,
+     "end": 260.04
+    },
+    {
+     "text": "the",
+     "start": 260.04,
+     "end": 260.233
+    },
+    {
+     "text": "air",
+     "start": 260.233,
+     "end": 260.427
+    },
+    {
+     "text": "it",
+     "start": 260.427,
+     "end": 260.574
+    },
+    {
+     "text": "needs.",
+     "start": 260.574,
+     "end": 260.998
+    },
+    {
+     "text": "Those",
+     "start": 261.298,
+     "end": 261.601
+    },
+    {
+     "text": "were",
+     "start": 261.601,
+     "end": 261.854
+    },
+    {
+     "text": "never",
+     "start": 261.854,
+     "end": 262.157
+    },
+    {
+     "text": "the",
+     "start": 262.157,
+     "end": 262.362
+    },
+    {
+     "text": "rules",
+     "start": 262.362,
+     "end": 262.664
+    },
+    {
+     "text": "of",
+     "start": 262.664,
+     "end": 262.82
+    },
+    {
+     "text": "fire.",
+     "start": 262.82,
+     "end": 263.22
+    },
+    {
+     "text": "They",
+     "start": 263.52,
+     "end": 263.744
+    },
+    {
+     "text": "were",
+     "start": 263.744,
+     "end": 263.968
+    },
+    {
+     "text": "the",
+     "start": 263.968,
+     "end": 264.148
+    },
+    {
+     "text": "rules",
+     "start": 264.148,
+     "end": 264.415
+    },
+    {
+     "text": "of",
+     "start": 264.415,
+     "end": 264.553
+    },
+    {
+     "text": "Earth.",
+     "start": 264.553,
+     "end": 264.949
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "The flame went out. The fire didn't.",
+   "start": 265.649,
+   "end": 268.24,
+   "words": [
+    {
+     "text": "The",
+     "start": 265.649,
+     "end": 265.86
+    },
+    {
+     "text": "flame",
+     "start": 265.86,
+     "end": 266.172
+    },
+    {
+     "text": "went",
+     "start": 266.172,
+     "end": 266.434
+    },
+    {
+     "text": "out.",
+     "start": 266.434,
+     "end": 266.797
+    },
+    {
+     "text": "The",
+     "start": 267.097,
+     "end": 267.342
+    },
+    {
+     "text": "fire",
+     "start": 267.342,
+     "end": 267.645
+    },
+    {
+     "text": "didn't.",
+     "start": 267.645,
+     "end": 268.24
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "text": "For the thirty-second version of more ideas like this, follow Why It Happens.",
+   "start": 269.04,
+   "end": 273.335,
+   "words": [
+    {
+     "text": "For",
+     "start": 269.04,
+     "end": 269.256
+    },
+    {
+     "text": "the",
+     "start": 269.256,
+     "end": 269.471
+    },
+    {
+     "text": "thirty-second",
+     "start": 269.471,
+     "end": 270.15
+    },
+    {
+     "text": "version",
+     "start": 270.15,
+     "end": 270.571
+    },
+    {
+     "text": "of",
+     "start": 270.571,
+     "end": 270.735
+    },
+    {
+     "text": "more",
+     "start": 270.735,
+     "end": 271.003
+    },
+    {
+     "text": "ideas",
+     "start": 271.003,
+     "end": 271.321
+    },
+    {
+     "text": "like",
+     "start": 271.321,
+     "end": 271.588
+    },
+    {
+     "text": "this,",
+     "start": 271.588,
+     "end": 272.01
+    },
+    {
+     "text": "follow",
+     "start": 272.01,
+     "end": 272.38
+    },
+    {
+     "text": "Why",
+     "start": 272.38,
+     "end": 272.596
+    },
+    {
+     "text": "It",
+     "start": 272.596,
+     "end": 272.76
+    },
+    {
+     "text": "Happens.",
+     "start": 272.76,
+     "end": 273.335
+    }
+   ]
+  }
+ ]
+}

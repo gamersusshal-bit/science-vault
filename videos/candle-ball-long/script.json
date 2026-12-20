@@ -1,0 +1,811 @@
+{
+ "slug": "candle-ball-long",
+ "title": "Fire in Space: Why This Flame Went Out but Kept Burning",
+ "format": "long",
+ "voice": "af_heart",
+ "series": "Why It Happens",
+ "field": "science: physics",
+ "related_shorts": [
+  "candle-ball"
+ ],
+ "pick_reason": "Shorts of the last 7 days (2026-12-13..12-19): moon-one-face, smoke-alarm-current, summer-hail, song-stars, pruney-fingers, flask-hot, bird-wire, face-dark, frozen-frog, elevator-fall, candle-ball, robot-stairs, asteroid-jump, window-hole. candle-ball (Why It Happens #26) has no Analytics yet (1-2 day lag) but has the most to add: drop towers, soot, the Mir fire, airflow as fuel, burning on the Moon, and cool flames. Science, and a different field from last week's long video (space).",
+ "simplified": "SIMPLIFIED MODEL: flames, air and soot are drawn as shapes and dots and not to scale; the cool flame is drawn in false colour because it is nearly invisible; the station, drop shaft, lunar chamber and engine are generic drawings, not the real hardware.",
+ "hook_candidates": [
+  {
+   "text": "This flame just went out. So why is it still burning?",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 2,
+    "about_this": 2,
+    "concrete_start": 2,
+    "true_as_worded": 2
+   },
+   "total": 12,
+   "chosen": true,
+   "note": "11 words; the flame vanishes in the first second while the drop keeps shrinking; answered last (chapter 6), so the question stays open longest. 'Flame' = the visible flame; the fuel kept burning as a cool flame (FLEX)."
+  },
+  {
+   "text": "This flame is a ball. Why won't it point up?",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 2,
+    "about_this": 2,
+    "concrete_start": 2,
+    "true_as_worded": 2
+   },
+   "total": 12,
+   "note": "the Short's own hook; tie broken for the candidate whose answer comes latest, and so the long video does not reopen with the Short's line"
+  },
+  {
+   "text": "Watch this candle fall down a hole. Look at its flame.",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 1,
+    "about_this": 2,
+    "concrete_start": 1,
+    "true_as_worded": 2
+   },
+   "total": 10,
+   "note": "dare format; kept as chapter 2"
+  },
+  {
+   "text": "You blow out a candle. In space, blowing feeds it.",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 1,
+    "about_this": 2,
+    "concrete_start": 2,
+    "true_as_worded": 1
+   },
+   "total": 10,
+   "note": "gives the answer; a strong puff would still blow it out"
+  },
+  {
+   "text": "Four rules of fire. Space breaks every one.",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 1,
+    "question_open": 1,
+    "about_this": 1,
+    "concrete_start": 2,
+    "true_as_worded": 1
+   },
+   "total": 8,
+   "note": "count format; kept as the meter line"
+  }
+ ],
+ "beats": {
+  "drop": {
+   "line": "hook",
+   "word": "out"
+  },
+  "hit": {
+   "line": "climax",
+   "word": "Earth"
+  }
+ },
+ "chapters": [
+  {
+   "title": "Intro",
+   "line": "hook"
+  },
+  {
+   "title": "Why fire points up",
+   "line": "q1"
+  },
+  {
+   "title": "Dropping a flame down a shaft",
+   "line": "q2"
+  },
+  {
+   "title": "Why candles are yellow",
+   "line": "q3"
+  },
+  {
+   "title": "A real fire in orbit",
+   "line": "q4"
+  },
+  {
+   "title": "Would fire burn better on the Moon?",
+   "line": "q5"
+  },
+  {
+   "title": "The fire nobody could see",
+   "line": "q6"
+  },
+  {
+   "title": "The rules of Earth",
+   "line": "climax"
+  }
+ ],
+ "comment_question": "Which of the four rules of fire surprised you most when it broke?",
+ "lines": [
+  {
+   "id": "hook",
+   "parts": [
+    {
+     "text": "This flame just went out.",
+     "speed": 1.0,
+     "pause": 0.3
+    },
+    {
+     "text": "So why is it still burning?",
+     "speed": 0.92,
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "id": "meter",
+   "parts": [
+    {
+     "text": "Fire follows four rules you've known since you were a kid.",
+     "speed": 1.0,
+     "pause": 0.25
+    },
+    {
+     "text": "It points up.",
+     "speed": 0.98,
+     "pause": 0.2
+    },
+    {
+     "text": "It glows yellow.",
+     "speed": 0.98,
+     "pause": 0.2
+    },
+    {
+     "text": "Blow on it, and it dies.",
+     "speed": 0.98,
+     "pause": 0.2
+    },
+    {
+     "text": "And no flame means no fire.",
+     "speed": 0.96,
+     "pause": 0.45
+    }
+   ]
+  },
+  {
+   "id": "promise",
+   "parts": [
+    {
+     "text": "In space, all four of them break.",
+     "speed": 0.96,
+     "pause": 0.25
+    },
+    {
+     "text": "And by the end, you'll see the fire that nobody could see.",
+     "speed": 0.96,
+     "pause": 0.65
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "parts": [
+    {
+     "text": "First: why does fire point up at all?",
+     "speed": 0.95,
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "id": "wax",
+   "parts": [
+    {
+     "text": "A candle flame doesn't burn solid wax.",
+     "speed": 1.0,
+     "pause": 0.2
+    },
+    {
+     "text": "Heat melts it, the wick draws it up, and it turns into vapor.",
+     "speed": 1.0,
+     "pause": 0.2
+    },
+    {
+     "text": "That vapor is what burns.",
+     "speed": 0.96,
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "id": "rise",
+   "parts": [
+    {
+     "text": "The hot gas it makes is lighter than the air around it.",
+     "speed": 1.0,
+     "pause": 0.2
+    },
+    {
+     "text": "So cool, heavy air sinks in below, and shoves the hot gas upward.",
+     "speed": 0.98,
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "id": "wind",
+   "parts": [
+    {
+     "text": "That stream stretches the flame into a point, and keeps pulling in fresh oxygen.",
+     "speed": 1.0,
+     "pause": 0.25
+    },
+    {
+     "text": "Your candle makes its own wind.",
+     "speed": 0.94,
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "noup",
+   "parts": [
+    {
+     "text": "But light and heavy only mean something when things have weight.",
+     "speed": 0.98,
+     "pause": 0.25
+    },
+    {
+     "text": "Take weight away, and nothing rises.",
+     "speed": 0.95,
+     "pause": 0.25
+    },
+    {
+     "text": "The wind stops.",
+     "speed": 0.9,
+     "pause": 0.45
+    }
+   ]
+  },
+  {
+   "id": "ball",
+   "parts": [
+    {
+     "text": "Now oxygen can only drift in, from every side at once.",
+     "speed": 0.98,
+     "pause": 0.25
+    },
+    {
+     "text": "So the flame closes up into a ball.",
+     "speed": 0.95,
+     "pause": 0.3
+    },
+    {
+     "text": "Rule one, broken.",
+     "speed": 0.92,
+     "pause": 0.65
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "parts": [
+    {
+     "text": "But how do you take weight away without leaving Earth?",
+     "speed": 0.96,
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "id": "tower",
+   "parts": [
+    {
+     "text": "In Ohio, NASA has a shaft that goes a hundred and fifty-five meters into the ground.",
+     "speed": 1.0,
+     "pause": 0.25
+    },
+    {
+     "text": "They put a fire in a box, and they drop it.",
+     "speed": 0.95,
+     "pause": 0.45
+    }
+   ]
+  },
+  {
+   "id": "fall",
+   "parts": [
+    {
+     "text": "The box, the flame, and the air inside all fall together.",
+     "speed": 1.0,
+     "pause": 0.2
+    },
+    {
+     "text": "So inside the box, nothing weighs anything,",
+     "speed": 0.98,
+     "pause": 0.15
+    },
+    {
+     "text": "for just over five seconds.",
+     "speed": 0.94,
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "id": "catch",
+   "parts": [
+    {
+     "text": "Then it hits the catcher at a hundred and eighty kilometers an hour.",
+     "speed": 1.0,
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "orbit",
+   "parts": [
+    {
+     "text": "Five seconds shows you the shape.",
+     "speed": 1.0,
+     "pause": 0.2
+    },
+    {
+     "text": "To see what the flame does next, you need longer.",
+     "speed": 1.0,
+     "pause": 0.25
+    },
+    {
+     "text": "So astronauts lit candles in orbit, where everything is falling, all the time.",
+     "speed": 0.98,
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "parts": [
+    {
+     "text": "And up there, rule two broke. Why is a candle yellow?",
+     "speed": 0.96,
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "id": "soot",
+   "parts": [
+    {
+     "text": "The yellow is soot: tiny specks of carbon, so hot that they glow.",
+     "speed": 0.98,
+     "pause": 0.25
+    },
+    {
+     "text": "On Earth, the rising wind sweeps them up through the flame, and lights the whole tip.",
+     "speed": 1.0,
+     "pause": 0.45
+    }
+   ]
+  },
+  {
+   "id": "blue",
+   "parts": [
+    {
+     "text": "In orbit, the candles started out yellow too.",
+     "speed": 1.0,
+     "pause": 0.2
+    },
+    {
+     "text": "But within about ten seconds, the yellow faded.",
+     "speed": 0.96,
+     "pause": 0.25
+    },
+    {
+     "text": "What was left was dim, and blue, and only as wide as a fingertip.",
+     "speed": 0.94,
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "box",
+   "parts": [
+    {
+     "text": "On the Space Shuttle, most of them died in about a minute.",
+     "speed": 1.0,
+     "pause": 0.2
+    },
+    {
+     "text": "They sat inside a box, and oxygen couldn't drift in fast enough.",
+     "speed": 0.98,
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "id": "mir",
+   "parts": [
+    {
+     "text": "On the Mir station, inside an open wire cage, a candle could burn for forty-five minutes.",
+     "speed": 0.98,
+     "pause": 0.45
+    }
+   ]
+  },
+  {
+   "id": "hungry",
+   "parts": [
+    {
+     "text": "So a flame in space is small, quiet, and always short of air.",
+     "speed": 0.96,
+     "pause": 0.3
+    },
+    {
+     "text": "That sounds safe.",
+     "speed": 0.96,
+     "pause": 0.3
+    },
+    {
+     "text": "It isn't.",
+     "speed": 0.88,
+     "pause": 0.65
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "parts": [
+    {
+     "text": "So what happens when a fire starts for real?",
+     "speed": 0.96,
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "id": "canister",
+   "parts": [
+    {
+     "text": "In nineteen ninety-seven, a canister on Mir caught fire.",
+     "speed": 1.0,
+     "pause": 0.2
+    },
+    {
+     "text": "Its job was to make oxygen, so this flame was never short of air.",
+     "speed": 0.98,
+     "pause": 0.25
+    },
+    {
+     "text": "It shot out about three feet, with six people on board.",
+     "speed": 0.96,
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "smoke",
+   "parts": [
+    {
+     "text": "And in orbit, smoke doesn't climb to the ceiling.",
+     "speed": 1.0,
+     "pause": 0.2
+    },
+    {
+     "text": "It goes wherever the fans push it.",
+     "speed": 0.97,
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "id": "fans",
+   "parts": [
+    {
+     "text": "A space station needs those fans, to keep its air moving.",
+     "speed": 1.0,
+     "pause": 0.25
+    },
+    {
+     "text": "But to a starving flame, a gentle breeze is food.",
+     "speed": 0.94,
+     "pause": 0.45
+    }
+   ]
+  },
+  {
+   "id": "blow",
+   "parts": [
+    {
+     "text": "So here's rule three, turned upside down.",
+     "speed": 0.97,
+     "pause": 0.2
+    },
+    {
+     "text": "On Earth, a puff of air kills a candle.",
+     "speed": 1.0,
+     "pause": 0.25
+    },
+    {
+     "text": "In orbit, a light breeze keeps the flame alive.",
+     "speed": 0.98,
+     "pause": 0.25
+    },
+    {
+     "text": "And when scientists shut the air off completely, it went out.",
+     "speed": 0.94,
+     "pause": 0.45
+    }
+   ]
+  },
+  {
+   "id": "first",
+   "parts": [
+    {
+     "text": "That's why, in a station fire, the first step isn't the extinguisher.",
+     "speed": 1.0,
+     "pause": 0.2
+    },
+    {
+     "text": "It's cutting the airflow.",
+     "speed": 0.92,
+     "pause": 0.65
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "parts": [
+    {
+     "text": "So which world is the best at burning?",
+     "speed": 0.95,
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "id": "between",
+   "parts": [
+    {
+     "text": "Earth's wind can be too strong. Hot gas rushes up so fast that a weak flame gets torn off its fuel.",
+     "speed": 1.0,
+     "pause": 0.3
+    },
+    {
+     "text": "In orbit, there's no rising wind at all.",
+     "speed": 0.98,
+     "pause": 0.25
+    },
+    {
+     "text": "And the Moon sits right in between.",
+     "speed": 0.94,
+     "pause": 0.45
+    }
+   ]
+  },
+  {
+   "id": "moon",
+   "parts": [
+    {
+     "text": "With a sixth of Earth's gravity, hot gas still rises, but slowly.",
+     "speed": 1.0,
+     "pause": 0.2
+    },
+    {
+     "text": "Enough to feed the flame. Not enough to blow it away.",
+     "speed": 0.96,
+     "pause": 0.3
+    },
+    {
+     "text": "So some things that won't burn on Earth might burn on the Moon.",
+     "speed": 0.95,
+     "pause": 0.45
+    }
+   ]
+  },
+  {
+   "id": "samples",
+   "parts": [
+    {
+     "text": "NASA has built an experiment to find out:",
+     "speed": 1.0,
+     "pause": 0.15
+    },
+    {
+     "text": "four small samples, to be set on fire in a sealed chamber, on the Moon.",
+     "speed": 0.97,
+     "pause": 0.65
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "parts": [
+    {
+     "text": "One rule left.",
+     "speed": 0.95,
+     "pause": 0.25
+    },
+    {
+     "text": "No flame, no fire.",
+     "speed": 0.9,
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "id": "drop",
+   "parts": [
+    {
+     "text": "On the International Space Station, scientists burned floating drops of fuel, one at a time.",
+     "speed": 1.0,
+     "pause": 0.25
+    },
+    {
+     "text": "The flame glowed. Then it faded out.",
+     "speed": 0.95,
+     "pause": 0.3
+    },
+    {
+     "text": "It looked like the end.",
+     "speed": 0.94,
+     "pause": 0.45
+    }
+   ]
+  },
+  {
+   "id": "shrink",
+   "parts": [
+    {
+     "text": "But the drop kept shrinking.",
+     "speed": 0.94,
+     "pause": 0.25
+    },
+    {
+     "text": "The sensors said it was still burning, with a flame no eye could see.",
+     "speed": 0.95,
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "cool",
+   "parts": [
+    {
+     "text": "It's called a cool flame.",
+     "speed": 0.96,
+     "pause": 0.2
+    },
+    {
+     "text": "Cool, for a fire. Around five hundred degrees Celsius,",
+     "speed": 0.97,
+     "pause": 0.15
+    },
+    {
+     "text": "when a gas stove can reach about seventeen hundred.",
+     "speed": 0.97,
+     "pause": 0.45
+    }
+   ]
+  },
+  {
+   "id": "flicker",
+   "parts": [
+    {
+     "text": "On Earth, cool flames flicker out fast,",
+     "speed": 1.0,
+     "pause": 0.15
+    },
+    {
+     "text": "because the rising gas leaves before the chemistry has time to settle in.",
+     "speed": 0.98,
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "id": "diesel",
+   "parts": [
+    {
+     "text": "But you may have ridden right behind one.",
+     "speed": 1.0,
+     "pause": 0.2
+    },
+    {
+     "text": "In a diesel engine, a cool flame can light first, and trigger the hot one.",
+     "speed": 0.97,
+     "pause": 0.25
+    },
+    {
+     "text": "Understand it, and engines could burn cleaner.",
+     "speed": 0.97,
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "id": "climax",
+   "parts": [
+    {
+     "text": "So, fire points up, because hot gas rises.",
+     "speed": 0.98,
+     "pause": 0.25
+    },
+    {
+     "text": "It's yellow, because soot glows.",
+     "speed": 0.98,
+     "pause": 0.25
+    },
+    {
+     "text": "A puff can kill it, because here, it already has all the air it needs.",
+     "speed": 0.98,
+     "pause": 0.3
+    },
+    {
+     "text": "Those were never the rules of fire.",
+     "speed": 0.92,
+     "pause": 0.3
+    },
+    {
+     "text": "They were the rules of Earth.",
+     "speed": 0.88,
+     "pause": 0.7
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "parts": [
+    {
+     "text": "The flame went out.",
+     "speed": 0.9,
+     "pause": 0.3
+    },
+    {
+     "text": "The fire didn't.",
+     "speed": 0.85,
+     "pause": 0.8
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "parts": [
+    {
+     "text": "For the thirty-second version of more ideas like this, follow Why It Happens.",
+     "speed": 1.0,
+     "pause": 0
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "RULE 1. On Earth warm air rises and cooler air rushes in below, giving the flame its teardrop shape; heat melts the wax, the liquid wax is drawn up the wick and vaporised, and the vapour burns; yellow comes from glowing soot: National Candle Association, 'The Science Behind the Flame' https://www.candles.org/candle-science",
+  "In microgravity, where convective flows are absent, the candle flame is spherical, soot-free and blue; on Earth buoyant convection makes it teardrop shaped and carries soot to the tip, making it yellow: NASA, 'Candle Flame: 1g vs Microgravity' https://www.nasa.gov/image-article/candle-flame-1g-vs-microgravity/",
+  "Drop shaft: extends 510 ft (155 m) below ground, free fall 432 ft (132 m), near-weightlessness for 5.18 s, enters the decelerator at about 113 mph (50.5 m/s = 182 km/h), at NASA Glenn in Cleveland, Ohio: NASA, 'Zero Gravity Research Facility' https://www.nasa.gov/glenn/research/zero-gravity-research-facility/",
+  "RULE 2. Shuttle candles: yellow disappeared after 8-10 s, then blue, hemispherical, about 1.5 cm across; extinction typically at 40-60 s; box slowed oxygen. Mir candles (open wire-mesh holder) burned for as long as 45 minutes (and their yellow often lasted minutes, because Mir had more oxygen; the narration's 'within about ten seconds' is the Shuttle result): Dietrich, Ross, Shu, T'ien, 'Candle Flames in Non-Buoyant Atmospheres', NASA https://ntrs.nasa.gov/api/citations/20000005087/downloads/20000005087.pdf",
+  "Mir fire, February 1997: a solid-fuel oxygen generator caught fire, about a three-foot flame, six people aboard: NASA History, '25 Years Ago: Fire Aboard Space Station Mir' https://www.nasa.gov/feature/25-years-ago-fire-aboard-space-station-mir",
+  "In weightlessness there is no buoyant flow, so smoke follows the air motion of the ventilation system; the ISS procedure starts by cutting airflow, then power, then extinguishers: ESA, 'No fire in the sky' https://esa.int/Enabling_Support/Space_Engineering_Technology/No_fire_in_the_sky_preventing_an_astronaut_s_worst_nightmare",
+  "RULE 3. 'ventilation flow strongly enhances flames'; some materials burn at lower oxygen than in normal gravity: NASA, 'Combustion in Reduced Gravity' ISS Researcher's Guide NP-2015-10-034-JSC https://www.nasa.gov/sites/default/files/atoms/files/np-2015-10-034-jsc_combustion_in_reduced_gravity-iss-mini-book-011116-508.pdf",
+  "Flame on an acrylic sample on the ISS 'goes out only in the last two frames when the air flow is completely shut off': Olson et al., BASS results, NASA https://ntrs.nasa.gov/api/citations/20140011099/downloads/20140011099.pdf",
+  "MOON. Some materials that are marginally non-flammable on Earth may burn in lunar gravity: buoyant flow still supplies oxygen but more slowly, so the flame is not blown off; FM2 will burn four solid samples in a pressurised chamber with its own air supply: FM2 abstract, LPSC 2026 https://www.hou.usra.edu/meetings/lpsc2026/pdf/1799.pdf ; NASA, 'Flammability of Materials on the Moon (FM2)' https://www.nasa.gov/flammability-of-materials-on-the-moon-fm2/ . Flight status could not be confirmed on 2026-12-20, so the narration only says the experiment has been built.",
+  "RULE 4. FLEX on the ISS: heptane droplets' visible flames went out, sensors showed the fuel was still burning as cool flames invisible to the naked eye; on Earth buoyancy limits the time gases stay in the hot zone, so the chemistry has no time to support them: UC San Diego https://today.ucsd.edu/story/researchers_discover_cool_burning_flames_in_space_that_could_lead_to_better ; Nayagam et al., 'Cool-flame Extinction During N-Alkane Droplet Combustion in Microgravity' https://ntrs.nasa.gov/citations/20140006750 ; after visible extinction 'the droplet continued to vaporize at the same rate' (NP-2015-10-034-JSC, above)",
+  "Typical cool flame about 900 F / 800 K (about 527 C); a natural-gas stove burner at high heat about 3100 F / 2000 K (about 1727 C); cool flames give a near-invisible blue glow: University of Maryland https://eng.umd.edu/news/story/unusual-cool-flames-discovered-aboard-international-space-station",
+  "In diesel fuel ignition the cool flame 'triggers the hot ignition'; understanding it could help design cleaner, more efficient engines: Sandia National Laboratories https://www.sandia.gov/labnews/2017/09/29/cool-flames-for-better-engines/"
+ ],
+ "thumb": {
+  "at": 231.2,
+  "text": [
+   "FLAME OUT",
+   "STILL ON FIRE"
+  ],
+  "accent": "#b48cff"
+ },
+ "description": "Why It Happens · long version\nOn the International Space Station, a flame went out and the fuel kept burning. This video follows the four rules of fire we all grow up with (it points up, it glows yellow, a puff kills it, and no flame means no fire) and shows how each one breaks when you take weight away. On the way: NASA's 155-meter drop shaft, candles lit in orbit, the 1997 fire on the Mir station, and why some things might burn more easily on the Moon. Simplified animation, not to scale; the cool flame is shown in false colour because it is nearly invisible.\n\n0:00 Intro\n0:18 Why fire points up\n0:58 Dropping a flame down a shaft\n1:31 Why candles are yellow\n2:13 A real fire in orbit\n2:56 Would fire burn better on the Moon?\n3:28 The fire nobody could see\n4:12 The rules of Earth\n\nSources:\nNASA, Candle Flame: 1g vs Microgravity: https://www.nasa.gov/image-article/candle-flame-1g-vs-microgravity/\nNational Candle Association, The Science Behind the Flame: https://www.candles.org/candle-science\nNASA, Zero Gravity Research Facility: https://www.nasa.gov/glenn/research/zero-gravity-research-facility/\nDietrich et al., Candle Flames in Non-Buoyant Atmospheres: https://ntrs.nasa.gov/citations/20000005087\nNASA History, Fire Aboard Space Station Mir: https://www.nasa.gov/feature/25-years-ago-fire-aboard-space-station-mir\nESA, No fire in the sky: https://esa.int/Enabling_Support/Space_Engineering_Technology/No_fire_in_the_sky_preventing_an_astronaut_s_worst_nightmare\nNASA, BASS flame experiments on the ISS: https://ntrs.nasa.gov/citations/20140011099\nNASA, Flammability of Materials on the Moon: https://www.nasa.gov/flammability-of-materials-on-the-moon-fm2/\nUC San Diego, Cool-burning flames in space: https://today.ucsd.edu/story/researchers_discover_cool_burning_flames_in_space_that_could_lead_to_better\nUniversity of Maryland, Cool flames aboard the ISS: https://eng.umd.edu/news/story/unusual-cool-flames-discovered-aboard-international-space-station\nSandia National Laboratories, Cool flames for better engines: https://www.sandia.gov/labnews/2017/09/29/cool-flames-for-better-engines/\n\nWhich of the four rules of fire surprised you most when it broke?\n\n#science #space #fire",
+ "tags": [
+  "fire in space",
+  "flame in zero gravity",
+  "candle in microgravity",
+  "cool flames",
+  "international space station",
+  "why does fire point up",
+  "combustion",
+  "science explained"
+ ]
+}
