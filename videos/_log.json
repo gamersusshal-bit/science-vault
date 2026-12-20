@@ -1745,15 +1745,17 @@
    "title": "Fire in Space: Why This Flame Went Out but Kept Burning",
    "duration_s": 275.2,
    "category_id": 28,
-   "status": "pending_upload",
-   "publish_at": null,
-   "postId": null,
+   "status": "scheduled",
+   "publish_at": "2026-12-20T18:00:00+05:30",
+   "postId": "dLATa1BD8OA",
    "revision": null,
-   "url": null,
+   "url": "https://www.youtube.com/watch?v=dLATa1BD8OA",
    "hero_visual": "16:9 strip of eight worlds: a floating fuel drop whose orange flame goes out, four rule cards that crack (RULES BROKEN 0/4 meter); a candle making its own wind, then a round flame with weight off; a 155 m drop shaft with a zoomed box, then orbit; soot vs a 1.5 cm blue flame, Shuttle box vs Mir cage; a station cabin with an oxygen-canister jet, fans and breeze; Earth/Moon/orbit panels and a sealed lunar chamber; the violet false-colour cool flame with a drop-size graph, thermometers and a diesel cylinder; the rules circling Earth, then the drop again",
    "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders-long/candle-ball-long.mp4",
    "thumbnail_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/main/thumbs/candle-ball-long.jpg",
-   "note": "check PASS 275.2 s, -14.1 LUFS, 1920x1080. The second render passed the automatic gate but had about 110 single corrupted frames (repeated tiles) from google-chrome 158 with --concurrency=2; the gate does not detect this. Re-rendered with CHROME=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell: frame-by-frame scan clean. vidIQ posting tools not exposed in this run, so upload goes through Composio (PLAYBOOK 5b) after the 13:30 India quota reset, scheduled for 18:00 India time."
+   "note": "check PASS 275.2 s, -14.1 LUFS, 1920x1080. The second render passed the automatic gate but had about 110 single corrupted frames (repeated tiles) from google-chrome 158 with --concurrency=2; the gate does not detect this. Re-rendered with CHROME=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell: frame-by-frame scan clean. vidIQ posting tools not exposed in this run, so upload goes through Composio (PLAYBOOK 5b) after the 13:30 India quota reset, scheduled for 18:00 India time. Uploaded PRIVATE at 2026-12-20T08:12Z; YouTube echoed publishAt 2026-12-20T12:30:00Z. revision is null because Composio uploads have none.",
+   "upload_via": "composio",
+   "thumbnail": "accepted 2026-12-20T08:12Z"
   }
  ]
 }
