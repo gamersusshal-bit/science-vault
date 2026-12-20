@@ -1,0 +1,200 @@
+{
+ "slug": "cable-snap",
+ "title": "This Cable Just Snapped. Why Are You Still Online? | How It Works #30",
+ "voice": "af_heart",
+ "series": "How It Works",
+ "series_no": 30,
+ "format": "short",
+ "field": "tech: internet and phones",
+ "simplified": "SIMPLIFIED: the map is invented, cables and video pieces are enlarged, and the breaks are examples. Big video services also keep copies close to viewers.",
+ "beats": {
+  "drop": {
+   "line": "hook",
+   "word": "snapped"
+  },
+  "hit": {
+   "line": "tonga",
+   "word": "volcano"
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "parts": [
+    {
+     "text": "This internet cable just snapped.",
+     "speed": 1.0,
+     "pause": 0.12
+    },
+    {
+     "text": "Why are you still watching?",
+     "speed": 0.94,
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "way",
+   "parts": [
+    {
+     "text": "Now this video needs another way to reach you.",
+     "speed": 0.98,
+     "pause": 0.35
+    }
+   ]
+  },
+  {
+   "id": "route",
+   "parts": [
+    {
+     "text": "Every piece carries your address,",
+     "speed": 0.97,
+     "pause": 0.1
+    },
+    {
+     "text": "so routers send it down another cable.",
+     "speed": 0.97,
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "id": "tonga",
+   "parts": [
+    {
+     "text": "But Tonga had just one.",
+     "speed": 0.92,
+     "pause": 0.28
+    },
+    {
+     "text": "A volcano broke it,",
+     "speed": 0.94,
+     "pause": 0.15
+    },
+    {
+     "text": "and fixing it took five weeks.",
+     "speed": 0.95,
+     "pause": 0.35
+    }
+   ]
+  },
+  {
+   "id": "repair",
+   "parts": [
+    {
+     "text": "A ship must hook the end,",
+     "speed": 0.98,
+     "pause": 0.1
+    },
+    {
+     "text": "haul it up, and splice the glass.",
+     "speed": 0.97,
+     "pause": 0.35
+    }
+   ]
+  },
+  {
+   "id": "weekly",
+   "parts": [
+    {
+     "text": "Somewhere, that happens three times a week.",
+     "speed": 0.96,
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "parts": [
+    {
+     "text": "Your video just takes a detour.",
+     "speed": 0.88,
+     "pause": 0
+    }
+   ]
+  }
+ ],
+ "hook_candidates": [
+  {
+   "text": "This internet cable just snapped. Why are you still watching?",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 2,
+    "about_this": 2,
+    "concrete_start": 2,
+    "true_as_worded": 2
+   },
+   "total": 12,
+   "note": "10 words; an anchor tears the cable on 'snapped'"
+  },
+  {
+   "text": "An anchor just cut the internet. Nobody noticed.",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 1,
+    "about_this": 1,
+    "concrete_start": 2,
+    "true_as_worded": 0
+   },
+   "total": 8,
+   "note": "false: it cuts one cable"
+  },
+  {
+   "text": "You're watching this through a cable on the seabed.",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 1,
+    "question_open": 0,
+    "about_this": 2,
+    "concrete_start": 1,
+    "true_as_worded": 1
+   },
+   "total": 7,
+   "note": "no question; not true for every viewer"
+  },
+  {
+   "text": "Watch this anchor. It's about to break your internet.",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 1,
+    "about_this": 2,
+    "concrete_start": 2,
+    "true_as_worded": 0
+   },
+   "total": 9,
+   "note": "dare format; overclaims"
+  },
+  {
+   "text": "Three undersea cables break every week. Why don't you notice?",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 1,
+    "question_open": 2,
+    "about_this": 1,
+    "concrete_start": 1,
+    "true_as_worded": 2
+   },
+   "total": 9,
+   "note": "number first, less to see"
+  }
+ ],
+ "sources": [
+  "150-200 cable faults a year worldwide; 70-80% from accidental human activity such as fishing and anchors; traffic can be rerouted over diverse routes: International Cable Protection Committee https://www.iscpc.org/news/media-enquiries/",
+  "More than 170 cable repairs reported in 2025, i.e. just over three a week; cables carry about 99% of the world's internet traffic: ITU https://www.itu.int/en/mediacentre/backgrounders/pages/submarine-cable-resilience.aspx",
+  "Networks spread capacity over several cables, so traffic moves to the others when one breaks; a ship hooks the cable and raises it: TeleGeography https://resources.telegeography.com/youve-read-a-lot-on-cable-breaks-lately.-have-you-read-about-the-repairs",
+  "Routers decide the next hop for each packet and can use a roundabout path when a line fails: Stanford CS https://cs.stanford.edu/people/eroberts/courses/soco/projects/internet/routing.html ; each IP packet header carries a destination address that routers read: University of Maryland CMSC417 https://www.cs.umd.edu/class/spring2012/cmsc417/Slides/Set6.pdf",
+  "Tonga's only international cable (to Fiji) failed after the January 2022 eruption and tsunami: APNIC https://blog.apnic.net/2022/03/01/when-volcanoes-go-bang-submarine-cables-do-what/ ; restored more than five weeks later: NPR https://www.npr.org/2022/02/22/1082483555/tongas-internet-restored-5-weeks-after-big-eruption",
+  "Grapnel hook brings the ends up and a jointer splices the glass fibres: Slate https://slate.com/news-and-politics/2007/01/how-do-you-fix-an-undersea-cable.html"
+ ],
+ "thumb": {
+  "at": 3.34,
+  "text": [
+   "IT SNAPPED.",
+   "STILL ONLINE"
+  ],
+  "accent": "#ff9d3c"
+ }
+}

@@ -2,7 +2,7 @@ import React from "react";
 import { AbsoluteFill } from "remotion";
 import { FONT, useFonts } from "./useFonts";
 
-export type ThumbSpec = { at: number; text: string[]; accent: string };
+export type ThumbSpec = { at: number; text: string[]; accent: string; /** move the scene down by this many px, when the hero sits high */ shiftY?: number };
 
 /**
  * Thumbnail for a Short: one frame of the scene (scripts/thumb.sh picks it with --frame) with the scene's own title and
@@ -27,7 +27,9 @@ export const Thumbnail: React.FC<{ scene: React.FC; spec: ThumbSpec }> = ({ scen
   };
   return (
     <AbsoluteFill style={{ backgroundColor: "#000" }}>
-      <Scene />
+      <AbsoluteFill style={{ transform: `translateY(${spec.shiftY ?? 0}px)` }}>
+        <Scene />
+      </AbsoluteFill>
       <AbsoluteFill
         style={{
           background:

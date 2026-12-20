@@ -1,0 +1,205 @@
+{
+ "slug": "flamingo-leg",
+ "title": "Asleep on One Leg. Why Doesn't It Fall? | Why It Happens #27",
+ "voice": "af_heart",
+ "series": "Why It Happens",
+ "series_no": 27,
+ "format": "short",
+ "field": "science: biology",
+ "simplified": "SIMPLIFIED: bones and joints drawn large and flat; the cadaver test used clamps on the lower leg; the ten-second clock runs faster than real time.",
+ "beats": {
+  "drop": {
+   "line": "hook",
+   "word": "asleep"
+  },
+  "hit": {
+   "line": "two",
+   "word": "folded"
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "parts": [
+    {
+     "text": "This flamingo's asleep on one leg.",
+     "speed": 1.0,
+     "pause": 0.12
+    },
+    {
+     "text": "Why doesn't it fall?",
+     "speed": 0.92,
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "human",
+   "parts": [
+    {
+     "text": "With your eyes shut, you'd last about ten seconds.",
+     "speed": 0.98,
+     "pause": 0.35
+    }
+   ]
+  },
+  {
+   "id": "ankle",
+   "parts": [
+    {
+     "text": "That backward knee is its ankle.",
+     "speed": 0.96,
+     "pause": 0.2
+    },
+    {
+     "text": "The real knee hides in the feathers.",
+     "speed": 0.95,
+     "pause": 0.32
+    }
+   ]
+  },
+  {
+   "id": "weight",
+   "parts": [
+    {
+     "text": "The body's weight sits in front of it,",
+     "speed": 0.98,
+     "pause": 0.1
+    },
+    {
+     "text": "and that holds the leg steady.",
+     "speed": 0.94,
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "id": "dead",
+   "parts": [
+    {
+     "text": "So scientists tried a dead flamingo.",
+     "speed": 0.93,
+     "pause": 0.28
+    },
+    {
+     "text": "No working muscles.",
+     "speed": 0.95,
+     "pause": 0.2
+    },
+    {
+     "text": "It still held.",
+     "speed": 0.9,
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "id": "two",
+   "parts": [
+    {
+     "text": "Set the leg for two-legged standing,",
+     "speed": 0.97,
+     "pause": 0.22
+    },
+    {
+     "text": "and it folded.",
+     "speed": 0.9,
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "parts": [
+    {
+     "text": "Its own weight is holding it up.",
+     "speed": 0.88,
+     "pause": 0
+    }
+   ]
+  }
+ ],
+ "hook_candidates": [
+  {
+   "text": "This flamingo's asleep on one leg. Why doesn't it fall?",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 2,
+    "about_this": 2,
+    "concrete_start": 2,
+    "true_as_worded": 2
+   },
+   "total": 12,
+   "note": "10 words; a gust tips the sleeping bird in the first second and it rights itself"
+  },
+  {
+   "text": "A dead flamingo can stand on one leg. A live you can't.",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 1,
+    "question_open": 1,
+    "about_this": 1,
+    "concrete_start": 2,
+    "true_as_worded": 0
+   },
+   "total": 7,
+   "note": "gives the twist away; false for most people"
+  },
+  {
+   "text": "Stand on one leg. Now shut your eyes.",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 1,
+    "about_this": 2,
+    "concrete_start": 2,
+    "true_as_worded": 2
+   },
+   "total": 11,
+   "note": "instruction; safety worry and no question"
+  },
+  {
+   "text": "One leg or two: which is harder for a flamingo?",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 1,
+    "question_open": 2,
+    "about_this": 1,
+    "concrete_start": 1,
+    "true_as_worded": 2
+   },
+   "total": 9,
+   "note": "prediction format; abstract opening"
+  },
+  {
+   "text": "Flamingos' knees bend backwards. Except that's not a knee.",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 1,
+    "question_open": 1,
+    "about_this": 2,
+    "concrete_start": 2,
+    "true_as_worded": 1
+   },
+   "total": 9,
+   "note": "states the answer"
+  }
+ ],
+ "sources": [
+  "Cadaver flamingos (two Caribbean flamingos, clamped at the lower leg) held a one-legged posture with no muscle activity while tilted front to back; with the leg vertical, approximating two-legged stance, the joints became unstable and could not support the body: Chang & Ting 2017, Biology Letters 13:20160948 https://pmc.ncbi.nlm.nih.gov/articles/PMC5454233",
+  "Centre of mass in front of the knee gives gravitational knee-extensor and hip-flexor moments opposed by the joints' limits: same paper. The authors did not measure muscle activity in living birds, so this is their proposed mechanism for live flamingos.",
+  "Living juvenile Chilean flamingos with eyes closed swayed less than when active (3.2 vs 5.1 mm): same paper.",
+  "The visible mid-leg joint is the ankle; knee and hip are hidden: Georgia Tech https://www.news.gatech.edu/2017/05/24/tech-study-stands-flamingos-unique-pose and NPR https://www.npr.org/sections/thetwo-way/2017/05/25/530046238/scientists-pinpoint-how-a-flamingo-balances-on-one-leg",
+  "Ten seconds: mean of three one-leg stands with eyes closed is 9.4 s at ages 18-39 and 7.3 s at 40-49, less when older: Springer et al. 2007, J Geriatr Phys Ther https://geriatrictoolkit.missouri.edu/balance/Normative_Values_for_the_Unipedal_Stance_Test_Springer-JGPT.pdf"
+ ],
+ "thumb": {
+  "at": 3.4,
+  "text": [
+   "ASLEEP ON",
+   "ONE LEG?"
+  ],
+  "accent": "#7ff5e4",
+  "shiftY": 260
+ }
+}

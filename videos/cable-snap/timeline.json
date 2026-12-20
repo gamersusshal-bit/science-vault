@@ -1,0 +1,427 @@
+{
+ "slug": "cable-snap",
+ "fps": 30,
+ "duration": 25.468,
+ "beats": {
+  "drop": 1.377,
+  "hit": 12.376
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "This internet cable just snapped. Why are you still watching?",
+   "start": 0.2,
+   "end": 3.33,
+   "words": [
+    {
+     "text": "This",
+     "start": 0.2,
+     "end": 0.437
+    },
+    {
+     "text": "internet",
+     "start": 0.437,
+     "end": 0.857
+    },
+    {
+     "text": "cable",
+     "start": 0.857,
+     "end": 1.14
+    },
+    {
+     "text": "just",
+     "start": 1.14,
+     "end": 1.377
+    },
+    {
+     "text": "snapped.",
+     "start": 1.377,
+     "end": 1.888
+    },
+    {
+     "text": "Why",
+     "start": 2.008,
+     "end": 2.187
+    },
+    {
+     "text": "are",
+     "start": 2.187,
+     "end": 2.366
+    },
+    {
+     "text": "you",
+     "start": 2.366,
+     "end": 2.545
+    },
+    {
+     "text": "still",
+     "start": 2.545,
+     "end": 2.81
+    },
+    {
+     "text": "watching?",
+     "start": 2.81,
+     "end": 3.33
+    }
+   ]
+  },
+  {
+   "id": "way",
+   "text": "Now this video needs another way to reach you.",
+   "start": 3.63,
+   "end": 6.126,
+   "words": [
+    {
+     "text": "Now",
+     "start": 3.63,
+     "end": 3.836
+    },
+    {
+     "text": "this",
+     "start": 3.836,
+     "end": 4.092
+    },
+    {
+     "text": "video",
+     "start": 4.092,
+     "end": 4.396
+    },
+    {
+     "text": "needs",
+     "start": 4.396,
+     "end": 4.701
+    },
+    {
+     "text": "another",
+     "start": 4.701,
+     "end": 5.104
+    },
+    {
+     "text": "way",
+     "start": 5.104,
+     "end": 5.31
+    },
+    {
+     "text": "to",
+     "start": 5.31,
+     "end": 5.468
+    },
+    {
+     "text": "reach",
+     "start": 5.468,
+     "end": 5.772
+    },
+    {
+     "text": "you.",
+     "start": 5.772,
+     "end": 6.126
+    }
+   ]
+  },
+  {
+   "id": "route",
+   "text": "Every piece carries your address, so routers send it down another cable.",
+   "start": 6.476,
+   "end": 10.184,
+   "words": [
+    {
+     "text": "Every",
+     "start": 6.476,
+     "end": 6.74
+    },
+    {
+     "text": "piece",
+     "start": 6.74,
+     "end": 7.004
+    },
+    {
+     "text": "carries",
+     "start": 7.004,
+     "end": 7.353
+    },
+    {
+     "text": "your",
+     "start": 7.353,
+     "end": 7.574
+    },
+    {
+     "text": "address,",
+     "start": 7.574,
+     "end": 8.051
+    },
+    {
+     "text": "so",
+     "start": 8.151,
+     "end": 8.304
+    },
+    {
+     "text": "routers",
+     "start": 8.304,
+     "end": 8.698
+    },
+    {
+     "text": "send",
+     "start": 8.698,
+     "end": 8.947
+    },
+    {
+     "text": "it",
+     "start": 8.947,
+     "end": 9.1
+    },
+    {
+     "text": "down",
+     "start": 9.1,
+     "end": 9.35
+    },
+    {
+     "text": "another",
+     "start": 9.35,
+     "end": 9.743
+    },
+    {
+     "text": "cable.",
+     "start": 9.743,
+     "end": 10.184
+    }
+   ]
+  },
+  {
+   "id": "tonga",
+   "text": "But Tonga had just one. A volcano broke it, and fixing it took five weeks.",
+   "start": 10.584,
+   "end": 15.389,
+   "words": [
+    {
+     "text": "But",
+     "start": 10.584,
+     "end": 10.8
+    },
+    {
+     "text": "Tonga",
+     "start": 10.8,
+     "end": 11.118
+    },
+    {
+     "text": "had",
+     "start": 11.118,
+     "end": 11.334
+    },
+    {
+     "text": "just",
+     "start": 11.334,
+     "end": 11.6
+    },
+    {
+     "text": "one.",
+     "start": 11.6,
+     "end": 11.97
+    },
+    {
+     "text": "A",
+     "start": 12.25,
+     "end": 12.376
+    },
+    {
+     "text": "volcano",
+     "start": 12.376,
+     "end": 12.847
+    },
+    {
+     "text": "broke",
+     "start": 12.847,
+     "end": 13.203
+    },
+    {
+     "text": "it,",
+     "start": 13.203,
+     "end": 13.559
+    },
+    {
+     "text": "and",
+     "start": 13.709,
+     "end": 13.915
+    },
+    {
+     "text": "fixing",
+     "start": 13.915,
+     "end": 14.269
+    },
+    {
+     "text": "it",
+     "start": 14.269,
+     "end": 14.426
+    },
+    {
+     "text": "took",
+     "start": 14.426,
+     "end": 14.682
+    },
+    {
+     "text": "five",
+     "start": 14.682,
+     "end": 14.937
+    },
+    {
+     "text": "weeks.",
+     "start": 14.937,
+     "end": 15.389
+    }
+   ]
+  },
+  {
+   "id": "repair",
+   "text": "A ship must hook the end, haul it up, and splice the glass.",
+   "start": 15.739,
+   "end": 19.007,
+   "words": [
+    {
+     "text": "A",
+     "start": 15.739,
+     "end": 15.84
+    },
+    {
+     "text": "ship",
+     "start": 15.84,
+     "end": 16.078
+    },
+    {
+     "text": "must",
+     "start": 16.078,
+     "end": 16.316
+    },
+    {
+     "text": "hook",
+     "start": 16.316,
+     "end": 16.554
+    },
+    {
+     "text": "the",
+     "start": 16.554,
+     "end": 16.746
+    },
+    {
+     "text": "end,",
+     "start": 16.746,
+     "end": 17.076
+    },
+    {
+     "text": "haul",
+     "start": 17.176,
+     "end": 17.418
+    },
+    {
+     "text": "it",
+     "start": 17.418,
+     "end": 17.566
+    },
+    {
+     "text": "up,",
+     "start": 17.566,
+     "end": 17.854
+    },
+    {
+     "text": "and",
+     "start": 17.854,
+     "end": 18.05
+    },
+    {
+     "text": "splice",
+     "start": 18.05,
+     "end": 18.384
+    },
+    {
+     "text": "the",
+     "start": 18.384,
+     "end": 18.579
+    },
+    {
+     "text": "glass.",
+     "start": 18.579,
+     "end": 19.007
+    }
+   ]
+  },
+  {
+   "id": "weekly",
+   "text": "Somewhere, that happens three times a week.",
+   "start": 19.357,
+   "end": 21.487,
+   "words": [
+    {
+     "text": "Somewhere,",
+     "start": 19.357,
+     "end": 19.926
+    },
+    {
+     "text": "that",
+     "start": 19.926,
+     "end": 20.15
+    },
+    {
+     "text": "happens",
+     "start": 20.15,
+     "end": 20.504
+    },
+    {
+     "text": "three",
+     "start": 20.504,
+     "end": 20.771
+    },
+    {
+     "text": "times",
+     "start": 20.771,
+     "end": 21.039
+    },
+    {
+     "text": "a",
+     "start": 21.039,
+     "end": 21.134
+    },
+    {
+     "text": "week.",
+     "start": 21.134,
+     "end": 21.487
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "Your video just takes a detour.",
+   "start": 21.887,
+   "end": 23.668,
+   "words": [
+    {
+     "text": "Your",
+     "start": 21.887,
+     "end": 22.15
+    },
+    {
+     "text": "video",
+     "start": 22.15,
+     "end": 22.464
+    },
+    {
+     "text": "just",
+     "start": 22.464,
+     "end": 22.727
+    },
+    {
+     "text": "takes",
+     "start": 22.727,
+     "end": 23.041
+    },
+    {
+     "text": "a",
+     "start": 23.041,
+     "end": 23.152
+    },
+    {
+     "text": "detour.",
+     "start": 23.152,
+     "end": 23.668
+    }
+   ]
+  }
+ ]
+}

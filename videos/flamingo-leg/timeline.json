@@ -1,0 +1,437 @@
+{
+ "slug": "flamingo-leg",
+ "fps": 30,
+ "duration": 26.292,
+ "beats": {
+  "drop": 1.03,
+  "hit": 21.712
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "This flamingo's asleep on one leg. Why doesn't it fall?",
+   "start": 0.2,
+   "end": 3.37,
+   "words": [
+    {
+     "text": "This",
+     "start": 0.2,
+     "end": 0.463
+    },
+    {
+     "text": "flamingo's",
+     "start": 0.463,
+     "end": 1.03
+    },
+    {
+     "text": "asleep",
+     "start": 1.03,
+     "end": 1.395
+    },
+    {
+     "text": "on",
+     "start": 1.395,
+     "end": 1.557
+    },
+    {
+     "text": "one",
+     "start": 1.557,
+     "end": 1.77
+    },
+    {
+     "text": "leg.",
+     "start": 1.77,
+     "end": 2.134
+    },
+    {
+     "text": "Why",
+     "start": 2.254,
+     "end": 2.451
+    },
+    {
+     "text": "doesn't",
+     "start": 2.451,
+     "end": 2.835
+    },
+    {
+     "text": "it",
+     "start": 2.835,
+     "end": 2.985
+    },
+    {
+     "text": "fall?",
+     "start": 2.985,
+     "end": 3.37
+    }
+   ]
+  },
+  {
+   "id": "human",
+   "text": "With your eyes shut, you'd last about ten seconds.",
+   "start": 3.67,
+   "end": 6.348,
+   "words": [
+    {
+     "text": "With",
+     "start": 3.67,
+     "end": 3.915
+    },
+    {
+     "text": "your",
+     "start": 3.915,
+     "end": 4.16
+    },
+    {
+     "text": "eyes",
+     "start": 4.16,
+     "end": 4.405
+    },
+    {
+     "text": "shut,",
+     "start": 4.405,
+     "end": 4.792
+    },
+    {
+     "text": "you'd",
+     "start": 4.792,
+     "end": 5.084
+    },
+    {
+     "text": "last",
+     "start": 5.084,
+     "end": 5.329
+    },
+    {
+     "text": "about",
+     "start": 5.329,
+     "end": 5.622
+    },
+    {
+     "text": "ten",
+     "start": 5.622,
+     "end": 5.82
+    },
+    {
+     "text": "seconds.",
+     "start": 5.82,
+     "end": 6.348
+    }
+   ]
+  },
+  {
+   "id": "ankle",
+   "text": "That backward knee is its ankle. The real knee hides in the feathers.",
+   "start": 6.698,
+   "end": 10.353,
+   "words": [
+    {
+     "text": "That",
+     "start": 6.698,
+     "end": 6.93
+    },
+    {
+     "text": "backward",
+     "start": 6.93,
+     "end": 7.342
+    },
+    {
+     "text": "knee",
+     "start": 7.342,
+     "end": 7.575
+    },
+    {
+     "text": "is",
+     "start": 7.575,
+     "end": 7.718
+    },
+    {
+     "text": "its",
+     "start": 7.718,
+     "end": 7.906
+    },
+    {
+     "text": "ankle.",
+     "start": 7.906,
+     "end": 8.318
+    },
+    {
+     "text": "The",
+     "start": 8.518,
+     "end": 8.708
+    },
+    {
+     "text": "real",
+     "start": 8.708,
+     "end": 8.945
+    },
+    {
+     "text": "knee",
+     "start": 8.945,
+     "end": 9.181
+    },
+    {
+     "text": "hides",
+     "start": 9.181,
+     "end": 9.463
+    },
+    {
+     "text": "in",
+     "start": 9.463,
+     "end": 9.608
+    },
+    {
+     "text": "the",
+     "start": 9.608,
+     "end": 9.799
+    },
+    {
+     "text": "feathers.",
+     "start": 9.799,
+     "end": 10.353
+    }
+   ]
+  },
+  {
+   "id": "weight",
+   "text": "The body's weight sits in front of it, and that holds the leg steady.",
+   "start": 10.673,
+   "end": 13.855,
+   "words": [
+    {
+     "text": "The",
+     "start": 10.673,
+     "end": 10.838
+    },
+    {
+     "text": "body's",
+     "start": 10.838,
+     "end": 11.121
+    },
+    {
+     "text": "weight",
+     "start": 11.121,
+     "end": 11.404
+    },
+    {
+     "text": "sits",
+     "start": 11.404,
+     "end": 11.608
+    },
+    {
+     "text": "in",
+     "start": 11.608,
+     "end": 11.733
+    },
+    {
+     "text": "front",
+     "start": 11.733,
+     "end": 11.977
+    },
+    {
+     "text": "of",
+     "start": 11.977,
+     "end": 12.103
+    },
+    {
+     "text": "it,",
+     "start": 12.103,
+     "end": 12.346
+    },
+    {
+     "text": "and",
+     "start": 12.446,
+     "end": 12.619
+    },
+    {
+     "text": "that",
+     "start": 12.619,
+     "end": 12.833
+    },
+    {
+     "text": "holds",
+     "start": 12.833,
+     "end": 13.089
+    },
+    {
+     "text": "the",
+     "start": 13.089,
+     "end": 13.262
+    },
+    {
+     "text": "leg",
+     "start": 13.262,
+     "end": 13.435
+    },
+    {
+     "text": "steady.",
+     "start": 13.435,
+     "end": 13.855
+    }
+   ]
+  },
+  {
+   "id": "dead",
+   "text": "So scientists tried a dead flamingo. No working muscles. It still held.",
+   "start": 14.255,
+   "end": 18.908,
+   "words": [
+    {
+     "text": "So",
+     "start": 14.255,
+     "end": 14.415
+    },
+    {
+     "text": "scientists",
+     "start": 14.415,
+     "end": 14.972
+    },
+    {
+     "text": "tried",
+     "start": 14.972,
+     "end": 15.281
+    },
+    {
+     "text": "a",
+     "start": 15.281,
+     "end": 15.391
+    },
+    {
+     "text": "dead",
+     "start": 15.391,
+     "end": 15.65
+    },
+    {
+     "text": "flamingo.",
+     "start": 15.65,
+     "end": 16.257
+    },
+    {
+     "text": "No",
+     "start": 16.537,
+     "end": 16.712
+    },
+    {
+     "text": "working",
+     "start": 16.712,
+     "end": 17.159
+    },
+    {
+     "text": "muscles.",
+     "start": 17.159,
+     "end": 17.77
+    },
+    {
+     "text": "It",
+     "start": 17.97,
+     "end": 18.141
+    },
+    {
+     "text": "still",
+     "start": 18.141,
+     "end": 18.471
+    },
+    {
+     "text": "held.",
+     "start": 18.471,
+     "end": 18.908
+    }
+   ]
+  },
+  {
+   "id": "two",
+   "text": "Set the leg for two-legged standing, and it folded.",
+   "start": 19.308,
+   "end": 22.255,
+   "words": [
+    {
+     "text": "Set",
+     "start": 19.308,
+     "end": 19.5
+    },
+    {
+     "text": "the",
+     "start": 19.5,
+     "end": 19.692
+    },
+    {
+     "text": "leg",
+     "start": 19.692,
+     "end": 19.884
+    },
+    {
+     "text": "for",
+     "start": 19.884,
+     "end": 20.075
+    },
+    {
+     "text": "two-legged",
+     "start": 20.075,
+     "end": 20.541
+    },
+    {
+     "text": "standing,",
+     "start": 20.541,
+     "end": 21.098
+    },
+    {
+     "text": "and",
+     "start": 21.318,
+     "end": 21.542
+    },
+    {
+     "text": "it",
+     "start": 21.542,
+     "end": 21.712
+    },
+    {
+     "text": "folded.",
+     "start": 21.712,
+     "end": 22.255
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "Its own weight is holding it up.",
+   "start": 22.755,
+   "end": 24.492,
+   "words": [
+    {
+     "text": "Its",
+     "start": 22.755,
+     "end": 22.956
+    },
+    {
+     "text": "own",
+     "start": 22.956,
+     "end": 23.156
+    },
+    {
+     "text": "weight",
+     "start": 23.156,
+     "end": 23.5
+    },
+    {
+     "text": "is",
+     "start": 23.5,
+     "end": 23.652
+    },
+    {
+     "text": "holding",
+     "start": 23.652,
+     "end": 24.044
+    },
+    {
+     "text": "it",
+     "start": 24.044,
+     "end": 24.196
+    },
+    {
+     "text": "up.",
+     "start": 24.196,
+     "end": 24.492
+    }
+   ]
+  }
+ ]
+}
