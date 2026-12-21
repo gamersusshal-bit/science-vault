@@ -1745,7 +1745,7 @@
    "title": "Fire in Space: Why This Flame Went Out but Kept Burning",
    "duration_s": 275.2,
    "category_id": 28,
-   "status": "scheduled",
+   "status": "published",
    "publish_at": "2026-12-20T18:00:00+05:30",
    "postId": "dLATa1BD8OA",
    "revision": null,
@@ -1753,7 +1753,7 @@
    "hero_visual": "16:9 strip of eight worlds: a floating fuel drop whose orange flame goes out, four rule cards that crack (RULES BROKEN 0/4 meter); a candle making its own wind, then a round flame with weight off; a 155 m drop shaft with a zoomed box, then orbit; soot vs a 1.5 cm blue flame, Shuttle box vs Mir cage; a station cabin with an oxygen-canister jet, fans and breeze; Earth/Moon/orbit panels and a sealed lunar chamber; the violet false-colour cool flame with a drop-size graph, thermometers and a diesel cylinder; the rules circling Earth, then the drop again",
    "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders-long/candle-ball-long.mp4",
    "thumbnail_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/main/thumbs/candle-ball-long.jpg",
-   "note": "check PASS 275.2 s, -14.1 LUFS, 1920x1080. The second render passed the automatic gate but had about 110 single corrupted frames (repeated tiles) from google-chrome 158 with --concurrency=2; the gate does not detect this. Re-rendered with CHROME=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell: frame-by-frame scan clean. vidIQ posting tools not exposed in this run, so upload goes through Composio (PLAYBOOK 5b) after the 13:30 India quota reset, scheduled for 18:00 India time. Uploaded PRIVATE at 2026-12-20T08:12Z; YouTube echoed publishAt 2026-12-20T12:30:00Z. revision is null because Composio uploads have none.",
+   "note": "check PASS 275.2 s, -14.1 LUFS, 1920x1080. The second render passed the automatic gate but had about 110 single corrupted frames (repeated tiles) from google-chrome 158 with --concurrency=2; the gate does not detect this. Re-rendered with CHROME=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell: frame-by-frame scan clean. vidIQ posting tools not exposed in this run, so upload goes through Composio (PLAYBOOK 5b) after the 13:30 India quota reset, scheduled for 18:00 India time. Uploaded PRIVATE at 2026-12-20T08:12Z; YouTube echoed publishAt 2026-12-20T12:30:00Z. revision is null because Composio uploads have none. 2026-12-21 start-of-run check: Data API quota exhausted, so status not read; marked published on the confirmed publishAt 2026-12-20T12:30Z (unverified).",
    "upload_via": "composio",
    "thumbnail": "accepted 2026-12-20T08:12Z"
   },
@@ -1763,12 +1763,13 @@
    "voice": "af_heart",
    "fizz": false,
    "category_id": 28,
-   "status": "pending_upload",
+   "status": "published",
    "revision": null,
    "upload_via": "composio",
    "viral_evidence": "none: vidIQ research/posting tools not exposed in this run; picked by field rotation and 2f rule 1 (one strange concrete picture)",
    "upload_attempts": [
-    "2026-12-21T04:10Z YOUTUBE_MULTIPART_UPLOAD_VIDEO (geyser-timer) refused: 429 'Video Uploads per day' on shared Composio project 1068312718386; no video created. propeller-bend not attempted (same quota). Retry after 08:00 UTC (13:30 India)."
+    "2026-12-21T04:10Z YOUTUBE_MULTIPART_UPLOAD_VIDEO (geyser-timer) refused: 429 'Video Uploads per day' on shared Composio project 1068312718386; no video created. propeller-bend not attempted (same quota). Retry after 08:00 UTC (13:30 India).",
+    "2026-12-21T08:03:57Z uploaded public after quota reset (late: after the 12:00 India time target); response privacyStatus public"
    ],
    "slug": "geyser-timer",
    "field": "science: earth and weather",
@@ -1790,7 +1791,11 @@
    "rules_2f": "1 picture (a fountain going off on a clock), 2 hook 9 words (question by 2.7 s), 3 physical meter (water refilling the conduit toward the vent, clock supports), 4 big change by 9 s (camera dives into the reservoir at 9.1 s), 5 one label at a time, 6 loop (refilled cone + clock nearly due matches frame 0), 7 thumbnail shows the erupting jet",
    "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/geyser-timer.mp4",
    "thumbnail_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/main/thumbs/geyser-timer.jpg",
-   "note": "make.sh PASS 23.9 s -14.3 LUFS (rendered with chrome-headless-shell). One fix round: removed the thermometer's BOIL text that collided with the HOTTER THAN BOILING label."
+   "note": "make.sh PASS 23.9 s -14.3 LUFS (rendered with chrome-headless-shell). One fix round: removed the thermometer's BOIL text that collided with the HOTTER THAN BOILING label.",
+   "postId": "xYbVg5FxQAk",
+   "url": "https://www.youtube.com/shorts/xYbVg5FxQAk",
+   "published_at": "2026-12-21T08:03:57Z",
+   "thumbnail": "accepted: YOUTUBE_UPDATE_THUMBNAIL succeeded at about 2026-12-21T08:04Z"
   },
   {
    "date": "2026-12-21",
@@ -1798,12 +1803,13 @@
    "voice": "af_heart",
    "fizz": false,
    "category_id": 28,
-   "status": "pending_upload",
+   "status": "published",
    "revision": null,
    "upload_via": "composio",
    "viral_evidence": "none: vidIQ research/posting tools not exposed in this run; picked by field rotation and 2f rule 1 (one strange concrete picture)",
    "upload_attempts": [
-    "2026-12-21T04:10Z YOUTUBE_MULTIPART_UPLOAD_VIDEO (geyser-timer) refused: 429 'Video Uploads per day' on shared Composio project 1068312718386; no video created. propeller-bend not attempted (same quota). Retry after 08:00 UTC (13:30 India)."
+    "2026-12-21T04:10Z YOUTUBE_MULTIPART_UPLOAD_VIDEO (geyser-timer) refused: 429 'Video Uploads per day' on shared Composio project 1068312718386; no video created. propeller-bend not attempted (same quota). Retry after 08:00 UTC (13:30 India).",
+    "2026-12-21T08:04:07Z uploaded public after quota reset (late: after the 12:00 India time target); response privacyStatus public"
    ],
    "slug": "propeller-bend",
    "field": "tech: everyday gadgets",
@@ -1825,7 +1831,11 @@
    "rules_2f": "1 picture (bent propeller on a phone screen), 2 hook 10 words (question by 3.2 s, over 2.5 s), 3 meter (scan line travelling to the bottom of the screen), 4 big change by 9 s (blades snap straight at 8.1-9 s), 5 one label at a time, 6 loop (live bent viewfinder at the end matches frame 0 exactly), 7 thumbnail shows the floating pieces",
    "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/propeller-bend.mp4",
    "thumbnail_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/main/thumbs/propeller-bend.jpg",
-   "note": "make.sh PASS 25.4 s -14.2 LUFS (chrome-headless-shell). No fix round needed."
+   "note": "make.sh PASS 25.4 s -14.2 LUFS (chrome-headless-shell). No fix round needed.",
+   "postId": "ER8q7no8MJ8",
+   "url": "https://www.youtube.com/shorts/ER8q7no8MJ8",
+   "published_at": "2026-12-21T08:04:07Z",
+   "thumbnail": "accepted: YOUTUBE_UPDATE_THUMBNAIL succeeded at about 2026-12-21T08:05Z"
   }
  ]
 }
