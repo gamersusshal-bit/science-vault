@@ -1756,6 +1756,76 @@
    "note": "check PASS 275.2 s, -14.1 LUFS, 1920x1080. The second render passed the automatic gate but had about 110 single corrupted frames (repeated tiles) from google-chrome 158 with --concurrency=2; the gate does not detect this. Re-rendered with CHROME=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell: frame-by-frame scan clean. vidIQ posting tools not exposed in this run, so upload goes through Composio (PLAYBOOK 5b) after the 13:30 India quota reset, scheduled for 18:00 India time. Uploaded PRIVATE at 2026-12-20T08:12Z; YouTube echoed publishAt 2026-12-20T12:30:00Z. revision is null because Composio uploads have none.",
    "upload_via": "composio",
    "thumbnail": "accepted 2026-12-20T08:12Z"
+  },
+  {
+   "date": "2026-12-21",
+   "format": "short",
+   "voice": "af_heart",
+   "fizz": false,
+   "category_id": 28,
+   "status": "pending_upload",
+   "revision": null,
+   "upload_via": "composio",
+   "viral_evidence": "none: vidIQ research/posting tools not exposed in this run; picked by field rotation and 2f rule 1 (one strange concrete picture)",
+   "upload_attempts": [
+    "2026-12-21T04:10Z YOUTUBE_MULTIPART_UPLOAD_VIDEO (geyser-timer) refused: 429 'Video Uploads per day' on shared Composio project 1068312718386; no video created. propeller-bend not attempted (same quota). Retry after 08:00 UTC (13:30 India)."
+   ],
+   "slug": "geyser-timer",
+   "field": "science: earth and weather",
+   "series": "Why It Happens",
+   "series_no": 28,
+   "title": "This Fountain Erupts on a Timer. Who Sets It? | Why It Happens #28",
+   "description": "Old Faithful in Yellowstone goes off about every 100 minutes, and rangers predict each eruption from how long the last one lasted. Deep underground, water heated by hot rock stays liquid above its boiling point because the weight of the water above holds it down; when a little spills out at the top, the pressure drops and the water flashes to steam. Simplified cut-away animation: the real plumbing is a tangle of cracks and chambers.\n\nHave you ever waited for a geyser to go off?\n\nSources: NPS Yellowstone (Old Faithful, How Geysers Work); USGS Yellowstone Volcano Observatory.\n\n#shorts #science #geyser #yellowstone",
+   "tags": [
+    "geyser",
+    "Old Faithful",
+    "Yellowstone",
+    "how geysers work",
+    "superheated water",
+    "earth science",
+    "why it happens"
+   ],
+   "duration_s": 23.9,
+   "hero_visual": "morning sky / sinter cream / plum rock / cyan water / magma red / clock yellow: cut-away geyser, jet bursts, conduit refills as a clock sweeps, throat widens into a hot pool, superheated reservoir with thermometer and weight arrows, spill at the rim, whole column flashes to a white steam jet, refill",
+   "rules_2f": "1 picture (a fountain going off on a clock), 2 hook 9 words (question by 2.7 s), 3 physical meter (water refilling the conduit toward the vent, clock supports), 4 big change by 9 s (camera dives into the reservoir at 9.1 s), 5 one label at a time, 6 loop (refilled cone + clock nearly due matches frame 0), 7 thumbnail shows the erupting jet",
+   "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/geyser-timer.mp4",
+   "thumbnail_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/main/thumbs/geyser-timer.jpg",
+   "note": "make.sh PASS 23.9 s -14.3 LUFS (rendered with chrome-headless-shell). One fix round: removed the thermometer's BOIL text that collided with the HOTTER THAN BOILING label."
+  },
+  {
+   "date": "2026-12-21",
+   "format": "short",
+   "voice": "af_heart",
+   "fizz": false,
+   "category_id": 28,
+   "status": "pending_upload",
+   "revision": null,
+   "upload_via": "composio",
+   "viral_evidence": "none: vidIQ research/posting tools not exposed in this run; picked by field rotation and 2f rule 1 (one strange concrete picture)",
+   "upload_attempts": [
+    "2026-12-21T04:10Z YOUTUBE_MULTIPART_UPLOAD_VIDEO (geyser-timer) refused: 429 'Video Uploads per day' on shared Composio project 1068312718386; no video created. propeller-bend not attempted (same quota). Retry after 08:00 UTC (13:30 India)."
+   ],
+   "slug": "propeller-bend",
+   "field": "tech: everyday gadgets",
+   "series": "How It Works",
+   "series_no": 31,
+   "title": "Your Camera Filmed This Propeller. Why Is It Bent? | How It Works #31",
+   "description": "Most modern camera sensors use a rolling shutter: they read the picture one row at a time, top to bottom. A fast propeller moves on while the lower rows are read, so its blades look bent, or even broken into floating pieces. A global shutter reads every row at the same instant, so the blades stay straight. Simplified animation: the scan is slowed down hugely.\n\nHave you ever filmed a fan or propeller that looked bent?\n\nSources: Axis Communications; Basler; Kohler et al., University of Oxford.\n\n#shorts #technology #camera #howitworks",
+   "tags": [
+    "rolling shutter",
+    "propeller",
+    "camera",
+    "global shutter",
+    "phone camera",
+    "how it works",
+    "technology explained"
+   ],
+   "duration_s": 25.4,
+   "hero_visual": "night slate / lime blade tips / magenta scan line / dusk screen sky: a phone viewfinder of a face-on three-blade propeller, computed row by row; slow scan with ghost of the real blade, stopped = straight with row grid, spin = bent, faster = floating pieces, global shutter flashes straight",
+   "rules_2f": "1 picture (bent propeller on a phone screen), 2 hook 10 words (question by 3.2 s, over 2.5 s), 3 meter (scan line travelling to the bottom of the screen), 4 big change by 9 s (blades snap straight at 8.1-9 s), 5 one label at a time, 6 loop (live bent viewfinder at the end matches frame 0 exactly), 7 thumbnail shows the floating pieces",
+   "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/propeller-bend.mp4",
+   "thumbnail_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/main/thumbs/propeller-bend.jpg",
+   "note": "make.sh PASS 25.4 s -14.2 LUFS (chrome-headless-shell). No fix round needed."
   }
  ]
 }
