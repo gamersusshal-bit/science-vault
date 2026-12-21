@@ -1,0 +1,201 @@
+{
+ "slug": "geyser-timer",
+ "title": "This Fountain Erupts on a Timer. Who Sets It? | Why It Happens #28",
+ "voice": "af_heart",
+ "series": "Why It Happens",
+ "series_no": 28,
+ "format": "short",
+ "field": "science: earth and weather",
+ "simplified": "SIMPLIFIED: a cut-away model. The real plumbing is a tangle of cracks and chambers; sizes and the clock are compressed.",
+ "beats": {
+  "drop": {
+   "line": "hook",
+   "word": "erupts"
+  },
+  "hit": {
+   "line": "flash",
+   "word": "flashes"
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "parts": [
+    {
+     "text": "This fountain erupts on a timer.",
+     "speed": 1.0,
+     "pause": 0.12
+    },
+    {
+     "text": "Who's setting it?",
+     "speed": 0.92,
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "clock",
+   "parts": [
+    {
+     "text": "It goes off about every hundred minutes.",
+     "tts": "It goes off, about every hundred minutes.",
+     "speed": 0.98,
+     "pause": 0.35
+    }
+   ]
+  },
+  {
+   "id": "pool",
+   "parts": [
+    {
+     "text": "Widen its narrow throat,",
+     "speed": 0.98,
+     "pause": 0.12
+    },
+    {
+     "text": "and you only get a hot pool.",
+     "speed": 0.96,
+     "pause": 0.38
+    }
+   ]
+  },
+  {
+   "id": "deep",
+   "parts": [
+    {
+     "text": "Down here, the water's hotter than boiling.",
+     "speed": 0.97,
+     "pause": 0.15
+    },
+    {
+     "text": "The weight above keeps it from boiling.",
+     "speed": 0.95,
+     "pause": 0.38
+    }
+   ]
+  },
+  {
+   "id": "trigger",
+   "parts": [
+    {
+     "text": "So what pulls the trigger?",
+     "speed": 0.94,
+     "pause": 0.25
+    },
+    {
+     "text": "A little water spills out.",
+     "speed": 0.96,
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "id": "flash",
+   "parts": [
+    {
+     "text": "The lid gets lighter,",
+     "speed": 0.96,
+     "pause": 0.1
+    },
+    {
+     "text": "and it all flashes to steam.",
+     "speed": 0.92,
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "parts": [
+    {
+     "text": "Refill. Reheat. That's the timer.",
+     "tts": "Refill. Reheat. That's the timer.",
+     "speed": 0.88,
+     "pause": 0
+    }
+   ]
+  }
+ ],
+ "hook_candidates": [
+  {
+   "text": "This fountain erupts on a timer. Who's setting it?",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 2,
+    "about_this": 2,
+    "concrete_start": 2,
+    "true_as_worded": 2
+   },
+   "total": 12,
+   "note": "9 words; the column bursts on 'erupts'. 'Timer' = a regular, predictable interval (NPS predicts each eruption)."
+  },
+  {
+   "text": "You could set your watch by this hole in the ground.",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 1,
+    "question_open": 1,
+    "about_this": 2,
+    "concrete_start": 1,
+    "true_as_worded": 1
+   },
+   "total": 8,
+   "note": "intervals vary from 54 to 118 minutes, so overclaims"
+  },
+  {
+   "text": "Watch this clock. When it hits zero, the ground explodes.",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 1,
+    "about_this": 2,
+    "concrete_start": 2,
+    "true_as_worded": 1
+   },
+   "total": 10,
+   "note": "dare format; 'explodes' is loose"
+  },
+  {
+   "text": "This water is hotter than boiling. Why isn't it boiling?",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 1,
+    "question_open": 2,
+    "about_this": 2,
+    "concrete_start": 2,
+    "true_as_worded": 2
+   },
+   "total": 11,
+   "note": "good but nothing strange to see at the surface"
+  },
+  {
+   "text": "Forty metres of boiling water, every hour and a half.",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 0,
+    "about_this": 1,
+    "concrete_start": 1,
+    "true_as_worded": 1
+   },
+   "total": 7,
+   "note": "fact, no question; median interval is nearer 100 min"
+  }
+ ],
+ "sources": [
+  "Old Faithful's median interval is 102 minutes plus or minus 10 (as of January 2025), range 54 to 118 minutes; height 32-55 m, average 40 m; eruptions last 1.5 to 5 minutes: NPS Yellowstone, Explore Old Faithful https://www.nps.gov/yell/planyourvisit/exploreoldfaithful.htm",
+  "The next eruption is predicted from the duration of the current one; the longer it lasts, the longer until the next: NPS Old Faithful Visitor Center exhibit https://www.nps.gov/features/yell/ofvec/exhibits/eruption/prediction/predict8.htm",
+  "A geyser needs heat, water and a plumbing system with a constriction that holds in the pressure; hot springs have unconstricted plumbing; superheated water flashes into steam as its pressure drops: NPS, How Geysers Work https://www.nps.gov/features/yell/tours/fountainpaint/geyser_works.htm",
+  "Pressure from overlying rock and water prevents most of the water from boiling; superheated water rises; an instant decrease in pressure makes much of the water flash into steam, which pushes the rest out of the vent: NPS Old Faithful exhibit https://home.nps.gov/features/yell/ofvec/exhibits/treasures/thermals/geysers/geyser2.htm",
+  "Reservoir boils and ejects small amounts of water; when enough leaves, pressure drops and the rest is expelled as a steam-water mixture through the constricted conduit: USGS Yellowstone Volcano Observatory https://www.usgs.gov/observatories/yvo/news/yellowstones-active-hydrothermal-system-whats-hot-water"
+ ],
+ "thumb": {
+  "at": 19.3,
+  "text": [
+   "IT ERUPTS",
+   "ON A TIMER"
+  ],
+  "accent": "#ffcf3d"
+ }
+}

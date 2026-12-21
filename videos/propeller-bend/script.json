@@ -1,0 +1,198 @@
+{
+ "slug": "propeller-bend",
+ "title": "Your Camera Filmed This Propeller. Why Is It Bent? | How It Works #31",
+ "voice": "af_heart",
+ "series": "How It Works",
+ "series_no": 31,
+ "format": "short",
+ "field": "tech: everyday gadgets",
+ "simplified": "SIMPLIFIED: the scan is slowed down hugely and drawn with a few hundred rows; real sensors read thousands of rows in a small fraction of a second.",
+ "beats": {
+  "drop": {
+   "line": "hook",
+   "word": "filmed"
+  },
+  "hit": {
+   "line": "faster",
+   "word": "break"
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "parts": [
+    {
+     "text": "Your camera filmed this propeller.",
+     "speed": 1.0,
+     "pause": 0.12
+    },
+    {
+     "text": "Why are the blades bent?",
+     "speed": 0.92,
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "rows",
+   "parts": [
+    {
+     "text": "It reads the picture one row at a time,",
+     "speed": 0.98,
+     "pause": 0.1
+    },
+    {
+     "text": "top to bottom.",
+     "speed": 0.94,
+     "pause": 0.35
+    }
+   ]
+  },
+  {
+   "id": "stop",
+   "parts": [
+    {
+     "text": "Stop the propeller,",
+     "speed": 0.98,
+     "pause": 0.1
+    },
+    {
+     "text": "and the rows line up perfectly.",
+     "speed": 0.96,
+     "pause": 0.35
+    }
+   ]
+  },
+  {
+   "id": "spin",
+   "parts": [
+    {
+     "text": "Spin it, and each lower row sees the blade later.",
+     "speed": 0.96,
+     "pause": 0.38
+    }
+   ]
+  },
+  {
+   "id": "faster",
+   "parts": [
+    {
+     "text": "But spin faster,",
+     "speed": 0.94,
+     "pause": 0.15
+    },
+    {
+     "text": "and the blades break into floating pieces.",
+     "speed": 0.95,
+     "pause": 0.38
+    }
+   ]
+  },
+  {
+   "id": "global",
+   "parts": [
+    {
+     "text": "A global shutter reads every row at once.",
+     "speed": 0.97,
+     "pause": 0.15
+    },
+    {
+     "text": "Straight again.",
+     "speed": 0.92,
+     "pause": 0.38
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "parts": [
+    {
+     "text": "The blade was straight. Your camera was late.",
+     "speed": 0.88,
+     "pause": 0
+    }
+   ]
+  }
+ ],
+ "hook_candidates": [
+  {
+   "text": "Your camera filmed this propeller. Why are the blades bent?",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 2,
+    "about_this": 2,
+    "concrete_start": 2,
+    "true_as_worded": 2
+   },
+   "total": 12,
+   "note": "10 words; blades curl on the phone screen on 'filmed'"
+  },
+  {
+   "text": "This propeller isn't broken. Your phone just thinks it is.",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 1,
+    "about_this": 2,
+    "concrete_start": 1,
+    "true_as_worded": 1
+   },
+   "total": 9,
+   "note": "gives away half the answer"
+  },
+  {
+   "text": "Watch these blades bend. Nothing is touching them.",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 2,
+    "about_this": 2,
+    "concrete_start": 1,
+    "true_as_worded": 1
+   },
+   "total": 10,
+   "note": "implies they physically bend"
+  },
+  {
+   "text": "You've filmed a fan and seen it melt. Why?",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 1,
+    "question_open": 2,
+    "about_this": 2,
+    "concrete_start": 2,
+    "true_as_worded": 1
+   },
+   "total": 10,
+   "note": "not every viewer has"
+  },
+  {
+   "text": "Real propeller: straight. Camera: bent. Same instant?",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 1,
+    "about_this": 1,
+    "concrete_start": 1,
+    "true_as_worded": 2
+   },
+   "total": 9,
+   "note": "too abstract to say aloud"
+  }
+ ],
+ "sources": [
+  "In a rolling shutter sensor pixels are exposed and read out row by row with a time offset between rows, which distorts fast-moving objects, typically things spinning fast like fans, propellers or motors; a global shutter sensor exposes all pixels simultaneously: Axis Communications white paper (camera maker) https://whitepapers.axis.com/global-shutter-vs-rolling-shutter",
+  "CMOS sensors are the major sensor technology in modern cameras and typically use an electronic rolling shutter that captures the image in sequential rows, scrolling top to bottom: Kohler et al., University of Oxford, 'They See Me Rollin'' (arXiv 2101.10011) https://arxiv.org/pdf/2101.10011",
+  "Rolling shutter sensors read image data line by line; static objects show no such artifacts; distortion grows as readout is slower: Basler (camera maker) knowledge base https://www.baslerweb.com/en/sales-support/knowledge-base/cmos-rolling-shutter-cameras",
+  "Floating, disconnected blade pieces: a geometric consequence of the row delay, computed directly in the animation (each row of the camera image shows the blade at its own moment)"
+ ],
+ "thumb": {
+  "at": 16.2,
+  "text": [
+   "IT'S NOT",
+   "REALLY BENT"
+  ],
+  "accent": "#c6ff3d"
+ }
+}

@@ -1,3 +1,9 @@
+import { PropellerBend } from "./propellerBend/PropellerBend";
+import propellerBendTimeline from "../../videos/propeller-bend/timeline.json";
+import propellerBendScript from "../../videos/propeller-bend/script.json";
+import { GeyserTimer } from "./geyserTimer/GeyserTimer";
+import geyserTimerTimeline from "../../videos/geyser-timer/timeline.json";
+import geyserTimerScript from "../../videos/geyser-timer/script.json";
 import { FlamingoLeg } from "./flamingoLeg/FlamingoLeg";
 import flamingoLegTimeline from "../../videos/flamingo-leg/timeline.json";
 import flamingoLegScript from "../../videos/flamingo-leg/script.json";
@@ -315,4 +321,6 @@ export const VIDEOS: { id: string; component: React.FC; duration: number; timeli
   { id: "flamingo-leg", component: FlamingoLeg, duration: flamingoLegTimeline.duration, thumb: flamingoLegScript.thumb },
   { id: "cable-snap", component: CableSnap, duration: cableSnapTimeline.duration, thumb: cableSnapScript.thumb },
   { id: "candle-ball-long", component: CandleBallLong, duration: candleBallLongTimeline.duration, thumb: candleBallLongScript.thumb, width: 1920, height: 1080 },
+  { id: "geyser-timer", component: GeyserTimer, duration: geyserTimerTimeline.duration, thumb: geyserTimerScript.thumb },
+  { id: "propeller-bend", component: PropellerBend, duration: propellerBendTimeline.duration, thumb: propellerBendScript.thumb },
 ];

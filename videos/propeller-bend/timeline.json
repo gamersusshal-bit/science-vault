@@ -1,0 +1,412 @@
+{
+ "slug": "propeller-bend",
+ "fps": 30,
+ "duration": 25.321,
+ "beats": {
+  "drop": 0.737,
+  "hit": 15.382
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Your camera filmed this propeller. Why are the blades bent?",
+   "start": 0.2,
+   "end": 3.238,
+   "words": [
+    {
+     "text": "Your",
+     "start": 0.2,
+     "end": 0.425
+    },
+    {
+     "text": "camera",
+     "start": 0.425,
+     "end": 0.737
+    },
+    {
+     "text": "filmed",
+     "start": 0.737,
+     "end": 1.049
+    },
+    {
+     "text": "this",
+     "start": 1.049,
+     "end": 1.274
+    },
+    {
+     "text": "propeller.",
+     "start": 1.274,
+     "end": 1.846
+    },
+    {
+     "text": "Why",
+     "start": 1.966,
+     "end": 2.156
+    },
+    {
+     "text": "are",
+     "start": 2.156,
+     "end": 2.347
+    },
+    {
+     "text": "the",
+     "start": 2.347,
+     "end": 2.538
+    },
+    {
+     "text": "blades",
+     "start": 2.538,
+     "end": 2.865
+    },
+    {
+     "text": "bent?",
+     "start": 2.865,
+     "end": 3.238
+    }
+   ]
+  },
+  {
+   "id": "rows",
+   "text": "It reads the picture one row at a time, top to bottom.",
+   "start": 3.538,
+   "end": 6.649,
+   "words": [
+    {
+     "text": "It",
+     "start": 3.538,
+     "end": 3.685
+    },
+    {
+     "text": "reads",
+     "start": 3.685,
+     "end": 3.969
+    },
+    {
+     "text": "the",
+     "start": 3.969,
+     "end": 4.162
+    },
+    {
+     "text": "picture",
+     "start": 4.162,
+     "end": 4.538
+    },
+    {
+     "text": "one",
+     "start": 4.538,
+     "end": 4.731
+    },
+    {
+     "text": "row",
+     "start": 4.731,
+     "end": 4.924
+    },
+    {
+     "text": "at",
+     "start": 4.924,
+     "end": 5.071
+    },
+    {
+     "text": "a",
+     "start": 5.071,
+     "end": 5.172
+    },
+    {
+     "text": "time,",
+     "start": 5.172,
+     "end": 5.548
+    },
+    {
+     "text": "top",
+     "start": 5.648,
+     "end": 5.887
+    },
+    {
+     "text": "to",
+     "start": 5.887,
+     "end": 6.069
+    },
+    {
+     "text": "bottom.",
+     "start": 6.069,
+     "end": 6.649
+    }
+   ]
+  },
+  {
+   "id": "stop",
+   "text": "Stop the propeller, and the rows line up perfectly.",
+   "start": 6.999,
+   "end": 9.817,
+   "words": [
+    {
+     "text": "Stop",
+     "start": 6.999,
+     "end": 7.239
+    },
+    {
+     "text": "the",
+     "start": 7.239,
+     "end": 7.434
+    },
+    {
+     "text": "propeller,",
+     "start": 7.434,
+     "end": 8.044
+    },
+    {
+     "text": "and",
+     "start": 8.144,
+     "end": 8.343
+    },
+    {
+     "text": "the",
+     "start": 8.343,
+     "end": 8.543
+    },
+    {
+     "text": "rows",
+     "start": 8.543,
+     "end": 8.79
+    },
+    {
+     "text": "line",
+     "start": 8.79,
+     "end": 9.037
+    },
+    {
+     "text": "up",
+     "start": 9.037,
+     "end": 9.189
+    },
+    {
+     "text": "perfectly.",
+     "start": 9.189,
+     "end": 9.817
+    }
+   ]
+  },
+  {
+   "id": "spin",
+   "text": "Spin it, and each lower row sees the blade later.",
+   "start": 10.167,
+   "end": 13.006,
+   "words": [
+    {
+     "text": "Spin",
+     "start": 10.167,
+     "end": 10.43
+    },
+    {
+     "text": "it,",
+     "start": 10.43,
+     "end": 10.745
+    },
+    {
+     "text": "and",
+     "start": 10.745,
+     "end": 10.958
+    },
+    {
+     "text": "each",
+     "start": 10.958,
+     "end": 11.221
+    },
+    {
+     "text": "lower",
+     "start": 11.221,
+     "end": 11.535
+    },
+    {
+     "text": "row",
+     "start": 11.535,
+     "end": 11.748
+    },
+    {
+     "text": "sees",
+     "start": 11.748,
+     "end": 12.012
+    },
+    {
+     "text": "the",
+     "start": 12.012,
+     "end": 12.225
+    },
+    {
+     "text": "blade",
+     "start": 12.225,
+     "end": 12.539
+    },
+    {
+     "text": "later.",
+     "start": 12.539,
+     "end": 13.006
+    }
+   ]
+  },
+  {
+   "id": "faster",
+   "text": "But spin faster, and the blades break into floating pieces.",
+   "start": 13.386,
+   "end": 16.845,
+   "words": [
+    {
+     "text": "But",
+     "start": 13.386,
+     "end": 13.623
+    },
+    {
+     "text": "spin",
+     "start": 13.623,
+     "end": 13.916
+    },
+    {
+     "text": "faster,",
+     "start": 13.916,
+     "end": 14.491
+    },
+    {
+     "text": "and",
+     "start": 14.641,
+     "end": 14.841
+    },
+    {
+     "text": "the",
+     "start": 14.841,
+     "end": 15.04
+    },
+    {
+     "text": "blades",
+     "start": 15.04,
+     "end": 15.382
+    },
+    {
+     "text": "break",
+     "start": 15.382,
+     "end": 15.677
+    },
+    {
+     "text": "into",
+     "start": 15.677,
+     "end": 15.924
+    },
+    {
+     "text": "floating",
+     "start": 15.924,
+     "end": 16.361
+    },
+    {
+     "text": "pieces.",
+     "start": 16.361,
+     "end": 16.845
+    }
+   ]
+  },
+  {
+   "id": "global",
+   "text": "A global shutter reads every row at once. Straight again.",
+   "start": 17.225,
+   "end": 20.648,
+   "words": [
+    {
+     "text": "A",
+     "start": 17.225,
+     "end": 17.345
+    },
+    {
+     "text": "global",
+     "start": 17.345,
+     "end": 17.736
+    },
+    {
+     "text": "shutter",
+     "start": 17.736,
+     "end": 18.182
+    },
+    {
+     "text": "reads",
+     "start": 18.182,
+     "end": 18.519
+    },
+    {
+     "text": "every",
+     "start": 18.519,
+     "end": 18.856
+    },
+    {
+     "text": "row",
+     "start": 18.856,
+     "end": 19.084
+    },
+    {
+     "text": "at",
+     "start": 19.084,
+     "end": 19.258
+    },
+    {
+     "text": "once.",
+     "start": 19.258,
+     "end": 19.704
+    },
+    {
+     "text": "Straight",
+     "start": 19.854,
+     "end": 20.251
+    },
+    {
+     "text": "again.",
+     "start": 20.251,
+     "end": 20.648
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "The blade was straight. Your camera was late.",
+   "start": 21.028,
+   "end": 23.521,
+   "words": [
+    {
+     "text": "The",
+     "start": 21.028,
+     "end": 21.23
+    },
+    {
+     "text": "blade",
+     "start": 21.23,
+     "end": 21.53
+    },
+    {
+     "text": "was",
+     "start": 21.53,
+     "end": 21.733
+    },
+    {
+     "text": "straight.",
+     "start": 21.733,
+     "end": 22.322
+    },
+    {
+     "text": "Your",
+     "start": 22.322,
+     "end": 22.574
+    },
+    {
+     "text": "camera",
+     "start": 22.574,
+     "end": 22.922
+    },
+    {
+     "text": "was",
+     "start": 22.922,
+     "end": 23.124
+    },
+    {
+     "text": "late.",
+     "start": 23.124,
+     "end": 23.521
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,397 @@
+{
+ "slug": "geyser-timer",
+ "fps": 30,
+ "duration": 23.856,
+ "beats": {
+  "drop": 0.892,
+  "hit": 18.614
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "This fountain erupts on a timer. Who's setting it?",
+   "start": 0.2,
+   "end": 2.966,
+   "words": [
+    {
+     "text": "This",
+     "start": 0.2,
+     "end": 0.45
+    },
+    {
+     "text": "fountain",
+     "start": 0.45,
+     "end": 0.892
+    },
+    {
+     "text": "erupts",
+     "start": 0.892,
+     "end": 1.238
+    },
+    {
+     "text": "on",
+     "start": 1.238,
+     "end": 1.392
+    },
+    {
+     "text": "a",
+     "start": 1.392,
+     "end": 1.498
+    },
+    {
+     "text": "timer.",
+     "start": 1.498,
+     "end": 1.94
+    },
+    {
+     "text": "Who's",
+     "start": 2.06,
+     "end": 2.332
+    },
+    {
+     "text": "setting",
+     "start": 2.332,
+     "end": 2.693
+    },
+    {
+     "text": "it?",
+     "start": 2.693,
+     "end": 2.966
+    }
+   ]
+  },
+  {
+   "id": "clock",
+   "text": "It goes off about every hundred minutes.",
+   "start": 3.266,
+   "end": 5.396,
+   "words": [
+    {
+     "text": "It",
+     "start": 3.266,
+     "end": 3.419
+    },
+    {
+     "text": "goes",
+     "start": 3.419,
+     "end": 3.669
+    },
+    {
+     "text": "off",
+     "start": 3.669,
+     "end": 3.87
+    },
+    {
+     "text": "about",
+     "start": 3.87,
+     "end": 4.168
+    },
+    {
+     "text": "every",
+     "start": 4.168,
+     "end": 4.465
+    },
+    {
+     "text": "hundred",
+     "start": 4.465,
+     "end": 4.859
+    },
+    {
+     "text": "minutes.",
+     "start": 4.859,
+     "end": 5.396
+    }
+   ]
+  },
+  {
+   "id": "pool",
+   "text": "Widen its narrow throat, and you only get a hot pool.",
+   "start": 5.746,
+   "end": 8.759,
+   "words": [
+    {
+     "text": "Widen",
+     "start": 5.746,
+     "end": 6.066
+    },
+    {
+     "text": "its",
+     "start": 6.066,
+     "end": 6.283
+    },
+    {
+     "text": "narrow",
+     "start": 6.283,
+     "end": 6.655
+    },
+    {
+     "text": "throat,",
+     "start": 6.655,
+     "end": 7.181
+    },
+    {
+     "text": "and",
+     "start": 7.301,
+     "end": 7.49
+    },
+    {
+     "text": "you",
+     "start": 7.49,
+     "end": 7.679
+    },
+    {
+     "text": "only",
+     "start": 7.679,
+     "end": 7.913
+    },
+    {
+     "text": "get",
+     "start": 7.913,
+     "end": 8.102
+    },
+    {
+     "text": "a",
+     "start": 8.102,
+     "end": 8.201
+    },
+    {
+     "text": "hot",
+     "start": 8.201,
+     "end": 8.39
+    },
+    {
+     "text": "pool.",
+     "start": 8.39,
+     "end": 8.759
+    }
+   ]
+  },
+  {
+   "id": "deep",
+   "text": "Down here, the water's hotter than boiling. The weight above keeps it from boiling.",
+   "start": 9.139,
+   "end": 13.245,
+   "words": [
+    {
+     "text": "Down",
+     "start": 9.139,
+     "end": 9.372
+    },
+    {
+     "text": "here,",
+     "start": 9.372,
+     "end": 9.741
+    },
+    {
+     "text": "the",
+     "start": 9.741,
+     "end": 9.929
+    },
+    {
+     "text": "water's",
+     "start": 9.929,
+     "end": 10.298
+    },
+    {
+     "text": "hotter",
+     "start": 10.298,
+     "end": 10.621
+    },
+    {
+     "text": "than",
+     "start": 10.621,
+     "end": 10.855
+    },
+    {
+     "text": "boiling.",
+     "start": 10.855,
+     "end": 11.358
+    },
+    {
+     "text": "The",
+     "start": 11.508,
+     "end": 11.676
+    },
+    {
+     "text": "weight",
+     "start": 11.676,
+     "end": 11.964
+    },
+    {
+     "text": "above",
+     "start": 11.964,
+     "end": 12.212
+    },
+    {
+     "text": "keeps",
+     "start": 12.212,
+     "end": 12.46
+    },
+    {
+     "text": "it",
+     "start": 12.46,
+     "end": 12.588
+    },
+    {
+     "text": "from",
+     "start": 12.588,
+     "end": 12.797
+    },
+    {
+     "text": "boiling.",
+     "start": 12.797,
+     "end": 13.245
+    }
+   ]
+  },
+  {
+   "id": "trigger",
+   "text": "So what pulls the trigger? A little water spills out.",
+   "start": 13.625,
+   "end": 16.608,
+   "words": [
+    {
+     "text": "So",
+     "start": 13.625,
+     "end": 13.764
+    },
+    {
+     "text": "what",
+     "start": 13.764,
+     "end": 13.991
+    },
+    {
+     "text": "pulls",
+     "start": 13.991,
+     "end": 14.26
+    },
+    {
+     "text": "the",
+     "start": 14.26,
+     "end": 14.443
+    },
+    {
+     "text": "trigger?",
+     "start": 14.443,
+     "end": 14.931
+    },
+    {
+     "text": "A",
+     "start": 15.181,
+     "end": 15.285
+    },
+    {
+     "text": "little",
+     "start": 15.285,
+     "end": 15.628
+    },
+    {
+     "text": "water",
+     "start": 15.628,
+     "end": 15.923
+    },
+    {
+     "text": "spills",
+     "start": 15.923,
+     "end": 16.265
+    },
+    {
+     "text": "out.",
+     "start": 16.265,
+     "end": 16.608
+    }
+   ]
+  },
+  {
+   "id": "flash",
+   "text": "The lid gets lighter, and it all flashes to steam.",
+   "start": 16.808,
+   "end": 19.595,
+   "words": [
+    {
+     "text": "The",
+     "start": 16.808,
+     "end": 17.003
+    },
+    {
+     "text": "lid",
+     "start": 17.003,
+     "end": 17.199
+    },
+    {
+     "text": "gets",
+     "start": 17.199,
+     "end": 17.44
+    },
+    {
+     "text": "lighter,",
+     "start": 17.44,
+     "end": 17.961
+    },
+    {
+     "text": "and",
+     "start": 18.061,
+     "end": 18.261
+    },
+    {
+     "text": "it",
+     "start": 18.261,
+     "end": 18.414
+    },
+    {
+     "text": "all",
+     "start": 18.414,
+     "end": 18.614
+    },
+    {
+     "text": "flashes",
+     "start": 18.614,
+     "end": 19.004
+    },
+    {
+     "text": "to",
+     "start": 19.004,
+     "end": 19.156
+    },
+    {
+     "text": "steam.",
+     "start": 19.156,
+     "end": 19.595
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "Refill. Reheat. That's the timer.",
+   "start": 19.995,
+   "end": 22.056,
+   "words": [
+    {
+     "text": "Refill.",
+     "start": 19.995,
+     "end": 20.507
+    },
+    {
+     "text": "Reheat.",
+     "start": 20.507,
+     "end": 21.02
+    },
+    {
+     "text": "That's",
+     "start": 21.02,
+     "end": 21.382
+    },
+    {
+     "text": "the",
+     "start": 21.382,
+     "end": 21.594
+    },
+    {
+     "text": "timer.",
+     "start": 21.594,
+     "end": 22.056
+    }
+   ]
+  }
+ ]
+}
