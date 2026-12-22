@@ -33,7 +33,9 @@ export const Captions: React.FC<{
   lines: Line[];
   top: number;
   accent?: string;
-}> = ({ lines, top, accent = "#ffd166" }) => {
+  /** hide captions before this second (PLAYBOOK 2g: HookTitle carries the hook's words) */
+  from?: number;
+}> = ({ lines, top, accent = "#ffd166", from = 0 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const t = frame / fps;
@@ -44,7 +46,7 @@ export const Captions: React.FC<{
     const until = next ? Math.min(next.start, c.end + 0.35) : c.end + 0.35;
     return t >= c.start - 0.03 && t < until;
   });
-  if (idx === -1) return null;
+  if (idx === -1 || t < from) return null;
   const chunk = chunks[idx];
   const pop = spring({
     frame: frame - Math.round((chunk.start - 0.03) * fps),

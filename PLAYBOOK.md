@@ -287,6 +287,8 @@ rules against it.
 
 ### 2f. Retention rules (owner's decision, 2026-12-13: "choose what's best")
 
+**Read 2g too: it replaces rule 2 here, and average view % is no longer the main number.**
+
 Kept: two Shorts a day. Each Short is tested by YouTube on its own and almost every one gets its
 first batch of about 950-1,850 views, so a second daily Short roughly doubles views. Upload
 frequency is not a ranking signal. What pushes a Short past the first batch is retention, so
@@ -321,6 +323,59 @@ Review these rules on each Monday check (1f): compare average view % of Shorts m
 the earlier ones and keep, change or drop rules by the numbers. Say in the owner message which
 rules each new Short followed.
 
+### 2g. The first second, and the 3D test (owner's decision, 2026-12-22)
+
+**This section wins wherever it conflicts with 2a-2f, 3 or 4**, and over "in the style of the existing
+videos" in the scheduled task's prompt.
+
+Why: 95% of views come from the Shorts feed, and nearly every Short stops at about 1,000-1,400. Evidence
+(Composio, 67 Shorts with over 300 views, 2026-11-15 to 2026-12-19):
+- **Stay rate** = `engagedViews / views`. It stands in for Studio's "Viewed vs swiped away", which the API
+  does not give. Views follow it moderately (correlation 0.46). They barely follow average view % (0.13).
+- After the 2f rules, average view % rose from 67 to 106, but stay rate went from 48.8% to 45.1% and median
+  views from 1,095 to 1,042. 2f helped the viewers who stayed; it did not make more of them stay.
+- This is correlation, from small samples. moon-bullet (3,785 views) had 59%, but red-fish-dark (2,636)
+  had an ordinary 50%, and other Shorts near 60% got normal views. So treat this as a test, not a law.
+
+**Rules for the opening (every Short)**
+1. Frame 0 is the strangest moment, already moving and filling the screen. No fade-in, empty stage or slow push-in.
+2. The question is on screen in big text at frame 0: `<HookTitle lines={[...]} until={HOOK.end} accent={ACCENT} />`
+   from `src/primitives/HookTitle.tsx`. Use `<Captions from={HOOK.end + 0.2} ... />` so the words don't show twice.
+3. The spoken hook ends by 2.2 s, so about 5 to 7 words. `make.sh` stops if it is longer.
+   Cut words; do not speed up the voice.
+4. No series chip during the hook: `<SeriesTag from={HOOK.end + 0.2} until={HOOK.end + 2} ... />`.
+5. Something big changes by 1 s (an impact, a break, a drop), not a colour change or a small part moving.
+6. `stills.sh` also writes `out/<slug>.open.png` (0 to 2 s). Open it. Ask: with no sound, would a stranger
+   stop scrolling for frame 0? If the six tiles look alike, or it looks like a slide, use a fix round on it.
+
+**The 3D test (2026-12-23 to 2027-01-01, 10 days)**
+- Each day one Short is 3D and one is in the usual flat style. Alternate which: science is 3D on odd dates,
+  technology on even dates, so the look isn't mixed up with the subject.
+- Build the 3D one with `src/primitives/three/Stage3D.tsx` (`@remotion/three`, checked in this
+  environment; no `--gl` flag needed). Move everything from `useCurrentFrame()`, never `useFrame()`.
+  Use a moving camera, real shadows, rounded solid objects and close-ups. Text stays in normal HTML on top.
+- 3D subjects should be a "what happens if / inside this" with one solid object to look at. Draw everything
+  ourselves: no downloaded models, and no other channel's characters, shots or look.
+- Everything else (sources, gates, two fix rounds) is unchanged. If the 3D one can't pass, publish a flat
+  version only if there is time, and log it as flat.
+- Script: add `"date"` and `"look": "3d"` or `"flat"`. Log: `"look"` and `"hook_end_s"`.
+
+**Measuring it (replaces average view % as the main number)**
+- Every run: `YOUTUBE_QUERY_ANALYTICS`, dimension `video`, metrics
+  `views,engagedViews,averageViewPercentage,likes,shares,subscribersGained`. Save the stay rate of each Short of
+  the last 7 days in `research/performance.json`, and list stay rate and views first in the owner message.
+- On 2027-01-04 (data lags 1-2 days) compare 3D with flat, and both with the 45-49% baseline. A gap of
+  5 points or more in stay rate, with higher median views, decides the look. Less than that means no clear
+  winner: say so. Then ask the owner what to keep. Do not change the rules without them.
+- If the owner gives Studio's "Viewed vs swiped away", use that over the stand-in.
+
+**Shorts thumbnails.** `YOUTUBE_UPDATE_THUMBNAIL` sets the wide 16:9 image only. The tall one on the Shorts tab
+is a frame YouTube picks. "accepted" in the log means the wide image, so say that in the owner message and never
+imply the Shorts tab shows it. The feed shows no thumbnail. A custom tall one can only be set by hand in Studio on
+a computer (Content > Shorts > pencil > Thumbnail), if the channel has the option.
+
+**Comments.** Comments can't be pinned through the API. Give the owner the question on its own line to paste and pin.
+
 ### 2d. Series (owner's decision, 2026-11-18: give viewers a reason to subscribe)
 
 Every Short belongs to one of three running series. Pick the series that fits the topic,
@@ -331,9 +386,9 @@ plus one):
 - **Why It Happens**: nature, weather, the body, biology, the mathematics of nature.
 
 Use it in three places:
-- **Scene:** `<SeriesTag name="How It Works" n={4} accent={ACCENT} until={hookEnd} />` from
-  `src/primitives/SeriesTag.tsx`. It shows from frame 0 at top=150 and fades out at the end
-  of the hook, so keep the scene's own HUD clear of y 140-210 until then.
+- **Scene:** `<SeriesTag name="How It Works" n={4} accent={ACCENT} from={HOOK.end + 0.2} until={HOOK.end + 2} />` from
+  `src/primitives/SeriesTag.tsx`. Since 2g it shows after the hook, never during it: pass `from` and `until`
+  as 2g rule 4 says. It sits at top=150, so keep the scene's own HUD clear of y 140-210 until then.
 - **Title:** add " | How It Works #4" at the end if the title stays under 70 characters.
   Otherwise make "How It Works #4" the first line of the description.
 - **Log:** record `"series"` and `"series_no"` in the log entry.
