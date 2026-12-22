@@ -1843,7 +1843,7 @@
    "voice": "af_heart",
    "fizz": false,
    "category_id": 28,
-   "status": "passed_not_uploaded",
+   "status": "published",
    "revision": null,
    "upload_via": "composio",
    "viral_evidence": "none: vidIQ outliers and posting tools not exposed in this run; picked by field rotation and 2f rule 1 (one strange concrete picture)",
@@ -1869,8 +1869,13 @@
    "thumbnail_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/main/thumbs/skater-spin.jpg",
    "note": "make.sh PASS 25.1 s -14.4 LUFS. One fix round (whirl arcs, ice spray, coral arena tint, hook push-in) for low motion.",
    "upload_attempts": [
-    "2026-12-22T04:21Z YOUTUBE_MULTIPART_UPLOAD_VIDEO refused: 429 'Video Uploads per day' on shared Composio project 1068312718386; no video created. Retry after 08:00 UTC (13:30 India)."
-   ]
+    "2026-12-22T04:21Z YOUTUBE_MULTIPART_UPLOAD_VIDEO refused: 429 'Video Uploads per day' on shared Composio project 1068312718386; no video created. Retry after 08:00 UTC (13:30 India).",
+    "2026-12-22T08:06:39Z uploaded public after quota reset (late: after the 12:00 India time target); response privacyStatus public"
+   ],
+   "postId": "NcHO4FX_vis",
+   "url": "https://www.youtube.com/shorts/NcHO4FX_vis",
+   "published_at": "2026-12-22T08:06:39Z",
+   "thumbnail": "accepted: YOUTUBE_UPDATE_THUMBNAIL succeeded at about 2026-12-22T08:07Z"
   },
   {
    "date": "2026-12-22",
@@ -1878,7 +1883,7 @@
    "voice": "af_heart",
    "fizz": false,
    "category_id": 28,
-   "status": "passed_not_uploaded",
+   "status": "published",
    "revision": null,
    "upload_via": "composio",
    "viral_evidence": "none: vidIQ outliers and posting tools not exposed in this run; picked by field rotation and 2f rule 1 (one strange concrete picture)",
@@ -1905,8 +1910,13 @@
    "thumbnail_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/main/thumbs/loop-light.jpg",
    "note": "make.sh PASS 24.0 s -14.2 LUFS. Two fix rounds: (1) world enlarged and moved down, stronger field, bigger gauge, car rolls in at the start; (2) needle reading during the hook, labels clear of the car.",
    "upload_attempts": [
-    "2026-12-22T04:21Z not attempted: the same 429 'Video Uploads per day' quota refused skater-spin moments earlier. Retry after 08:00 UTC (13:30 India)."
-   ]
+    "2026-12-22T04:21Z not attempted: the same 429 'Video Uploads per day' quota refused skater-spin moments earlier. Retry after 08:00 UTC (13:30 India).",
+    "2026-12-22T08:06:48Z uploaded public after quota reset (late: after the 12:00 India time target); response privacyStatus public"
+   ],
+   "postId": "4A8_TQzzx7g",
+   "url": "https://www.youtube.com/shorts/4A8_TQzzx7g",
+   "published_at": "2026-12-22T08:06:48Z",
+   "thumbnail": "accepted: YOUTUBE_UPDATE_THUMBNAIL succeeded at about 2026-12-22T08:07Z"
   }
  ]
 }
