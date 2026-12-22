@@ -1,3 +1,9 @@
+import { SkaterSpin } from "./skaterSpin/SkaterSpin";
+import skaterSpinTimeline from "../../videos/skater-spin/timeline.json";
+import skaterSpinScript from "../../videos/skater-spin/script.json";
+import { LoopLight } from "./loopLight/LoopLight";
+import loopLightTimeline from "../../videos/loop-light/timeline.json";
+import loopLightScript from "../../videos/loop-light/script.json";
 import { PropellerBend } from "./propellerBend/PropellerBend";
 import propellerBendTimeline from "../../videos/propeller-bend/timeline.json";
 import propellerBendScript from "../../videos/propeller-bend/script.json";
@@ -323,4 +329,6 @@ export const VIDEOS: { id: string; component: React.FC; duration: number; timeli
   { id: "candle-ball-long", component: CandleBallLong, duration: candleBallLongTimeline.duration, thumb: candleBallLongScript.thumb, width: 1920, height: 1080 },
   { id: "geyser-timer", component: GeyserTimer, duration: geyserTimerTimeline.duration, thumb: geyserTimerScript.thumb },
   { id: "propeller-bend", component: PropellerBend, duration: propellerBendTimeline.duration, thumb: propellerBendScript.thumb },
+  { id: "skater-spin", component: SkaterSpin, duration: skaterSpinTimeline.duration, thumb: skaterSpinScript.thumb },
+  { id: "loop-light", component: LoopLight, duration: loopLightTimeline.duration, thumb: loopLightScript.thumb },
 ];

@@ -1,0 +1,200 @@
+{
+ "slug": "skater-spin",
+ "title": "Nobody Pushed Her. Why Is She Spinning Faster? | Why It Happens #29",
+ "voice": "af_heart",
+ "series": "Why It Happens",
+ "series_no": 29,
+ "format": "short",
+ "field": "science: physics",
+ "simplified": "SIMPLIFIED: the skater is a stylised figure and the spin rate is a simple model (body plus two arm weights); the star is drawn hugely out of scale.",
+ "beats": {
+  "drop": {
+   "line": "hook",
+   "word": "spinning"
+  },
+  "hit": {
+   "line": "star",
+   "word": "collapses"
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "parts": [
+    {
+     "text": "Nobody pushed her.",
+     "speed": 1.0,
+     "pause": 0.15
+    },
+    {
+     "text": "So why is she spinning faster?",
+     "speed": 0.92,
+     "pause": 0.32
+    }
+   ]
+  },
+  {
+   "id": "wide",
+   "parts": [
+    {
+     "text": "Arms wide, the spin stays slow.",
+     "speed": 0.97,
+     "pause": 0.15
+    },
+    {
+     "text": "Now watch her arms.",
+     "speed": 0.92,
+     "pause": 0.32
+    }
+   ]
+  },
+  {
+   "id": "pull",
+   "parts": [
+    {
+     "text": "As they pull in, her weight moves closer to the middle.",
+     "speed": 0.98,
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "keep",
+   "parts": [
+    {
+     "text": "The spin can't just vanish,",
+     "speed": 0.96,
+     "pause": 0.12
+    },
+    {
+     "text": "so it speeds up.",
+     "speed": 0.92,
+     "pause": 0.38
+    }
+   ]
+  },
+  {
+   "id": "strange",
+   "parts": [
+    {
+     "text": "But here's the strange part.",
+     "speed": 0.95,
+     "pause": 0.25
+    },
+    {
+     "text": "Dying stars do this too.",
+     "speed": 0.92,
+     "pause": 0.32
+    }
+   ]
+  },
+  {
+   "id": "star",
+   "parts": [
+    {
+     "text": "A star's core collapses to city size,",
+     "tts": "A star's core collapses, to city size,",
+     "speed": 0.96,
+     "pause": 0.12
+    },
+    {
+     "text": "and spins thirty times a second.",
+     "speed": 0.93,
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "parts": [
+    {
+     "text": "Nobody pushed her. She just pulled in.",
+     "speed": 0.88,
+     "pause": 0
+    }
+   ]
+  }
+ ],
+ "hook_candidates": [
+  {
+   "text": "Nobody pushed her. So why is she spinning faster?",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 2,
+    "about_this": 2,
+    "concrete_start": 2,
+    "true_as_worded": 2
+   },
+   "total": 12,
+   "note": "9 words; the spin visibly speeds up as it is spoken; payoff echoes it"
+  },
+  {
+   "text": "Watch her spin double. Nothing touches her.",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 2,
+    "about_this": 2,
+    "concrete_start": 1,
+    "true_as_worded": 1
+   },
+   "total": 10,
+   "note": "'double' is not a sourced factor"
+  },
+  {
+   "text": "You've spun on an office chair. Pull your legs in. What happens?",
+   "scores": {
+    "under_12_words": 1,
+    "visible_event": 1,
+    "question_open": 2,
+    "about_this": 2,
+    "concrete_start": 2,
+    "true_as_worded": 2
+   },
+   "total": 10,
+   "note": "12 words, nothing to see at once"
+  },
+  {
+   "text": "Same skater, same push. Twice as fast. How?",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 2,
+    "about_this": 1,
+    "concrete_start": 1,
+    "true_as_worded": 1
+   },
+   "total": 9,
+   "note": "abstract, implies a sourced factor"
+  },
+  {
+   "text": "Pull your arms in, and you speed up.",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 0,
+    "about_this": 2,
+    "concrete_start": 1,
+    "true_as_worded": 2
+   },
+   "total": 9,
+   "note": "states the answer"
+  }
+ ],
+ "sources": [
+  "A spinning skater speeds up when she draws her arms in because angular momentum is conserved; arms out means more 'rotational mass' and a slower spin: Tim Gay, professor of physics, University of Nebraska-Lincoln (UNL News, 2022) https://news.unl.edu/article/physics-of-olympian-feats-spinning-figure-skater",
+  "Ice is nearly frictionless, so the skater's angular momentum about the spin axis stays nearly constant; reducing the moment of inertia raises the rotation rate: MIT physics wiki (8.01 worked example) https://wikis.mit.edu/confluence/x/sw_XAg",
+  "Pulsars spin fast for the same reason ice skaters pull in their arms: conservation of angular momentum as the collapsing star shrinks: NASA Goddard, Imagine the Universe https://imagine.gsfc.nasa.gov/science/toolbox/cool_pulsar_fact1.html",
+  "A neutron star is only 10 to 20 kilometres across (city size); when the core collapses to a neutron star it can be left rapidly rotating; the Crab pulsar's pulses arrive thirty times each second (one beam sweep per rotation): OpenStax Astronomy 23.4 (UCF Pressbooks) https://pressbooks.online.ucf.edu/astronomybc/chapter/23-4-pulsars-and-the-discovery-of-neutron-stars/"
+ ],
+ "thumb": {
+  "at": 10.5,
+  "text": [
+   "NO PUSH.",
+   "FASTER SPIN"
+  ],
+  "accent": "#ff5d73",
+  "shiftY": 150
+ }
+}

@@ -1,0 +1,199 @@
+{
+ "slug": "loop-light",
+ "title": "No Button, No Camera. How Did This Light Know? | How It Works #32",
+ "voice": "af_heart",
+ "series": "How It Works",
+ "series_no": 32,
+ "format": "short",
+ "field": "tech: engineering of everyday tech",
+ "simplified": "SIMPLIFIED: the magnetic field and eddy currents are drawn as glowing rings and swirls; real loops are several turns of wire sealed in a saw cut, driven at tens of kilohertz.",
+ "beats": {
+  "drop": {
+   "line": "hook",
+   "word": "camera"
+  },
+  "hit": {
+   "line": "car",
+   "word": "fights"
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "parts": [
+    {
+     "text": "No button, no camera.",
+     "speed": 1.0,
+     "pause": 0.15
+    },
+    {
+     "text": "So how did this light know?",
+     "speed": 0.92,
+     "pause": 0.32
+    }
+   ]
+  },
+  {
+   "id": "loop",
+   "parts": [
+    {
+     "text": "That square cut in the road",
+     "speed": 0.98,
+     "pause": 0.1
+    },
+    {
+     "text": "hides a loop of wire.",
+     "speed": 0.93,
+     "pause": 0.32
+    }
+   ]
+  },
+  {
+   "id": "field",
+   "parts": [
+    {
+     "text": "Current through it makes an invisible magnetic field.",
+     "tts": "Current through it, makes an invisible magnetic field.",
+     "speed": 0.97,
+     "pause": 0.32
+    }
+   ]
+  },
+  {
+   "id": "bike",
+   "parts": [
+    {
+     "text": "A bicycle rolls over.",
+     "speed": 0.98,
+     "pause": 0.15
+    },
+    {
+     "text": "Some loops barely notice.",
+     "speed": 0.92,
+     "pause": 0.36
+    }
+   ]
+  },
+  {
+   "id": "car",
+   "parts": [
+    {
+     "text": "But a car's steel fights the field,",
+     "speed": 0.95,
+     "pause": 0.12
+    },
+    {
+     "text": "and the wire feels the change.",
+     "speed": 0.93,
+     "pause": 0.32
+    }
+   ]
+  },
+  {
+   "id": "call",
+   "parts": [
+    {
+     "text": "The box at the corner gets the call.",
+     "speed": 0.97,
+     "pause": 0.1
+    },
+    {
+     "text": "Someone's waiting.",
+     "speed": 0.9,
+     "pause": 0.38
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "parts": [
+    {
+     "text": "It never saw you. It felt your car.",
+     "speed": 0.88,
+     "pause": 0
+    }
+   ]
+  }
+ ],
+ "hook_candidates": [
+  {
+   "text": "No button, no camera. So how did this light know?",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 2,
+    "about_this": 2,
+    "concrete_start": 2,
+    "true_as_worded": 2
+   },
+   "total": 12,
+   "note": "10 words; the light flips green as it is spoken"
+  },
+  {
+   "text": "This light turned green for you. Who told it?",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 2,
+    "about_this": 2,
+    "concrete_start": 2,
+    "true_as_worded": 1
+   },
+   "total": 11,
+   "note": "'for you' slightly overstated: a controller decides timing"
+  },
+  {
+   "text": "You stopped at a red light. It changed. Coincidence?",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 1,
+    "question_open": 2,
+    "about_this": 2,
+    "concrete_start": 2,
+    "true_as_worded": 1
+   },
+   "total": 10,
+   "note": "implies all lights are actuated"
+  },
+  {
+   "text": "There's a metal detector under this road.",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 1,
+    "question_open": 1,
+    "about_this": 2,
+    "concrete_start": 1,
+    "true_as_worded": 2
+   },
+   "total": 9,
+   "note": "half the answer, question weak"
+  },
+  {
+   "text": "Watch this light. It's waiting for metal.",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 1,
+    "about_this": 2,
+    "concrete_start": 1,
+    "true_as_worded": 2
+   },
+   "total": 10,
+   "note": "gives the answer away"
+  }
+ ],
+ "sources": [
+  "An inductive loop detector's electronics unit sends energy into wire loops in the pavement (10 kHz to 200 kHz depending on model); the loop is a tuned electrical circuit; a vehicle stopping on or passing over the loop induces eddy currents in the loop field that decrease its inductance, and the unit sends a call to the signal controller signifying the presence or passage of a vehicle: FHWA Traffic Detector Handbook, 3rd ed., chapter 2 https://www.fhwa.dot.gov/publications/research/operations/its/06108/02.cfm",
+  "Bicycles are harder to detect: the handbook reports a rectangular loop that did not detect bicycles in its centre portion; NEMA sets a separate response requirement for small motorcycles: FHWA Traffic Detector Handbook, 3rd ed., chapter 2 (part 2) https://www.fhwa.dot.gov/publications/research/operations/its/06108/02a.cfm",
+  "Loops are installed in saw cuts in the road surface and sealed: FHWA Traffic Detector Handbook, chapter 2 (installation) https://www.fhwa.dot.gov/publications/research/operations/its/06108/02.cfm",
+  "Eddy currents in a conductor oppose the change in the magnetic field that causes them ('fights the field'): Lenz's law, OpenStax University Physics Vol. 2, 13.6 Eddy Currents https://openstax.org/books/university-physics-volume-2/pages/13-6-eddy-currents"
+ ],
+ "thumb": {
+  "at": 13.0,
+  "text": [
+   "THE ROAD",
+   "FELT THE CAR"
+  ],
+  "accent": "#ffb020"
+ }
+}

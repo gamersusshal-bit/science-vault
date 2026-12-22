@@ -1,0 +1,407 @@
+{
+ "slug": "loop-light",
+ "fps": 30,
+ "duration": 23.911,
+ "beats": {
+  "drop": 1.021,
+  "hit": 13.804
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "No button, no camera. So how did this light know?",
+   "start": 0.2,
+   "end": 3.099,
+   "words": [
+    {
+     "text": "No",
+     "start": 0.2,
+     "end": 0.358
+    },
+    {
+     "text": "button,",
+     "start": 0.358,
+     "end": 0.863
+    },
+    {
+     "text": "no",
+     "start": 0.863,
+     "end": 1.021
+    },
+    {
+     "text": "camera.",
+     "start": 1.021,
+     "end": 1.525
+    },
+    {
+     "text": "So",
+     "start": 1.675,
+     "end": 1.821
+    },
+    {
+     "text": "how",
+     "start": 1.821,
+     "end": 2.013
+    },
+    {
+     "text": "did",
+     "start": 2.013,
+     "end": 2.204
+    },
+    {
+     "text": "this",
+     "start": 2.204,
+     "end": 2.442
+    },
+    {
+     "text": "light",
+     "start": 2.442,
+     "end": 2.725
+    },
+    {
+     "text": "know?",
+     "start": 2.725,
+     "end": 3.099
+    }
+   ]
+  },
+  {
+   "id": "loop",
+   "text": "That square cut in the road hides a loop of wire.",
+   "start": 3.419,
+   "end": 6.0,
+   "words": [
+    {
+     "text": "That",
+     "start": 3.419,
+     "end": 3.645
+    },
+    {
+     "text": "square",
+     "start": 3.645,
+     "end": 3.958
+    },
+    {
+     "text": "cut",
+     "start": 3.958,
+     "end": 4.141
+    },
+    {
+     "text": "in",
+     "start": 4.141,
+     "end": 4.28
+    },
+    {
+     "text": "the",
+     "start": 4.28,
+     "end": 4.463
+    },
+    {
+     "text": "road",
+     "start": 4.463,
+     "end": 4.689
+    },
+    {
+     "text": "hides",
+     "start": 4.789,
+     "end": 5.089
+    },
+    {
+     "text": "a",
+     "start": 5.089,
+     "end": 5.196
+    },
+    {
+     "text": "loop",
+     "start": 5.196,
+     "end": 5.448
+    },
+    {
+     "text": "of",
+     "start": 5.448,
+     "end": 5.603
+    },
+    {
+     "text": "wire.",
+     "start": 5.603,
+     "end": 6.0
+    }
+   ]
+  },
+  {
+   "id": "field",
+   "text": "Current through it makes an invisible magnetic field.",
+   "start": 6.32,
+   "end": 9.288,
+   "words": [
+    {
+     "text": "Current",
+     "start": 6.32,
+     "end": 6.743
+    },
+    {
+     "text": "through",
+     "start": 6.743,
+     "end": 7.165
+    },
+    {
+     "text": "it",
+     "start": 7.165,
+     "end": 7.33
+    },
+    {
+     "text": "makes",
+     "start": 7.33,
+     "end": 7.65
+    },
+    {
+     "text": "an",
+     "start": 7.65,
+     "end": 7.815
+    },
+    {
+     "text": "invisible",
+     "start": 7.815,
+     "end": 8.34
+    },
+    {
+     "text": "magnetic",
+     "start": 8.34,
+     "end": 8.814
+    },
+    {
+     "text": "field.",
+     "start": 8.814,
+     "end": 9.288
+    }
+   ]
+  },
+  {
+   "id": "bike",
+   "text": "A bicycle rolls over. Some loops barely notice.",
+   "start": 9.608,
+   "end": 12.618,
+   "words": [
+    {
+     "text": "A",
+     "start": 9.608,
+     "end": 9.735
+    },
+    {
+     "text": "bicycle",
+     "start": 9.735,
+     "end": 10.209
+    },
+    {
+     "text": "rolls",
+     "start": 10.209,
+     "end": 10.567
+    },
+    {
+     "text": "over.",
+     "start": 10.567,
+     "end": 11.041
+    },
+    {
+     "text": "Some",
+     "start": 11.191,
+     "end": 11.448
+    },
+    {
+     "text": "loops",
+     "start": 11.448,
+     "end": 11.756
+    },
+    {
+     "text": "barely",
+     "start": 11.756,
+     "end": 12.112
+    },
+    {
+     "text": "notice.",
+     "start": 12.112,
+     "end": 12.618
+    }
+   ]
+  },
+  {
+   "id": "car",
+   "text": "But a car's steel fights the field, and the wire feels the change.",
+   "start": 12.978,
+   "end": 16.347,
+   "words": [
+    {
+     "text": "But",
+     "start": 12.978,
+     "end": 13.162
+    },
+    {
+     "text": "a",
+     "start": 13.162,
+     "end": 13.259
+    },
+    {
+     "text": "car's",
+     "start": 13.259,
+     "end": 13.531
+    },
+    {
+     "text": "steel",
+     "start": 13.531,
+     "end": 13.804
+    },
+    {
+     "text": "fights",
+     "start": 13.804,
+     "end": 14.12
+    },
+    {
+     "text": "the",
+     "start": 14.12,
+     "end": 14.305
+    },
+    {
+     "text": "field,",
+     "start": 14.305,
+     "end": 14.709
+    },
+    {
+     "text": "and",
+     "start": 14.829,
+     "end": 15.016
+    },
+    {
+     "text": "the",
+     "start": 15.016,
+     "end": 15.202
+    },
+    {
+     "text": "wire",
+     "start": 15.202,
+     "end": 15.433
+    },
+    {
+     "text": "feels",
+     "start": 15.433,
+     "end": 15.708
+    },
+    {
+     "text": "the",
+     "start": 15.708,
+     "end": 15.894
+    },
+    {
+     "text": "change.",
+     "start": 15.894,
+     "end": 16.347
+    }
+   ]
+  },
+  {
+   "id": "call",
+   "text": "The box at the corner gets the call. Someone's waiting.",
+   "start": 16.667,
+   "end": 19.622,
+   "words": [
+    {
+     "text": "The",
+     "start": 16.667,
+     "end": 16.854
+    },
+    {
+     "text": "box",
+     "start": 16.854,
+     "end": 17.04
+    },
+    {
+     "text": "at",
+     "start": 17.04,
+     "end": 17.183
+    },
+    {
+     "text": "the",
+     "start": 17.183,
+     "end": 17.369
+    },
+    {
+     "text": "corner",
+     "start": 17.369,
+     "end": 17.69
+    },
+    {
+     "text": "gets",
+     "start": 17.69,
+     "end": 17.921
+    },
+    {
+     "text": "the",
+     "start": 17.921,
+     "end": 18.107
+    },
+    {
+     "text": "call.",
+     "start": 18.107,
+     "end": 18.472
+    },
+    {
+     "text": "Someone's",
+     "start": 18.572,
+     "end": 19.073
+    },
+    {
+     "text": "waiting.",
+     "start": 19.073,
+     "end": 19.622
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "It never saw you. It felt your car.",
+   "start": 20.002,
+   "end": 22.111,
+   "words": [
+    {
+     "text": "It",
+     "start": 20.002,
+     "end": 20.164
+    },
+    {
+     "text": "never",
+     "start": 20.164,
+     "end": 20.479
+    },
+    {
+     "text": "saw",
+     "start": 20.479,
+     "end": 20.692
+    },
+    {
+     "text": "you.",
+     "start": 20.692,
+     "end": 21.057
+    },
+    {
+     "text": "It",
+     "start": 21.057,
+     "end": 21.219
+    },
+    {
+     "text": "felt",
+     "start": 21.219,
+     "end": 21.483
+    },
+    {
+     "text": "your",
+     "start": 21.483,
+     "end": 21.746
+    },
+    {
+     "text": "car.",
+     "start": 21.746,
+     "end": 22.111
+    }
+   ]
+  }
+ ]
+}

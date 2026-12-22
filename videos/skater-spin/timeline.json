@@ -1,0 +1,412 @@
+{
+ "slug": "skater-spin",
+ "fps": 30,
+ "duration": 25.064,
+ "beats": {
+  "drop": 2.053,
+  "hit": 17.133
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Nobody pushed her. So why is she spinning faster?",
+   "start": 0.2,
+   "end": 2.953,
+   "words": [
+    {
+     "text": "Nobody",
+     "start": 0.2,
+     "end": 0.539
+    },
+    {
+     "text": "pushed",
+     "start": 0.539,
+     "end": 0.878
+    },
+    {
+     "text": "her.",
+     "start": 0.878,
+     "end": 1.217
+    },
+    {
+     "text": "So",
+     "start": 1.367,
+     "end": 1.516
+    },
+    {
+     "text": "why",
+     "start": 1.516,
+     "end": 1.71
+    },
+    {
+     "text": "is",
+     "start": 1.71,
+     "end": 1.859
+    },
+    {
+     "text": "she",
+     "start": 1.859,
+     "end": 2.053
+    },
+    {
+     "text": "spinning",
+     "start": 2.053,
+     "end": 2.48
+    },
+    {
+     "text": "faster?",
+     "start": 2.48,
+     "end": 2.953
+    }
+   ]
+  },
+  {
+   "id": "wide",
+   "text": "Arms wide, the spin stays slow. Now watch her arms.",
+   "start": 3.273,
+   "end": 6.509,
+   "words": [
+    {
+     "text": "Arms",
+     "start": 3.273,
+     "end": 3.527
+    },
+    {
+     "text": "wide,",
+     "start": 3.527,
+     "end": 3.929
+    },
+    {
+     "text": "the",
+     "start": 3.929,
+     "end": 4.135
+    },
+    {
+     "text": "spin",
+     "start": 4.135,
+     "end": 4.39
+    },
+    {
+     "text": "stays",
+     "start": 4.39,
+     "end": 4.694
+    },
+    {
+     "text": "slow.",
+     "start": 4.694,
+     "end": 5.095
+    },
+    {
+     "text": "Now",
+     "start": 5.245,
+     "end": 5.478
+    },
+    {
+     "text": "watch",
+     "start": 5.478,
+     "end": 5.822
+    },
+    {
+     "text": "her",
+     "start": 5.822,
+     "end": 6.055
+    },
+    {
+     "text": "arms.",
+     "start": 6.055,
+     "end": 6.509
+    }
+   ]
+  },
+  {
+   "id": "pull",
+   "text": "As they pull in, her weight moves closer to the middle.",
+   "start": 6.829,
+   "end": 9.509,
+   "words": [
+    {
+     "text": "As",
+     "start": 6.829,
+     "end": 6.967
+    },
+    {
+     "text": "they",
+     "start": 6.967,
+     "end": 7.191
+    },
+    {
+     "text": "pull",
+     "start": 7.191,
+     "end": 7.415
+    },
+    {
+     "text": "in,",
+     "start": 7.415,
+     "end": 7.682
+    },
+    {
+     "text": "her",
+     "start": 7.682,
+     "end": 7.863
+    },
+    {
+     "text": "weight",
+     "start": 7.863,
+     "end": 8.173
+    },
+    {
+     "text": "moves",
+     "start": 8.173,
+     "end": 8.44
+    },
+    {
+     "text": "closer",
+     "start": 8.44,
+     "end": 8.751
+    },
+    {
+     "text": "to",
+     "start": 8.751,
+     "end": 8.888
+    },
+    {
+     "text": "the",
+     "start": 8.888,
+     "end": 9.069
+    },
+    {
+     "text": "middle.",
+     "start": 9.069,
+     "end": 9.509
+    }
+   ]
+  },
+  {
+   "id": "keep",
+   "text": "The spin can't just vanish, so it speeds up.",
+   "start": 9.809,
+   "end": 12.361,
+   "words": [
+    {
+     "text": "The",
+     "start": 9.809,
+     "end": 10.001
+    },
+    {
+     "text": "spin",
+     "start": 10.001,
+     "end": 10.24
+    },
+    {
+     "text": "can't",
+     "start": 10.24,
+     "end": 10.524
+    },
+    {
+     "text": "just",
+     "start": 10.524,
+     "end": 10.762
+    },
+    {
+     "text": "vanish,",
+     "start": 10.762,
+     "end": 11.23
+    },
+    {
+     "text": "so",
+     "start": 11.35,
+     "end": 11.513
+    },
+    {
+     "text": "it",
+     "start": 11.513,
+     "end": 11.677
+    },
+    {
+     "text": "speeds",
+     "start": 11.677,
+     "end": 12.044
+    },
+    {
+     "text": "up.",
+     "start": 12.044,
+     "end": 12.361
+    }
+   ]
+  },
+  {
+   "id": "strange",
+   "text": "But here's the strange part. Dying stars do this too.",
+   "start": 12.741,
+   "end": 15.991,
+   "words": [
+    {
+     "text": "But",
+     "start": 12.741,
+     "end": 12.93
+    },
+    {
+     "text": "here's",
+     "start": 12.93,
+     "end": 13.255
+    },
+    {
+     "text": "the",
+     "start": 13.255,
+     "end": 13.445
+    },
+    {
+     "text": "strange",
+     "start": 13.445,
+     "end": 13.815
+    },
+    {
+     "text": "part.",
+     "start": 13.815,
+     "end": 14.185
+    },
+    {
+     "text": "Dying",
+     "start": 14.435,
+     "end": 14.779
+    },
+    {
+     "text": "stars",
+     "start": 14.779,
+     "end": 15.124
+    },
+    {
+     "text": "do",
+     "start": 15.124,
+     "end": 15.302
+    },
+    {
+     "text": "this",
+     "start": 15.302,
+     "end": 15.591
+    },
+    {
+     "text": "too.",
+     "start": 15.591,
+     "end": 15.991
+    }
+   ]
+  },
+  {
+   "id": "star",
+   "text": "A star's core collapses to city size, and spins thirty times a second.",
+   "start": 16.311,
+   "end": 20.593,
+   "words": [
+    {
+     "text": "A",
+     "start": 16.311,
+     "end": 16.435
+    },
+    {
+     "text": "star's",
+     "start": 16.435,
+     "end": 16.84
+    },
+    {
+     "text": "core",
+     "start": 16.84,
+     "end": 17.133
+    },
+    {
+     "text": "collapses",
+     "start": 17.133,
+     "end": 17.707
+    },
+    {
+     "text": "to",
+     "start": 17.707,
+     "end": 17.887
+    },
+    {
+     "text": "city",
+     "start": 17.887,
+     "end": 18.18
+    },
+    {
+     "text": "size,",
+     "start": 18.18,
+     "end": 18.641
+    },
+    {
+     "text": "and",
+     "start": 18.761,
+     "end": 18.974
+    },
+    {
+     "text": "spins",
+     "start": 18.974,
+     "end": 19.288
+    },
+    {
+     "text": "thirty",
+     "start": 19.288,
+     "end": 19.652
+    },
+    {
+     "text": "times",
+     "start": 19.652,
+     "end": 19.966
+    },
+    {
+     "text": "a",
+     "start": 19.966,
+     "end": 20.077
+    },
+    {
+     "text": "second.",
+     "start": 20.077,
+     "end": 20.593
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "Nobody pushed her. She just pulled in.",
+   "start": 20.993,
+   "end": 23.264,
+   "words": [
+    {
+     "text": "Nobody",
+     "start": 20.993,
+     "end": 21.361
+    },
+    {
+     "text": "pushed",
+     "start": 21.361,
+     "end": 21.73
+    },
+    {
+     "text": "her.",
+     "start": 21.73,
+     "end": 22.098
+    },
+    {
+     "text": "She",
+     "start": 22.098,
+     "end": 22.313
+    },
+    {
+     "text": "just",
+     "start": 22.313,
+     "end": 22.579
+    },
+    {
+     "text": "pulled",
+     "start": 22.579,
+     "end": 22.947
+    },
+    {
+     "text": "in.",
+     "start": 22.947,
+     "end": 23.264
+    }
+   ]
+  }
+ ]
+}
