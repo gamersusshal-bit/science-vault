@@ -1836,6 +1836,77 @@
    "url": "https://www.youtube.com/shorts/ER8q7no8MJ8",
    "published_at": "2026-12-21T08:04:07Z",
    "thumbnail": "accepted: YOUTUBE_UPDATE_THUMBNAIL succeeded at about 2026-12-21T08:05Z"
+  },
+  {
+   "date": "2026-12-22",
+   "format": "short",
+   "voice": "af_heart",
+   "fizz": false,
+   "category_id": 28,
+   "status": "passed_not_uploaded",
+   "revision": null,
+   "upload_via": "composio",
+   "viral_evidence": "none: vidIQ outliers and posting tools not exposed in this run; picked by field rotation and 2f rule 1 (one strange concrete picture)",
+   "slug": "skater-spin",
+   "field": "science: physics",
+   "series": "Why It Happens",
+   "series_no": 29,
+   "title": "Nobody Pushed Her. Why Is She Spinning Faster? | Why It Happens #29",
+   "description": "A spinning skater speeds up when she pulls her arms in, with no push at all. On nearly frictionless ice her spin (angular momentum) stays the same, so moving her weight closer to the middle makes her turn faster. Collapsing stars do the same thing: a core that shrinks to a city-sized neutron star can spin thirty times a second. Simplified animation.\n\nHave you ever spun on an office chair and pulled your legs in?\n\nSources: University of Nebraska-Lincoln; MIT physics; NASA Goddard; OpenStax Astronomy.\n\n#shorts #physics #iceskating #space",
+   "tags": [
+    "angular momentum",
+    "figure skating spin",
+    "ice skater physics",
+    "pulsar",
+    "neutron star",
+    "physics explained",
+    "why it happens"
+   ],
+   "duration_s": 25.1,
+   "hero_visual": "arena navy / ice white / coral costume: 3/4 view of a skater spinning on a lit rink, dashed hand-orbit ring shrinking to a coral target as arms pull in, spin bar, whirl arcs and ice spray; camera tilts up to a dying orange star that collapses to a beamed pulsar with a tiny city for scale",
+   "rules_2f": "1 picture (skater speeding up with nobody touching her), 2 hook 9 words (question complete at 2.95 s, over 2.5 s), 3 meter (hands closing to the coral chest ring, spin bar), 4 big change by 9 s (arms tucked, whirl and spray, arena turns coral at 8-9 s; space at 12.7 s), 5 one label at a time (plus the small SPIN bar caption), 6 loop (last frame arms wide in the spotlight, matches frame 0), 7 thumbnail shows the fast tucked spin",
+   "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/skater-spin.mp4",
+   "thumbnail_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/main/thumbs/skater-spin.jpg",
+   "note": "make.sh PASS 25.1 s -14.4 LUFS. One fix round (whirl arcs, ice spray, coral arena tint, hook push-in) for low motion.",
+   "upload_attempts": [
+    "2026-12-22T04:21Z YOUTUBE_MULTIPART_UPLOAD_VIDEO refused: 429 'Video Uploads per day' on shared Composio project 1068312718386; no video created. Retry after 08:00 UTC (13:30 India)."
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "format": "short",
+   "voice": "af_heart",
+   "fizz": false,
+   "category_id": 28,
+   "status": "passed_not_uploaded",
+   "revision": null,
+   "upload_via": "composio",
+   "viral_evidence": "none: vidIQ outliers and posting tools not exposed in this run; picked by field rotation and 2f rule 1 (one strange concrete picture)",
+   "slug": "loop-light",
+   "field": "tech: engineering of everyday tech",
+   "series": "How It Works",
+   "series_no": 32,
+   "title": "No Button, No Camera. How Did This Light Know? | How It Works #32",
+   "description": "Many traffic lights know a car is waiting because of a loop of wire sealed into a cut in the road. Current in the wire makes a magnetic field; a car's steel sets up eddy currents that fight the field and lower the loop's inductance, and the detector tells the signal controller a vehicle is there. Bicycles carry little metal, so some loops can miss them. Simplified animation.\n\nHave you ever waited at a red light that never seemed to notice you?\n\nSources: FHWA Traffic Detector Handbook; OpenStax University Physics.\n\n#shorts #technology #trafficlight #howitworks",
+   "tags": [
+    "traffic light",
+    "inductive loop",
+    "loop detector",
+    "how traffic lights work",
+    "magnetic field",
+    "eddy currents",
+    "how it works",
+    "engineering"
+   ],
+   "duration_s": 24.0,
+   "hero_visual": "night asphalt / amber accent / teal field / copper wire: top-down junction with signal head and controller box gauge; car leaves to x-ray the saw-cut loop, teal field rings pulse out, bicycle barely disturbs them, red car lands and amber eddy swirls squeeze the field, needle swings, a pulse runs down the cable and the light turns green",
+   "rules_2f": "1 picture (light turning green with no button), 2 hook 10 words (question complete at 3.1 s, over 2.5 s), 3 meter (detector needle on the corner box and the red light waiting for green), 4 big change by 9 s (copper wire x-ray at 4-6 s, field rings at 7-9 s, bike at 9.6 s), 5 one label at a time, 6 loop (car parked on the loop at the end matches frame 0; light green vs red at frame 0), 7 thumbnail shows the field around the car",
+   "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/loop-light.mp4",
+   "thumbnail_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/main/thumbs/loop-light.jpg",
+   "note": "make.sh PASS 24.0 s -14.2 LUFS. Two fix rounds: (1) world enlarged and moved down, stronger field, bigger gauge, car rolls in at the start; (2) needle reading during the hook, labels clear of the car.",
+   "upload_attempts": [
+    "2026-12-22T04:21Z not attempted: the same 429 'Video Uploads per day' quota refused skater-spin moments earlier. Retry after 08:00 UTC (13:30 India)."
+   ]
   }
  ]
 }

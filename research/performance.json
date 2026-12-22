@@ -6704,6 +6704,66 @@
     "EXT_URL": 13,
     "other": 11
    }
+  },
+  {
+   "date": "2026-12-22",
+   "source": "composio YOUTUBE_QUERY_ANALYTICS 2026-11-24..2026-12-22 (daily, PLAYBOOK 1f), read about 04:15 UTC; data lags 1-2 days, so flamingo-leg, cable-snap, geyser-timer and propeller-bend have no rows yet. vidIQ snapshot tool not exposed; Data API reads skipped to save quota.",
+   "channel_totals_analytics": {
+    "views": 79247,
+    "subscribersGained": 50,
+    "subscribersLost": 17,
+    "net_subscribers": 33
+   },
+   "change_since_2026_12_21": {
+    "views": 2103,
+    "net_subscribers": 0
+   },
+   "recent_shorts_28d": {
+    "pruney-fingers": [
+     1135,
+     134.84
+    ],
+    "flask-hot": [
+     1066,
+     80.33
+    ],
+    "bird-wire": [
+     1020,
+     74.11
+    ],
+    "face-dark": [
+     1061,
+     99.99
+    ],
+    "frozen-frog": [
+     1016,
+     155.56
+    ],
+    "elevator-fall": [
+     1101,
+     78.46
+    ],
+    "candle-ball": [
+     882,
+     61.39
+    ],
+    "robot-stairs": [
+     1092,
+     159.85
+    ],
+    "asteroid-jump": [
+     1049,
+     118.69
+    ],
+    "window-hole": [
+     1025,
+     252.08
+    ]
+   },
+   "recent_shorts_columns": [
+    "views",
+    "averageViewPercentage"
+   ]
   }
  ]
 }
