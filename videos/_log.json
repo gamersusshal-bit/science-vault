@@ -1924,7 +1924,7 @@
    "voice": "af_heart",
    "fizz": false,
    "category_id": 28,
-   "status": "passed_upload_pending",
+   "status": "published",
    "upload_via": "composio",
    "viral_evidence": "none: vidIQ outliers and posting tools not exposed in this run (research/viral_topics.json last refreshed 2026-11-16, 1 unused); picked by field rotation, the 2g 3D test and 2f rule 1",
    "slug": "jupiter-fall",
@@ -1952,8 +1952,13 @@
    "thumbnail_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/main/thumbs/jupiter-fall.jpg",
    "note": "make.sh PASS 25.6 s -14.2 LUFS. First 3D Short (Stage3D, WebGL at dpr 0.6 so software GL renders in about 5 minutes). Two fix rounds: (1) planet turned so the bands lie along the limb, smaller impact flare, parachute framed, cut-away turned to face the camera; (2) bigger probe on frame 0, cloud puffs rushing past, faster camera orbit, visible probe marker.",
    "upload_attempts": [
-    "2026-12-23T04:44Z refused: 429 'Video Uploads per day' (window started 2026-12-22 08:00 UTC, used by yesterday's late uploads). Retry after 08:00 UTC (13:30 India)."
-   ]
+    "2026-12-23T04:44Z refused: 429 'Video Uploads per day' (window started 2026-12-22 08:00 UTC, used by yesterday's late uploads). Retry after 08:00 UTC (13:30 India).",
+    "2026-12-23T08:03:42Z uploaded public after quota reset (late: after the 12:00 India time target); response privacyStatus public"
+   ],
+   "postId": "o0AAaTD8_ZQ",
+   "url": "https://www.youtube.com/shorts/o0AAaTD8_ZQ",
+   "published_at": "2026-12-23T08:03:42Z",
+   "thumbnail": "accepted (wide 16:9 image only, PLAYBOOK 2g): YOUTUBE_UPDATE_THUMBNAIL succeeded at about 2026-12-23T08:03:50Z"
   },
   {
    "date": "2026-12-23",
@@ -1961,7 +1966,7 @@
    "voice": "af_heart",
    "fizz": false,
    "category_id": 28,
-   "status": "passed_upload_pending",
+   "status": "published",
    "upload_via": "composio",
    "viral_evidence": "none: vidIQ outliers and posting tools not exposed in this run (research/viral_topics.json last refreshed 2026-11-16, 1 unused); picked by field rotation, the 2g 3D test and 2f rule 1",
    "slug": "microwave-wifi",
@@ -1989,8 +1994,13 @@
    "thumbnail_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/main/thumbs/microwave-wifi.jpg",
    "note": "make.sh PASS 22.4 s -14.1 LUFS. Two fix rounds: (1) re-laid out to fill the frame (router top-left, big phone, big oven), spectrum panel moved to the top, hook title over the oven so the frozen phone stays visible; (2) camera push to the router on 'only whispers' to break a still stretch at 13-16 s.",
    "upload_attempts": [
-    "2026-12-23T04:44Z not attempted: the same 429 'Video Uploads per day' quota refused jupiter-fall moments earlier. Retry after 08:00 UTC (13:30 India)."
-   ]
+    "2026-12-23T04:44Z not attempted: the same 429 'Video Uploads per day' quota refused jupiter-fall moments earlier. Retry after 08:00 UTC (13:30 India).",
+    "2026-12-23T08:03:54Z uploaded public after quota reset (late: after the 12:00 India time target); response privacyStatus public"
+   ],
+   "postId": "sY-VVB2cDUs",
+   "url": "https://www.youtube.com/shorts/sY-VVB2cDUs",
+   "published_at": "2026-12-23T08:03:54Z",
+   "thumbnail": "accepted (wide 16:9 image only, PLAYBOOK 2g): YOUTUBE_UPDATE_THUMBNAIL succeeded at about 2026-12-23T08:04:30Z"
   }
  ]
 }
