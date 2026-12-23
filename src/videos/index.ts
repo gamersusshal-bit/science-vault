@@ -1,3 +1,9 @@
+import { JupiterFall } from "./jupiterFall/JupiterFall";
+import jupiterFallTimeline from "../../videos/jupiter-fall/timeline.json";
+import jupiterFallScript from "../../videos/jupiter-fall/script.json";
+import { MicrowaveWifi } from "./microwaveWifi/MicrowaveWifi";
+import microwaveWifiTimeline from "../../videos/microwave-wifi/timeline.json";
+import microwaveWifiScript from "../../videos/microwave-wifi/script.json";
 import { SkaterSpin } from "./skaterSpin/SkaterSpin";
 import skaterSpinTimeline from "../../videos/skater-spin/timeline.json";
 import skaterSpinScript from "../../videos/skater-spin/script.json";
@@ -331,4 +337,6 @@ export const VIDEOS: { id: string; component: React.FC; duration: number; timeli
   { id: "propeller-bend", component: PropellerBend, duration: propellerBendTimeline.duration, thumb: propellerBendScript.thumb },
   { id: "skater-spin", component: SkaterSpin, duration: skaterSpinTimeline.duration, thumb: skaterSpinScript.thumb },
   { id: "loop-light", component: LoopLight, duration: loopLightTimeline.duration, thumb: loopLightScript.thumb },
+  { id: "jupiter-fall", component: JupiterFall, duration: jupiterFallTimeline.duration, thumb: jupiterFallScript.thumb },
+  { id: "microwave-wifi", component: MicrowaveWifi, duration: microwaveWifiTimeline.duration, thumb: microwaveWifiScript.thumb },
 ];

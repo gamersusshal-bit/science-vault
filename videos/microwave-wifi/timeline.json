@@ -1,0 +1,362 @@
+{
+ "slug": "microwave-wifi",
+ "fps": 30,
+ "duration": 22.4,
+ "beats": {
+  "drop": 0.755,
+  "hit": 16.314
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Why did the microwave freeze this?",
+   "start": 0.2,
+   "end": 1.884,
+   "words": [
+    {
+     "text": "Why",
+     "start": 0.2,
+     "end": 0.385
+    },
+    {
+     "text": "did",
+     "start": 0.385,
+     "end": 0.57
+    },
+    {
+     "text": "the",
+     "start": 0.57,
+     "end": 0.755
+    },
+    {
+     "text": "microwave",
+     "start": 0.755,
+     "end": 1.205
+    },
+    {
+     "text": "freeze",
+     "start": 1.205,
+     "end": 1.522
+    },
+    {
+     "text": "this?",
+     "start": 1.522,
+     "end": 1.884
+    }
+   ]
+  },
+  {
+   "id": "timer",
+   "text": "Thirty seconds on the clock. Watch the bars.",
+   "start": 2.184,
+   "end": 4.62,
+   "words": [
+    {
+     "text": "Thirty",
+     "start": 2.184,
+     "end": 2.486
+    },
+    {
+     "text": "seconds",
+     "start": 2.486,
+     "end": 2.831
+    },
+    {
+     "text": "on",
+     "start": 2.831,
+     "end": 2.966
+    },
+    {
+     "text": "the",
+     "start": 2.966,
+     "end": 3.142
+    },
+    {
+     "text": "clock.",
+     "start": 3.142,
+     "end": 3.529
+    },
+    {
+     "text": "Watch",
+     "start": 3.629,
+     "end": 3.959
+    },
+    {
+     "text": "the",
+     "start": 3.959,
+     "end": 4.183
+    },
+    {
+     "text": "bars.",
+     "start": 4.183,
+     "end": 4.62
+    }
+   ]
+  },
+  {
+   "id": "same",
+   "text": "Inside, it fills the box with the same radio waves Wi-Fi uses.",
+   "start": 4.92,
+   "end": 9.372,
+   "words": [
+    {
+     "text": "Inside,",
+     "start": 4.92,
+     "end": 5.583
+    },
+    {
+     "text": "it",
+     "start": 5.583,
+     "end": 5.792
+    },
+    {
+     "text": "fills",
+     "start": 5.792,
+     "end": 6.195
+    },
+    {
+     "text": "the",
+     "start": 6.195,
+     "end": 6.469
+    },
+    {
+     "text": "box",
+     "start": 6.469,
+     "end": 6.742
+    },
+    {
+     "text": "with",
+     "start": 6.742,
+     "end": 7.08
+    },
+    {
+     "text": "the",
+     "start": 7.08,
+     "end": 7.354
+    },
+    {
+     "text": "same",
+     "start": 7.354,
+     "end": 7.692
+    },
+    {
+     "text": "radio",
+     "start": 7.692,
+     "end": 8.096
+    },
+    {
+     "text": "waves",
+     "start": 8.096,
+     "end": 8.499
+    },
+    {
+     "text": "Wi-Fi",
+     "start": 8.499,
+     "end": 8.838
+    },
+    {
+     "text": "uses.",
+     "start": 8.838,
+     "end": 9.372
+    }
+   ]
+  },
+  {
+   "id": "walls",
+   "text": "Its metal walls keep almost all of it in.",
+   "start": 9.672,
+   "end": 11.983,
+   "words": [
+    {
+     "text": "Its",
+     "start": 9.672,
+     "end": 9.884
+    },
+    {
+     "text": "metal",
+     "start": 9.884,
+     "end": 10.197
+    },
+    {
+     "text": "walls",
+     "start": 10.197,
+     "end": 10.509
+    },
+    {
+     "text": "keep",
+     "start": 10.509,
+     "end": 10.772
+    },
+    {
+     "text": "almost",
+     "start": 10.772,
+     "end": 11.135
+    },
+    {
+     "text": "all",
+     "start": 11.135,
+     "end": 11.347
+    },
+    {
+     "text": "of",
+     "start": 11.347,
+     "end": 11.509
+    },
+    {
+     "text": "it",
+     "start": 11.509,
+     "end": 11.67
+    },
+    {
+     "text": "in.",
+     "start": 11.67,
+     "end": 11.983
+    }
+   ]
+  },
+  {
+   "id": "whisper",
+   "text": "But your router only whispers.",
+   "start": 12.333,
+   "end": 13.988,
+   "words": [
+    {
+     "text": "But",
+     "start": 12.333,
+     "end": 12.538
+    },
+    {
+     "text": "your",
+     "start": 12.538,
+     "end": 12.791
+    },
+    {
+     "text": "router",
+     "start": 12.791,
+     "end": 13.141
+    },
+    {
+     "text": "only",
+     "start": 13.141,
+     "end": 13.395
+    },
+    {
+     "text": "whispers.",
+     "start": 13.395,
+     "end": 13.988
+    }
+   ]
+  },
+  {
+   "id": "leak",
+   "text": "So the tiny bit that leaks out can drown it out.",
+   "start": 14.338,
+   "end": 17.214,
+   "words": [
+    {
+     "text": "So",
+     "start": 14.338,
+     "end": 14.503
+    },
+    {
+     "text": "the",
+     "start": 14.503,
+     "end": 14.719
+    },
+    {
+     "text": "tiny",
+     "start": 14.719,
+     "end": 14.987
+    },
+    {
+     "text": "bit",
+     "start": 14.987,
+     "end": 15.203
+    },
+    {
+     "text": "that",
+     "start": 15.203,
+     "end": 15.471
+    },
+    {
+     "text": "leaks",
+     "start": 15.471,
+     "end": 15.79
+    },
+    {
+     "text": "out",
+     "start": 15.79,
+     "end": 16.007
+    },
+    {
+     "text": "can",
+     "start": 16.087,
+     "end": 16.314
+    },
+    {
+     "text": "drown",
+     "start": 16.314,
+     "end": 16.65
+    },
+    {
+     "text": "it",
+     "start": 16.65,
+     "end": 16.824
+    },
+    {
+     "text": "out.",
+     "start": 16.824,
+     "end": 17.214
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "Timer hits zero. The shouting stops. You're back.",
+   "start": 17.594,
+   "end": 20.6,
+   "words": [
+    {
+     "text": "Timer",
+     "start": 17.594,
+     "end": 17.917
+    },
+    {
+     "text": "hits",
+     "start": 17.917,
+     "end": 18.189
+    },
+    {
+     "text": "zero.",
+     "start": 18.189,
+     "end": 18.617
+    },
+    {
+     "text": "The",
+     "start": 18.617,
+     "end": 18.836
+    },
+    {
+     "text": "shouting",
+     "start": 18.836,
+     "end": 19.316
+    },
+    {
+     "text": "stops.",
+     "start": 19.316,
+     "end": 19.796
+    },
+    {
+     "text": "You're",
+     "start": 19.796,
+     "end": 20.172
+    },
+    {
+     "text": "back.",
+     "start": 20.172,
+     "end": 20.6
+    }
+   ]
+  }
+ ]
+}

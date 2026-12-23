@@ -1,0 +1,372 @@
+{
+ "slug": "jupiter-fall",
+ "fps": 30,
+ "duration": 25.56,
+ "beats": {
+  "drop": 0.472,
+  "hit": 20.143
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Into Jupiter. Where's the ground?",
+   "start": 0.2,
+   "end": 2.03,
+   "words": [
+    {
+     "text": "Into",
+     "start": 0.2,
+     "end": 0.472
+    },
+    {
+     "text": "Jupiter.",
+     "start": 0.472,
+     "end": 1.059
+    },
+    {
+     "text": "Where's",
+     "start": 1.109,
+     "end": 1.443
+    },
+    {
+     "text": "the",
+     "start": 1.443,
+     "end": 1.614
+    },
+    {
+     "text": "ground?",
+     "start": 1.614,
+     "end": 2.03
+    }
+   ]
+  },
+  {
+   "id": "clock",
+   "text": "It sent data for fifty-eight minutes. Watch it sink.",
+   "start": 2.33,
+   "end": 5.226,
+   "words": [
+    {
+     "text": "It",
+     "start": 2.33,
+     "end": 2.477
+    },
+    {
+     "text": "sent",
+     "start": 2.477,
+     "end": 2.715
+    },
+    {
+     "text": "data",
+     "start": 2.715,
+     "end": 2.953
+    },
+    {
+     "text": "for",
+     "start": 2.953,
+     "end": 3.145
+    },
+    {
+     "text": "fifty-eight",
+     "start": 3.145,
+     "end": 3.657
+    },
+    {
+     "text": "minutes.",
+     "start": 3.657,
+     "end": 4.17
+    },
+    {
+     "text": "Watch",
+     "start": 4.29,
+     "end": 4.619
+    },
+    {
+     "text": "it",
+     "start": 4.619,
+     "end": 4.79
+    },
+    {
+     "text": "sink.",
+     "start": 4.79,
+     "end": 5.226
+    }
+   ]
+  },
+  {
+   "id": "thick",
+   "text": "The air gets thicker, and hotter, with every kilometre.",
+   "start": 5.526,
+   "end": 8.607,
+   "words": [
+    {
+     "text": "The",
+     "start": 5.526,
+     "end": 5.728
+    },
+    {
+     "text": "air",
+     "start": 5.728,
+     "end": 5.931
+    },
+    {
+     "text": "gets",
+     "start": 5.931,
+     "end": 6.182
+    },
+    {
+     "text": "thicker,",
+     "start": 6.182,
+     "end": 6.723
+    },
+    {
+     "text": "and",
+     "start": 6.723,
+     "end": 6.926
+    },
+    {
+     "text": "hotter,",
+     "start": 6.926,
+     "end": 7.419
+    },
+    {
+     "text": "with",
+     "start": 7.419,
+     "end": 7.67
+    },
+    {
+     "text": "every",
+     "start": 7.67,
+     "end": 7.969
+    },
+    {
+     "text": "kilometre.",
+     "start": 7.969,
+     "end": 8.607
+    }
+   ]
+  },
+  {
+   "id": "deep",
+   "text": "A hundred and eighty kilometres down, its radio went quiet. Still no ground.",
+   "start": 8.906,
+   "end": 13.806,
+   "words": [
+    {
+     "text": "A",
+     "start": 8.906,
+     "end": 9.028
+    },
+    {
+     "text": "hundred",
+     "start": 9.028,
+     "end": 9.482
+    },
+    {
+     "text": "and",
+     "start": 9.482,
+     "end": 9.715
+    },
+    {
+     "text": "eighty",
+     "start": 9.715,
+     "end": 10.114
+    },
+    {
+     "text": "kilometres",
+     "start": 10.114,
+     "end": 10.734
+    },
+    {
+     "text": "down,",
+     "start": 10.734,
+     "end": 11.188
+    },
+    {
+     "text": "its",
+     "start": 11.188,
+     "end": 11.42
+    },
+    {
+     "text": "radio",
+     "start": 11.42,
+     "end": 11.764
+    },
+    {
+     "text": "went",
+     "start": 11.764,
+     "end": 12.052
+    },
+    {
+     "text": "quiet.",
+     "start": 12.052,
+     "end": 12.561
+    },
+    {
+     "text": "Still",
+     "start": 12.681,
+     "end": 13.037
+    },
+    {
+     "text": "no",
+     "start": 13.037,
+     "end": 13.22
+    },
+    {
+     "text": "ground.",
+     "start": 13.22,
+     "end": 13.806
+    }
+   ]
+  },
+  {
+   "id": "strange",
+   "text": "Here's the strange part. There isn't one.",
+   "start": 14.206,
+   "end": 16.655,
+   "words": [
+    {
+     "text": "Here's",
+     "start": 14.206,
+     "end": 14.561
+    },
+    {
+     "text": "the",
+     "start": 14.561,
+     "end": 14.768
+    },
+    {
+     "text": "strange",
+     "start": 14.768,
+     "end": 15.173
+    },
+    {
+     "text": "part.",
+     "start": 15.173,
+     "end": 15.578
+    },
+    {
+     "text": "There",
+     "start": 15.728,
+     "end": 16.021
+    },
+    {
+     "text": "isn't",
+     "start": 16.021,
+     "end": 16.314
+    },
+    {
+     "text": "one.",
+     "start": 16.314,
+     "end": 16.655
+    }
+   ]
+  },
+  {
+   "id": "metal",
+   "text": "The gas just squeezes into liquid, and deeper still, into metal.",
+   "start": 17.005,
+   "end": 20.594,
+   "words": [
+    {
+     "text": "The",
+     "start": 17.005,
+     "end": 17.198
+    },
+    {
+     "text": "gas",
+     "start": 17.198,
+     "end": 17.39
+    },
+    {
+     "text": "just",
+     "start": 17.39,
+     "end": 17.629
+    },
+    {
+     "text": "squeezes",
+     "start": 17.629,
+     "end": 18.052
+    },
+    {
+     "text": "into",
+     "start": 18.052,
+     "end": 18.29
+    },
+    {
+     "text": "liquid,",
+     "start": 18.29,
+     "end": 18.759
+    },
+    {
+     "text": "and",
+     "start": 18.879,
+     "end": 19.085
+    },
+    {
+     "text": "deeper",
+     "start": 19.085,
+     "end": 19.437
+    },
+    {
+     "text": "still,",
+     "start": 19.437,
+     "end": 19.888
+    },
+    {
+     "text": "into",
+     "start": 19.888,
+     "end": 20.143
+    },
+    {
+     "text": "metal.",
+     "start": 20.143,
+     "end": 20.594
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "Jupiter has no floor. Only deeper sky.",
+   "start": 20.974,
+   "end": 23.76,
+   "words": [
+    {
+     "text": "Jupiter",
+     "start": 20.974,
+     "end": 21.489
+    },
+    {
+     "text": "has",
+     "start": 21.489,
+     "end": 21.752
+    },
+    {
+     "text": "no",
+     "start": 21.752,
+     "end": 21.953
+    },
+    {
+     "text": "floor.",
+     "start": 21.953,
+     "end": 22.53
+    },
+    {
+     "text": "Only",
+     "start": 22.53,
+     "end": 22.856
+    },
+    {
+     "text": "deeper",
+     "start": 22.856,
+     "end": 23.308
+    },
+    {
+     "text": "sky.",
+     "start": 23.308,
+     "end": 23.76
+    }
+   ]
+  }
+ ]
+}

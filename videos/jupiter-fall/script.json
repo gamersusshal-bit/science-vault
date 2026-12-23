@@ -1,0 +1,201 @@
+{
+  "slug": "jupiter-fall",
+  "title": "It Fell Into Jupiter. Where's the Ground? | Why It Happens #30",
+  "voice": "af_heart",
+  "series": "Why It Happens",
+  "series_no": 30,
+  "format": "short",
+  "date": "2026-12-23",
+  "look": "3d",
+  "field": "science: space",
+  "simplified": "SIMPLIFIED: the probe, parachute, cloud layers and interior cut-away are drawn as simple 3D shapes; depths and layers are not to scale.",
+  "beats": {
+    "drop": {
+      "line": "hook",
+      "word": "jupiter"
+    },
+    "hit": {
+      "line": "metal",
+      "word": "metal"
+    }
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "parts": [
+        {
+          "text": "Into Jupiter.",
+          "speed": 1.04,
+          "pause": 0.05
+        },
+        {
+          "text": "Where's the ground?",
+          "speed": 1.02,
+          "pause": 0.3
+        }
+      ]
+    },
+    {
+      "id": "clock",
+      "parts": [
+        {
+          "text": "It sent data for fifty-eight minutes.",
+          "speed": 1.0,
+          "pause": 0.12
+        },
+        {
+          "text": "Watch it sink.",
+          "speed": 0.92,
+          "pause": 0.3
+        }
+      ]
+    },
+    {
+      "id": "thick",
+      "parts": [
+        {
+          "text": "The air gets thicker, and hotter, with every kilometre.",
+          "tts": "The air gets thicker... and hotter... with every kilometre.",
+          "speed": 0.98,
+          "pause": 0.3
+        }
+      ]
+    },
+    {
+      "id": "deep",
+      "parts": [
+        {
+          "text": "A hundred and eighty kilometres down, its radio went quiet.",
+          "speed": 0.98,
+          "pause": 0.12
+        },
+        {
+          "text": "Still no ground.",
+          "speed": 0.9,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "strange",
+      "parts": [
+        {
+          "text": "Here's the strange part.",
+          "speed": 0.96,
+          "pause": 0.15
+        },
+        {
+          "text": "There isn't one.",
+          "speed": 0.88,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "metal",
+      "parts": [
+        {
+          "text": "The gas just squeezes into liquid,",
+          "speed": 0.96,
+          "pause": 0.12
+        },
+        {
+          "text": "and deeper still, into metal.",
+          "speed": 0.9,
+          "pause": 0.38
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "parts": [
+        {
+          "text": "Jupiter has no floor. Only deeper sky.",
+          "speed": 0.88,
+          "pause": 0
+        }
+      ]
+    }
+  ],
+  "hook_candidates": [
+    {
+      "text": "Into Jupiter. Where's the ground?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 12,
+      "note": "5 words (cut from 'It fell into Jupiter' for the 2.2 s rule); probe streaks in as a fireball on frame 0"
+    },
+    {
+      "text": "This probe hit Jupiter at forty-seven kilometres a second.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 0,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 10,
+      "note": "no open question"
+    },
+    {
+      "text": "You jump into Jupiter. When do you land?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 1,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 1,
+        "true_as_worded": 1
+      },
+      "total": 9,
+      "note": "a person couldn't survive to ask; the real probe is truer"
+    },
+    {
+      "text": "Fifty-eight minutes falling. It never hit anything.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 1,
+        "about_this": 1,
+        "concrete_start": 1,
+        "true_as_worded": 2
+      },
+      "total": 9,
+      "note": "gives the answer away"
+    },
+    {
+      "text": "Watch this probe. It's looking for the floor.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 1,
+        "true_as_worded": 2
+      },
+      "total": 11,
+      "note": "dare format, new for the channel; weaker first words"
+    }
+  ],
+  "sources": [
+    "NASA's Galileo atmospheric probe entered Jupiter's atmosphere on 7 December 1995 at 170,590 km/h, descended by parachute and returned data for 58 minutes; its transmitter failed 61.4 minutes after entry, about 180 km below its entry point, at 22.7 atmospheres: NASA Science, Galileo Jupiter Atmospheric Probe https://science.nasa.gov/mission/galileo-jupiter-atmospheric-probe",
+    "Jupiter doesn't have a true surface; it is mostly swirling gases and liquids; extreme pressures and temperatures deep inside crush, melt and vaporize spacecraft; a spacecraft would have nowhere to land: NASA Science, Jupiter Facts https://science.nasa.gov/jupiter/facts/",
+    "Jupiter's outer envelope is molecular hydrogen; beneath that the hydrogen transitions to metallic hydrogen: NASA/JPL PIA25062 Jupiter Interior Graphic https://www.jpl.nasa.gov/images/pia25062-jupiter-interior-graphic/",
+    "Pressure and temperature rise with depth in Jupiter's atmosphere (the probe measured both increasing during descent): NASA Science, Galileo Jupiter Atmospheric Probe https://science.nasa.gov/mission/galileo-jupiter-atmospheric-probe"
+  ],
+  "thumb": {
+    "at": 6.0,
+    "text": [
+      "NO GROUND",
+      "ON JUPITER"
+    ],
+    "accent": "#ffb45c"
+  }
+}
