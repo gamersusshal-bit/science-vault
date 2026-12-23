@@ -1917,6 +1917,80 @@
    "url": "https://www.youtube.com/shorts/4A8_TQzzx7g",
    "published_at": "2026-12-22T08:06:48Z",
    "thumbnail": "accepted: YOUTUBE_UPDATE_THUMBNAIL succeeded at about 2026-12-22T08:07Z"
+  },
+  {
+   "date": "2026-12-23",
+   "format": "short",
+   "voice": "af_heart",
+   "fizz": false,
+   "category_id": 28,
+   "status": "passed_upload_pending",
+   "upload_via": "composio",
+   "viral_evidence": "none: vidIQ outliers and posting tools not exposed in this run (research/viral_topics.json last refreshed 2026-11-16, 1 unused); picked by field rotation, the 2g 3D test and 2f rule 1",
+   "slug": "jupiter-fall",
+   "field": "science: space",
+   "series": "Why It Happens",
+   "series_no": 30,
+   "look": "3d",
+   "hook_end_s": 2.03,
+   "title": "Into Jupiter. Where's the Ground? | Why It Happens #30",
+   "description": "In 1995 NASA's Galileo probe parachuted into Jupiter and sent data for 58 minutes, sinking about 180 km before its radio failed. It never found a floor: Jupiter has no true surface. Its gas thickens into liquid and, much deeper, into metallic hydrogen. Simplified animation; layers are not to scale.\n\nIf you could drop a probe into any planet, which one would you pick?\n\nSources: NASA Science, Galileo Jupiter Atmospheric Probe; NASA Science, Jupiter Facts; NASA/JPL PIA25062 Jupiter Interior Graphic.\n\n#shorts #jupiter #space #nasa",
+   "tags": [
+    "jupiter",
+    "galileo probe",
+    "nasa",
+    "space",
+    "gas giant",
+    "metallic hydrogen",
+    "planets",
+    "why it happens"
+   ],
+   "duration_s": 25.6,
+   "hero_visual": "3D: black space / Jupiter creams and rusts / apricot accent / ice-blue metal: probe fireball plunges into the cloud tops, parachute pops, sinks through decks that darken cream to maroon with a DATA LEFT 58:00 and KM DOWN panel, radio rings stop at 180 km, pull back to a cut-open Jupiter (gas, liquid, metallic hydrogen, core) with the probe's reach a dot on the skin, dive back to the opening shot",
+   "rules_2f": "1 picture (probe falling into Jupiter), 2g hook 5 words ends 2.03 s with HookTitle on frame 0, 3 meter (data clock 58:00 to 0 and km down), 4 big change by 9 s (orbit to parachute at 2.3 s, sky turns rust by 8 s), 5 one label at a time, 6 loop (ends on the opening orbit shot with the probe incoming), 7 thumbnail shows the probe under its parachute in Jupiter's sky",
+   "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/jupiter-fall.mp4",
+   "thumbnail_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/main/thumbs/jupiter-fall.jpg",
+   "note": "make.sh PASS 25.6 s -14.2 LUFS. First 3D Short (Stage3D, WebGL at dpr 0.6 so software GL renders in about 5 minutes). Two fix rounds: (1) planet turned so the bands lie along the limb, smaller impact flare, parachute framed, cut-away turned to face the camera; (2) bigger probe on frame 0, cloud puffs rushing past, faster camera orbit, visible probe marker.",
+   "upload_attempts": [
+    "2026-12-23T04:44Z refused: 429 'Video Uploads per day' (window started 2026-12-22 08:00 UTC, used by yesterday's late uploads). Retry after 08:00 UTC (13:30 India)."
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "format": "short",
+   "voice": "af_heart",
+   "fizz": false,
+   "category_id": 28,
+   "status": "passed_upload_pending",
+   "upload_via": "composio",
+   "viral_evidence": "none: vidIQ outliers and posting tools not exposed in this run (research/viral_topics.json last refreshed 2026-11-16, 1 unused); picked by field rotation, the 2g 3D test and 2f rule 1",
+   "slug": "microwave-wifi",
+   "field": "tech: internet and phones",
+   "series": "How It Works",
+   "series_no": 33,
+   "look": "flat",
+   "hook_end_s": 1.88,
+   "title": "Why Did the Microwave Freeze Your Video? | How It Works #33",
+   "description": "Microwave ovens use the same 2.4 GHz radio band as many Wi-Fi networks. The oven's metal walls keep almost all of its waves inside, but the little that leaks out can drown out a router's much weaker signal, slowing or stalling your connection until the oven stops. Simplified animation.\n\nHas your Wi-Fi ever dropped while the microwave was running?\n\nSources: Ali, Evans et al., 'Modeling and Mitigation of Microwave Oven Interference in IEEE 802.11 WLANs', IEEE ICC 2011 (UT Austin); US FDA, Microwave Ovens.\n\n#shorts #wifi #technology #microwave",
+   "tags": [
+    "microwave",
+    "wifi",
+    "wi-fi interference",
+    "2.4 ghz",
+    "router",
+    "how wifi works",
+    "how it works",
+    "technology"
+   ],
+   "duration_s": 22.4,
+   "hero_visual": "flat: night-kitchen teal-navy / hot pink oven waves / cyan Wi-Fi / cream oven: router top-left beaming cyan arcs to a big phone whose sunset-boat video is frozen on a spinner, big microwave below with a green 0:30 timer, pink zigzag leak rising from the door; x-ray waves inside, SAME BAND spectrum humps, METAL WALLS, push to the weak router, leak glitches the phone, timer hits 0:00, bars fill and the boat sails, then someone hits start again",
+   "rules_2f": "1 picture (oven on, video frozen), 2g hook 6 words ends 1.88 s with HookTitle on frame 0, 3 meter (oven timer 0:30 to 0:00 and the phone's Wi-Fi bars), 4 big change by 9 s (push into the timer and phone, x-ray waves, spectrum humps), 5 one label at a time, 6 loop (oven restarts in the last half second), 7 thumbnail shows the leak glitching the phone",
+   "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/microwave-wifi.mp4",
+   "thumbnail_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/main/thumbs/microwave-wifi.jpg",
+   "note": "make.sh PASS 22.4 s -14.1 LUFS. Two fix rounds: (1) re-laid out to fill the frame (router top-left, big phone, big oven), spectrum panel moved to the top, hook title over the oven so the frozen phone stays visible; (2) camera push to the router on 'only whispers' to break a still stretch at 13-16 s.",
+   "upload_attempts": [
+    "2026-12-23T04:44Z not attempted: the same 429 'Video Uploads per day' quota refused jupiter-fall moments earlier. Retry after 08:00 UTC (13:30 India)."
+   ]
   }
  ]
 }
