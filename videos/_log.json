@@ -2008,7 +2008,7 @@
    "voice": "af_heart",
    "fizz": false,
    "category_id": 28,
-   "status": "passed_awaiting_upload",
+   "status": "published",
    "upload_via": "composio",
    "viral_evidence": "none: vidIQ outliers and posting tools not exposed in this run (research/viral_topics.json last refreshed 2026-11-16, 1 unused); picked by field rotation, the 2g 3D test (even date: tech 3D) and 2f rule 1",
    "slug": "paperclip-float",
@@ -2036,8 +2036,13 @@
    "thumbnail_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/main/thumbs/paperclip-float.jpg",
    "note": "make.sh PASS 23.6 s -14.1 LUFS, motion OK. Hook cut from 'Steel sinks. So why doesn't this?' (2.23 s) to 5 words. Two fix rounds: (1) payoff showed the sunk clip and a stuck zoom: fresh resting clip, lime lift arrows and a slow push; (2) the sinking clip poked out of the tank into the captions: shallower sink.",
    "upload_attempts": [
-    "2026-12-24T04:2xZ 429 'Video Uploads per day' (project quota, consumed by 2026-12-23 08:03 UTC uploads). Retry after 08:00 UTC (13:30 India)."
-   ]
+    "2026-12-24T04:2xZ 429 'Video Uploads per day' (project quota, consumed by 2026-12-23 08:03 UTC uploads). Retry after 08:00 UTC (13:30 India).",
+    "2026-12-24T08:03:51Z uploaded public after quota reset (late: after the 12:00 India time target); response privacyStatus public"
+   ],
+   "postId": "WiNTWGpWWUc",
+   "url": "https://www.youtube.com/shorts/WiNTWGpWWUc",
+   "published_at": "2026-12-24T08:03:51Z",
+   "thumbnail": "accepted (wide 16:9 image only, PLAYBOOK 2g): YOUTUBE_UPDATE_THUMBNAIL succeeded at about 2026-12-24T08:04:30Z"
   },
   {
    "date": "2026-12-24",
@@ -2045,7 +2050,7 @@
    "voice": "af_heart",
    "fizz": false,
    "category_id": 28,
-   "status": "passed_awaiting_upload",
+   "status": "published",
    "upload_via": "composio",
    "viral_evidence": "none: vidIQ outliers and posting tools not exposed in this run (research/viral_topics.json last refreshed 2026-11-16, 1 unused); picked by field rotation, the 2g 3D test (even date: tech 3D) and 2f rule 1",
    "slug": "key-almost",
@@ -2073,8 +2078,13 @@
    "thumbnail_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/main/thumbs/key-almost.jpg",
    "note": "make.sh PASS 22.9 s -14.3 LUFS, motion OK. One fix round: cameras pulled back so the lock fits the vertical frame; opening made to move (key slams in, stronger jolt), title lifted off the lock, bigger split/spring motion and the wrong key re-inserted in the payoff.",
    "upload_attempts": [
-    "2026-12-24T04:2xZ not attempted: the same 429 'Video Uploads per day' refused paperclip-float moments earlier. Retry after 08:00 UTC (13:30 India)."
-   ]
+    "2026-12-24T04:2xZ not attempted: the same 429 'Video Uploads per day' refused paperclip-float moments earlier. Retry after 08:00 UTC (13:30 India).",
+    "2026-12-24T08:04:00Z uploaded public after quota reset (late: after the 12:00 India time target); response privacyStatus public"
+   ],
+   "postId": "LnMQouBUTLk",
+   "url": "https://www.youtube.com/shorts/LnMQouBUTLk",
+   "published_at": "2026-12-24T08:04:00Z",
+   "thumbnail": "accepted (wide 16:9 image only, PLAYBOOK 2g): YOUTUBE_UPDATE_THUMBNAIL succeeded at about 2026-12-24T08:04:30Z"
   }
  ]
 }
