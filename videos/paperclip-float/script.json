@@ -1,0 +1,202 @@
+{
+  "slug": "paperclip-float",
+  "title": "Steel Sinks. So Why Is This Clip Floating? | Why It Happens #31",
+  "voice": "af_heart",
+  "series": "Why It Happens",
+  "series_no": 31,
+  "format": "short",
+  "date": "2026-12-24",
+  "look": "flat",
+  "field": "science: physics",
+  "simplified": "SIMPLIFIED: molecules, the dent and the soap are drawn large and not to scale; the clip's dent is exaggerated so it can be seen.",
+  "beats": {
+    "drop": {
+      "line": "hook",
+      "word": "steel"
+    },
+    "hit": {
+      "line": "soap",
+      "word": "slack"
+    }
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "parts": [
+        {
+          "text": "Steel sinks.",
+          "speed": 1.04,
+          "pause": 0.05
+        },
+        {
+          "text": "Why doesn't this?",
+          "speed": 1.02,
+          "pause": 0.3
+        }
+      ]
+    },
+    {
+      "id": "drop",
+      "parts": [
+        {
+          "text": "One drop of soap is falling.",
+          "speed": 1.0,
+          "pause": 0.12
+        },
+        {
+          "text": "Watch the clip.",
+          "speed": 0.92,
+          "pause": 0.3
+        }
+      ]
+    },
+    {
+      "id": "sink",
+      "parts": [
+        {
+          "text": "It lands, and the clip drops like a stone.",
+          "tts": "It lands... and the clip drops like a stone.",
+          "speed": 0.98,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "skin",
+      "parts": [
+        {
+          "text": "Water molecules grab their neighbours,",
+          "speed": 1.0,
+          "pause": 0.1
+        },
+        {
+          "text": "so the surface pulls tight, like a skin.",
+          "speed": 0.96,
+          "pause": 0.3
+        }
+      ]
+    },
+    {
+      "id": "dent",
+      "parts": [
+        {
+          "text": "The clip just rests in a dent.",
+          "speed": 0.96,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "soap",
+      "parts": [
+        {
+          "text": "So what did soap do?",
+          "speed": 0.96,
+          "pause": 0.2
+        },
+        {
+          "text": "It wedges between the molecules,",
+          "speed": 0.98,
+          "pause": 0.1
+        },
+        {
+          "text": "and the skin goes slack.",
+          "speed": 0.9,
+          "pause": 0.38
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "parts": [
+        {
+          "text": "Steel never floated. The water held it.",
+          "speed": 0.88,
+          "pause": 0
+        }
+      ]
+    }
+  ],
+  "hook_candidates": [
+    {
+      "text": "Steel sinks. Why doesn't this?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 12,
+      "note": "5 words (cut 'So' for the 2.2 s rule); the clip lands on the water on frame 0 and stays up"
+    },
+    {
+      "text": "This clip is steel. It should be on the bottom.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 11,
+      "note": "too long for 2.2 s"
+    },
+    {
+      "text": "You can float steel. Watch one drop ruin it.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 1,
+        "true_as_worded": 2
+      },
+      "total": 10,
+      "note": "dare format, new for the channel; gives the soap away"
+    },
+    {
+      "text": "Seven times heavier than water. Still on top.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 1,
+        "question_open": 2,
+        "about_this": 1,
+        "concrete_start": 1,
+        "true_as_worded": 1
+      },
+      "total": 8,
+      "note": "'heavier' means denser; loose as worded"
+    },
+    {
+      "text": "What's holding this paperclip up?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 1,
+        "true_as_worded": 2
+      },
+      "total": 11,
+      "note": "question about what is on screen; weaker first words"
+    }
+  ],
+  "sources": [
+    "A steel paper clip can float on water although steel is much denser than water, because of water's high surface tension: USGS Water Science School, Surface Tension and Water https://www.usgs.gov/water-science-school/science/surface-tension-and-water",
+    "Water molecules attract each other (cohesion); molecules at the surface have no neighbours above, so they cling more strongly to those beside and below, and the surface acts like an elastic membrane, a 'skin': USGS Water Science School, Surface Tension and Water (same page)",
+    "Soaps and detergents lower water's surface tension: USGS Water Science School, Surface Tension and Water (same page)",
+    "A paper clip carefully placed on the water surface floats, and sinks when detergent is added to the water surface: University of Wisconsin-Madison Chemistry Demo Lab, 'Surface Tension of Water: The Floating Paper Clip' (after Summerlin and Ealy, Chemical Demonstrations, 1985) https://demolab.chem.wisc.edu/liquids-and-solids-surface-tension-of-water-the-floating-paper-clip/",
+    "The floating object sits in a depression of the surface that pushes back on it (the 'dent'): USGS Water Science School image notes on the floating paper clip and the water strider https://www.usgs.gov/media/images/paper-clip-can-float-water-due-high-surface-tension-water"
+  ],
+  "thumb": {
+    "at": 4.0,
+    "text": [
+      "STEEL CLIP",
+      "NOT SINKING"
+    ],
+    "accent": "#b8ff3c"
+  }
+}

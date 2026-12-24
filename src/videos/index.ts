@@ -1,3 +1,9 @@
+import { PaperclipFloat } from "./paperclipFloat/PaperclipFloat";
+import paperclipFloatTimeline from "../../videos/paperclip-float/timeline.json";
+import paperclipFloatScript from "../../videos/paperclip-float/script.json";
+import { KeyAlmost } from "./keyAlmost/KeyAlmost";
+import keyAlmostTimeline from "../../videos/key-almost/timeline.json";
+import keyAlmostScript from "../../videos/key-almost/script.json";
 import { JupiterFall } from "./jupiterFall/JupiterFall";
 import jupiterFallTimeline from "../../videos/jupiter-fall/timeline.json";
 import jupiterFallScript from "../../videos/jupiter-fall/script.json";
@@ -339,4 +345,6 @@ export const VIDEOS: { id: string; component: React.FC; duration: number; timeli
   { id: "loop-light", component: LoopLight, duration: loopLightTimeline.duration, thumb: loopLightScript.thumb },
   { id: "jupiter-fall", component: JupiterFall, duration: jupiterFallTimeline.duration, thumb: jupiterFallScript.thumb },
   { id: "microwave-wifi", component: MicrowaveWifi, duration: microwaveWifiTimeline.duration, thumb: microwaveWifiScript.thumb },
+  { id: "paperclip-float", component: PaperclipFloat, duration: paperclipFloatTimeline.duration, thumb: paperclipFloatScript.thumb },
+  { id: "key-almost", component: KeyAlmost, duration: keyAlmostTimeline.duration, thumb: keyAlmostScript.thumb },
 ];

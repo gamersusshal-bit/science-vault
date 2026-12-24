@@ -1,0 +1,189 @@
+{
+  "slug": "key-almost",
+  "title": "One Notch Off. Why Won't This Key Turn? | How It Works #34",
+  "voice": "af_heart",
+  "series": "How It Works",
+  "series_no": 34,
+  "format": "short",
+  "date": "2026-12-24",
+  "look": "3d",
+  "field": "tech: engineering of everyday tech",
+  "simplified": "SIMPLIFIED: a five-pin cylinder lock drawn cut in half as simple 3D shapes; real pins are a few millimetres long and tolerances vary by lock.",
+  "beats": {
+    "drop": {
+      "line": "hook",
+      "word": "notch"
+    },
+    "hit": {
+      "line": "trick",
+      "word": "nothing"
+    }
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "parts": [
+        {
+          "text": "One notch off.",
+          "speed": 1.04,
+          "pause": 0.05
+        },
+        {
+          "text": "Why won't it turn?",
+          "speed": 1.02,
+          "pause": 0.3
+        }
+      ]
+    },
+    {
+      "id": "line",
+      "parts": [
+        {
+          "text": "Inside, five pins must reach one line.",
+          "speed": 0.98,
+          "pause": 0.3
+        }
+      ]
+    },
+    {
+      "id": "four",
+      "parts": [
+        {
+          "text": "This key gets four there.",
+          "speed": 0.98,
+          "pause": 0.12
+        },
+        {
+          "text": "One blocks the gap.",
+          "speed": 0.9,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "split",
+      "parts": [
+        {
+          "text": "Each pin is split in two, pushed down by a spring.",
+          "speed": 0.98,
+          "pause": 0.3
+        }
+      ]
+    },
+    {
+      "id": "right",
+      "parts": [
+        {
+          "text": "The right key lifts every split to the edge of the turning core.",
+          "speed": 0.98,
+          "pause": 0.3
+        }
+      ]
+    },
+    {
+      "id": "trick",
+      "parts": [
+        {
+          "text": "Here's the trick.",
+          "speed": 0.96,
+          "pause": 0.15
+        },
+        {
+          "text": "Line up all five, and nothing holds it.",
+          "speed": 0.92,
+          "pause": 0.38
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "parts": [
+        {
+          "text": "It turns. One notch off, it never will.",
+          "speed": 0.88,
+          "pause": 0
+        }
+      ]
+    }
+  ],
+  "hook_candidates": [
+    {
+      "text": "One notch off. Why won't it turn?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 12,
+      "note": "7 words; the key twists and jams with a jolt on frame 0"
+    },
+    {
+      "text": "These two keys look identical. Only one opens it.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 1,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 1,
+        "true_as_worded": 2
+      },
+      "total": 10,
+      "note": "too long for 2.2 s"
+    },
+    {
+      "text": "You've turned a key a thousand times. What moved?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 1,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 1,
+        "true_as_worded": 1
+      },
+      "total": 9,
+      "note": "'you' format; vague number"
+    },
+    {
+      "text": "Watch these five pins. All must hit the line.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 1,
+        "true_as_worded": 2
+      },
+      "total": 10,
+      "note": "dare format, new; states the answer"
+    },
+    {
+      "text": "Wrong key. Jammed. What's stopping it?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 1
+      },
+      "total": 11,
+      "note": "'wrong' less precise than 'one notch off'"
+    }
+  ],
+  "sources": [
+    "A pin tumbler (Yale) cylinder lock has a row of pins, usually five; the pins sit across a cylinder (plug) inside a housing; springs push them down; the proper key's notches push each pin up just the right amount, which frees the cylinder: Encyclopedia of Espionage, Intelligence, and Security (Gale), 'Locks and Keys', via Encyclopedia.com https://www.encyclopedia.com/politics/encyclopedias-almanacs-transcripts-and-maps/locks-and-keys",
+    "Each chamber holds a key pin and a driver pin; the plug rotates only when the gap between every key pin and driver pin is at the shear line between plug and hull; with an incorrect key some pins stick out between hull and plug and block rotation: MIT Guide to Lock Picking, ch. 2 'How a Key Opens a Lock' https://www.lysator.liu.se/mit-guide/chapter2.html",
+    "Pin cylinder lock invented by Linus Yale Jr. in the 1860s: Encyclopedia.com 'Locks and Keys' (as above); US Patent 48,475 (1865) https://patents.google.com/patent/US48475"
+  ],
+  "thumb": {
+    "at": 7.5,
+    "text": [
+      "ONE NOTCH",
+      "WON'T TURN"
+    ],
+    "accent": "#41f2c4"
+  }
+}
