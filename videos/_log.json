@@ -2001,6 +2001,80 @@
    "url": "https://www.youtube.com/shorts/sY-VVB2cDUs",
    "published_at": "2026-12-23T08:03:54Z",
    "thumbnail": "accepted (wide 16:9 image only, PLAYBOOK 2g): YOUTUBE_UPDATE_THUMBNAIL succeeded at about 2026-12-23T08:04:30Z"
+  },
+  {
+   "date": "2026-12-24",
+   "format": "short",
+   "voice": "af_heart",
+   "fizz": false,
+   "category_id": 28,
+   "status": "passed_awaiting_upload",
+   "upload_via": "composio",
+   "viral_evidence": "none: vidIQ outliers and posting tools not exposed in this run (research/viral_topics.json last refreshed 2026-11-16, 1 unused); picked by field rotation, the 2g 3D test (even date: tech 3D) and 2f rule 1",
+   "slug": "paperclip-float",
+   "field": "science: physics",
+   "series": "Why It Happens",
+   "series_no": 31,
+   "look": "flat",
+   "hook_end_s": 2.03,
+   "title": "Steel Sinks. So Why Is This Clip Floating? | Why It Happens #31",
+   "description": "A steel paperclip is far denser than water, yet it can rest on top. Water molecules pull on each other, so the surface acts like a stretched skin, and the clip only sits in a small dent. A drop of soap weakens that pull and the clip sinks at once. Simplified animation.\n\nHave you ever floated a paperclip or a needle on water?\n\nSources: USGS Water Science School, Surface Tension and Water; UW-Madison Chemistry Demo Lab, The Floating Paper Clip.\n\n#shorts #science #physics #surfacetension",
+   "tags": [
+    "paperclip",
+    "surface tension",
+    "floating paperclip",
+    "water science",
+    "soap experiment",
+    "physics",
+    "why it happens",
+    "science"
+   ],
+   "duration_s": 23.6,
+   "hero_visual": "flat: dusk-violet room / turquoise tank / lime surface 'skin' / hot-pink soap / steel clip: a big paperclip lands and rests in a dent, a pink soap drop falls from a dropper, the film spreads and the clip plunges; zoom into a lattice of water molecules whose top row bonds glow lime and pull tight, the clip's wire (end-on) dents the row like a trampoline, pink soap molecules wedge in, bonds break and the wire falls through; back to the tank with lime arrows holding the clip, then a new clip drops in",
+   "rules_2f": "1 picture (steel clip floating), 2g hook 5 words ends 2.03 s with HookTitle on frame 0 and the clip landing with a splash by 0.2 s, 3 meter (the soap drop falling toward the water), 4 big change by 9 s (clip sinks at 6-7 s, zoom into molecules at 7.8 s), 5 one label at a time, 6 loop (a new clip falls in at the end, matching frame 0), 7 thumbnail shows the floating clip",
+   "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/paperclip-float.mp4",
+   "thumbnail_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/main/thumbs/paperclip-float.jpg",
+   "note": "make.sh PASS 23.6 s -14.1 LUFS, motion OK. Hook cut from 'Steel sinks. So why doesn't this?' (2.23 s) to 5 words. Two fix rounds: (1) payoff showed the sunk clip and a stuck zoom: fresh resting clip, lime lift arrows and a slow push; (2) the sinking clip poked out of the tank into the captions: shallower sink.",
+   "upload_attempts": [
+    "2026-12-24T04:2xZ 429 'Video Uploads per day' (project quota, consumed by 2026-12-23 08:03 UTC uploads). Retry after 08:00 UTC (13:30 India)."
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "format": "short",
+   "voice": "af_heart",
+   "fizz": false,
+   "category_id": 28,
+   "status": "passed_awaiting_upload",
+   "upload_via": "composio",
+   "viral_evidence": "none: vidIQ outliers and posting tools not exposed in this run (research/viral_topics.json last refreshed 2026-11-16, 1 unused); picked by field rotation, the 2g 3D test (even date: tech 3D) and 2f rule 1",
+   "slug": "key-almost",
+   "field": "tech: engineering of everyday tech",
+   "series": "How It Works",
+   "series_no": 34,
+   "look": "3d",
+   "hook_end_s": 2.19,
+   "title": "One Notch Off. Why Won't This Key Turn? | How It Works #34",
+   "description": "Inside a pin tumbler lock, each of the five pins is split in two and pushed down by a spring. The right key lifts every split to the edge of the turning core, so nothing crosses the gap and the core can turn. Cut one notch wrong and a single pin blocks it. Simplified animation.\n\nHave you ever had a copied key that almost worked?\n\nSources: Encyclopedia of Espionage, Intelligence, and Security (Gale), Locks and Keys; US Patent 48,475 (Linus Yale Jr., 1865).\n\n#shorts #howitworks #engineering #locks",
+   "tags": [
+    "lock",
+    "key",
+    "pin tumbler lock",
+    "how locks work",
+    "engineering",
+    "how it works",
+    "technology",
+    "mechanism"
+   ],
+   "duration_s": 22.9,
+   "hero_visual": "3d: dark slate bench / brass housing cut in half / steel-blue core / mint shear line / red blocking pin: a key slams in and jams on frame 0, pins snap down when it's pulled, the one-notch-off key gets four of five pins to the glowing line while one driver pin glows red across the gap, close-up of the split pin and its spring, the right gold key lifts all five to the line, the core turns 90 degrees carrying the key pins, then the wrong key slides back in and jams",
+   "rules_2f": "1 picture (key jammed in a cut-away lock), 2g hook 7 words ends 2.19 s with HookTitle on frame 0 and the key slamming in by 0.3 s, 3 meter (five pins reaching the line, HUD 0/5 to 5/5), 4 big change by 9 s (key pulled, re-inserted, close-up on the red blocked pin at 7 s), 5 one label at a time, 6 loop (wrong key back in and pulling out at the end, as frame 0), 7 thumbnail shows the blocked pin",
+   "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/key-almost.mp4",
+   "thumbnail_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/main/thumbs/key-almost.jpg",
+   "note": "make.sh PASS 22.9 s -14.3 LUFS, motion OK. One fix round: cameras pulled back so the lock fits the vertical frame; opening made to move (key slams in, stronger jolt), title lifted off the lock, bigger split/spring motion and the wrong key re-inserted in the payoff.",
+   "upload_attempts": [
+    "2026-12-24T04:2xZ not attempted: the same 429 'Video Uploads per day' refused paperclip-float moments earlier. Retry after 08:00 UTC (13:30 India)."
+   ]
   }
  ]
 }
