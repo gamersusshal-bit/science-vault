@@ -2092,7 +2092,7 @@
    "voice": "af_heart",
    "fizz": false,
    "category_id": 28,
-   "status": "passed_awaiting_upload",
+   "status": "published",
    "upload_via": "composio",
    "viral_evidence": "none: vidIQ outliers and posting tools not exposed in this run (research/viral_topics.json last refreshed 2026-11-16, 1 unused); picked by field rotation, the 2g 3D test (odd date: science 3D) and 2f rule 1",
    "slug": "gecko-glass",
@@ -2120,8 +2120,13 @@
    "thumbnail_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/main/thumbs/gecko-glass.jpg",
    "note": "make.sh PASS 24.6 s -14.2 LUFS, motion OK. Two fix rounds: cameras for the molecule and peel worlds; gecko laid lengthwise in the frame with a camera roll and a push during the hook; hold shot drifts and the weight sways.",
    "upload_attempts": [
-    "2026-12-25T04:36Z YOUTUBE_MULTIPART_UPLOAD_VIDEO refused: 429 'Video Uploads per day' (defaultVideoInsertPerDayPerProject). Retry after 08:00 UTC (13:30 India)."
-   ]
+    "2026-12-25T04:36Z YOUTUBE_MULTIPART_UPLOAD_VIDEO refused: 429 'Video Uploads per day' (defaultVideoInsertPerDayPerProject). Retry after 08:00 UTC (13:30 India).",
+    "2026-12-25T08:07Z YOUTUBE_MULTIPART_UPLOAD_VIDEO ok, privacyStatus public confirmed in response; YOUTUBE_UPDATE_THUMBNAIL ok. Published about 1.5 h after the 12:00 IST target because of the daily upload quota."
+   ],
+   "published_at": "2026-12-25T08:07:02Z",
+   "postId": "MICcblJa8Tc",
+   "url": "https://www.youtube.com/shorts/MICcblJa8Tc",
+   "thumbnail": "accepted (wide 16:9 image; Shorts-tab frame is chosen by YouTube)"
   },
   {
    "date": "2026-12-25",
@@ -2129,7 +2134,7 @@
    "voice": "af_heart",
    "fizz": false,
    "category_id": 28,
-   "status": "passed_awaiting_upload",
+   "status": "published",
    "upload_via": "composio",
    "viral_evidence": "none: vidIQ outliers and posting tools not exposed in this run (research/viral_topics.json last refreshed 2026-11-16, 1 unused); picked by field rotation, the 2g 3D test (odd date: science 3D) and 2f rule 1",
    "slug": "barcode-beep",
@@ -2157,8 +2162,13 @@
    "thumbnail_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/main/thumbs/barcode-beep.jpg",
    "note": "make.sh PASS 24.0 s -14.2 LUFS, motion OK after one fix round (laser keeps sweeping during the hook, close-up follows the dot, slow push-in, digits stream into the check slot, box shakes on the reject, cloth wipes the smudge).",
    "upload_attempts": [
-    "2026-12-25T04:36Z YOUTUBE_MULTIPART_UPLOAD_VIDEO refused: 429 'Video Uploads per day' (defaultVideoInsertPerDayPerProject). Retry after 08:00 UTC (13:30 India)."
-   ]
+    "2026-12-25T04:36Z YOUTUBE_MULTIPART_UPLOAD_VIDEO refused: 429 'Video Uploads per day' (defaultVideoInsertPerDayPerProject). Retry after 08:00 UTC (13:30 India).",
+    "2026-12-25T08:07Z YOUTUBE_MULTIPART_UPLOAD_VIDEO ok, privacyStatus public confirmed in response; YOUTUBE_UPDATE_THUMBNAIL ok. Published about 1.5 h after the 12:00 IST target because of the daily upload quota."
+   ],
+   "published_at": "2026-12-25T08:07:02Z",
+   "postId": "Dw1KqrHo7uY",
+   "url": "https://www.youtube.com/shorts/Dw1KqrHo7uY",
+   "thumbnail": "accepted (wide 16:9 image; Shorts-tab frame is chosen by YouTube)"
   }
  ]
 }
