@@ -1,0 +1,57 @@
+{
+  "slug": "barcode-beep",
+  "title": "Beep. How Did It Read These Stripes? | How It Works #35",
+  "voice": "af_heart",
+  "series": "How It Works",
+  "series_no": 35,
+  "format": "short",
+  "date": "2026-12-25",
+  "look": "flat",
+  "field": "tech: everyday gadgets",
+  "simplified": "SIMPLIFIED: one laser line and an EAN-13 style barcode drawn large; real scanners sweep many lines per second and many shops now use camera scanners.",
+  "beats": {
+    "drop": { "line": "hook", "word": "beep" },
+    "hit": { "line": "smudge", "word": "beep" }
+  },
+  "lines": [
+    { "id": "hook", "parts": [
+      { "text": "Beep.", "speed": 1.0, "pause": 0.1 },
+      { "text": "How did it read these stripes?", "speed": 1.04, "pause": 0.3 }
+    ]},
+    { "id": "sweep", "parts": [
+      { "text": "A red laser sweeps across.", "speed": 1.0, "pause": 0.15 },
+      { "text": "Thirteen digits to find.", "speed": 0.94, "pause": 0.3 }
+    ]},
+    { "id": "flicker", "parts": [
+      { "text": "Black bars swallow the light.", "speed": 0.98, "pause": 0.12 },
+      { "text": "White gaps bounce it back.", "speed": 0.96, "pause": 0.3 }
+    ]},
+    { "id": "widths", "parts": [
+      { "text": "So the scanner sees a flicker, and measures every width.", "tts": "So the scanner sees a flicker, and measures every width.", "speed": 0.98, "pause": 0.35 }
+    ]},
+    { "id": "trick", "parts": [
+      { "text": "Here's the trick.", "speed": 0.95, "pause": 0.15 },
+      { "text": "The last digit is a check on the other twelve.", "speed": 0.96, "pause": 0.35 }
+    ]},
+    { "id": "smudge", "parts": [
+      { "text": "Smudge one bar, and the sum won't match.", "speed": 0.96, "pause": 0.2 },
+      { "text": "No beep.", "speed": 0.88, "pause": 0.4 }
+    ]},
+    { "id": "payoff", "parts": [
+      { "text": "Every digit checks out.", "speed": 0.9, "pause": 0.15 },
+      { "text": "Beep.", "speed": 0.9, "pause": 0 }
+    ]}
+  ],
+  "hook_candidates": [
+    { "text": "Beep. How did it read these stripes?", "scores": { "under_12_words": 2, "visible_event": 2, "question_open": 2, "about_this": 2, "concrete_start": 2, "true_as_worded": 2 }, "total": 12, "note": "7 words; a laser line slashes across a barcode and the scanner flashes green on frame 0" },
+    { "text": "Thirteen digits, read in a blink. How?", "scores": { "under_12_words": 2, "visible_event": 2, "question_open": 2, "about_this": 1, "concrete_start": 1, "true_as_worded": 2 }, "total": 10, "note": "number in the first words; less concrete" },
+    { "text": "You scan groceries daily. What's in the stripes?", "scores": { "under_12_words": 2, "visible_event": 1, "question_open": 2, "about_this": 2, "concrete_start": 1, "true_as_worded": 2 }, "total": 10, "note": "'you' format, new; too long" },
+    { "text": "No beep. One smudge broke it.", "scores": { "under_12_words": 2, "visible_event": 2, "question_open": 1, "about_this": 2, "concrete_start": 2, "true_as_worded": 2 }, "total": 11, "note": "something-happening format, new; gives away the break" },
+    { "text": "Watch the laser. It must find thirteen digits.", "scores": { "under_12_words": 2, "visible_event": 2, "question_open": 1, "about_this": 2, "concrete_start": 1, "true_as_worded": 2 }, "total": 10, "note": "dare format; too long" }
+  ],
+  "sources": [
+    "Legacy laser scanners steer a laser diode's beam through rotating mirrors to make a scan line; white spaces reflect substantially more light than black bars, which absorb most of it; the decoder measures bar and space widths against the symbology; checksum calculations validate the data and a mismatch triggers a re-decode instead of passing corrupt data: KEYENCE (scanner maker), 'What Is an Industrial Barcode Scanner?' https://www.keyence.com/blog/what-is-an-industrial-barcode-scanner.jsp",
+    "A GTIN-13 (the number under an EAN-13 barcode) has 13 digits; the check digit is the last digit, calculated from the other twelve (alternately times 1 and 3, summed, subtracted from the next multiple of ten): GS1, 'How to calculate a check digit manually' https://gs1.org/how-calculate-check-digit-manually ; GS1 UK, 'What is a check digit?' https://www.gs1uk.org/knowledge-hub/what-is-a-check-digit"
+  ],
+  "thumb": { "at": 5.0, "text": ["13 DIGITS", "ONE LASER"], "accent": "#ff3b4e" }
+}

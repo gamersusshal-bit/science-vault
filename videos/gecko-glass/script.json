@@ -1,0 +1,197 @@
+{
+  "slug": "gecko-glass",
+  "title": "Upside Down on Glass. What's Holding It? | Why It Happens #32",
+  "voice": "af_heart",
+  "series": "Why It Happens",
+  "series_no": 32,
+  "format": "short",
+  "date": "2026-12-25",
+  "look": "3d",
+  "field": "science: biology",
+  "simplified": "SIMPLIFIED: the gecko, toe ridges, hairs and tips are simple 3D shapes, not to scale; real hairs are about a tenth of a millimetre long and the tips far smaller.",
+  "beats": {
+    "drop": {
+      "line": "hook",
+      "word": "upside"
+    },
+    "hit": {
+      "line": "hold",
+      "word": "ten"
+    }
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "parts": [
+        {
+          "text": "Upside down.",
+          "speed": 1.06,
+          "pause": 0.05
+        },
+        {
+          "text": "What's holding it?",
+          "speed": 1.02,
+          "pause": 0.3
+        }
+      ]
+    },
+    {
+      "id": "grip",
+      "parts": [
+        {
+          "text": "No glue, no suction.",
+          "tts": "No glue. No suction.",
+          "speed": 1.0,
+          "pause": 0.15
+        },
+        {
+          "text": "Zoom into one toe.",
+          "speed": 0.96,
+          "pause": 0.3
+        }
+      ]
+    },
+    {
+      "id": "hairs",
+      "parts": [
+        {
+          "text": "Millions of hairs,",
+          "speed": 0.98,
+          "pause": 0.1
+        },
+        {
+          "text": "each split into hundreds of tiny tips.",
+          "speed": 0.96,
+          "pause": 0.3
+        }
+      ]
+    },
+    {
+      "id": "pull",
+      "parts": [
+        {
+          "text": "Pressed flat, the tips get so close that molecules pull on the glass.",
+          "tts": "Pressed flat, the tips get so close, that molecules pull on the glass.",
+          "speed": 0.98,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "peel",
+      "parts": [
+        {
+          "text": "Here's the strange part.",
+          "speed": 0.95,
+          "pause": 0.2
+        },
+        {
+          "text": "To let go, it just peels its toes up.",
+          "speed": 0.96,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "hold",
+      "parts": [
+        {
+          "text": "One foot alone could hold about ten kilos.",
+          "tts": "One foot alone, could hold about ten kilos.",
+          "speed": 0.92,
+          "pause": 0.38
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "parts": [
+        {
+          "text": "No glue. Just molecules, holding on.",
+          "speed": 0.88,
+          "pause": 0
+        }
+      ]
+    }
+  ],
+  "hook_candidates": [
+    {
+      "text": "Upside down. What's holding it?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 12,
+      "note": "5 words after cutting 'on glass' to end by 2.2 s; camera rolls 180 degrees on frame 0 to reveal the gecko hanging under a glass ceiling"
+    },
+    {
+      "text": "No glue, no suction. So how is it stuck?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 1,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 11,
+      "note": "9 words, too long for 2.2 s"
+    },
+    {
+      "text": "You'd fall off this ceiling. It doesn't.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 1,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 1,
+        "true_as_worded": 2
+      },
+      "total": 9,
+      "note": "'you' format, new; question implied"
+    },
+    {
+      "text": "This lizard weighs nothing to its feet.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 1,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 1,
+        "true_as_worded": 1
+      },
+      "total": 8,
+      "note": "loose as worded"
+    },
+    {
+      "text": "Watch this foot. It's about to let go.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 1,
+        "true_as_worded": 2
+      },
+      "total": 10,
+      "note": "dare format, new; gives away the peel"
+    }
+  ],
+  "sources": [
+    "Geckos have about two million microscopic hairs (setae) on their toes; each hair ends in hundreds to thousands of tiny pads; geckos detach by peeling their toes off the surface (hair levered up at about 30 degrees detaches easily); van der Waals forces could explain the adhesion: UC Berkeley news release on Autumn et al., Nature 2000 https://newsarchive.berkeley.edu/news/media/releases/2000/06/07_gecko.html",
+    "Nearly five hundred thousand setae per foot; each seta has 100 to 1000 branches ending in 0.2-0.5 micrometre spatulae; setae detached at 30.6 degrees; if all setae were attached, a single foot could produce 100 N of adhesive force (about 10 kg weight, theoretical): Autumn K. et al., 'Adhesive force of a single gecko foot-hair', Nature 405, 681-685 (2000) https://www.nature.com/articles/35015073 (PDF https://www.cs.cmu.edu/~msitti/papers/nature00.pdf)",
+    "Gecko setae stick by dry van der Waals adhesion, not capillary adhesion; each Tokay seta bears hundreds of tips; they adhered equally well to hydrophobic and hydrophilic surfaces: Autumn K. et al., 'Evidence for van der Waals adhesion in gecko setae', PNAS 99, 12252-12256 (2002) https://pmc.ncbi.nlm.nih.gov/articles/PMC129431"
+  ],
+  "thumb": {
+    "at": 18.7,
+    "text": [
+      "ONE FOOT",
+      "NO GLUE"
+    ],
+    "accent": "#ffb347"
+  }
+}

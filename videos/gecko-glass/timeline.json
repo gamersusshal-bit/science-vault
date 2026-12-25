@@ -1,0 +1,382 @@
+{
+ "slug": "gecko-glass",
+ "fps": 30,
+ "duration": 24.55,
+ "beats": {
+  "drop": 0.2,
+  "hit": 18.991
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Upside down. What's holding it?",
+   "start": 0.2,
+   "end": 2.024,
+   "words": [
+    {
+     "text": "Upside",
+     "start": 0.2,
+     "end": 0.606
+    },
+    {
+     "text": "down.",
+     "start": 0.606,
+     "end": 1.069
+    },
+    {
+     "text": "What's",
+     "start": 1.119,
+     "end": 1.42
+    },
+    {
+     "text": "holding",
+     "start": 1.42,
+     "end": 1.764
+    },
+    {
+     "text": "it?",
+     "start": 1.764,
+     "end": 2.024
+    }
+   ]
+  },
+  {
+   "id": "grip",
+   "text": "No glue, no suction. Zoom into one toe.",
+   "start": 2.324,
+   "end": 5.041,
+   "words": [
+    {
+     "text": "No",
+     "start": 2.324,
+     "end": 2.494
+    },
+    {
+     "text": "glue,",
+     "start": 2.494,
+     "end": 2.929
+    },
+    {
+     "text": "no",
+     "start": 2.929,
+     "end": 3.098
+    },
+    {
+     "text": "suction.",
+     "start": 3.098,
+     "end": 3.692
+    },
+    {
+     "text": "Zoom",
+     "start": 3.842,
+     "end": 4.128
+    },
+    {
+     "text": "into",
+     "start": 4.128,
+     "end": 4.414
+    },
+    {
+     "text": "one",
+     "start": 4.414,
+     "end": 4.645
+    },
+    {
+     "text": "toe.",
+     "start": 4.645,
+     "end": 5.041
+    }
+   ]
+  },
+  {
+   "id": "hairs",
+   "text": "Millions of hairs, each split into hundreds of tiny tips.",
+   "start": 5.341,
+   "end": 8.579,
+   "words": [
+    {
+     "text": "Millions",
+     "start": 5.341,
+     "end": 5.8
+    },
+    {
+     "text": "of",
+     "start": 5.8,
+     "end": 5.959
+    },
+    {
+     "text": "hairs,",
+     "start": 5.959,
+     "end": 6.417
+    },
+    {
+     "text": "each",
+     "start": 6.517,
+     "end": 6.77
+    },
+    {
+     "text": "split",
+     "start": 6.77,
+     "end": 7.072
+    },
+    {
+     "text": "into",
+     "start": 7.072,
+     "end": 7.325
+    },
+    {
+     "text": "hundreds",
+     "start": 7.325,
+     "end": 7.772
+    },
+    {
+     "text": "of",
+     "start": 7.772,
+     "end": 7.928
+    },
+    {
+     "text": "tiny",
+     "start": 7.928,
+     "end": 8.181
+    },
+    {
+     "text": "tips.",
+     "start": 8.181,
+     "end": 8.579
+    }
+   ]
+  },
+  {
+   "id": "pull",
+   "text": "Pressed flat, the tips get so close that molecules pull on the glass.",
+   "start": 8.879,
+   "end": 12.713,
+   "words": [
+    {
+     "text": "Pressed",
+     "start": 8.879,
+     "end": 9.29
+    },
+    {
+     "text": "flat,",
+     "start": 9.29,
+     "end": 9.7
+    },
+    {
+     "text": "the",
+     "start": 9.7,
+     "end": 9.91
+    },
+    {
+     "text": "tips",
+     "start": 9.91,
+     "end": 10.17
+    },
+    {
+     "text": "get",
+     "start": 10.17,
+     "end": 10.381
+    },
+    {
+     "text": "so",
+     "start": 10.381,
+     "end": 10.541
+    },
+    {
+     "text": "close",
+     "start": 10.541,
+     "end": 10.851
+    },
+    {
+     "text": "that",
+     "start": 10.851,
+     "end": 11.111
+    },
+    {
+     "text": "molecules",
+     "start": 11.111,
+     "end": 11.622
+    },
+    {
+     "text": "pull",
+     "start": 11.622,
+     "end": 11.882
+    },
+    {
+     "text": "on",
+     "start": 11.882,
+     "end": 12.042
+    },
+    {
+     "text": "the",
+     "start": 12.042,
+     "end": 12.252
+    },
+    {
+     "text": "glass.",
+     "start": 12.252,
+     "end": 12.713
+    }
+   ]
+  },
+  {
+   "id": "peel",
+   "text": "Here's the strange part. To let go, it just peels its toes up.",
+   "start": 13.062,
+   "end": 16.78,
+   "words": [
+    {
+     "text": "Here's",
+     "start": 13.062,
+     "end": 13.418
+    },
+    {
+     "text": "the",
+     "start": 13.418,
+     "end": 13.625
+    },
+    {
+     "text": "strange",
+     "start": 13.625,
+     "end": 14.03
+    },
+    {
+     "text": "part.",
+     "start": 14.03,
+     "end": 14.435
+    },
+    {
+     "text": "To",
+     "start": 14.635,
+     "end": 14.792
+    },
+    {
+     "text": "let",
+     "start": 14.792,
+     "end": 14.997
+    },
+    {
+     "text": "go,",
+     "start": 14.997,
+     "end": 15.301
+    },
+    {
+     "text": "it",
+     "start": 15.301,
+     "end": 15.458
+    },
+    {
+     "text": "just",
+     "start": 15.458,
+     "end": 15.713
+    },
+    {
+     "text": "peels",
+     "start": 15.713,
+     "end": 16.016
+    },
+    {
+     "text": "its",
+     "start": 16.016,
+     "end": 16.222
+    },
+    {
+     "text": "toes",
+     "start": 16.222,
+     "end": 16.477
+    },
+    {
+     "text": "up.",
+     "start": 16.477,
+     "end": 16.78
+    }
+   ]
+  },
+  {
+   "id": "hold",
+   "text": "One foot alone could hold about ten kilos.",
+   "start": 17.13,
+   "end": 19.741,
+   "words": [
+    {
+     "text": "One",
+     "start": 17.13,
+     "end": 17.366
+    },
+    {
+     "text": "foot",
+     "start": 17.366,
+     "end": 17.657
+    },
+    {
+     "text": "alone",
+     "start": 17.657,
+     "end": 18.004
+    },
+    {
+     "text": "could",
+     "start": 18.004,
+     "end": 18.352
+    },
+    {
+     "text": "hold",
+     "start": 18.352,
+     "end": 18.643
+    },
+    {
+     "text": "about",
+     "start": 18.643,
+     "end": 18.991
+    },
+    {
+     "text": "ten",
+     "start": 18.991,
+     "end": 19.226
+    },
+    {
+     "text": "kilos.",
+     "start": 19.226,
+     "end": 19.741
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "No glue. Just molecules, holding on.",
+   "start": 20.121,
+   "end": 22.75,
+   "words": [
+    {
+     "text": "No",
+     "start": 20.121,
+     "end": 20.312
+    },
+    {
+     "text": "glue.",
+     "start": 20.312,
+     "end": 20.799
+    },
+    {
+     "text": "Just",
+     "start": 20.799,
+     "end": 21.109
+    },
+    {
+     "text": "molecules,",
+     "start": 21.109,
+     "end": 21.894
+    },
+    {
+     "text": "holding",
+     "start": 21.894,
+     "end": 22.381
+    },
+    {
+     "text": "on.",
+     "start": 22.381,
+     "end": 22.75
+    }
+   ]
+  }
+ ]
+}
