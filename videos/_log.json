@@ -102,7 +102,7 @@
    "series_no": 4,
    "format": "short",
    "note": "Studio export of 2026-11-19 lists this Short as L0TDYoAHhh0; the earlier id fD_tuDMX1BM shows Video unavailable.",
-   "title_live": "Why You Still Feel Like You’re Spinning After You Stop?  #ear #humanbody #humanity #biology #science"
+   "title_live": "Why You Still Feel Like You\u2019re Spinning After You Stop?  #ear #humanbody #humanity #biology #science"
   },
   {
    "date": "2026-11-18",
@@ -629,7 +629,7 @@
    "duration_s": 31.5,
    "hero_visual": "night-lagoon teal: a sand island market stall with a striped awning, a shelf of loaves and a hanging LOAF PRICE tag (EXAMPLE 1.00 -> 2.00); four buyers holding green cash stacks that double; flying bills bidding; second row of loaves for the 'double the bread too' case; rule panel with MONEY line outgrowing WHAT IT BUYS, 1 NOTE = 1/2 LOAF, INFLATION stamp",
    "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/money-doubled.mp4",
-   "note": "Rendered and passed the gates on 2026-11-30, but NOT scheduled: in this scheduled run the vidIQ server again exposed none of the upload/draft/schedule tools (only vidiq_media_upscale, vidiq_compose_update, vidiq_x_trending_post_search). Public MP4 on the renders branch; thumbnail on main. Two fix rounds used (island and rule-panel motion). Known small flaw left after the round limit: during 4-7 s the 'EXAMPLE · $ OR ₹' label under the price tag wraps, and the ₹ sits on the dashed arrow.",
+   "note": "Rendered and passed the gates on 2026-11-30, but NOT scheduled: in this scheduled run the vidIQ server again exposed none of the upload/draft/schedule tools (only vidiq_media_upscale, vidiq_compose_update, vidiq_x_trending_post_search). Public MP4 on the renders branch; thumbnail on main. Two fix rounds used (island and rule-panel motion). Known small flaw left after the round limit: during 4-7 s the 'EXAMPLE \u00b7 $ OR \u20b9' label under the price tag wraps, and the \u20b9 sits on the dashed arrow.",
    "date": "2026-11-30",
    "voice": "af_heart",
    "fizz": false,
@@ -740,7 +740,7 @@
    "duration_s": 31.2,
    "hero_visual": "navy space, orange/ocean-blue: top-down globe from above the North Pole halting with a jolt, orange figure skidding east along the equator with wind streaks, speed meter 0 -> 1,040 MPH, pole figure at 0 MPH with radial speed arrows; cross-section with rock bulge and ocean shell draining to polar oceans as a green equatorial land belt appears; orbit view with a non-spinning Earth and pin going light/dark once per orbit",
    "render_url": null,
-   "note": "DROPPED at the visual gate on 2026-12-03 after the two allowed fix rounds: in the final render the wind streaks cross the small km/h line under the speed meter (about 7-10 s, camera push-in) and the 'YOU · EQUATOR' label sits over the polar ice cap. Automatic gate PASS (31.2 s, -14.2 LUFS; motion warn 16.5-19 s). Likely fix for a future run: remove the push-in in the top view (or move the km/h line) and anchor the label outside the globe. Script, sources, scene and audio are committed; not rendered to the renders branch, no thumbnail.",
+   "note": "DROPPED at the visual gate on 2026-12-03 after the two allowed fix rounds: in the final render the wind streaks cross the small km/h line under the speed meter (about 7-10 s, camera push-in) and the 'YOU \u00b7 EQUATOR' label sits over the polar ice cap. Automatic gate PASS (31.2 s, -14.2 LUFS; motion warn 16.5-19 s). Likely fix for a future run: remove the push-in in the top view (or move the km/h line) and anchor the label outside the globe. Script, sources, scene and audio are committed; not rendered to the renders branch, no thumbnail.",
    "date": "2026-12-03",
    "voice": "af_heart",
    "fizz": false,
@@ -2085,6 +2085,80 @@
    "url": "https://www.youtube.com/shorts/LnMQouBUTLk",
    "published_at": "2026-12-24T08:04:00Z",
    "thumbnail": "accepted (wide 16:9 image only, PLAYBOOK 2g): YOUTUBE_UPDATE_THUMBNAIL succeeded at about 2026-12-24T08:04:30Z"
+  },
+  {
+   "date": "2026-12-25",
+   "format": "short",
+   "voice": "af_heart",
+   "fizz": false,
+   "category_id": 28,
+   "status": "passed_awaiting_upload",
+   "upload_via": "composio",
+   "viral_evidence": "none: vidIQ outliers and posting tools not exposed in this run (research/viral_topics.json last refreshed 2026-11-16, 1 unused); picked by field rotation, the 2g 3D test (odd date: science 3D) and 2f rule 1",
+   "slug": "gecko-glass",
+   "field": "science: biology",
+   "series": "Why It Happens",
+   "series_no": 32,
+   "look": "3d",
+   "hook_end_s": 2.02,
+   "title": "Upside Down on Glass. What's Holding It? | Why It Happens #32",
+   "description": "A gecko can hang upside down on smooth glass with no glue and no suction. Its toes carry millions of tiny hairs that each split into hundreds of even tinier tips, close enough for molecules to attract the glass (van der Waals forces), and it lets go simply by peeling its toes up. The ten kilos for one foot is a lab estimate for every hair gripping at once; the 3D models are simplified and not to scale.\n\nHave you ever seen a gecko walk across a ceiling?\n\n#shorts #gecko #biology #science",
+   "tags": [
+    "gecko",
+    "gecko feet",
+    "van der Waals",
+    "how geckos climb",
+    "biology",
+    "science explained",
+    "animal science",
+    "why it happens"
+   ],
+   "duration_s": 24.6,
+   "hero_visual": "3d: night-teal room / jade gecko with amber spots / cyan glass / amber pull glow: camera rolls 180 degrees on frame 0 to reveal a gecko hanging under a glass ceiling, push to one toe, a forest of white hairs, one hair splits into a brush of amber-tipped tips, big flat tips press against a lattice of cyan glass molecules with amber pull beams, a toe peels up segment by segment, the gecko hangs by one foot from the glass with a chained iron weight, back to the opening shot and roll",
+   "rules_2f": "1 picture (lizard upside down on glass), 2g hook 5 words ends 2.02 s with HookTitle and a 180-degree camera roll on frame 0, 3 meter (ZOOM bar TOE > HAIRS > TIPS > MOLECULES), 4 big change by 9 s (hair forest at 5.3 s, brush of tips at 7.3 s), 5 one label at a time, 6 loop (camera rolls back to the frame-0 view), 7 thumbnail shows the gecko hanging by one foot with the weight",
+   "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/gecko-glass.mp4",
+   "thumbnail_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/main/thumbs/gecko-glass.jpg",
+   "note": "make.sh PASS 24.6 s -14.2 LUFS, motion OK. Two fix rounds: cameras for the molecule and peel worlds; gecko laid lengthwise in the frame with a camera roll and a push during the hook; hold shot drifts and the weight sways.",
+   "upload_attempts": [
+    "2026-12-25T04:36Z YOUTUBE_MULTIPART_UPLOAD_VIDEO refused: 429 'Video Uploads per day' (defaultVideoInsertPerDayPerProject). Retry after 08:00 UTC (13:30 India)."
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "format": "short",
+   "voice": "af_heart",
+   "fizz": false,
+   "category_id": 28,
+   "status": "passed_awaiting_upload",
+   "upload_via": "composio",
+   "viral_evidence": "none: vidIQ outliers and posting tools not exposed in this run (research/viral_topics.json last refreshed 2026-11-16, 1 unused); picked by field rotation, the 2g 3D test (odd date: science 3D) and 2f rule 1",
+   "slug": "barcode-beep",
+   "field": "tech: everyday gadgets",
+   "series": "How It Works",
+   "series_no": 35,
+   "look": "flat",
+   "hook_end_s": 2.19,
+   "title": "Beep. How Did It Read These Stripes? | How It Works #35",
+   "description": "A barcode scanner sweeps a laser across the stripes: black bars absorb the light, white gaps reflect it, and the scanner turns that flicker into bar widths and then digits. The last of the 13 digits is a check digit calculated from the other twelve, so a smudged bar that changes a digit makes the sum fail and the scan is rejected. Simplified drawing; many shops now use camera-based scanners, which also measure the bar widths.\n\nHave you ever had a barcode refuse to scan at the checkout?\n\n#shorts #barcode #technology #howitworks",
+   "tags": [
+    "barcode",
+    "barcode scanner",
+    "how barcodes work",
+    "check digit",
+    "EAN-13",
+    "technology explained",
+    "how it works",
+    "laser scanner"
+   ],
+   "duration_s": 24.0,
+   "hero_visual": "flat: ink-navy checkout / royal-blue cereal box with white label / laser red / beep green: a box slides in and a red laser slashes across a real EAN-13 pattern with a green beep on frame 0, 13 digit slots fill as the dot crosses, close-up where black bars swallow the dot and white gaps throw red rays back, a red square wave traces the bars with amber width ticks, amber digits stream into the check slot, a brown thumb smudge turns one digit red and the check slot to a red X with the box shaking, a cloth wipes it and the green beep returns, the box leaves and a new one slides in",
+   "rules_2f": "1 picture (laser line across a barcode), 2g hook 7 words ends 2.19 s with HookTitle, laser slash and green beep by 0.3 s, 3 meter (13 digit slots filling), 4 big change by 9 s (close-up on the bars at 6 s), 5 one label at a time, 6 loop (new box slides in as on frame 0), 7 thumbnail shows the laser on the barcode",
+   "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/barcode-beep.mp4",
+   "thumbnail_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/main/thumbs/barcode-beep.jpg",
+   "note": "make.sh PASS 24.0 s -14.2 LUFS, motion OK after one fix round (laser keeps sweeping during the hook, close-up follows the dot, slow push-in, digits stream into the check slot, box shakes on the reject, cloth wipes the smudge).",
+   "upload_attempts": [
+    "2026-12-25T04:36Z YOUTUBE_MULTIPART_UPLOAD_VIDEO refused: 429 'Video Uploads per day' (defaultVideoInsertPerDayPerProject). Retry after 08:00 UTC (13:30 India)."
+   ]
   }
  ]
 }
