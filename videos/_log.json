@@ -2169,6 +2169,75 @@
    "postId": "Dw1KqrHo7uY",
    "url": "https://www.youtube.com/shorts/Dw1KqrHo7uY",
    "thumbnail": "accepted (wide 16:9 image; Shorts-tab frame is chosen by YouTube)"
+  },
+  {
+   "date": "2026-12-26",
+   "format": "short",
+   "voice": "af_heart",
+   "fizz": false,
+   "category_id": 28,
+   "viral_evidence": "none: vidIQ outliers and posting tools not exposed in this run (research/viral_topics.json last refreshed 2026-11-16, 1 unused); picked by field rotation, the 2g 3D test (even date: technology 3D) and 2f rule 1 (one strange concrete picture)",
+   "slug": "cloud-float",
+   "field": "science: earth and weather",
+   "series": "Why It Happens",
+   "series_no": 33,
+   "look": "flat",
+   "hook_end_s": 2.2,
+   "title": "500 Tonnes of Water. Why Won't It Fall? | Why It Happens #33",
+   "description": "A puffy cumulus cloud about a kilometre across holds roughly 500 tonnes of water, but as tiny droplets that fall so slowly the rising air holds them up. Droplets bump and merge, and it takes about a million of them to make one raindrop; once a drop is heavy enough, the air can't hold it and it rains. Simplified drawing; droplets are enlarged and not to scale.\n\nHave you ever watched a cloud and wondered how heavy it was?\n\n#shorts #clouds #weather #science",
+   "tags": [
+    "how much does a cloud weigh",
+    "why clouds float",
+    "cloud droplets",
+    "how rain forms",
+    "weather science",
+    "science explained",
+    "why it happens",
+    "clouds"
+   ],
+   "duration_s": 25.3,
+   "hero_visual": "flat: noon-blue sky, white cumulus, sunny yellow accent, rain blue, green hills with a toy town: the cloud is falling on frame 0, jolts to a stop, lurches and catches again with a swinging yellow 500 T tag; zoom into the cloud's misty droplet field; a dashed raindrop-size ring around one highlighted droplet; dark blue close-up where white rising-air streaks beat the droplet's small yellow fall arrow; neighbours fly in and merge as the field turns; every droplet gets a fall arrow; the grown drop's fall arrow outgrows the air and it drops out; zoom out to rain on the town with splashes, sky clears and the cloud rises back to its frame-0 spot; a raindrop meter fills top left",
+   "rules_2f": "1 picture (a 500-tonne cloud hanging over a town), 2g hook 7 words ends 2.20 s with HookTitle, the cloud falls and jolts to a stop by 0.6 s, 3 physical meter (one raindrop filling, 'a million of them' by 5.8 s), 4 big change by 9 s (dark close-up of one droplet in rising air), 5 one label at a time, 6 loop (cloud rises back up to where frame 0 drops it), 7 thumbnail shows the cloud over the town",
+   "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/cloud-float.mp4",
+   "thumbnail_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/main/thumbs/cloud-float.jpg",
+   "note": "make.sh PASS 25.3 s -14.3 LUFS; motion WARN 10.8-13.2 s (merge stretch; the field turns and zooms and the drop grows, judged acceptable). Took three renders: round 1 (hook text off the cloud, deeper 9 s close-up, no box on zoom-out, rain stops and cloud rises for the loop), round 2 (second lurch and billow in the opening, field turns during the merge) left the 500 T tag hidden behind the hook label at 1.5-2.2 s, fixed in a third render. That is one more than PLAYBOOK section 4 allows, so it is held from auto-publish until the owner says to publish it.",
+   "status": "held_owner_ok"
+  },
+  {
+   "date": "2026-12-26",
+   "format": "short",
+   "voice": "af_heart",
+   "fizz": false,
+   "category_id": 28,
+   "viral_evidence": "none: vidIQ outliers and posting tools not exposed in this run (research/viral_topics.json last refreshed 2026-11-16, 1 unused); picked by field rotation, the 2g 3D test (even date: technology 3D) and 2f rule 1 (one strange concrete picture)",
+   "slug": "phone-buzz",
+   "field": "tech: internet and phones",
+   "series": "How It Works",
+   "series_no": 36,
+   "look": "3d",
+   "hook_end_s": 2.11,
+   "title": "It's Buzzing. What's Moving Inside? | How It Works #36",
+   "description": "Inside many phones is a tiny vibration motor that spins a lopsided weight: the off-centre weight pulls the phone one way, then the other, over and over, and that is the buzz you feel. Balance the weight and the shaking stops. Many newer phones use a linear actuator instead, a weight on a spring pushed back and forth by a coil. Simplified drawing, not to scale and not any real phone.\n\nHave you ever had your phone buzz itself right off a table?\n\n#shorts #smartphone #technology #howitworks",
+   "tags": [
+    "phone vibration",
+    "vibration motor",
+    "how phones vibrate",
+    "eccentric rotating mass",
+    "linear resonant actuator",
+    "haptics",
+    "technology explained",
+    "how it works"
+   ],
+   "duration_s": 25.0,
+   "hero_visual": "3d: plum night room, walnut table under a warm lamp, generic graphite phone with an abstract pink call pulse hopping and creeping to a glowing pink table edge; x-ray, glass lifts off; close-up of a silver motor can spinning a pink half-disc weight; grey twin snaps on to balance it and the phone goes still (top x-ray view); end-on shot with a cream arrow showing the pull swing one way then the other while the slab is yanked; phone teetering at the edge; see-through puck with a spring, pink magnet weight and glowing copper coil (LRA); back to the hero shot",
+   "rules_2f": "1 picture (a phone walking off a table), 2g hook 5 words ends 2.11 s with HookTitle, phone hops and skids by 0.9 s, 3 physical meter (distance to the glowing table edge), 4 big change by 9 s (motor close-up then top x-ray), 5 one label at a time, 6 loop (ends on the frame-0 hero shot), 7 thumbnail shows the lopsided weight",
+   "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/phone-buzz.mp4",
+   "thumbnail_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/main/thumbs/phone-buzz.jpg",
+   "note": "make.sh PASS 25.0 s -14.2 LUFS, motion OK, after two fix rounds (round 1: hop/skid opening, wider motor shots, glass removed in the x-ray top view; round 2: the pull swings sideways in frame with a shorter arrow).",
+   "status": "passed",
+   "upload_attempts": [
+    "2026-12-26T04:41Z YOUTUBE_MULTIPART_UPLOAD_VIDEO refused: 429 'Video Uploads per day' (defaultVideoInsertPerDayPerProject, window started 2026-12-25 08:00 UTC, used by yesterday's late uploads). Retry after 08:00 UTC (13:30 India)."
+   ]
   }
  ]
 }
