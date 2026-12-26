@@ -2200,8 +2200,14 @@
    "rules_2f": "1 picture (a 500-tonne cloud hanging over a town), 2g hook 7 words ends 2.20 s with HookTitle, the cloud falls and jolts to a stop by 0.6 s, 3 physical meter (one raindrop filling, 'a million of them' by 5.8 s), 4 big change by 9 s (dark close-up of one droplet in rising air), 5 one label at a time, 6 loop (cloud rises back up to where frame 0 drops it), 7 thumbnail shows the cloud over the town",
    "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/cloud-float.mp4",
    "thumbnail_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/main/thumbs/cloud-float.jpg",
-   "note": "make.sh PASS 25.3 s -14.3 LUFS; motion WARN 10.8-13.2 s (merge stretch; the field turns and zooms and the drop grows, judged acceptable). Took three renders: round 1 (hook text off the cloud, deeper 9 s close-up, no box on zoom-out, rain stops and cloud rises for the loop), round 2 (second lurch and billow in the opening, field turns during the merge) left the 500 T tag hidden behind the hook label at 1.5-2.2 s, fixed in a third render. That is one more than PLAYBOOK section 4 allows, so it is held from auto-publish until the owner says to publish it.",
-   "status": "held_owner_ok"
+   "note": "make.sh PASS 25.3 s -14.3 LUFS; motion WARN 10.8-13.2 s (merge stretch; the field turns and zooms and the drop grows, judged acceptable). Took three renders: round 1 (hook text off the cloud, deeper 9 s close-up, no box on zoom-out, rain stops and cloud rises for the loop), round 2 (second lurch and billow in the opening, field turns during the merge) left the 500 T tag hidden behind the hook label at 1.5-2.2 s, fixed in a third render. That is one more than PLAYBOOK section 4 allows, so it is held from auto-publish until the owner says to publish it. Owner published it manually on 2026-12-26.",
+   "status": "published",
+   "upload_via": "manual (owner)",
+   "published_at": "2026-12-26 (by the owner, before 05:58 UTC; exact time unknown)",
+   "url": null,
+   "postId": null,
+   "thumbnail": "set by the owner if at all (unknown)",
+   "url_note": "video id not recorded: Data API quota exhausted on 2026-12-26 (playlistItems 403 quotaExceeded); fill in from the next run or YouTube Studio"
   },
   {
    "date": "2026-12-26",
@@ -2234,10 +2240,16 @@
    "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/phone-buzz.mp4",
    "thumbnail_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/main/thumbs/phone-buzz.jpg",
    "note": "make.sh PASS 25.0 s -14.2 LUFS, motion OK, after two fix rounds (round 1: hop/skid opening, wider motor shots, glass removed in the x-ray top view; round 2: the pull swings sideways in frame with a shorter arrow).",
-   "status": "passed",
+   "status": "published",
    "upload_attempts": [
-    "2026-12-26T04:41Z YOUTUBE_MULTIPART_UPLOAD_VIDEO refused: 429 'Video Uploads per day' (defaultVideoInsertPerDayPerProject, window started 2026-12-25 08:00 UTC, used by yesterday's late uploads). Retry after 08:00 UTC (13:30 India)."
-   ]
+    "2026-12-26T04:33Z YOUTUBE_MULTIPART_UPLOAD_VIDEO refused: 429 'Video Uploads per day' (window started 2026-12-25 08:00 UTC). Owner then published it manually; the 13:33 IST retry was cancelled."
+   ],
+   "upload_via": "manual (owner)",
+   "published_at": "2026-12-26 (by the owner, before 05:58 UTC; exact time unknown)",
+   "url": null,
+   "postId": null,
+   "thumbnail": "set by the owner if at all (unknown)",
+   "url_note": "video id not recorded: Data API quota exhausted on 2026-12-26 (playlistItems 403 quotaExceeded); fill in from the next run or YouTube Studio"
   }
  ]
 }
