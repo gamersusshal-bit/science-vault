@@ -4,6 +4,12 @@ import paperclipFloatScript from "../../videos/paperclip-float/script.json";
 import { GeckoGlass } from "./geckoGlass/GeckoGlass";
 import geckoGlassTimeline from "../../videos/gecko-glass/timeline.json";
 import geckoGlassScript from "../../videos/gecko-glass/script.json";
+import { CloudFloat } from "./cloudFloat/CloudFloat";
+import cloudFloatTimeline from "../../videos/cloud-float/timeline.json";
+import cloudFloatScript from "../../videos/cloud-float/script.json";
+import { PhoneBuzz } from "./phoneBuzz/PhoneBuzz";
+import phoneBuzzTimeline from "../../videos/phone-buzz/timeline.json";
+import phoneBuzzScript from "../../videos/phone-buzz/script.json";
 import { BarcodeBeep } from "./barcodeBeep/BarcodeBeep";
 import barcodeBeepTimeline from "../../videos/barcode-beep/timeline.json";
 import barcodeBeepScript from "../../videos/barcode-beep/script.json";
@@ -355,4 +361,6 @@ export const VIDEOS: { id: string; component: React.FC; duration: number; timeli
   { id: "key-almost", component: KeyAlmost, duration: keyAlmostTimeline.duration, thumb: keyAlmostScript.thumb },
   { id: "gecko-glass", component: GeckoGlass, duration: geckoGlassTimeline.duration, thumb: geckoGlassScript.thumb },
   { id: "barcode-beep", component: BarcodeBeep, duration: barcodeBeepTimeline.duration, thumb: barcodeBeepScript.thumb },
+  { id: "cloud-float", component: CloudFloat, duration: cloudFloatTimeline.duration, thumb: cloudFloatScript.thumb },
+  { id: "phone-buzz", component: PhoneBuzz, duration: phoneBuzzTimeline.duration, thumb: phoneBuzzScript.thumb },
 ];

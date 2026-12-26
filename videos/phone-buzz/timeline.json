@@ -1,0 +1,402 @@
+{
+ "slug": "phone-buzz",
+ "fps": 30,
+ "duration": 24.88,
+ "beats": {
+  "drop": 0.434,
+  "hit": 19.464
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "It's buzzing. What's moving inside?",
+   "start": 0.2,
+   "end": 2.107,
+   "words": [
+    {
+     "text": "It's",
+     "start": 0.2,
+     "end": 0.434
+    },
+    {
+     "text": "buzzing.",
+     "start": 0.434,
+     "end": 0.937
+    },
+    {
+     "text": "What's",
+     "start": 0.987,
+     "end": 1.315
+    },
+    {
+     "text": "moving",
+     "start": 1.315,
+     "end": 1.643
+    },
+    {
+     "text": "inside?",
+     "start": 1.643,
+     "end": 2.107
+    }
+   ]
+  },
+  {
+   "id": "edge",
+   "text": "Watch it creep to the edge. Now look inside.",
+   "start": 2.407,
+   "end": 4.854,
+   "words": [
+    {
+     "text": "Watch",
+     "start": 2.407,
+     "end": 2.669
+    },
+    {
+     "text": "it",
+     "start": 2.669,
+     "end": 2.804
+    },
+    {
+     "text": "creep",
+     "start": 2.804,
+     "end": 3.067
+    },
+    {
+     "text": "to",
+     "start": 3.067,
+     "end": 3.202
+    },
+    {
+     "text": "the",
+     "start": 3.202,
+     "end": 3.38
+    },
+    {
+     "text": "edge.",
+     "start": 3.38,
+     "end": 3.727
+    },
+    {
+     "text": "Now",
+     "start": 3.847,
+     "end": 4.062
+    },
+    {
+     "text": "look",
+     "start": 4.062,
+     "end": 4.33
+    },
+    {
+     "text": "inside.",
+     "start": 4.33,
+     "end": 4.854
+    }
+   ]
+  },
+  {
+   "id": "motor",
+   "text": "A tiny motor, spinning a lopsided weight.",
+   "start": 5.154,
+   "end": 7.737,
+   "words": [
+    {
+     "text": "A",
+     "start": 5.154,
+     "end": 5.274
+    },
+    {
+     "text": "tiny",
+     "start": 5.274,
+     "end": 5.557
+    },
+    {
+     "text": "motor,",
+     "start": 5.557,
+     "end": 6.058
+    },
+    {
+     "text": "spinning",
+     "start": 6.058,
+     "end": 6.56
+    },
+    {
+     "text": "a",
+     "start": 6.56,
+     "end": 6.68
+    },
+    {
+     "text": "lopsided",
+     "start": 6.68,
+     "end": 7.181
+    },
+    {
+     "text": "weight.",
+     "start": 7.181,
+     "end": 7.737
+    }
+   ]
+  },
+  {
+   "id": "balance",
+   "text": "Balance the weight, and the buzzing stops.",
+   "start": 8.037,
+   "end": 10.295,
+   "words": [
+    {
+     "text": "Balance",
+     "start": 8.037,
+     "end": 8.419
+    },
+    {
+     "text": "the",
+     "start": 8.419,
+     "end": 8.615
+    },
+    {
+     "text": "weight,",
+     "start": 8.615,
+     "end": 9.091
+    },
+    {
+     "text": "and",
+     "start": 9.091,
+     "end": 9.287
+    },
+    {
+     "text": "the",
+     "start": 9.287,
+     "end": 9.483
+    },
+    {
+     "text": "buzzing",
+     "start": 9.483,
+     "end": 9.866
+    },
+    {
+     "text": "stops.",
+     "start": 9.866,
+     "end": 10.295
+    }
+   ]
+  },
+  {
+   "id": "yank",
+   "text": "Off centre, it yanks the phone one way, then the other, over and over.",
+   "start": 10.645,
+   "end": 14.344,
+   "words": [
+    {
+     "text": "Off",
+     "start": 10.645,
+     "end": 10.835
+    },
+    {
+     "text": "centre,",
+     "start": 10.835,
+     "end": 11.296
+    },
+    {
+     "text": "it",
+     "start": 11.296,
+     "end": 11.441
+    },
+    {
+     "text": "yanks",
+     "start": 11.441,
+     "end": 11.721
+    },
+    {
+     "text": "the",
+     "start": 11.721,
+     "end": 11.911
+    },
+    {
+     "text": "phone",
+     "start": 11.911,
+     "end": 12.192
+    },
+    {
+     "text": "one",
+     "start": 12.192,
+     "end": 12.381
+    },
+    {
+     "text": "way,",
+     "start": 12.381,
+     "end": 12.707
+    },
+    {
+     "text": "then",
+     "start": 12.707,
+     "end": 12.942
+    },
+    {
+     "text": "the",
+     "start": 12.942,
+     "end": 13.132
+    },
+    {
+     "text": "other,",
+     "start": 13.132,
+     "end": 13.548
+    },
+    {
+     "text": "over",
+     "start": 13.548,
+     "end": 13.783
+    },
+    {
+     "text": "and",
+     "start": 13.783,
+     "end": 13.973
+    },
+    {
+     "text": "over.",
+     "start": 13.973,
+     "end": 14.344
+    }
+   ]
+  },
+  {
+   "id": "coil",
+   "text": "Here's the strange part. Many phones spin nothing. A weight on a spring, shoved by a coil.",
+   "start": 14.644,
+   "end": 19.847,
+   "words": [
+    {
+     "text": "Here's",
+     "start": 14.644,
+     "end": 15.0
+    },
+    {
+     "text": "the",
+     "start": 15.0,
+     "end": 15.207
+    },
+    {
+     "text": "strange",
+     "start": 15.207,
+     "end": 15.612
+    },
+    {
+     "text": "part.",
+     "start": 15.612,
+     "end": 16.017
+    },
+    {
+     "text": "Many",
+     "start": 16.197,
+     "end": 16.443
+    },
+    {
+     "text": "phones",
+     "start": 16.443,
+     "end": 16.784
+    },
+    {
+     "text": "spin",
+     "start": 16.784,
+     "end": 17.03
+    },
+    {
+     "text": "nothing.",
+     "start": 17.03,
+     "end": 17.56
+    },
+    {
+     "text": "A",
+     "start": 17.71,
+     "end": 17.813
+    },
+    {
+     "text": "weight",
+     "start": 17.813,
+     "end": 18.149
+    },
+    {
+     "text": "on",
+     "start": 18.149,
+     "end": 18.298
+    },
+    {
+     "text": "a",
+     "start": 18.298,
+     "end": 18.401
+    },
+    {
+     "text": "spring,",
+     "start": 18.401,
+     "end": 18.876
+    },
+    {
+     "text": "shoved",
+     "start": 18.876,
+     "end": 19.212
+    },
+    {
+     "text": "by",
+     "start": 19.212,
+     "end": 19.362
+    },
+    {
+     "text": "a",
+     "start": 19.362,
+     "end": 19.464
+    },
+    {
+     "text": "coil.",
+     "start": 19.464,
+     "end": 19.847
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "Not a sound. Just a weight, thrown around.",
+   "start": 20.197,
+   "end": 23.08,
+   "words": [
+    {
+     "text": "Not",
+     "start": 20.197,
+     "end": 20.436
+    },
+    {
+     "text": "a",
+     "start": 20.436,
+     "end": 20.562
+    },
+    {
+     "text": "sound.",
+     "start": 20.562,
+     "end": 21.086
+    },
+    {
+     "text": "Just",
+     "start": 21.086,
+     "end": 21.382
+    },
+    {
+     "text": "a",
+     "start": 21.382,
+     "end": 21.507
+    },
+    {
+     "text": "weight,",
+     "start": 21.507,
+     "end": 22.088
+    },
+    {
+     "text": "thrown",
+     "start": 22.088,
+     "end": 22.498
+    },
+    {
+     "text": "around.",
+     "start": 22.498,
+     "end": 23.08
+    }
+   ]
+  }
+ ]
+}

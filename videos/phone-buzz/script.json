@@ -1,0 +1,199 @@
+{
+  "slug": "phone-buzz",
+  "title": "It's Buzzing. What's Moving Inside? | How It Works #36",
+  "voice": "af_heart",
+  "series": "How It Works",
+  "series_no": 36,
+  "format": "short",
+  "date": "2026-12-26",
+  "look": "3d",
+  "field": "tech: internet and phones",
+  "simplified": "SIMPLIFIED: a generic phone and vibration motors drawn from simple 3D shapes, not to scale and not any real product; the walk to the edge is exaggerated.",
+  "beats": {
+    "drop": {
+      "line": "hook",
+      "word": "buzzing"
+    },
+    "hit": {
+      "line": "coil",
+      "word": "coil"
+    }
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "parts": [
+        {
+          "text": "It's buzzing.",
+          "speed": 1.04,
+          "pause": 0.05
+        },
+        {
+          "text": "What's moving inside?",
+          "speed": 1.02,
+          "pause": 0.3
+        }
+      ]
+    },
+    {
+      "id": "edge",
+      "parts": [
+        {
+          "text": "Watch it creep to the edge.",
+          "speed": 1.0,
+          "pause": 0.12
+        },
+        {
+          "text": "Now look inside.",
+          "speed": 0.98,
+          "pause": 0.3
+        }
+      ]
+    },
+    {
+      "id": "motor",
+      "parts": [
+        {
+          "text": "A tiny motor, spinning a lopsided weight.",
+          "tts": "A tiny motor, spinning a lopsided weight.",
+          "speed": 0.96,
+          "pause": 0.3
+        }
+      ]
+    },
+    {
+      "id": "balance",
+      "parts": [
+        {
+          "text": "Balance the weight, and the buzzing stops.",
+          "tts": "Balance the weight... and the buzzing stops.",
+          "speed": 0.95,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "yank",
+      "parts": [
+        {
+          "text": "Off centre, it yanks the phone one way, then the other, over and over.",
+          "tts": "Off centre, it yanks the phone one way, then the other. Over and over.",
+          "speed": 1.0,
+          "pause": 0.3
+        }
+      ]
+    },
+    {
+      "id": "coil",
+      "parts": [
+        {
+          "text": "Here's the strange part.",
+          "speed": 0.95,
+          "pause": 0.18
+        },
+        {
+          "text": "Many phones spin nothing.",
+          "speed": 0.95,
+          "pause": 0.15
+        },
+        {
+          "text": "A weight on a spring, shoved by a coil.",
+          "speed": 0.95,
+          "pause": 0.35
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "parts": [
+        {
+          "text": "Not a sound. Just a weight, thrown around.",
+          "tts": "Not a sound. Just a weight... thrown around.",
+          "speed": 0.88,
+          "pause": 0
+        }
+      ]
+    }
+  ],
+  "hook_candidates": [
+    {
+      "text": "It's buzzing. What's moving inside?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 12,
+      "note": "5 words; the phone jolts and skitters on the table on frame 0"
+    },
+    {
+      "text": "Your phone is shaking itself across the table. How?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 1,
+        "true_as_worded": 2
+      },
+      "total": 11,
+      "note": "9 words, too long for 2.2 s"
+    },
+    {
+      "text": "No speaker is doing this. So what is?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 1,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 1,
+        "true_as_worded": 2
+      },
+      "total": 10,
+      "note": "question about what's on screen; abstract start"
+    },
+    {
+      "text": "Watch this phone. It's about to walk off.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 1,
+        "true_as_worded": 2
+      },
+      "total": 10,
+      "note": "dare format, new; question weaker"
+    },
+    {
+      "text": "Something inside your phone just started spinning.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 1,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 1,
+        "true_as_worded": 1
+      },
+      "total": 8,
+      "note": "'you' format; not true of every phone (LRAs)"
+    }
+  ],
+  "sources": [
+    "ERM vibration motors rotate an unbalanced (eccentric) mass; the offset mass produces a net centrifugal force F = m r w^2 that keeps displacing the motor as it turns, and that repeated displacement is felt as vibration (vibration frequency set by rotation speed): Precision Microdrives (vibration motor maker), AB-004 'Understanding ERM Vibration Motor Characteristics' https://www.precisionmicrodrives.com/?p=319",
+    "The eccentric rotating mass is the operating principle for most vibration motors, except linear resonant actuators; miniature ERMs are used for vibration alerting and haptic feedback and are still extremely popular in smartphones: Precision Microdrives, 'Eccentric Rotating Mass Vibration Motors (ERMs)' https://www.precisionmicrodrives.com/eccentric-rotating-mass-vibration-motors-erms",
+    "An LRA is a vibration motor that produces an oscillating force along a single axis, using a voice coil pressed against a moving mass connected to a spring; many modern cell phones use an LRA instead of other types of vibration motors: Texas Instruments, haptics technical article https://ti.com/lit/pdf/ssztap9",
+    "A balanced rotor has no net offset mass, so m r = 0 and the unbalanced force F = m r w^2 vanishes (consequence of the same formula, AB-004 above)"
+  ],
+  "thumb": {
+    "at": 7.0,
+    "text": [
+      "THE BUZZ IS",
+      "A WEIGHT"
+    ],
+    "accent": "#ff5fa2"
+  }
+}

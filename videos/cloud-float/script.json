@@ -1,0 +1,201 @@
+{
+  "slug": "cloud-float",
+  "title": "500 Tonnes of Water. Why Won't It Fall? | Why It Happens #33",
+  "voice": "af_heart",
+  "series": "Why It Happens",
+  "series_no": 33,
+  "format": "short",
+  "date": "2026-12-26",
+  "look": "flat",
+  "field": "science: earth and weather",
+  "simplified": "SIMPLIFIED: droplets, raindrops and air arrows are drawn hugely enlarged and not to scale; 500 tonnes is the USGS estimate for the water in a cumulus cloud about one cubic kilometre in size.",
+  "beats": {
+    "drop": {
+      "line": "hook",
+      "word": "five"
+    },
+    "hit": {
+      "line": "rain",
+      "word": "rain"
+    }
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "parts": [
+        {
+          "text": "Five hundred tonnes.",
+          "speed": 1.06,
+          "pause": 0.0
+        },
+        {
+          "text": "Why won't it fall?",
+          "speed": 1.04,
+          "pause": 0.3
+        }
+      ]
+    },
+    {
+      "id": "million",
+      "parts": [
+        {
+          "text": "It's all tiny droplets.",
+          "speed": 1.0,
+          "pause": 0.12
+        },
+        {
+          "text": "One raindrop takes a million of them.",
+          "speed": 0.96,
+          "pause": 0.3
+        }
+      ]
+    },
+    {
+      "id": "alone",
+      "parts": [
+        {
+          "text": "Alone, a droplet falls so slowly",
+          "speed": 0.98,
+          "pause": 0.08
+        },
+        {
+          "text": "that rising air holds it up.",
+          "speed": 0.95,
+          "pause": 0.3
+        }
+      ]
+    },
+    {
+      "id": "merge",
+      "parts": [
+        {
+          "text": "So they bump, merge, and grow.",
+          "tts": "So they bump. Merge. And grow.",
+          "speed": 0.98,
+          "pause": 0.3
+        }
+      ]
+    },
+    {
+      "id": "strange",
+      "parts": [
+        {
+          "text": "Here's the strange part.",
+          "speed": 0.95,
+          "pause": 0.2
+        },
+        {
+          "text": "Every droplet is falling, right now.",
+          "speed": 0.95,
+          "pause": 0.32
+        }
+      ]
+    },
+    {
+      "id": "rain",
+      "parts": [
+        {
+          "text": "Once a drop gets heavy enough, the air can't hold it.",
+          "tts": "Once a drop gets heavy enough, the air can't hold it.",
+          "speed": 0.97,
+          "pause": 0.12
+        },
+        {
+          "text": "Rain.",
+          "speed": 0.9,
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "parts": [
+        {
+          "text": "It never floated. It's just falling, slowly.",
+          "tts": "It never floated. It's just falling... slowly.",
+          "speed": 0.88,
+          "pause": 0
+        }
+      ]
+    }
+  ],
+  "hook_candidates": [
+    {
+      "text": "Five hundred tonnes. Why won't it fall?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 2
+      },
+      "total": 12,
+      "note": "7 words; the cloud drops in and jolts to a stop above the town on frame 0 while a 500 T tag slams on; 'Why isn't it falling?' cut to 'Why won't it fall?' to end by 2.2 s"
+    },
+    {
+      "text": "This cloud outweighs a jumbo jet. So why's it up there?",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 1,
+        "question_open": 2,
+        "about_this": 2,
+        "concrete_start": 1,
+        "true_as_worded": 1
+      },
+      "total": 9,
+      "note": "10 words, too long for 2.2 s; jet comparison needs its own source"
+    },
+    {
+      "text": "You've walked under five hundred tonnes of water today.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 1,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 1
+      },
+      "total": 9,
+      "note": "'you' format, new; 'today' not true for everyone"
+    },
+    {
+      "text": "Watch this cloud. It has to fall.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 1,
+        "true_as_worded": 1
+      },
+      "total": 9,
+      "note": "dare format, new; 'has to' is loose"
+    },
+    {
+      "text": "Five hundred tonnes of water, and nothing holding it.",
+      "scores": {
+        "under_12_words": 2,
+        "visible_event": 2,
+        "question_open": 1,
+        "about_this": 2,
+        "concrete_start": 2,
+        "true_as_worded": 1
+      },
+      "total": 10,
+      "note": "question implied; 'nothing holding it' is false (rising air)"
+    }
+  ],
+  "sources": [
+    "A cumulus cloud about 1 cubic kilometre in size with a water density of about 0.5 gram per cubic metre holds about 500,000 kilograms (1.1 million pounds) of water droplets; the same volume of cloud material is less dense than the same amount of dry air: USGS Water Science School, 'How much does a cloud weigh?' https://www.usgs.gov/water-science-school/science/how-much-does-a-cloud-weigh",
+    "It takes about 1 million cloud droplets (10 micrometre radius) to make one raindrop (1 mm radius); cloud droplets fall so slowly that it takes hours if not days to fall even from low altitudes; rising motion in a cloud slows the downward speed of a falling droplet; drops must grow by collision-coalescence until they fall faster; larger drops fall faster: Atmospheric Processes and Phenomena, Chapter 7 'Precipitation Processes', University of Hawaii OER textbook https://pressbooks-dev.oer.hawaii.edu/atmo/chapter/chapter-7-precipitation-processes/"
+  ],
+  "thumb": {
+    "at": 21.2,
+    "text": [
+      "500 TONNES",
+      "UP THERE"
+    ],
+    "accent": "#ffcf3f"
+  }
+}

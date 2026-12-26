@@ -1,0 +1,392 @@
+{
+ "slug": "cloud-float",
+ "fps": 30,
+ "duration": 25.239,
+ "beats": {
+  "drop": 0.2,
+  "hit": 19.556
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Five hundred tonnes. Why won't it fall?",
+   "start": 0.2,
+   "end": 2.195,
+   "words": [
+    {
+     "text": "Five",
+     "start": 0.2,
+     "end": 0.434
+    },
+    {
+     "text": "hundred",
+     "start": 0.434,
+     "end": 0.804
+    },
+    {
+     "text": "tonnes.",
+     "start": 0.804,
+     "end": 1.263
+    },
+    {
+     "text": "Why",
+     "start": 1.263,
+     "end": 1.443
+    },
+    {
+     "text": "won't",
+     "start": 1.443,
+     "end": 1.708
+    },
+    {
+     "text": "it",
+     "start": 1.708,
+     "end": 1.845
+    },
+    {
+     "text": "fall?",
+     "start": 1.845,
+     "end": 2.195
+    }
+   ]
+  },
+  {
+   "id": "million",
+   "text": "It's all tiny droplets. One raindrop takes a million of them.",
+   "start": 2.495,
+   "end": 6.184,
+   "words": [
+    {
+     "text": "It's",
+     "start": 2.495,
+     "end": 2.778
+    },
+    {
+     "text": "all",
+     "start": 2.778,
+     "end": 3.006
+    },
+    {
+     "text": "tiny",
+     "start": 3.006,
+     "end": 3.288
+    },
+    {
+     "text": "droplets.",
+     "start": 3.288,
+     "end": 3.951
+    },
+    {
+     "text": "One",
+     "start": 4.071,
+     "end": 4.285
+    },
+    {
+     "text": "raindrop",
+     "start": 4.285,
+     "end": 4.755
+    },
+    {
+     "text": "takes",
+     "start": 4.755,
+     "end": 5.071
+    },
+    {
+     "text": "a",
+     "start": 5.071,
+     "end": 5.183
+    },
+    {
+     "text": "million",
+     "start": 5.183,
+     "end": 5.602
+    },
+    {
+     "text": "of",
+     "start": 5.602,
+     "end": 5.765
+    },
+    {
+     "text": "them.",
+     "start": 5.765,
+     "end": 6.184
+    }
+   ]
+  },
+  {
+   "id": "alone",
+   "text": "Alone, a droplet falls so slowly that rising air holds it up.",
+   "start": 6.484,
+   "end": 10.259,
+   "words": [
+    {
+     "text": "Alone,",
+     "start": 6.484,
+     "end": 7.011
+    },
+    {
+     "text": "a",
+     "start": 7.011,
+     "end": 7.137
+    },
+    {
+     "text": "droplet",
+     "start": 7.137,
+     "end": 7.608
+    },
+    {
+     "text": "falls",
+     "start": 7.608,
+     "end": 7.963
+    },
+    {
+     "text": "so",
+     "start": 7.963,
+     "end": 8.147
+    },
+    {
+     "text": "slowly",
+     "start": 8.147,
+     "end": 8.56
+    },
+    {
+     "text": "that",
+     "start": 8.64,
+     "end": 8.901
+    },
+    {
+     "text": "rising",
+     "start": 8.901,
+     "end": 9.263
+    },
+    {
+     "text": "air",
+     "start": 9.263,
+     "end": 9.474
+    },
+    {
+     "text": "holds",
+     "start": 9.474,
+     "end": 9.786
+    },
+    {
+     "text": "it",
+     "start": 9.786,
+     "end": 9.947
+    },
+    {
+     "text": "up.",
+     "start": 9.947,
+     "end": 10.259
+    }
+   ]
+  },
+  {
+   "id": "merge",
+   "text": "So they bump, merge, and grow.",
+   "start": 10.559,
+   "end": 12.47,
+   "words": [
+    {
+     "text": "So",
+     "start": 10.559,
+     "end": 10.719
+    },
+    {
+     "text": "they",
+     "start": 10.719,
+     "end": 10.979
+    },
+    {
+     "text": "bump,",
+     "start": 10.979,
+     "end": 11.389
+    },
+    {
+     "text": "merge,",
+     "start": 11.389,
+     "end": 11.849
+    },
+    {
+     "text": "and",
+     "start": 11.849,
+     "end": 12.059
+    },
+    {
+     "text": "grow.",
+     "start": 12.059,
+     "end": 12.47
+    }
+   ]
+  },
+  {
+   "id": "strange",
+   "text": "Here's the strange part. Every droplet is falling, right now.",
+   "start": 12.77,
+   "end": 16.363,
+   "words": [
+    {
+     "text": "Here's",
+     "start": 12.77,
+     "end": 13.125
+    },
+    {
+     "text": "the",
+     "start": 13.125,
+     "end": 13.332
+    },
+    {
+     "text": "strange",
+     "start": 13.332,
+     "end": 13.737
+    },
+    {
+     "text": "part.",
+     "start": 13.737,
+     "end": 14.142
+    },
+    {
+     "text": "Every",
+     "start": 14.342,
+     "end": 14.639
+    },
+    {
+     "text": "droplet",
+     "start": 14.639,
+     "end": 15.032
+    },
+    {
+     "text": "is",
+     "start": 15.032,
+     "end": 15.185
+    },
+    {
+     "text": "falling,",
+     "start": 15.185,
+     "end": 15.721
+    },
+    {
+     "text": "right",
+     "start": 15.721,
+     "end": 16.018
+    },
+    {
+     "text": "now.",
+     "start": 16.018,
+     "end": 16.363
+    }
+   ]
+  },
+  {
+   "id": "rain",
+   "text": "Once a drop gets heavy enough, the air can't hold it. Rain.",
+   "start": 16.683,
+   "end": 20.15,
+   "words": [
+    {
+     "text": "Once",
+     "start": 16.683,
+     "end": 16.921
+    },
+    {
+     "text": "a",
+     "start": 16.921,
+     "end": 17.021
+    },
+    {
+     "text": "drop",
+     "start": 17.021,
+     "end": 17.259
+    },
+    {
+     "text": "gets",
+     "start": 17.259,
+     "end": 17.497
+    },
+    {
+     "text": "heavy",
+     "start": 17.497,
+     "end": 17.781
+    },
+    {
+     "text": "enough,",
+     "start": 17.781,
+     "end": 18.247
+    },
+    {
+     "text": "the",
+     "start": 18.247,
+     "end": 18.439
+    },
+    {
+     "text": "air",
+     "start": 18.439,
+     "end": 18.631
+    },
+    {
+     "text": "can't",
+     "start": 18.631,
+     "end": 18.915
+    },
+    {
+     "text": "hold",
+     "start": 18.915,
+     "end": 19.153
+    },
+    {
+     "text": "it.",
+     "start": 19.153,
+     "end": 19.436
+    },
+    {
+     "text": "Rain.",
+     "start": 19.556,
+     "end": 20.15
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "It never floated. It's just falling, slowly.",
+   "start": 20.55,
+   "end": 23.439,
+   "words": [
+    {
+     "text": "It",
+     "start": 20.55,
+     "end": 20.727
+    },
+    {
+     "text": "never",
+     "start": 20.727,
+     "end": 21.068
+    },
+    {
+     "text": "floated.",
+     "start": 21.068,
+     "end": 21.686
+    },
+    {
+     "text": "It's",
+     "start": 21.686,
+     "end": 21.973
+    },
+    {
+     "text": "just",
+     "start": 21.973,
+     "end": 22.259
+    },
+    {
+     "text": "falling,",
+     "start": 22.259,
+     "end": 22.877
+    },
+    {
+     "text": "slowly.",
+     "start": 22.877,
+     "end": 23.439
+    }
+   ]
+  }
+ ]
+}

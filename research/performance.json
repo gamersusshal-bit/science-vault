@@ -7762,6 +7762,350 @@
      0
     ]
    ]
+  },
+  {
+   "date": "2026-12-26",
+   "source": "composio YOUTUBE_QUERY_ANALYTICS 2026-12-12..2026-12-26 (dimension video) and 2026-11-01..2026-12-26 totals, read about 04:05 UTC; data lags 1-2 days, so the newest Shorts may have no or partial rows. vidIQ snapshot tool not exposed; Data API reads skipped to save upload quota.",
+   "channel_totals_analytics": {
+    "views": 87655,
+    "subscribersGained": 53,
+    "subscribersLost": 19,
+    "net_subscribers": 34
+   },
+   "change_since_2026_12_25": {
+    "views": 1994,
+    "net_subscribers": 0
+   },
+   "recent_shorts_7d": {
+    "cable-snap": {
+     "views": 1243,
+     "engagedViews": 644,
+     "stay_rate": 51.8,
+     "averageViewPercentage": 63.39,
+     "likes": 8,
+     "shares": 0,
+     "subscribersGained": 1,
+     "date": "2026-12-20",
+     "look": null
+    },
+    "propeller-bend": {
+     "views": 1103,
+     "engagedViews": 576,
+     "stay_rate": 52.2,
+     "averageViewPercentage": 63.76,
+     "likes": 6,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-21",
+     "look": null
+    },
+    "geyser-timer": {
+     "views": 1088,
+     "engagedViews": 514,
+     "stay_rate": 47.2,
+     "averageViewPercentage": 88.97,
+     "likes": 4,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-21",
+     "look": null
+    },
+    "asteroid-jump": {
+     "views": 1068,
+     "engagedViews": 495,
+     "stay_rate": 46.3,
+     "averageViewPercentage": 117.86,
+     "likes": 8,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-19",
+     "look": null
+    },
+    "window-hole": {
+     "views": 1059,
+     "engagedViews": 468,
+     "stay_rate": 44.2,
+     "averageViewPercentage": 245.41,
+     "likes": 12,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-19",
+     "look": null
+    },
+    "skater-spin": {
+     "views": 1023,
+     "engagedViews": 581,
+     "stay_rate": 56.8,
+     "averageViewPercentage": 67.63,
+     "likes": 7,
+     "shares": 0,
+     "subscribersGained": 1,
+     "date": "2026-12-22",
+     "look": null
+    },
+    "loop-light": {
+     "views": 1015,
+     "engagedViews": 481,
+     "stay_rate": 47.4,
+     "averageViewPercentage": 64.72,
+     "likes": 3,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-22",
+     "look": null
+    },
+    "flamingo-leg": {
+     "views": 1011,
+     "engagedViews": 461,
+     "stay_rate": 45.6,
+     "averageViewPercentage": 106.52,
+     "likes": 10,
+     "shares": 0,
+     "subscribersGained": 1,
+     "date": "2026-12-20",
+     "look": null
+    },
+    "jupiter-fall": {
+     "views": 935,
+     "engagedViews": 434,
+     "stay_rate": 46.4,
+     "averageViewPercentage": 77.4,
+     "likes": 10,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-23",
+     "look": "3d"
+    },
+    "microwave-wifi": {
+     "views": 891,
+     "engagedViews": 369,
+     "stay_rate": 41.4,
+     "averageViewPercentage": 143.52,
+     "likes": 6,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-23",
+     "look": "flat"
+    }
+   },
+   "all_rows_by_video_id": [
+    [
+     "EEKomJ7IMbM",
+     1425,
+     724,
+     78.64,
+     14,
+     0,
+     0
+    ],
+    [
+     "yntQZ3-O6yw",
+     1243,
+     644,
+     63.39,
+     8,
+     0,
+     1
+    ],
+    [
+     "jA7-j_617e4",
+     1135,
+     631,
+     134.84,
+     14,
+     0,
+     0
+    ],
+    [
+     "ER8q7no8MJ8",
+     1103,
+     576,
+     63.76,
+     6,
+     0,
+     0
+    ],
+    [
+     "CjWXYsNxs24",
+     1102,
+     567,
+     159.4,
+     8,
+     1,
+     1
+    ],
+    [
+     "YMtgfp32cV4",
+     1102,
+     459,
+     78.5,
+     4,
+     0,
+     0
+    ],
+    [
+     "xYbVg5FxQAk",
+     1088,
+     514,
+     88.97,
+     4,
+     0,
+     0
+    ],
+    [
+     "EV3PSTQuHYY",
+     1068,
+     495,
+     117.86,
+     8,
+     0,
+     0
+    ],
+    [
+     "KVgDEwVc7po",
+     1067,
+     537,
+     80.37,
+     8,
+     1,
+     1
+    ],
+    [
+     "MLLktaHIPxs",
+     1065,
+     492,
+     99.7,
+     14,
+     2,
+     0
+    ],
+    [
+     "8uTbIjXLe74",
+     1059,
+     468,
+     245.41,
+     12,
+     0,
+     0
+    ],
+    [
+     "-wPXgwxmQN4",
+     1036,
+     477,
+     52.31,
+     10,
+     0,
+     0
+    ],
+    [
+     "NcHO4FX_vis",
+     1023,
+     581,
+     67.63,
+     7,
+     0,
+     1
+    ],
+    [
+     "dX1lm7BPUII",
+     1020,
+     393,
+     74.11,
+     15,
+     1,
+     0
+    ],
+    [
+     "9eCNybq1u84",
+     1016,
+     405,
+     155.56,
+     9,
+     0,
+     2
+    ],
+    [
+     "4A8_TQzzx7g",
+     1015,
+     481,
+     64.72,
+     3,
+     0,
+     0
+    ],
+    [
+     "G9_8JJ0yIlY",
+     1011,
+     461,
+     106.52,
+     10,
+     0,
+     1
+    ],
+    [
+     "SWGMLnfE4-A",
+     1006,
+     475,
+     50.43,
+     8,
+     0,
+     0
+    ],
+    [
+     "o0AAaTD8_ZQ",
+     935,
+     434,
+     77.4,
+     10,
+     0,
+     0
+    ],
+    [
+     "oe204V8AYc4",
+     892,
+     286,
+     94.07,
+     5,
+     0,
+     0
+    ],
+    [
+     "sY-VVB2cDUs",
+     891,
+     369,
+     143.52,
+     6,
+     0,
+     0
+    ],
+    [
+     "OyhAFHR_WoA",
+     880,
+     363,
+     61.29,
+     9,
+     1,
+     0
+    ],
+    [
+     "xy6V2uarQqs",
+     250,
+     115,
+     66.65,
+     2,
+     0,
+     0
+    ],
+    [
+     "pCLJOfsUthg",
+     60,
+     31,
+     52.77,
+     0,
+     0,
+     0
+    ]
+   ]
   }
  ]
 }
