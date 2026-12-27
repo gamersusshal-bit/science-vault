@@ -2203,11 +2203,10 @@
    "note": "make.sh PASS 25.3 s -14.3 LUFS; motion WARN 10.8-13.2 s (merge stretch; the field turns and zooms and the drop grows, judged acceptable). Took three renders: round 1 (hook text off the cloud, deeper 9 s close-up, no box on zoom-out, rain stops and cloud rises for the loop), round 2 (second lurch and billow in the opening, field turns during the merge) left the 500 T tag hidden behind the hook label at 1.5-2.2 s, fixed in a third render. That is one more than PLAYBOOK section 4 allows, so it is held from auto-publish until the owner says to publish it. Owner published it manually on 2026-12-26.",
    "status": "published",
    "upload_via": "manual (owner)",
-   "published_at": "2026-12-26 (by the owner, before 05:58 UTC; exact time unknown)",
-   "url": null,
-   "postId": null,
-   "thumbnail": "set by the owner if at all (unknown)",
-   "url_note": "video id not recorded: Data API quota exhausted on 2026-12-26 (playlistItems 403 quotaExceeded); fill in from the next run or YouTube Studio"
+   "published_at": "2026-12-26T05:57:55Z (by the owner)",
+   "url": "https://www.youtube.com/shorts/7bk9m1iyRiE",
+   "postId": "7bk9m1iyRiE",
+   "thumbnail": "set by the owner if at all (unknown)"
   },
   {
    "date": "2026-12-26",
@@ -2245,11 +2244,11 @@
     "2026-12-26T04:33Z YOUTUBE_MULTIPART_UPLOAD_VIDEO refused: 429 'Video Uploads per day' (window started 2026-12-25 08:00 UTC). Owner then published it manually; the 13:33 IST retry was cancelled."
    ],
    "upload_via": "manual (owner)",
-   "published_at": "2026-12-26 (by the owner, before 05:58 UTC; exact time unknown)",
-   "url": null,
-   "postId": null,
+   "published_at": "2026-12-26T05:56:06Z (by the owner)",
+   "url": "https://www.youtube.com/shorts/nfkESfILBm8",
+   "postId": "nfkESfILBm8",
    "thumbnail": "set by the owner if at all (unknown)",
-   "url_note": "video id not recorded: Data API quota exhausted on 2026-12-26 (playlistItems 403 quotaExceeded); fill in from the next run or YouTube Studio"
+   "owner_title": "Why Does Your Phone Actually Buzz? | How It Works #37 #shorts #technology"
   },
   {
    "date": "2026-12-27",
@@ -2282,10 +2281,16 @@
    "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/popcorn-pop.mp4",
    "thumbnail_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/main/thumbs/popcorn-pop.jpg",
    "note": "make.sh PASS 26.8 s -14.0 LUFS, motion OK, after one fix round (steam now leaks from the nick, clearer x-ray).",
-   "status": "passed",
+   "status": "published",
    "upload_attempts": [
-    "2026-12-27T04:47Z YOUTUBE_MULTIPART_UPLOAD_VIDEO (popcorn-pop) refused: 429 'Video Uploads per day' (limit defaultVideoInsertPerDayPerProject, window started 2026-12-26 08:00 UTC); Data API reads also 403 quotaExceeded since 03:54 UTC. Retry planned after 08:00 UTC (13:30 IST)."
-   ]
+    "2026-12-27T04:47Z YOUTUBE_MULTIPART_UPLOAD_VIDEO (popcorn-pop) refused: 429 'Video Uploads per day' (limit defaultVideoInsertPerDayPerProject, window started 2026-12-26 08:00 UTC); Data API reads also 403 quotaExceeded since 03:54 UTC. Retry planned after 08:00 UTC (13:30 IST).",
+    "2026-12-27T08:03:58Z YOUTUBE_MULTIPART_UPLOAD_VIDEO succeeded after the 08:00 UTC reset: privacyStatus public (late: after 12:00 IST because of the daily upload limit)"
+   ],
+   "published_at": "2026-12-27T08:03:58Z",
+   "postId": "V8wo_onjYYg",
+   "upload_via": "composio",
+   "url": "https://www.youtube.com/shorts/V8wo_onjYYg",
+   "thumbnail": "accepted (YOUTUBE_UPDATE_THUMBNAIL; sets the wide 16:9 image only)"
   },
   {
    "date": "2026-12-27",
@@ -2318,10 +2323,16 @@
    "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/disk-fly.mp4",
    "thumbnail_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/main/thumbs/disk-fly.jpg",
    "note": "make.sh PASS 25.0 s -14.1 LUFS, motion OK; one fix round before the full render (stills: bigger side view, upper platter, visible hair, loop framing).",
-   "status": "passed",
+   "status": "published",
    "upload_attempts": [
-    "2026-12-27T04:47Z YOUTUBE_MULTIPART_UPLOAD_VIDEO (popcorn-pop) refused: 429 'Video Uploads per day' (limit defaultVideoInsertPerDayPerProject, window started 2026-12-26 08:00 UTC); Data API reads also 403 quotaExceeded since 03:54 UTC. Retry planned after 08:00 UTC (13:30 IST)."
-   ]
+    "2026-12-27T04:47Z YOUTUBE_MULTIPART_UPLOAD_VIDEO (popcorn-pop) refused: 429 'Video Uploads per day' (limit defaultVideoInsertPerDayPerProject, window started 2026-12-26 08:00 UTC); Data API reads also 403 quotaExceeded since 03:54 UTC. Retry planned after 08:00 UTC (13:30 IST).",
+    "2026-12-27T08:04:10Z YOUTUBE_MULTIPART_UPLOAD_VIDEO succeeded after the 08:00 UTC reset: privacyStatus public (late: after 12:00 IST because of the daily upload limit)"
+   ],
+   "published_at": "2026-12-27T08:04:10Z",
+   "postId": "deVOwfCvF6k",
+   "upload_via": "composio",
+   "url": "https://www.youtube.com/shorts/deVOwfCvF6k",
+   "thumbnail": "accepted (YOUTUBE_UPDATE_THUMBNAIL; sets the wide 16:9 image only)"
   }
  ]
 }
