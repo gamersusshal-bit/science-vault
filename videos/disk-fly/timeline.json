@@ -1,0 +1,427 @@
+{
+ "slug": "disk-fly",
+ "fps": 30,
+ "duration": 24.927,
+ "beats": {
+  "drop": 0.822,
+  "hit": 19.911
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "This head is flying. On what?",
+   "start": 0.2,
+   "end": 1.986,
+   "words": [
+    {
+     "text": "This",
+     "start": 0.2,
+     "end": 0.438
+    },
+    {
+     "text": "head",
+     "start": 0.438,
+     "end": 0.675
+    },
+    {
+     "text": "is",
+     "start": 0.675,
+     "end": 0.822
+    },
+    {
+     "text": "flying.",
+     "start": 0.822,
+     "end": 1.288
+    },
+    {
+     "text": "On",
+     "start": 1.338,
+     "end": 1.52
+    },
+    {
+     "text": "what?",
+     "start": 1.52,
+     "end": 1.986
+    }
+   ]
+  },
+  {
+   "id": "spin",
+   "text": "Spin the disk to seven thousand two hundred turns a minute.",
+   "start": 2.286,
+   "end": 5.309,
+   "words": [
+    {
+     "text": "Spin",
+     "start": 2.286,
+     "end": 2.53
+    },
+    {
+     "text": "the",
+     "start": 2.53,
+     "end": 2.728
+    },
+    {
+     "text": "disk",
+     "start": 2.728,
+     "end": 2.973
+    },
+    {
+     "text": "to",
+     "start": 2.973,
+     "end": 3.124
+    },
+    {
+     "text": "seven",
+     "start": 3.124,
+     "end": 3.416
+    },
+    {
+     "text": "thousand",
+     "start": 3.416,
+     "end": 3.849
+    },
+    {
+     "text": "two",
+     "start": 3.849,
+     "end": 4.047
+    },
+    {
+     "text": "hundred",
+     "start": 4.047,
+     "end": 4.433
+    },
+    {
+     "text": "turns",
+     "start": 4.433,
+     "end": 4.725
+    },
+    {
+     "text": "a",
+     "start": 4.725,
+     "end": 4.829
+    },
+    {
+     "text": "minute.",
+     "start": 4.829,
+     "end": 5.309
+    }
+   ]
+  },
+  {
+   "id": "stop",
+   "text": "Stop the spin, and the head drops. So drives park it first.",
+   "start": 5.609,
+   "end": 9.217,
+   "words": [
+    {
+     "text": "Stop",
+     "start": 5.609,
+     "end": 5.871
+    },
+    {
+     "text": "the",
+     "start": 5.871,
+     "end": 6.082
+    },
+    {
+     "text": "spin,",
+     "start": 6.082,
+     "end": 6.494
+    },
+    {
+     "text": "and",
+     "start": 6.494,
+     "end": 6.705
+    },
+    {
+     "text": "the",
+     "start": 6.705,
+     "end": 6.916
+    },
+    {
+     "text": "head",
+     "start": 6.916,
+     "end": 7.178
+    },
+    {
+     "text": "drops.",
+     "start": 7.178,
+     "end": 7.64
+    },
+    {
+     "text": "So",
+     "start": 7.79,
+     "end": 7.953
+    },
+    {
+     "text": "drives",
+     "start": 7.953,
+     "end": 8.32
+    },
+    {
+     "text": "park",
+     "start": 8.32,
+     "end": 8.585
+    },
+    {
+     "text": "it",
+     "start": 8.585,
+     "end": 8.748
+    },
+    {
+     "text": "first.",
+     "start": 8.748,
+     "end": 9.217
+    }
+   ]
+  },
+  {
+   "id": "air",
+   "text": "The spinning disk drags air under the head, a cushion that lifts it, like a wing.",
+   "start": 9.567,
+   "end": 14.07,
+   "words": [
+    {
+     "text": "The",
+     "start": 9.567,
+     "end": 9.775
+    },
+    {
+     "text": "spinning",
+     "start": 9.775,
+     "end": 10.229
+    },
+    {
+     "text": "disk",
+     "start": 10.229,
+     "end": 10.486
+    },
+    {
+     "text": "drags",
+     "start": 10.486,
+     "end": 10.792
+    },
+    {
+     "text": "air",
+     "start": 10.792,
+     "end": 10.999
+    },
+    {
+     "text": "under",
+     "start": 10.999,
+     "end": 11.305
+    },
+    {
+     "text": "the",
+     "start": 11.305,
+     "end": 11.513
+    },
+    {
+     "text": "head,",
+     "start": 11.513,
+     "end": 11.918
+    },
+    {
+     "text": "a",
+     "start": 11.918,
+     "end": 12.026
+    },
+    {
+     "text": "cushion",
+     "start": 12.026,
+     "end": 12.431
+    },
+    {
+     "text": "that",
+     "start": 12.431,
+     "end": 12.688
+    },
+    {
+     "text": "lifts",
+     "start": 12.688,
+     "end": 12.994
+    },
+    {
+     "text": "it,",
+     "start": 12.994,
+     "end": 13.3
+    },
+    {
+     "text": "like",
+     "start": 13.3,
+     "end": 13.557
+    },
+    {
+     "text": "a",
+     "start": 13.557,
+     "end": 13.666
+    },
+    {
+     "text": "wing.",
+     "start": 13.666,
+     "end": 14.07
+    }
+   ]
+  },
+  {
+   "id": "gap",
+   "text": "Here's the strange part. The gap is under ten nanometres.",
+   "start": 14.37,
+   "end": 17.739,
+   "words": [
+    {
+     "text": "Here's",
+     "start": 14.37,
+     "end": 14.726
+    },
+    {
+     "text": "the",
+     "start": 14.726,
+     "end": 14.933
+    },
+    {
+     "text": "strange",
+     "start": 14.933,
+     "end": 15.338
+    },
+    {
+     "text": "part.",
+     "start": 15.338,
+     "end": 15.743
+    },
+    {
+     "text": "The",
+     "start": 15.923,
+     "end": 16.133
+    },
+    {
+     "text": "gap",
+     "start": 16.133,
+     "end": 16.344
+    },
+    {
+     "text": "is",
+     "start": 16.344,
+     "end": 16.505
+    },
+    {
+     "text": "under",
+     "start": 16.505,
+     "end": 16.816
+    },
+    {
+     "text": "ten",
+     "start": 16.816,
+     "end": 17.026
+    },
+    {
+     "text": "nanometres.",
+     "start": 17.026,
+     "end": 17.739
+    }
+   ]
+  },
+  {
+   "id": "hair",
+   "text": "Next to it, a human hair would be a mountain.",
+   "start": 18.039,
+   "end": 20.485,
+   "words": [
+    {
+     "text": "Next",
+     "start": 18.039,
+     "end": 18.283
+    },
+    {
+     "text": "to",
+     "start": 18.283,
+     "end": 18.434
+    },
+    {
+     "text": "it,",
+     "start": 18.434,
+     "end": 18.726
+    },
+    {
+     "text": "a",
+     "start": 18.726,
+     "end": 18.829
+    },
+    {
+     "text": "human",
+     "start": 18.829,
+     "end": 19.121
+    },
+    {
+     "text": "hair",
+     "start": 19.121,
+     "end": 19.366
+    },
+    {
+     "text": "would",
+     "start": 19.366,
+     "end": 19.657
+    },
+    {
+     "text": "be",
+     "start": 19.657,
+     "end": 19.808
+    },
+    {
+     "text": "a",
+     "start": 19.808,
+     "end": 19.911
+    },
+    {
+     "text": "mountain.",
+     "start": 19.911,
+     "end": 20.485
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "It never lands. It flies on air.",
+   "start": 20.835,
+   "end": 23.127,
+   "words": [
+    {
+     "text": "It",
+     "start": 20.835,
+     "end": 21.026
+    },
+    {
+     "text": "never",
+     "start": 21.026,
+     "end": 21.397
+    },
+    {
+     "text": "lands.",
+     "start": 21.397,
+     "end": 21.946
+    },
+    {
+     "text": "It",
+     "start": 21.946,
+     "end": 22.137
+    },
+    {
+     "text": "flies",
+     "start": 22.137,
+     "end": 22.507
+    },
+    {
+     "text": "on",
+     "start": 22.507,
+     "end": 22.698
+    },
+    {
+     "text": "air.",
+     "start": 22.698,
+     "end": 23.127
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,200 @@
+{
+ "slug": "popcorn-pop",
+ "title": "This Seed Just Exploded. Why? | Why It Happens #34",
+ "voice": "af_heart",
+ "series": "Why It Happens",
+ "series_no": 34,
+ "format": "short",
+ "date": "2026-12-27",
+ "look": "3d",
+ "field": "science: chemistry",
+ "simplified": "SIMPLIFIED: a kernel drawn from simple 3D shapes, enlarged and slowed down; steam and pressure shown as glowing bubbles, not to scale.",
+ "beats": {
+  "drop": {
+   "line": "hook",
+   "word": "exploded"
+  },
+  "hit": {
+   "line": "burst",
+   "word": "rips"
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "parts": [
+    {
+     "text": "This seed just exploded.",
+     "speed": 1.04,
+     "pause": 0.05
+    },
+    {
+     "text": "Why?",
+     "speed": 0.98,
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "heat",
+   "parts": [
+    {
+     "text": "Heat the next one to one hundred eighty degrees Celsius.",
+     "speed": 1.04,
+     "pause": 0.12,
+     "tts": "Heat the next one, to one hundred eighty degrees Celsius."
+    },
+    {
+     "text": "Watch.",
+     "speed": 0.95,
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "water",
+   "parts": [
+    {
+     "text": "Inside, its water boils, but the shell traps the steam.",
+     "speed": 0.98,
+     "pause": 0.3,
+     "tts": "Inside, its water boils... but the shell traps the steam."
+    }
+   ]
+  },
+  {
+   "id": "nick",
+   "parts": [
+    {
+     "text": "Nick the shell first, and the steam leaks out.",
+     "speed": 1.0,
+     "pause": 0.15
+    },
+    {
+     "text": "No pop.",
+     "speed": 0.9,
+     "pause": 0.35
+    }
+   ]
+  },
+  {
+   "id": "pressure",
+   "parts": [
+    {
+     "text": "Here's the strange part.",
+     "speed": 0.95,
+     "pause": 0.18
+    },
+    {
+     "text": "The pressure climbs to about ten times the air around you.",
+     "speed": 0.98,
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "burst",
+   "parts": [
+    {
+     "text": "The shell rips, the starch foams out, and the kernel turns inside out.",
+     "speed": 1.0,
+     "pause": 0.3,
+     "tts": "The shell rips! The starch foams out, and the kernel turns inside out."
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "parts": [
+    {
+     "text": "Not fire. Just trapped water.",
+     "speed": 0.88,
+     "pause": 0,
+     "tts": "Not fire. Just... trapped water."
+    }
+   ]
+  }
+ ],
+ "hook_candidates": [
+  {
+   "text": "This seed just exploded. Why?",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 2,
+    "about_this": 2,
+    "concrete_start": 2,
+    "true_as_worded": 2
+   },
+   "total": 12,
+   "note": "5 words; the kernel bursts into a white flake by 0.7 s"
+  },
+  {
+   "text": "No flame touched it. So what blew it open?",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 2,
+    "about_this": 2,
+    "concrete_start": 1,
+    "true_as_worded": 2
+   },
+   "total": 11,
+   "note": "9 words, too long for 2.2 s"
+  },
+  {
+   "text": "You've heard this pop a thousand times. What is it?",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 1,
+    "question_open": 2,
+    "about_this": 2,
+    "concrete_start": 1,
+    "true_as_worded": 1
+   },
+   "total": 9,
+   "note": "'you' format, new; 'a thousand times' is a guess"
+  },
+  {
+   "text": "Watch this kernel. It's about to turn inside out.",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 1,
+    "about_this": 2,
+    "concrete_start": 2,
+    "true_as_worded": 2
+   },
+   "total": 11,
+   "note": "dare format, new; gives part of the answer"
+  },
+  {
+   "text": "A drop of water just blew this apart.",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 1,
+    "about_this": 2,
+    "concrete_start": 1,
+    "true_as_worded": 2
+   },
+   "total": 10,
+   "note": "states the answer in the hook (2c rule 1)"
+  }
+ ],
+ "sources": [
+  "Popping is critical near 180 C: in oven tests 34% of kernels popped at 170 C and 96% at 180 C; the kernel behaves like a pressure cooker: Virot & Ponomarenko 2015, 'Popcorn: critical temperature, jump and sound', J. R. Soc. Interface 12: 20141247, https://pmc.ncbi.nlm.nih.gov/articles/PMC4345489",
+  "Above 100 C the kernel's water boils and the vapour pressure builds until the hull breaks; the authors' estimate of the critical pressure is about 10 bar (about ten times normal air pressure, about 1 bar); most of the ~20 mg of water is still liquid at the burst: Virot & Ponomarenko 2015 (same)",
+  "The hull (pericarp) holds the moisture in; 'some kernels don't pop because they have cuts or weaknesses in the outside layer', which let moisture escape when heated; the kernel acts as a pressure cooker and when the outer layer ruptures the kernel turns inside out; popcorn needs about 13-14.5% moisture: Purdue University College of Agriculture, 'What's under the shell of this popular snack?' (Bruce Hamaker, 2020), https://ag.purdue.edu/news/2020/02/whats-under-the-shell-of-this-popular-snack.html",
+  "At the burst the starch expands out of the broken hull (fracture and starch expansion by 6.9 ms), and a starch 'leg' pressed on the hot plate makes the kernel jump (airborne by about 20.7 ms): Virot & Ponomarenko 2015 (same)",
+  "Normal sea-level air pressure is about 1 bar (101.3 kPa): standard atmosphere, NOAA/NWS glossary https://forecast.weather.gov/glossary.php?word=standard%20atmosphere"
+ ],
+ "thumb": {
+  "at": 20.4,
+  "text": [
+   "THIS SEED",
+   "EXPLODED"
+  ],
+  "accent": "#ffcc33"
+ }
+}

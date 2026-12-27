@@ -8106,6 +8106,264 @@
      0
     ]
    ]
+  },
+  {
+   "date": "2026-12-27",
+   "source": "composio YOUTUBE_QUERY_ANALYTICS 2026-12-19..2026-12-26 (dimension video) and 2025-01-01..2026-12-26 totals, read about 04:15 UTC; data lags 1-2 days: gecko-glass and barcode-beep (2026-12-25) and cloud-float and phone-buzz (2026-12-26, ids unknown) have no rows yet. vidIQ snapshot tools not exposed; Data API reads failed (quotaExceeded at 03:54 UTC).",
+   "channel_totals_analytics": {
+    "views": 89628,
+    "subscribersGained": 53,
+    "subscribersLost": 19,
+    "net_subscribers": 34
+   },
+   "change_since_2026_12_26": {
+    "views": 1973,
+    "net_subscribers": 0
+   },
+   "recent_shorts_7d": {
+    "cable-snap": {
+     "views": 1255,
+     "engagedViews": 645,
+     "stay_rate": 51.4,
+     "averageViewPercentage": 63.49,
+     "likes": 8,
+     "shares": 0,
+     "subscribersGained": 1,
+     "date": "2026-12-20",
+     "look": null
+    },
+    "propeller-bend": {
+     "views": 1107,
+     "engagedViews": 577,
+     "stay_rate": 52.1,
+     "averageViewPercentage": 63.73,
+     "likes": 6,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-21",
+     "look": null
+    },
+    "geyser-timer": {
+     "views": 1091,
+     "engagedViews": 517,
+     "stay_rate": 47.4,
+     "averageViewPercentage": 88.78,
+     "likes": 4,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-21",
+     "look": null
+    },
+    "asteroid-jump": {
+     "views": 1068,
+     "engagedViews": 495,
+     "stay_rate": 46.3,
+     "averageViewPercentage": 117.86,
+     "likes": 8,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-19",
+     "look": null
+    },
+    "window-hole": {
+     "views": 1060,
+     "engagedViews": 469,
+     "stay_rate": 44.2,
+     "averageViewPercentage": 244.98,
+     "likes": 12,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-19",
+     "look": null
+    },
+    "key-almost": {
+     "views": 1051,
+     "engagedViews": 539,
+     "stay_rate": 51.3,
+     "averageViewPercentage": 79.07,
+     "likes": 1,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-24",
+     "look": "3d"
+    },
+    "loop-light": {
+     "views": 1025,
+     "engagedViews": 484,
+     "stay_rate": 47.2,
+     "averageViewPercentage": 64.77,
+     "likes": 3,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-22",
+     "look": null
+    },
+    "skater-spin": {
+     "views": 1016,
+     "engagedViews": 581,
+     "stay_rate": 57.2,
+     "averageViewPercentage": 67.62,
+     "likes": 7,
+     "shares": 0,
+     "subscribersGained": 1,
+     "date": "2026-12-22",
+     "look": null
+    },
+    "flamingo-leg": {
+     "views": 1012,
+     "engagedViews": 461,
+     "stay_rate": 45.6,
+     "averageViewPercentage": 106.52,
+     "likes": 10,
+     "shares": 0,
+     "subscribersGained": 1,
+     "date": "2026-12-20",
+     "look": null
+    },
+    "microwave-wifi": {
+     "views": 1006,
+     "engagedViews": 422,
+     "stay_rate": 41.9,
+     "averageViewPercentage": 134.84,
+     "likes": 7,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-23",
+     "look": "flat"
+    },
+    "jupiter-fall": {
+     "views": 952,
+     "engagedViews": 443,
+     "stay_rate": 46.5,
+     "averageViewPercentage": 76.76,
+     "likes": 10,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-23",
+     "look": "3d"
+    },
+    "paperclip-float": {
+     "views": 763,
+     "engagedViews": 369,
+     "stay_rate": 48.4,
+     "averageViewPercentage": 176.39,
+     "likes": 1,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-24",
+     "look": "flat"
+    }
+   },
+   "all_rows_by_video_id": [
+    [
+     "yntQZ3-O6yw",
+     1255,
+     645,
+     63.49,
+     8,
+     0,
+     1
+    ],
+    [
+     "ER8q7no8MJ8",
+     1107,
+     577,
+     63.73,
+     6,
+     0,
+     0
+    ],
+    [
+     "xYbVg5FxQAk",
+     1091,
+     517,
+     88.78,
+     4,
+     0,
+     0
+    ],
+    [
+     "EV3PSTQuHYY",
+     1068,
+     495,
+     117.86,
+     8,
+     0,
+     0
+    ],
+    [
+     "8uTbIjXLe74",
+     1060,
+     469,
+     244.98,
+     12,
+     0,
+     0
+    ],
+    [
+     "LnMQouBUTLk",
+     1051,
+     539,
+     79.07,
+     1,
+     0,
+     0
+    ],
+    [
+     "4A8_TQzzx7g",
+     1025,
+     484,
+     64.77,
+     3,
+     0,
+     0
+    ],
+    [
+     "NcHO4FX_vis",
+     1016,
+     581,
+     67.62,
+     7,
+     0,
+     1
+    ],
+    [
+     "G9_8JJ0yIlY",
+     1012,
+     461,
+     106.52,
+     10,
+     0,
+     1
+    ],
+    [
+     "sY-VVB2cDUs",
+     1006,
+     422,
+     134.84,
+     7,
+     0,
+     0
+    ],
+    [
+     "o0AAaTD8_ZQ",
+     952,
+     443,
+     76.76,
+     10,
+     0,
+     0
+    ],
+    [
+     "WiNTWGpWWUc",
+     763,
+     369,
+     176.39,
+     1,
+     0,
+     0
+    ]
+   ]
   }
  ]
 }

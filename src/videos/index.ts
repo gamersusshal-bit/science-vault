@@ -1,3 +1,9 @@
+import { DiskFly } from "./diskFly/DiskFly";
+import diskFlyTimeline from "../../videos/disk-fly/timeline.json";
+import diskFlyScript from "../../videos/disk-fly/script.json";
+import { PopcornPop } from "./popcornPop/PopcornPop";
+import popcornPopTimeline from "../../videos/popcorn-pop/timeline.json";
+import popcornPopScript from "../../videos/popcorn-pop/script.json";
 import { PaperclipFloat } from "./paperclipFloat/PaperclipFloat";
 import paperclipFloatTimeline from "../../videos/paperclip-float/timeline.json";
 import paperclipFloatScript from "../../videos/paperclip-float/script.json";
@@ -367,4 +373,6 @@ export const VIDEOS: { id: string; component: React.FC; duration: number; timeli
   { id: "cloud-float", component: CloudFloat, duration: cloudFloatTimeline.duration, thumb: cloudFloatScript.thumb },
   { id: "phone-buzz", component: PhoneBuzz, duration: phoneBuzzTimeline.duration, thumb: phoneBuzzScript.thumb },
   { id: "geyser-timer-long", component: GeyserTimerLong, duration: geyserTimerLongTimeline.duration, thumb: geyserTimerLongScript.thumb, width: 1920, height: 1080 },
+  { id: "disk-fly", component: DiskFly, duration: diskFlyTimeline.duration, thumb: diskFlyScript.thumb },
+  { id: "popcorn-pop", component: PopcornPop, duration: popcornPopTimeline.duration, thumb: popcornPopScript.thumb },
 ];

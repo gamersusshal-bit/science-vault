@@ -1,0 +1,196 @@
+{
+ "slug": "disk-fly",
+ "title": "This Head Is Flying. On What? | How It Works #37",
+ "voice": "af_heart",
+ "series": "How It Works",
+ "series_no": 37,
+ "format": "short",
+ "date": "2026-12-27",
+ "look": "flat",
+ "field": "tech: computing and AI",
+ "simplified": "SIMPLIFIED: a generic hard drive, not any real product; the gap and the hair are drawn hugely enlarged and not to scale.",
+ "beats": {
+  "drop": {
+   "line": "hook",
+   "word": "flying"
+  },
+  "hit": {
+   "line": "hair",
+   "word": "mountain"
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "parts": [
+    {
+     "text": "This head is flying.",
+     "speed": 1.04,
+     "pause": 0.05
+    },
+    {
+     "text": "On what?",
+     "speed": 0.98,
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "spin",
+   "parts": [
+    {
+     "text": "Spin the disk to seven thousand two hundred turns a minute.",
+     "speed": 1.05,
+     "pause": 0.3,
+     "tts": "Spin the disk, to seven thousand two hundred turns a minute."
+    }
+   ]
+  },
+  {
+   "id": "stop",
+   "parts": [
+    {
+     "text": "Stop the spin, and the head drops.",
+     "speed": 1.0,
+     "pause": 0.15,
+     "tts": "Stop the spin... and the head drops."
+    },
+    {
+     "text": "So drives park it first.",
+     "speed": 0.98,
+     "pause": 0.35
+    }
+   ]
+  },
+  {
+   "id": "air",
+   "parts": [
+    {
+     "text": "The spinning disk drags air under the head, a cushion that lifts it, like a wing.",
+     "speed": 1.02,
+     "pause": 0.3,
+     "tts": "The spinning disk drags air under the head. A cushion, that lifts it, like a wing."
+    }
+   ]
+  },
+  {
+   "id": "gap",
+   "parts": [
+    {
+     "text": "Here's the strange part.",
+     "speed": 0.95,
+     "pause": 0.18
+    },
+    {
+     "text": "The gap is under ten nanometres.",
+     "speed": 0.95,
+     "pause": 0.3,
+     "tts": "The gap is under ten nanometers."
+    }
+   ]
+  },
+  {
+   "id": "hair",
+   "parts": [
+    {
+     "text": "Next to it, a human hair would be a mountain.",
+     "speed": 0.96,
+     "pause": 0.35,
+     "tts": "Next to it... a human hair would be a mountain."
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "parts": [
+    {
+     "text": "It never lands. It flies on air.",
+     "speed": 0.88,
+     "pause": 0,
+     "tts": "It never lands. It flies, on air."
+    }
+   ]
+  }
+ ],
+ "hook_candidates": [
+  {
+   "text": "This head is flying. On what?",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 2,
+    "about_this": 2,
+    "concrete_start": 2,
+    "true_as_worded": 2
+   },
+   "total": 12,
+   "note": "6 words; the arm swings in and the head drops and stops just above the spinning disk by 0.8 s"
+  },
+  {
+   "text": "It never touches the disk. So what holds it?",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 2,
+    "about_this": 2,
+    "concrete_start": 1,
+    "true_as_worded": 2
+   },
+   "total": 11,
+   "note": "9 words, too long for 2.2 s"
+  },
+  {
+   "text": "Your files sit under a flying needle. Why doesn't it crash?",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 2,
+    "about_this": 2,
+    "concrete_start": 1,
+    "true_as_worded": 2
+   },
+   "total": 11,
+   "note": "'you' format, new; 11 words, too long"
+  },
+  {
+   "text": "Watch this gap. It's thinner than smoke.",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 1,
+    "question_open": 1,
+    "about_this": 2,
+    "concrete_start": 2,
+    "true_as_worded": 1
+   },
+   "total": 9,
+   "note": "dare format, new; 'thinner than smoke' is loose"
+  },
+  {
+   "text": "A hard drive head rides on air.",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 1,
+    "question_open": 0,
+    "about_this": 1,
+    "concrete_start": 1,
+    "true_as_worded": 2
+   },
+   "total": 7,
+   "note": "states the answer (2c rule 1)"
+  }
+ ],
+ "sources": [
+  "As the disk spins, air is forced under the slider, forming a very thin cushion that lifts it ('flies' much like an airplane); the suspension applies force the opposite way to hold the right height; the head flies at less than 10 nanometres, and the readers and writers are typically at about 1 nanometre while reading and writing: TDK Magnecomp (hard-drive suspension maker), 'What is a Flying Height?', https://www.magnecomp.tdk.com/Education/edu?view=05",
+  "The head is shaped so pressure builds beneath it, much like an airplane wing; head-disk spacing needs to be under 5 nm; the spindle motor typically rotates the disk at 7200 RPM: Texas A&M University, Micro Tribodynamics Lab, 'Hard Disk Drives', https://microtribodynamics.engr.tamu.edu/hard-disk-drives",
+  "Without the spinning disk there is no air cushion; drives move ('unload') the heads off the disk onto a ramp at power-down so they do not rest on the surface: US Patent 6,396,652 'Apparatus and method for control head unloading on power down in a disk drive', https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6396652 ; US Patent 11,869,541 'Load/unload ramp for high-capacity hard disk drive', https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11869541",
+  "An average human hair is about 70 micrometres across (70,000 nanometres, thousands of times the gap): US EPA, 'Particulate Matter (PM) Basics', https://www.epa.gov/pm-pollution/particulate-matter-pm-basics"
+ ],
+ "thumb": {
+  "at": 12.8,
+  "text": [
+   "THIS HEAD",
+   "IS FLYING"
+  ],
+  "accent": "#4de8c2"
+ }
+}

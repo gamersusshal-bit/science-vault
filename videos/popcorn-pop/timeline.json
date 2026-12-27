@@ -1,0 +1,417 @@
+{
+ "slug": "popcorn-pop",
+ "fps": 30,
+ "duration": 26.703,
+ "beats": {
+  "drop": 0.988,
+  "hit": 19.091
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "This seed just exploded. Why?",
+   "start": 0.2,
+   "end": 2.127,
+   "words": [
+    {
+     "text": "This",
+     "start": 0.2,
+     "end": 0.463
+    },
+    {
+     "text": "seed",
+     "start": 0.463,
+     "end": 0.726
+    },
+    {
+     "text": "just",
+     "start": 0.726,
+     "end": 0.988
+    },
+    {
+     "text": "exploded.",
+     "start": 0.988,
+     "end": 1.605
+    },
+    {
+     "text": "Why?",
+     "start": 1.655,
+     "end": 2.127
+    }
+   ]
+  },
+  {
+   "id": "heat",
+   "text": "Heat the next one to one hundred eighty degrees Celsius. Watch.",
+   "start": 2.427,
+   "end": 6.2,
+   "words": [
+    {
+     "text": "Heat",
+     "start": 2.427,
+     "end": 2.688
+    },
+    {
+     "text": "the",
+     "start": 2.688,
+     "end": 2.898
+    },
+    {
+     "text": "next",
+     "start": 2.898,
+     "end": 3.159
+    },
+    {
+     "text": "one",
+     "start": 3.159,
+     "end": 3.37
+    },
+    {
+     "text": "to",
+     "start": 3.37,
+     "end": 3.531
+    },
+    {
+     "text": "one",
+     "start": 3.531,
+     "end": 3.742
+    },
+    {
+     "text": "hundred",
+     "start": 3.742,
+     "end": 4.153
+    },
+    {
+     "text": "eighty",
+     "start": 4.153,
+     "end": 4.514
+    },
+    {
+     "text": "degrees",
+     "start": 4.514,
+     "end": 4.926
+    },
+    {
+     "text": "Celsius.",
+     "start": 4.926,
+     "end": 5.488
+    },
+    {
+     "text": "Watch.",
+     "start": 5.608,
+     "end": 6.2
+    }
+   ]
+  },
+  {
+   "id": "water",
+   "text": "Inside, its water boils, but the shell traps the steam.",
+   "start": 6.5,
+   "end": 9.892,
+   "words": [
+    {
+     "text": "Inside,",
+     "start": 6.5,
+     "end": 7.041
+    },
+    {
+     "text": "its",
+     "start": 7.041,
+     "end": 7.264
+    },
+    {
+     "text": "water",
+     "start": 7.264,
+     "end": 7.592
+    },
+    {
+     "text": "boils,",
+     "start": 7.592,
+     "end": 8.08
+    },
+    {
+     "text": "but",
+     "start": 8.08,
+     "end": 8.302
+    },
+    {
+     "text": "the",
+     "start": 8.302,
+     "end": 8.525
+    },
+    {
+     "text": "shell",
+     "start": 8.525,
+     "end": 8.853
+    },
+    {
+     "text": "traps",
+     "start": 8.853,
+     "end": 9.182
+    },
+    {
+     "text": "the",
+     "start": 9.182,
+     "end": 9.404
+    },
+    {
+     "text": "steam.",
+     "start": 9.404,
+     "end": 9.892
+    }
+   ]
+  },
+  {
+   "id": "nick",
+   "text": "Nick the shell first, and the steam leaks out. No pop.",
+   "start": 10.192,
+   "end": 13.514,
+   "words": [
+    {
+     "text": "Nick",
+     "start": 10.192,
+     "end": 10.424
+    },
+    {
+     "text": "the",
+     "start": 10.424,
+     "end": 10.612
+    },
+    {
+     "text": "shell",
+     "start": 10.612,
+     "end": 10.888
+    },
+    {
+     "text": "first,",
+     "start": 10.888,
+     "end": 11.299
+    },
+    {
+     "text": "and",
+     "start": 11.299,
+     "end": 11.487
+    },
+    {
+     "text": "the",
+     "start": 11.487,
+     "end": 11.674
+    },
+    {
+     "text": "steam",
+     "start": 11.674,
+     "end": 11.951
+    },
+    {
+     "text": "leaks",
+     "start": 11.951,
+     "end": 12.228
+    },
+    {
+     "text": "out.",
+     "start": 12.228,
+     "end": 12.549
+    },
+    {
+     "text": "No",
+     "start": 12.699,
+     "end": 12.95
+    },
+    {
+     "text": "pop.",
+     "start": 12.95,
+     "end": 13.514
+    }
+   ]
+  },
+  {
+   "id": "pressure",
+   "text": "Here's the strange part. The pressure climbs to about ten times the air around you.",
+   "start": 13.864,
+   "end": 18.27,
+   "words": [
+    {
+     "text": "Here's",
+     "start": 13.864,
+     "end": 14.22
+    },
+    {
+     "text": "the",
+     "start": 14.22,
+     "end": 14.427
+    },
+    {
+     "text": "strange",
+     "start": 14.427,
+     "end": 14.832
+    },
+    {
+     "text": "part.",
+     "start": 14.832,
+     "end": 15.237
+    },
+    {
+     "text": "The",
+     "start": 15.417,
+     "end": 15.606
+    },
+    {
+     "text": "pressure",
+     "start": 15.606,
+     "end": 16.022
+    },
+    {
+     "text": "climbs",
+     "start": 16.022,
+     "end": 16.347
+    },
+    {
+     "text": "to",
+     "start": 16.347,
+     "end": 16.491
+    },
+    {
+     "text": "about",
+     "start": 16.491,
+     "end": 16.771
+    },
+    {
+     "text": "ten",
+     "start": 16.771,
+     "end": 16.961
+    },
+    {
+     "text": "times",
+     "start": 16.961,
+     "end": 17.241
+    },
+    {
+     "text": "the",
+     "start": 17.241,
+     "end": 17.43
+    },
+    {
+     "text": "air",
+     "start": 17.43,
+     "end": 17.62
+    },
+    {
+     "text": "around",
+     "start": 17.62,
+     "end": 17.945
+    },
+    {
+     "text": "you.",
+     "start": 17.945,
+     "end": 18.27
+    }
+   ]
+  },
+  {
+   "id": "burst",
+   "text": "The shell rips, the starch foams out, and the kernel turns inside out.",
+   "start": 18.57,
+   "end": 22.553,
+   "words": [
+    {
+     "text": "The",
+     "start": 18.57,
+     "end": 18.78
+    },
+    {
+     "text": "shell",
+     "start": 18.78,
+     "end": 19.091
+    },
+    {
+     "text": "rips,",
+     "start": 19.091,
+     "end": 19.501
+    },
+    {
+     "text": "the",
+     "start": 19.501,
+     "end": 19.711
+    },
+    {
+     "text": "starch",
+     "start": 19.711,
+     "end": 20.071
+    },
+    {
+     "text": "foams",
+     "start": 20.071,
+     "end": 20.381
+    },
+    {
+     "text": "out,",
+     "start": 20.381,
+     "end": 20.742
+    },
+    {
+     "text": "and",
+     "start": 20.742,
+     "end": 20.952
+    },
+    {
+     "text": "the",
+     "start": 20.952,
+     "end": 21.162
+    },
+    {
+     "text": "kernel",
+     "start": 21.162,
+     "end": 21.522
+    },
+    {
+     "text": "turns",
+     "start": 21.522,
+     "end": 21.832
+    },
+    {
+     "text": "inside",
+     "start": 21.832,
+     "end": 22.193
+    },
+    {
+     "text": "out.",
+     "start": 22.193,
+     "end": 22.553
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "Not fire. Just trapped water.",
+   "start": 22.853,
+   "end": 24.903,
+   "words": [
+    {
+     "text": "Not",
+     "start": 22.853,
+     "end": 23.099
+    },
+    {
+     "text": "fire.",
+     "start": 23.099,
+     "end": 23.579
+    },
+    {
+     "text": "Just",
+     "start": 23.579,
+     "end": 23.884
+    },
+    {
+     "text": "trapped",
+     "start": 23.884,
+     "end": 24.364
+    },
+    {
+     "text": "water.",
+     "start": 24.364,
+     "end": 24.903
+    }
+   ]
+  }
+ ]
+}
