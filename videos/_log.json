@@ -2282,7 +2282,10 @@
    "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/popcorn-pop.mp4",
    "thumbnail_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/main/thumbs/popcorn-pop.jpg",
    "note": "make.sh PASS 26.8 s -14.0 LUFS, motion OK, after one fix round (steam now leaks from the nick, clearer x-ray).",
-   "status": "passed"
+   "status": "passed",
+   "upload_attempts": [
+    "2026-12-27T04:47Z YOUTUBE_MULTIPART_UPLOAD_VIDEO (popcorn-pop) refused: 429 'Video Uploads per day' (limit defaultVideoInsertPerDayPerProject, window started 2026-12-26 08:00 UTC); Data API reads also 403 quotaExceeded since 03:54 UTC. Retry planned after 08:00 UTC (13:30 IST)."
+   ]
   },
   {
    "date": "2026-12-27",
@@ -2315,7 +2318,10 @@
    "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/disk-fly.mp4",
    "thumbnail_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/main/thumbs/disk-fly.jpg",
    "note": "make.sh PASS 25.0 s -14.1 LUFS, motion OK; one fix round before the full render (stills: bigger side view, upper platter, visible hair, loop framing).",
-   "status": "passed"
+   "status": "passed",
+   "upload_attempts": [
+    "2026-12-27T04:47Z YOUTUBE_MULTIPART_UPLOAD_VIDEO (popcorn-pop) refused: 429 'Video Uploads per day' (limit defaultVideoInsertPerDayPerProject, window started 2026-12-26 08:00 UTC); Data API reads also 403 quotaExceeded since 03:54 UTC. Retry planned after 08:00 UTC (13:30 IST)."
+   ]
   }
  ]
 }
