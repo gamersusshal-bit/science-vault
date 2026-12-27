@@ -1,0 +1,840 @@
+{
+ "slug": "geyser-timer-long",
+ "title": "Why Old Faithful Erupts on a Timer, and When It Stopped",
+ "format": "long",
+ "date": "2026-12-27",
+ "look": "flat",
+ "voice": "af_heart",
+ "series": "Why It Happens",
+ "field": "science: earth and weather",
+ "related_shorts": [
+  "geyser-timer"
+ ],
+ "pick_reason": "Shorts of the last 7 days (2026-12-20..12-26): geyser-timer, propeller-bend, skater-spin, loop-light, jupiter-fall, microwave-wifi, paperclip-float, key-almost, gecko-glass, barcode-beep, cloud-float, phone-buzz. By the 2026-12-26 Composio snapshot propeller-bend (1,103, tech) and geyser-timer (1,088, science) lead on views; geyser-timer is science and has the most to add (superheating with depth, the camera down the conduit, the splash trigger, duration-based prediction, the 1959 earthquake, the 1233-1362 drought shutdown, rarity and silica sealing, Steamboat, and Enceladus' tidally timed jets). Last week's long video was physics; this is earth and weather.",
+ "simplified": "SIMPLIFIED MODEL: the geyser is a cut-away drawing, not to scale; the real plumbing is a tangle of cracks and chambers. Temperatures and depths on the boiling curve are approximate; Enceladus and Saturn are drawn far closer than they are.",
+ "hook_candidates": [
+  {
+   "text": "This fountain erupts on a timer. So who's setting it?",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 2,
+    "about_this": 2,
+    "concrete_start": 2,
+    "true_as_worded": 2
+   },
+   "total": 12,
+   "note": "9 words; the column bursts on 'erupts'. Proven on the Short (1,088 views). 'Timer' = a regular, predictable interval that NPS predicts."
+  },
+  {
+   "text": "Nobody winds this clock. So why does it keep time?",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 1,
+    "question_open": 2,
+    "about_this": 2,
+    "concrete_start": 1,
+    "true_as_worded": 2
+   },
+   "total": 10,
+   "note": "new format; 'Nobody winds' is less concrete than the fountain"
+  },
+  {
+   "text": "You could set a watch by this hole in the ground. Almost.",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 1,
+    "question_open": 1,
+    "about_this": 2,
+    "concrete_start": 1,
+    "true_as_worded": 2
+   },
+   "total": 9,
+   "note": "you + prediction; the 'almost' hedges the hook"
+  },
+  {
+   "text": "Watch this clock. At zero, a hundred-minute fountain fires.",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 1,
+    "about_this": 2,
+    "concrete_start": 2,
+    "true_as_worded": 1
+   },
+   "total": 10,
+   "note": "dare format; 'hundred-minute fountain' is clumsy and intervals vary"
+  },
+  {
+   "text": "This geyser once stopped for decades. Trees grew on it.",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 1,
+    "question_open": 1,
+    "about_this": 2,
+    "concrete_start": 2,
+    "true_as_worded": 2
+   },
+   "total": 10,
+   "note": "strong surprise but nothing erupts while it is spoken; kept for the promise and chapter 5"
+  }
+ ],
+ "beats": {
+  "drop": {
+   "line": "hook",
+   "word": "erupts"
+  },
+  "hit": {
+   "line": "x5",
+   "word": "shines"
+  }
+ },
+ "chapters": [
+  {
+   "title": "Intro",
+   "line": "hook"
+  },
+  {
+   "title": "Hotter than boiling",
+   "line": "q1"
+  },
+  {
+   "title": "Why hot springs don't erupt",
+   "line": "q2"
+  },
+  {
+   "title": "The trigger",
+   "line": "q3"
+  },
+  {
+   "title": "How rangers predict it",
+   "line": "q4"
+  },
+  {
+   "title": "When the clock broke",
+   "line": "q5"
+  },
+  {
+   "title": "Why geysers are so rare",
+   "line": "q6"
+  },
+  {
+   "title": "A geyser on another world",
+   "line": "climax"
+  }
+ ],
+ "comment_question": "Have you ever waited for a geyser to go off? How long did you wait?",
+ "lines": [
+  {
+   "id": "hook",
+   "parts": [
+    {
+     "text": "This fountain erupts on a timer.",
+     "speed": 1.0,
+     "pause": 0.15
+    },
+    {
+     "text": "So who's setting it?",
+     "speed": 0.92,
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "id": "meter",
+   "parts": [
+    {
+     "text": "Every eruption needs four parts.",
+     "speed": 0.98,
+     "pause": 0.3
+    },
+    {
+     "text": "Heat.",
+     "speed": 0.95,
+     "pause": 0.2
+    },
+    {
+     "text": "Water.",
+     "speed": 0.95,
+     "pause": 0.2
+    },
+    {
+     "text": "A pinch in the pipe.",
+     "speed": 0.96,
+     "pause": 0.2
+    },
+    {
+     "text": "And a trigger.",
+     "speed": 0.95,
+     "pause": 0.45
+    }
+   ]
+  },
+  {
+   "id": "promise",
+   "parts": [
+    {
+     "text": "Let's find all four.",
+     "speed": 0.98,
+     "pause": 0.25
+    },
+    {
+     "text": "And by the end, you'll see when this clock stopped for decades,",
+     "speed": 0.97,
+     "pause": 0.15
+    },
+    {
+     "text": "and a moon whose geysers run on a planet's clock.",
+     "speed": 0.95,
+     "pause": 0.7
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "parts": [
+    {
+     "text": "First, the heat.",
+     "speed": 0.97,
+     "pause": 0.2
+    },
+    {
+     "text": "Why doesn't the water down there boil?",
+     "speed": 0.95,
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "h1",
+   "parts": [
+    {
+     "text": "Up here, water boils at about ninety three degrees Celsius,",
+     "speed": 0.98,
+     "pause": 0.12
+    },
+    {
+     "text": "because the air this high is thin.",
+     "speed": 0.97,
+     "pause": 0.35
+    }
+   ]
+  },
+  {
+   "id": "h2",
+   "parts": [
+    {
+     "text": "But go down the pipe, and there's more and more water stacked on top, pressing down.",
+     "speed": 0.97,
+     "pause": 0.35
+    }
+   ]
+  },
+  {
+   "id": "h3",
+   "parts": [
+    {
+     "text": "More pressure means a higher boiling point.",
+     "speed": 0.96,
+     "pause": 0.2
+    },
+    {
+     "text": "So deep water can get far hotter than surface boiling, and still stay liquid.",
+     "speed": 0.96,
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "id": "h4",
+   "parts": [
+    {
+     "text": "In one drill hole at Norris, scientists measured two hundred and thirty seven degrees,",
+     "speed": 0.98,
+     "pause": 0.12
+    },
+    {
+     "text": "about three hundred and thirty metres down.",
+     "speed": 0.97,
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "id": "h5",
+   "parts": [
+    {
+     "text": "That's part one.",
+     "speed": 0.95,
+     "pause": 0.15
+    },
+    {
+     "text": "A column of water, hotter than boiling at the surface, held down by its own weight.",
+     "speed": 0.95,
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "parts": [
+    {
+     "text": "But hot springs have heat and water too.",
+     "speed": 0.97,
+     "pause": 0.2
+    },
+    {
+     "text": "So why don't they erupt?",
+     "speed": 0.94,
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "p1",
+   "parts": [
+    {
+     "text": "In a hot spring, the pipe is wide open.",
+     "speed": 0.97,
+     "pause": 0.2
+    },
+    {
+     "text": "Hot water rises, cooler water sinks, and the heat keeps slipping away.",
+     "speed": 0.97,
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "parts": [
+    {
+     "text": "A geyser's pipe has a pinch in it.",
+     "speed": 0.95,
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "parts": [
+    {
+     "text": "In the early nineteen nineties, researchers lowered a video camera down Old Faithful's throat.",
+     "speed": 0.98,
+     "pause": 0.35
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "parts": [
+    {
+     "text": "About seven metres down, the pipe narrows to just a few inches wide.",
+     "speed": 0.97,
+     "pause": 0.2
+    },
+    {
+     "text": "Below it, a cavern roughly the size of a small car.",
+     "speed": 0.96,
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "parts": [
+    {
+     "text": "The pinch works like a lid on a pot.",
+     "speed": 0.96,
+     "pause": 0.15
+    },
+    {
+     "text": "The water can't circulate freely, so the heat builds up.",
+     "speed": 0.96,
+     "pause": 0.15
+    },
+    {
+     "text": "That's part two.",
+     "speed": 0.95,
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "parts": [
+    {
+     "text": "So what pulls the trigger?",
+     "speed": 0.94,
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "parts": [
+    {
+     "text": "As the water heats, bubbles of steam rise and squeeze up through the pinch.",
+     "speed": 0.97,
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "parts": [
+    {
+     "text": "They push a little water up and over the rim.",
+     "speed": 0.97,
+     "pause": 0.15
+    },
+    {
+     "text": "You can see it splashing before the big eruption.",
+     "speed": 0.97,
+     "pause": 0.35
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "parts": [
+    {
+     "text": "Every splash takes a little weight off the water below.",
+     "speed": 0.96,
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "parts": [
+    {
+     "text": "With less pressing down, its boiling point drops,",
+     "speed": 0.96,
+     "pause": 0.15
+    },
+    {
+     "text": "until it's below the temperature the water is already at.",
+     "speed": 0.96,
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "parts": [
+    {
+     "text": "And the whole column flashes into steam.",
+     "speed": 0.93,
+     "pause": 0.25
+    },
+    {
+     "text": "Steam needs about sixteen hundred times more room than water,",
+     "speed": 0.97,
+     "pause": 0.12
+    },
+    {
+     "text": "so it blasts the rest out of the vent.",
+     "speed": 0.96,
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "parts": [
+    {
+     "text": "One small spill, then a chain reaction.",
+     "speed": 0.94,
+     "pause": 0.15
+    },
+    {
+     "text": "That's part three, the trigger.",
+     "speed": 0.95,
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "parts": [
+    {
+     "text": "So how do the rangers predict it?",
+     "speed": 0.95,
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "parts": [
+    {
+     "text": "They time each eruption, from the first water to the last.",
+     "speed": 0.97,
+     "pause": 0.35
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "parts": [
+    {
+     "text": "A short eruption empties less water and heat, so the refill is quick.",
+     "speed": 0.97,
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "parts": [
+    {
+     "text": "A long one drains more, so the wait is longer.",
+     "speed": 0.97,
+     "pause": 0.15
+    },
+    {
+     "text": "The longer it lasts, the longer until the next.",
+     "speed": 0.95,
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "parts": [
+    {
+     "text": "These days, the gap is usually about a hundred minutes, give or take ten.",
+     "speed": 0.97,
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "parts": [
+    {
+     "text": "So nobody sets the clock.",
+     "speed": 0.94,
+     "pause": 0.15
+    },
+    {
+     "text": "The last eruption sets the next one.",
+     "speed": 0.93,
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "parts": [
+    {
+     "text": "But can the clock break?",
+     "speed": 0.94,
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "b1",
+   "parts": [
+    {
+     "text": "In August nineteen fifty nine, a magnitude seven point three earthquake struck just west of the park.",
+     "speed": 0.98,
+     "pause": 0.35
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "parts": [
+    {
+     "text": "By the next day, nearly three hundred springs had erupted as geysers.",
+     "speed": 0.97,
+     "pause": 0.15
+    },
+    {
+     "text": "A hundred and sixty had no record of ever erupting.",
+     "speed": 0.96,
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "parts": [
+    {
+     "text": "Old Faithful's gaps had averaged about sixty two minutes.",
+     "speed": 0.97,
+     "pause": 0.15
+    },
+    {
+     "text": "Since then they've kept growing longer, though nobody's sure the quake is why.",
+     "speed": 0.97,
+     "pause": 0.45
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "parts": [
+    {
+     "text": "And once, the clock stopped completely.",
+     "speed": 0.93,
+     "pause": 0.45
+    }
+   ]
+  },
+  {
+   "id": "b5",
+   "parts": [
+    {
+     "text": "Buried in Old Faithful's mound, scientists found old wood from trees.",
+     "speed": 0.97,
+     "pause": 0.15
+    },
+    {
+     "text": "Trees can't grow on an active geyser.",
+     "speed": 0.95,
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "id": "b6",
+   "parts": [
+    {
+     "text": "The wood dates to between twelve thirty three and thirteen sixty two, a time of severe drought.",
+     "speed": 0.97,
+     "pause": 0.15
+    },
+    {
+     "text": "Too little rain and snow, and the geyser went quiet for decades.",
+     "speed": 0.96,
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "id": "b7",
+   "parts": [
+    {
+     "text": "So that's part four.",
+     "speed": 0.95,
+     "pause": 0.15
+    },
+    {
+     "text": "Water, falling as rain and snow, soaking down to refill the pipes.",
+     "speed": 0.96,
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "parts": [
+    {
+     "text": "If it's that simple, why are geysers so rare?",
+     "speed": 0.95,
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "r1",
+   "parts": [
+    {
+     "text": "You need all four parts, in the same spot, at the same time.",
+     "speed": 0.97,
+     "pause": 0.35
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "parts": [
+    {
+     "text": "Yellowstone has more than five hundred geysers, the most anywhere on Earth.",
+     "speed": 0.97,
+     "pause": 0.35
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "parts": [
+    {
+     "text": "Its hot water dissolves silica from the rock, and lays it down again as a hard lining that seals the pipes.",
+     "speed": 0.97,
+     "pause": 0.15
+    },
+    {
+     "text": "Without a seal, the pressure leaks away.",
+     "speed": 0.96,
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "parts": [
+    {
+     "text": "And not every geyser keeps good time.",
+     "speed": 0.96,
+     "pause": 0.15
+    },
+    {
+     "text": "Steamboat, the tallest active geyser on Earth, can throw water more than ninety metres high.",
+     "speed": 0.97,
+     "pause": 0.15
+    },
+    {
+     "text": "But its big eruptions can be three days apart, or fifty years.",
+     "speed": 0.96,
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "id": "climax",
+   "parts": [
+    {
+     "text": "Still, the strangest geyser timer isn't on Earth.",
+     "speed": 0.94,
+     "pause": 0.5
+    }
+   ]
+  },
+  {
+   "id": "x1",
+   "parts": [
+    {
+     "text": "This is Enceladus, a small icy moon of Saturn, about five hundred kilometres across.",
+     "speed": 0.97,
+     "pause": 0.35
+    }
+   ]
+  },
+  {
+   "id": "x2",
+   "parts": [
+    {
+     "text": "In two thousand five, the Cassini spacecraft saw jets of water vapor and ice shooting out of cracks near its south pole.",
+     "speed": 0.98,
+     "pause": 0.15
+    },
+    {
+     "text": "Later it mapped a hundred and one of them.",
+     "speed": 0.96,
+     "pause": 0.35
+    }
+   ]
+  },
+  {
+   "id": "x3",
+   "parts": [
+    {
+     "text": "The water comes from an ocean hidden under the ice.",
+     "speed": 0.96,
+     "pause": 0.35
+    }
+   ]
+  },
+  {
+   "id": "x4",
+   "parts": [
+    {
+     "text": "And these geysers keep time too.",
+     "speed": 0.95,
+     "pause": 0.15
+    },
+    {
+     "text": "Every thirty three hours, the moon goes once around Saturn.",
+     "speed": 0.96,
+     "pause": 0.35
+    }
+   ]
+  },
+  {
+   "id": "x5",
+   "parts": [
+    {
+     "text": "Close to Saturn, its gravity squeezes the cracks narrower, and the spray dims.",
+     "speed": 0.96,
+     "pause": 0.15
+    },
+    {
+     "text": "Farther out, the cracks open, and the plume shines three to four times brighter.",
+     "speed": 0.95,
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "id": "x6",
+   "parts": [
+    {
+     "text": "A geyser with its timer set by a planet.",
+     "speed": 0.93,
+     "pause": 0.7
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "parts": [
+    {
+     "text": "Back here, nobody sets Old Faithful's clock either.",
+     "speed": 0.95,
+     "pause": 0.2
+    },
+    {
+     "text": "Rain refills it. Heat warms it. The pinch holds it. A spill sets it off.",
+     "speed": 0.92,
+     "pause": 0.2
+    },
+    {
+     "text": "That's the timer.",
+     "speed": 0.88,
+     "pause": 0.6
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "parts": [
+    {
+     "text": "For the thirty second version of ideas like this, follow Why It Happens.",
+     "speed": 0.97,
+     "pause": 0
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "Old Faithful median interval 102 minutes plus or minus 10 (as of January 2025), range 54-118 min; height 32-55 m, average 40 m; eruptions 1.5-5 min; 14,000-31,800 L per eruption; vent water 95.6 C: NPS Yellowstone, Old Faithful https://www.nps.gov/yell/planyourvisit/exploreoldfaithful.htm",
+  "Geyser basins average about 2,200 m (7,300 ft), where water boils at about 93 C; higher pressure raises the boiling point: USGS Yellowstone Volcano Observatory, How hot are Yellowstone's boiling waters? https://www.usgs.gov/observatories/yvo/news/how-hot-are-yellowstones-boiling-waters-some-are-hotter-others",
+  "Surface boiling point 93 C; deep water exceeds it because pressure from overlying water and rock keeps it from boiling; a geyser is a hot spring with constrictions in its plumbing; hot water dissolves silica from rhyolite and deposits sinter in the plumbing; more than 500 geysers in Yellowstone: NPS, Hydrothermal Features https://www.nps.gov/yell/learn/nature/hydrothermal-features.htm",
+  "Highest temperature recorded in a Yellowstone hydrothermal area: 237 C (459 F) at 1,087 ft (331 m) in a scientific drill hole at Norris; silica deposits strengthen the system enough to build the pressure a geyser needs; world's greatest concentration of geysers: NPS, Hydrothermal Systems https://www.nps.gov/yell/learn/nature/hydrothermal-systems.htm",
+  "Video camera lowered into Old Faithful's vent in the early 1990s; at about 22 ft (6.7 m) the plumbing shrinks to only a few inches wide; below, a cavern about the size of a small automobile: NPS Old Faithful Virtual Visitor Center, Old Faithful's throat https://www.nps.gov/features/yell/ofvec/exhibits/eruption/plumbing/ofthroat.htm",
+  "Hot springs have unconstricted plumbing; superheated water flashes into steam as its pressure drops: NPS, How Geysers Work https://www.nps.gov/features/yell/tours/fountainpaint/geyser_works.htm",
+  "Reservoir boils and ejects small amounts of water; when enough leaves, pressure drops and the rest is expelled: USGS YVO, Yellowstone's active hydrothermal system https://www.usgs.gov/observatories/yvo/news/yellowstones-active-hydrothermal-system-whats-hot-water",
+  "Splashes of up to 6 m often begin a full eruption; about 90 percent of predictions fall within plus or minus 10 minutes; the interval lengthened after the 1959 Hebgen Lake earthquake: NPS Old Faithful exhibit, prediction https://www.nps.gov/features/yell/ofvec/exhibits/eruption/prediction/predict7.htm",
+  "The next eruption is predicted from the duration of the current one; eruption timed from first to last water; longer eruptions use more water and heat, so the wait is longer: NPS Old Faithful exhibit https://www.nps.gov/features/yell/ofvec/exhibits/eruption/prediction/predict8.htm",
+  "Water expands by a factor of about 1600 when it turns to steam at 100 C and atmospheric pressure: University of Illinois Physics Van, Water expanding the most https://van.physics.illinois.edu/qa/listing.php?id=1734",
+  "1959 Hebgen Lake earthquake, M7.3, 17 August 1959, about 6.5 miles WNW of West Yellowstone; by the next day at least 289 Firehole springs had erupted as geysers, 160 with no previous record of eruption; Old Faithful's interval was 61.8 min the summer before and has kept increasing; whether the quake caused this is unanswered: USGS YVO, 60 years since the 1959 Hebgen Lake earthquake https://www.usgs.gov/news/60-years-1959-m73-hebgen-lake-earthquake-its-history-and-effects-yellowstone-region",
+  "41 radiocarbon dates of mineralized wood in Old Faithful's sinter mound, 1233-1362 CE; trees do not grow on active geyser mounds; matches severe multidecade droughts of the Medieval Climate Anomaly: Hurwitz et al. 2020, Geophysical Research Letters 47, e2020GL089871, https://pubs.usgs.gov/publication/70215540 ; Eos summary https://eos.org/research-spotlights/megadrought-caused-yellowstones-old-faithful-to-run-dry",
+  "Steamboat Geyser: world's tallest active geyser, major eruptions more than 300 ft (91 m); intervals between major eruptions from three days to 50 years: NPS, Steamboat Geyser https://www.nps.gov/yell/learn/nature/steamboat-geyser.htm",
+  "Enceladus: about 500 km across, one orbit of Saturn every 32.9 hours, global ocean under the ice, jets discovered by Cassini in 2005: NASA Science, Enceladus https://science.nasa.gov/saturn/moons/enceladus",
+  "101 distinct geysers erupting from the tiger stripe fractures near the south pole, icy particles and water vapor, fed from the sea beneath the ice: NASA JPL, Cassini spacecraft reveals 101 geysers https://www.jpl.nasa.gov/news/cassini-spacecraft-reveals-101-geysers-and-more-on-icy-saturn-moon",
+  "Plume dimmest when Enceladus is closest to Saturn and three to four times brighter at its most distant point; tidal squeezing narrows the fissures: NASA JPL, Cassini sees forces controlling Enceladus jets (Hedman et al. 2013, Nature) https://www.jpl.nasa.gov/news/nasas-cassini-sees-forces-controlling-enceladus-jets/"
+ ],
+ "thumb": {
+  "at": 4.6,
+  "text": [
+   "IT ERUPTS",
+   "ON A TIMER"
+  ],
+  "accent": "#3fe0c5"
+ }
+}

@@ -40,6 +40,9 @@ import flamingoLegScript from "../../videos/flamingo-leg/script.json";
 import { CableSnap } from "./cableSnap/CableSnap";
 import cableSnapTimeline from "../../videos/cable-snap/timeline.json";
 import cableSnapScript from "../../videos/cable-snap/script.json";
+import { GeyserTimerLong } from "./geyserTimerLong/GeyserTimerLong";
+import geyserTimerLongTimeline from "../../videos/geyser-timer-long/timeline.json";
+import geyserTimerLongScript from "../../videos/geyser-timer-long/script.json";
 import { CandleBallLong } from "./candleBallLong/CandleBallLong";
 import candleBallLongTimeline from "../../videos/candle-ball-long/timeline.json";
 import candleBallLongScript from "../../videos/candle-ball-long/script.json";
@@ -363,4 +366,5 @@ export const VIDEOS: { id: string; component: React.FC; duration: number; timeli
   { id: "barcode-beep", component: BarcodeBeep, duration: barcodeBeepTimeline.duration, thumb: barcodeBeepScript.thumb },
   { id: "cloud-float", component: CloudFloat, duration: cloudFloatTimeline.duration, thumb: cloudFloatScript.thumb },
   { id: "phone-buzz", component: PhoneBuzz, duration: phoneBuzzTimeline.duration, thumb: phoneBuzzScript.thumb },
+  { id: "geyser-timer-long", component: GeyserTimerLong, duration: geyserTimerLongTimeline.duration, thumb: geyserTimerLongScript.thumb, width: 1920, height: 1080 },
 ];

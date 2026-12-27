@@ -1,0 +1,4521 @@
+{
+ "slug": "geyser-timer-long",
+ "fps": 30,
+ "duration": 279.271,
+ "beats": {
+  "drop": 0.892,
+  "hit": 258.47
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "This fountain erupts on a timer. So who's setting it?",
+   "start": 0.2,
+   "end": 3.216,
+   "words": [
+    {
+     "text": "This",
+     "start": 0.2,
+     "end": 0.45
+    },
+    {
+     "text": "fountain",
+     "start": 0.45,
+     "end": 0.892
+    },
+    {
+     "text": "erupts",
+     "start": 0.892,
+     "end": 1.238
+    },
+    {
+     "text": "on",
+     "start": 1.238,
+     "end": 1.392
+    },
+    {
+     "text": "a",
+     "start": 1.392,
+     "end": 1.498
+    },
+    {
+     "text": "timer.",
+     "start": 1.498,
+     "end": 1.94
+    },
+    {
+     "text": "So",
+     "start": 2.09,
+     "end": 2.241
+    },
+    {
+     "text": "who's",
+     "start": 2.241,
+     "end": 2.535
+    },
+    {
+     "text": "setting",
+     "start": 2.535,
+     "end": 2.923
+    },
+    {
+     "text": "it?",
+     "start": 2.923,
+     "end": 3.216
+    }
+   ]
+  },
+  {
+   "id": "meter",
+   "text": "Every eruption needs four parts. Heat. Water. A pinch in the pipe. And a trigger.",
+   "start": 3.816,
+   "end": 9.537,
+   "words": [
+    {
+     "text": "Every",
+     "start": 3.816,
+     "end": 4.132
+    },
+    {
+     "text": "eruption",
+     "start": 4.132,
+     "end": 4.601
+    },
+    {
+     "text": "needs",
+     "start": 4.601,
+     "end": 4.918
+    },
+    {
+     "text": "four",
+     "start": 4.918,
+     "end": 5.183
+    },
+    {
+     "text": "parts.",
+     "start": 5.183,
+     "end": 5.652
+    },
+    {
+     "text": "Heat.",
+     "start": 5.952,
+     "end": 6.528
+    },
+    {
+     "text": "Water.",
+     "start": 6.728,
+     "end": 7.287
+    },
+    {
+     "text": "A",
+     "start": 7.487,
+     "end": 7.588
+    },
+    {
+     "text": "pinch",
+     "start": 7.588,
+     "end": 7.871
+    },
+    {
+     "text": "in",
+     "start": 7.871,
+     "end": 8.017
+    },
+    {
+     "text": "the",
+     "start": 8.017,
+     "end": 8.208
+    },
+    {
+     "text": "pipe.",
+     "start": 8.208,
+     "end": 8.582
+    },
+    {
+     "text": "And",
+     "start": 8.782,
+     "end": 8.962
+    },
+    {
+     "text": "a",
+     "start": 8.962,
+     "end": 9.057
+    },
+    {
+     "text": "trigger.",
+     "start": 9.057,
+     "end": 9.537
+    }
+   ]
+  },
+  {
+   "id": "promise",
+   "text": "Let's find all four. And by the end, you'll see when this clock stopped for decades, and a moon whose geysers run on a planet's clock.",
+   "start": 9.987,
+   "end": 17.455,
+   "words": [
+    {
+     "text": "Let's",
+     "start": 9.987,
+     "end": 10.288
+    },
+    {
+     "text": "find",
+     "start": 10.288,
+     "end": 10.541
+    },
+    {
+     "text": "all",
+     "start": 10.541,
+     "end": 10.745
+    },
+    {
+     "text": "four.",
+     "start": 10.745,
+     "end": 11.143
+    },
+    {
+     "text": "And",
+     "start": 11.393,
+     "end": 11.581
+    },
+    {
+     "text": "by",
+     "start": 11.581,
+     "end": 11.724
+    },
+    {
+     "text": "the",
+     "start": 11.724,
+     "end": 11.911
+    },
+    {
+     "text": "end,",
+     "start": 11.911,
+     "end": 12.233
+    },
+    {
+     "text": "you'll",
+     "start": 12.233,
+     "end": 12.554
+    },
+    {
+     "text": "see",
+     "start": 12.554,
+     "end": 12.742
+    },
+    {
+     "text": "when",
+     "start": 12.742,
+     "end": 12.974
+    },
+    {
+     "text": "this",
+     "start": 12.974,
+     "end": 13.206
+    },
+    {
+     "text": "clock",
+     "start": 13.206,
+     "end": 13.483
+    },
+    {
+     "text": "stopped",
+     "start": 13.483,
+     "end": 13.849
+    },
+    {
+     "text": "for",
+     "start": 13.849,
+     "end": 14.037
+    },
+    {
+     "text": "decades,",
+     "start": 14.037,
+     "end": 14.537
+    },
+    {
+     "text": "and",
+     "start": 14.687,
+     "end": 14.902
+    },
+    {
+     "text": "a",
+     "start": 14.902,
+     "end": 15.015
+    },
+    {
+     "text": "moon",
+     "start": 15.015,
+     "end": 15.281
+    },
+    {
+     "text": "whose",
+     "start": 15.281,
+     "end": 15.599
+    },
+    {
+     "text": "geysers",
+     "start": 15.599,
+     "end": 16.02
+    },
+    {
+     "text": "run",
+     "start": 16.02,
+     "end": 16.235
+    },
+    {
+     "text": "on",
+     "start": 16.235,
+     "end": 16.399
+    },
+    {
+     "text": "a",
+     "start": 16.399,
+     "end": 16.512
+    },
+    {
+     "text": "planet's",
+     "start": 16.512,
+     "end": 16.983
+    },
+    {
+     "text": "clock.",
+     "start": 16.983,
+     "end": 17.455
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "text": "First, the heat. Why doesn't the water down there boil?",
+   "start": 18.155,
+   "end": 20.96,
+   "words": [
+    {
+     "text": "First,",
+     "start": 18.155,
+     "end": 18.544
+    },
+    {
+     "text": "the",
+     "start": 18.544,
+     "end": 18.722
+    },
+    {
+     "text": "heat.",
+     "start": 18.722,
+     "end": 19.068
+    },
+    {
+     "text": "Why",
+     "start": 19.268,
+     "end": 19.436
+    },
+    {
+     "text": "doesn't",
+     "start": 19.436,
+     "end": 19.763
+    },
+    {
+     "text": "the",
+     "start": 19.763,
+     "end": 19.931
+    },
+    {
+     "text": "water",
+     "start": 19.931,
+     "end": 20.178
+    },
+    {
+     "text": "down",
+     "start": 20.178,
+     "end": 20.386
+    },
+    {
+     "text": "there",
+     "start": 20.386,
+     "end": 20.633
+    },
+    {
+     "text": "boil?",
+     "start": 20.633,
+     "end": 20.96
+    }
+   ]
+  },
+  {
+   "id": "h1",
+   "text": "Up here, water boils at about ninety three degrees Celsius, because the air this high is thin.",
+   "start": 21.46,
+   "end": 26.625,
+   "words": [
+    {
+     "text": "Up",
+     "start": 21.46,
+     "end": 21.628
+    },
+    {
+     "text": "here,",
+     "start": 21.628,
+     "end": 22.056
+    },
+    {
+     "text": "water",
+     "start": 22.056,
+     "end": 22.38
+    },
+    {
+     "text": "boils",
+     "start": 22.38,
+     "end": 22.704
+    },
+    {
+     "text": "at",
+     "start": 22.704,
+     "end": 22.871
+    },
+    {
+     "text": "about",
+     "start": 22.871,
+     "end": 23.195
+    },
+    {
+     "text": "ninety",
+     "start": 23.195,
+     "end": 23.571
+    },
+    {
+     "text": "three",
+     "start": 23.571,
+     "end": 23.895
+    },
+    {
+     "text": "degrees",
+     "start": 23.895,
+     "end": 24.323
+    },
+    {
+     "text": "Celsius,",
+     "start": 24.323,
+     "end": 24.908
+    },
+    {
+     "text": "because",
+     "start": 25.028,
+     "end": 25.369
+    },
+    {
+     "text": "the",
+     "start": 25.369,
+     "end": 25.544
+    },
+    {
+     "text": "air",
+     "start": 25.544,
+     "end": 25.718
+    },
+    {
+     "text": "this",
+     "start": 25.718,
+     "end": 25.935
+    },
+    {
+     "text": "high",
+     "start": 25.935,
+     "end": 26.151
+    },
+    {
+     "text": "is",
+     "start": 26.151,
+     "end": 26.284
+    },
+    {
+     "text": "thin.",
+     "start": 26.284,
+     "end": 26.625
+    }
+   ]
+  },
+  {
+   "id": "h2",
+   "text": "But go down the pipe, and there's more and more water stacked on top, pressing down.",
+   "start": 26.975,
+   "end": 31.56,
+   "words": [
+    {
+     "text": "But",
+     "start": 26.975,
+     "end": 27.18
+    },
+    {
+     "text": "go",
+     "start": 27.18,
+     "end": 27.335
+    },
+    {
+     "text": "down",
+     "start": 27.335,
+     "end": 27.588
+    },
+    {
+     "text": "the",
+     "start": 27.588,
+     "end": 27.793
+    },
+    {
+     "text": "pipe,",
+     "start": 27.793,
+     "end": 28.192
+    },
+    {
+     "text": "and",
+     "start": 28.192,
+     "end": 28.396
+    },
+    {
+     "text": "there's",
+     "start": 28.396,
+     "end": 28.796
+    },
+    {
+     "text": "more",
+     "start": 28.796,
+     "end": 29.049
+    },
+    {
+     "text": "and",
+     "start": 29.049,
+     "end": 29.253
+    },
+    {
+     "text": "more",
+     "start": 29.253,
+     "end": 29.506
+    },
+    {
+     "text": "water",
+     "start": 29.506,
+     "end": 29.808
+    },
+    {
+     "text": "stacked",
+     "start": 29.808,
+     "end": 30.207
+    },
+    {
+     "text": "on",
+     "start": 30.207,
+     "end": 30.363
+    },
+    {
+     "text": "top,",
+     "start": 30.363,
+     "end": 30.713
+    },
+    {
+     "text": "pressing",
+     "start": 30.713,
+     "end": 31.161
+    },
+    {
+     "text": "down.",
+     "start": 31.161,
+     "end": 31.56
+    }
+   ]
+  },
+  {
+   "id": "h3",
+   "text": "More pressure means a higher boiling point. So deep water can get far hotter than surface boiling, and still stay liquid.",
+   "start": 31.91,
+   "end": 38.777,
+   "words": [
+    {
+     "text": "More",
+     "start": 31.91,
+     "end": 32.164
+    },
+    {
+     "text": "pressure",
+     "start": 32.164,
+     "end": 32.614
+    },
+    {
+     "text": "means",
+     "start": 32.614,
+     "end": 32.917
+    },
+    {
+     "text": "a",
+     "start": 32.917,
+     "end": 33.024
+    },
+    {
+     "text": "higher",
+     "start": 33.024,
+     "end": 33.376
+    },
+    {
+     "text": "boiling",
+     "start": 33.376,
+     "end": 33.777
+    },
+    {
+     "text": "point.",
+     "start": 33.777,
+     "end": 34.226
+    },
+    {
+     "text": "So",
+     "start": 34.426,
+     "end": 34.591
+    },
+    {
+     "text": "deep",
+     "start": 34.591,
+     "end": 34.857
+    },
+    {
+     "text": "water",
+     "start": 34.857,
+     "end": 35.175
+    },
+    {
+     "text": "can",
+     "start": 35.175,
+     "end": 35.391
+    },
+    {
+     "text": "get",
+     "start": 35.391,
+     "end": 35.606
+    },
+    {
+     "text": "far",
+     "start": 35.606,
+     "end": 35.822
+    },
+    {
+     "text": "hotter",
+     "start": 35.822,
+     "end": 36.191
+    },
+    {
+     "text": "than",
+     "start": 36.191,
+     "end": 36.458
+    },
+    {
+     "text": "surface",
+     "start": 36.458,
+     "end": 36.879
+    },
+    {
+     "text": "boiling,",
+     "start": 36.879,
+     "end": 37.453
+    },
+    {
+     "text": "and",
+     "start": 37.453,
+     "end": 37.669
+    },
+    {
+     "text": "still",
+     "start": 37.669,
+     "end": 37.987
+    },
+    {
+     "text": "stay",
+     "start": 37.987,
+     "end": 38.254
+    },
+    {
+     "text": "liquid.",
+     "start": 38.254,
+     "end": 38.777
+    }
+   ]
+  },
+  {
+   "id": "h4",
+   "text": "In one drill hole at Norris, scientists measured two hundred and thirty seven degrees, about three hundred and thirty metres down.",
+   "start": 39.177,
+   "end": 46.268,
+   "words": [
+    {
+     "text": "In",
+     "start": 39.177,
+     "end": 39.34
+    },
+    {
+     "text": "one",
+     "start": 39.34,
+     "end": 39.554
+    },
+    {
+     "text": "drill",
+     "start": 39.554,
+     "end": 39.87
+    },
+    {
+     "text": "hole",
+     "start": 39.87,
+     "end": 40.135
+    },
+    {
+     "text": "at",
+     "start": 40.135,
+     "end": 40.299
+    },
+    {
+     "text": "Norris,",
+     "start": 40.299,
+     "end": 40.819
+    },
+    {
+     "text": "scientists",
+     "start": 40.819,
+     "end": 41.39
+    },
+    {
+     "text": "measured",
+     "start": 41.39,
+     "end": 41.859
+    },
+    {
+     "text": "two",
+     "start": 41.859,
+     "end": 42.073
+    },
+    {
+     "text": "hundred",
+     "start": 42.073,
+     "end": 42.491
+    },
+    {
+     "text": "and",
+     "start": 42.491,
+     "end": 42.705
+    },
+    {
+     "text": "thirty",
+     "start": 42.705,
+     "end": 43.072
+    },
+    {
+     "text": "seven",
+     "start": 43.072,
+     "end": 43.388
+    },
+    {
+     "text": "degrees,",
+     "start": 43.388,
+     "end": 43.959
+    },
+    {
+     "text": "about",
+     "start": 44.079,
+     "end": 44.365
+    },
+    {
+     "text": "three",
+     "start": 44.365,
+     "end": 44.652
+    },
+    {
+     "text": "hundred",
+     "start": 44.652,
+     "end": 45.03
+    },
+    {
+     "text": "and",
+     "start": 45.03,
+     "end": 45.224
+    },
+    {
+     "text": "thirty",
+     "start": 45.224,
+     "end": 45.557
+    },
+    {
+     "text": "metres",
+     "start": 45.557,
+     "end": 45.889
+    },
+    {
+     "text": "down.",
+     "start": 45.889,
+     "end": 46.268
+    }
+   ]
+  },
+  {
+   "id": "h5",
+   "text": "That's part one. A column of water, hotter than boiling at the surface, held down by its own weight.",
+   "start": 46.668,
+   "end": 52.844,
+   "words": [
+    {
+     "text": "That's",
+     "start": 46.668,
+     "end": 47.012
+    },
+    {
+     "text": "part",
+     "start": 47.012,
+     "end": 47.261
+    },
+    {
+     "text": "one.",
+     "start": 47.261,
+     "end": 47.605
+    },
+    {
+     "text": "A",
+     "start": 47.755,
+     "end": 47.875
+    },
+    {
+     "text": "column",
+     "start": 47.875,
+     "end": 48.268
+    },
+    {
+     "text": "of",
+     "start": 48.268,
+     "end": 48.443
+    },
+    {
+     "text": "water,",
+     "start": 48.443,
+     "end": 48.945
+    },
+    {
+     "text": "hotter",
+     "start": 48.945,
+     "end": 49.338
+    },
+    {
+     "text": "than",
+     "start": 49.338,
+     "end": 49.622
+    },
+    {
+     "text": "boiling",
+     "start": 49.622,
+     "end": 50.07
+    },
+    {
+     "text": "at",
+     "start": 50.07,
+     "end": 50.245
+    },
+    {
+     "text": "the",
+     "start": 50.245,
+     "end": 50.474
+    },
+    {
+     "text": "surface,",
+     "start": 50.474,
+     "end": 51.086
+    },
+    {
+     "text": "held",
+     "start": 51.086,
+     "end": 51.37
+    },
+    {
+     "text": "down",
+     "start": 51.37,
+     "end": 51.654
+    },
+    {
+     "text": "by",
+     "start": 51.654,
+     "end": 51.828
+    },
+    {
+     "text": "its",
+     "start": 51.828,
+     "end": 52.058
+    },
+    {
+     "text": "own",
+     "start": 52.058,
+     "end": 52.287
+    },
+    {
+     "text": "weight.",
+     "start": 52.287,
+     "end": 52.844
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "But hot springs have heat and water too. So why don't they erupt?",
+   "start": 53.444,
+   "end": 57.032,
+   "words": [
+    {
+     "text": "But",
+     "start": 53.444,
+     "end": 53.636
+    },
+    {
+     "text": "hot",
+     "start": 53.636,
+     "end": 53.827
+    },
+    {
+     "text": "springs",
+     "start": 53.827,
+     "end": 54.201
+    },
+    {
+     "text": "have",
+     "start": 54.201,
+     "end": 54.438
+    },
+    {
+     "text": "heat",
+     "start": 54.438,
+     "end": 54.675
+    },
+    {
+     "text": "and",
+     "start": 54.675,
+     "end": 54.867
+    },
+    {
+     "text": "water",
+     "start": 54.867,
+     "end": 55.149
+    },
+    {
+     "text": "too.",
+     "start": 55.149,
+     "end": 55.478
+    },
+    {
+     "text": "So",
+     "start": 55.678,
+     "end": 55.832
+    },
+    {
+     "text": "why",
+     "start": 55.832,
+     "end": 56.036
+    },
+    {
+     "text": "don't",
+     "start": 56.036,
+     "end": 56.336
+    },
+    {
+     "text": "they",
+     "start": 56.336,
+     "end": 56.587
+    },
+    {
+     "text": "erupt?",
+     "start": 56.587,
+     "end": 57.032
+    }
+   ]
+  },
+  {
+   "id": "p1",
+   "text": "In a hot spring, the pipe is wide open. Hot water rises, cooler water sinks, and the heat keeps slipping away.",
+   "start": 57.532,
+   "end": 64.137,
+   "words": [
+    {
+     "text": "In",
+     "start": 57.532,
+     "end": 57.703
+    },
+    {
+     "text": "a",
+     "start": 57.703,
+     "end": 57.82
+    },
+    {
+     "text": "hot",
+     "start": 57.82,
+     "end": 58.043
+    },
+    {
+     "text": "spring,",
+     "start": 58.043,
+     "end": 58.586
+    },
+    {
+     "text": "the",
+     "start": 58.586,
+     "end": 58.809
+    },
+    {
+     "text": "pipe",
+     "start": 58.809,
+     "end": 59.086
+    },
+    {
+     "text": "is",
+     "start": 59.086,
+     "end": 59.256
+    },
+    {
+     "text": "wide",
+     "start": 59.256,
+     "end": 59.532
+    },
+    {
+     "text": "open.",
+     "start": 59.532,
+     "end": 59.968
+    },
+    {
+     "text": "Hot",
+     "start": 60.169,
+     "end": 60.378
+    },
+    {
+     "text": "water",
+     "start": 60.378,
+     "end": 60.688
+    },
+    {
+     "text": "rises,",
+     "start": 60.688,
+     "end": 61.148
+    },
+    {
+     "text": "cooler",
+     "start": 61.148,
+     "end": 61.508
+    },
+    {
+     "text": "water",
+     "start": 61.508,
+     "end": 61.818
+    },
+    {
+     "text": "sinks,",
+     "start": 61.818,
+     "end": 62.278
+    },
+    {
+     "text": "and",
+     "start": 62.278,
+     "end": 62.488
+    },
+    {
+     "text": "the",
+     "start": 62.488,
+     "end": 62.698
+    },
+    {
+     "text": "heat",
+     "start": 62.698,
+     "end": 62.958
+    },
+    {
+     "text": "keeps",
+     "start": 62.958,
+     "end": 63.268
+    },
+    {
+     "text": "slipping",
+     "start": 63.268,
+     "end": 63.728
+    },
+    {
+     "text": "away.",
+     "start": 63.728,
+     "end": 64.137
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "text": "A geyser's pipe has a pinch in it.",
+   "start": 64.537,
+   "end": 66.27,
+   "words": [
+    {
+     "text": "A",
+     "start": 64.537,
+     "end": 64.636
+    },
+    {
+     "text": "geyser's",
+     "start": 64.636,
+     "end": 65.049
+    },
+    {
+     "text": "pipe",
+     "start": 65.049,
+     "end": 65.282
+    },
+    {
+     "text": "has",
+     "start": 65.282,
+     "end": 65.471
+    },
+    {
+     "text": "a",
+     "start": 65.471,
+     "end": 65.57
+    },
+    {
+     "text": "pinch",
+     "start": 65.57,
+     "end": 65.848
+    },
+    {
+     "text": "in",
+     "start": 65.848,
+     "end": 65.992
+    },
+    {
+     "text": "it.",
+     "start": 65.992,
+     "end": 66.27
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "text": "In the early nineteen nineties, researchers lowered a video camera down Old Faithful's throat.",
+   "start": 66.67,
+   "end": 71.865,
+   "words": [
+    {
+     "text": "In",
+     "start": 66.67,
+     "end": 66.833
+    },
+    {
+     "text": "the",
+     "start": 66.833,
+     "end": 67.047
+    },
+    {
+     "text": "early",
+     "start": 67.047,
+     "end": 67.364
+    },
+    {
+     "text": "nineteen",
+     "start": 67.364,
+     "end": 67.833
+    },
+    {
+     "text": "nineties,",
+     "start": 67.833,
+     "end": 68.456
+    },
+    {
+     "text": "researchers",
+     "start": 68.456,
+     "end": 69.079
+    },
+    {
+     "text": "lowered",
+     "start": 69.079,
+     "end": 69.497
+    },
+    {
+     "text": "a",
+     "start": 69.497,
+     "end": 69.609
+    },
+    {
+     "text": "video",
+     "start": 69.609,
+     "end": 69.926
+    },
+    {
+     "text": "camera",
+     "start": 69.926,
+     "end": 70.293
+    },
+    {
+     "text": "down",
+     "start": 70.293,
+     "end": 70.559
+    },
+    {
+     "text": "Old",
+     "start": 70.559,
+     "end": 70.773
+    },
+    {
+     "text": "Faithful's",
+     "start": 70.773,
+     "end": 71.345
+    },
+    {
+     "text": "throat.",
+     "start": 71.345,
+     "end": 71.865
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "text": "About seven metres down, the pipe narrows to just a few inches wide. Below it, a cavern roughly the size of a small car.",
+   "start": 72.215,
+   "end": 79.228,
+   "words": [
+    {
+     "text": "About",
+     "start": 72.215,
+     "end": 72.54
+    },
+    {
+     "text": "seven",
+     "start": 72.54,
+     "end": 72.866
+    },
+    {
+     "text": "metres",
+     "start": 72.866,
+     "end": 73.243
+    },
+    {
+     "text": "down,",
+     "start": 73.243,
+     "end": 73.673
+    },
+    {
+     "text": "the",
+     "start": 73.673,
+     "end": 73.894
+    },
+    {
+     "text": "pipe",
+     "start": 73.894,
+     "end": 74.166
+    },
+    {
+     "text": "narrows",
+     "start": 74.166,
+     "end": 74.596
+    },
+    {
+     "text": "to",
+     "start": 74.596,
+     "end": 74.764
+    },
+    {
+     "text": "just",
+     "start": 74.764,
+     "end": 75.037
+    },
+    {
+     "text": "a",
+     "start": 75.037,
+     "end": 75.152
+    },
+    {
+     "text": "few",
+     "start": 75.152,
+     "end": 75.372
+    },
+    {
+     "text": "inches",
+     "start": 75.372,
+     "end": 75.75
+    },
+    {
+     "text": "wide.",
+     "start": 75.75,
+     "end": 76.18
+    },
+    {
+     "text": "Below",
+     "start": 76.38,
+     "end": 76.684
+    },
+    {
+     "text": "it,",
+     "start": 76.684,
+     "end": 76.987
+    },
+    {
+     "text": "a",
+     "start": 76.987,
+     "end": 77.095
+    },
+    {
+     "text": "cavern",
+     "start": 77.095,
+     "end": 77.447
+    },
+    {
+     "text": "roughly",
+     "start": 77.447,
+     "end": 77.848
+    },
+    {
+     "text": "the",
+     "start": 77.848,
+     "end": 78.054
+    },
+    {
+     "text": "size",
+     "start": 78.054,
+     "end": 78.308
+    },
+    {
+     "text": "of",
+     "start": 78.308,
+     "end": 78.465
+    },
+    {
+     "text": "a",
+     "start": 78.465,
+     "end": 78.573
+    },
+    {
+     "text": "small",
+     "start": 78.573,
+     "end": 78.876
+    },
+    {
+     "text": "car.",
+     "start": 78.876,
+     "end": 79.228
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "text": "The pinch works like a lid on a pot. The water can't circulate freely, so the heat builds up. That's part two.",
+   "start": 79.628,
+   "end": 85.837,
+   "words": [
+    {
+     "text": "The",
+     "start": 79.628,
+     "end": 79.825
+    },
+    {
+     "text": "pinch",
+     "start": 79.825,
+     "end": 80.115
+    },
+    {
+     "text": "works",
+     "start": 80.115,
+     "end": 80.406
+    },
+    {
+     "text": "like",
+     "start": 80.406,
+     "end": 80.649
+    },
+    {
+     "text": "a",
+     "start": 80.649,
+     "end": 80.752
+    },
+    {
+     "text": "lid",
+     "start": 80.752,
+     "end": 80.949
+    },
+    {
+     "text": "on",
+     "start": 80.949,
+     "end": 81.099
+    },
+    {
+     "text": "a",
+     "start": 81.099,
+     "end": 81.202
+    },
+    {
+     "text": "pot.",
+     "start": 81.202,
+     "end": 81.539
+    },
+    {
+     "text": "The",
+     "start": 81.689,
+     "end": 81.887
+    },
+    {
+     "text": "water",
+     "start": 81.887,
+     "end": 82.18
+    },
+    {
+     "text": "can't",
+     "start": 82.18,
+     "end": 82.472
+    },
+    {
+     "text": "circulate",
+     "start": 82.472,
+     "end": 82.954
+    },
+    {
+     "text": "freely,",
+     "start": 82.954,
+     "end": 83.435
+    },
+    {
+     "text": "so",
+     "start": 83.435,
+     "end": 83.586
+    },
+    {
+     "text": "the",
+     "start": 83.586,
+     "end": 83.784
+    },
+    {
+     "text": "heat",
+     "start": 83.784,
+     "end": 84.029
+    },
+    {
+     "text": "builds",
+     "start": 84.029,
+     "end": 84.369
+    },
+    {
+     "text": "up.",
+     "start": 84.369,
+     "end": 84.662
+    },
+    {
+     "text": "That's",
+     "start": 84.812,
+     "end": 85.188
+    },
+    {
+     "text": "part",
+     "start": 85.188,
+     "end": 85.46
+    },
+    {
+     "text": "two.",
+     "start": 85.46,
+     "end": 85.837
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "So what pulls the trigger?",
+   "start": 86.437,
+   "end": 87.742,
+   "words": [
+    {
+     "text": "So",
+     "start": 86.437,
+     "end": 86.576
+    },
+    {
+     "text": "what",
+     "start": 86.576,
+     "end": 86.802
+    },
+    {
+     "text": "pulls",
+     "start": 86.802,
+     "end": 87.072
+    },
+    {
+     "text": "the",
+     "start": 87.072,
+     "end": 87.255
+    },
+    {
+     "text": "trigger?",
+     "start": 87.255,
+     "end": 87.742
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "text": "As the water heats, bubbles of steam rise and squeeze up through the pinch.",
+   "start": 88.242,
+   "end": 92.18,
+   "words": [
+    {
+     "text": "As",
+     "start": 88.242,
+     "end": 88.395
+    },
+    {
+     "text": "the",
+     "start": 88.395,
+     "end": 88.594
+    },
+    {
+     "text": "water",
+     "start": 88.594,
+     "end": 88.889
+    },
+    {
+     "text": "heats,",
+     "start": 88.889,
+     "end": 89.327
+    },
+    {
+     "text": "bubbles",
+     "start": 89.327,
+     "end": 89.717
+    },
+    {
+     "text": "of",
+     "start": 89.717,
+     "end": 89.869
+    },
+    {
+     "text": "steam",
+     "start": 89.869,
+     "end": 90.164
+    },
+    {
+     "text": "rise",
+     "start": 90.164,
+     "end": 90.411
+    },
+    {
+     "text": "and",
+     "start": 90.411,
+     "end": 90.611
+    },
+    {
+     "text": "squeeze",
+     "start": 90.611,
+     "end": 91.001
+    },
+    {
+     "text": "up",
+     "start": 91.001,
+     "end": 91.153
+    },
+    {
+     "text": "through",
+     "start": 91.153,
+     "end": 91.543
+    },
+    {
+     "text": "the",
+     "start": 91.543,
+     "end": 91.743
+    },
+    {
+     "text": "pinch.",
+     "start": 91.743,
+     "end": 92.18
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "text": "They push a little water up and over the rim. You can see it splashing before the big eruption.",
+   "start": 92.48,
+   "end": 97.124,
+   "words": [
+    {
+     "text": "They",
+     "start": 92.48,
+     "end": 92.7
+    },
+    {
+     "text": "push",
+     "start": 92.7,
+     "end": 92.92
+    },
+    {
+     "text": "a",
+     "start": 92.92,
+     "end": 93.013
+    },
+    {
+     "text": "little",
+     "start": 93.013,
+     "end": 93.317
+    },
+    {
+     "text": "water",
+     "start": 93.317,
+     "end": 93.579
+    },
+    {
+     "text": "up",
+     "start": 93.579,
+     "end": 93.714
+    },
+    {
+     "text": "and",
+     "start": 93.714,
+     "end": 93.892
+    },
+    {
+     "text": "over",
+     "start": 93.892,
+     "end": 94.112
+    },
+    {
+     "text": "the",
+     "start": 94.112,
+     "end": 94.289
+    },
+    {
+     "text": "rim.",
+     "start": 94.289,
+     "end": 94.593
+    },
+    {
+     "text": "You",
+     "start": 94.743,
+     "end": 94.929
+    },
+    {
+     "text": "can",
+     "start": 94.929,
+     "end": 95.115
+    },
+    {
+     "text": "see",
+     "start": 95.115,
+     "end": 95.301
+    },
+    {
+     "text": "it",
+     "start": 95.301,
+     "end": 95.443
+    },
+    {
+     "text": "splashing",
+     "start": 95.443,
+     "end": 95.894
+    },
+    {
+     "text": "before",
+     "start": 95.894,
+     "end": 96.213
+    },
+    {
+     "text": "the",
+     "start": 96.213,
+     "end": 96.398
+    },
+    {
+     "text": "big",
+     "start": 96.398,
+     "end": 96.584
+    },
+    {
+     "text": "eruption.",
+     "start": 96.584,
+     "end": 97.124
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "text": "Every splash takes a little weight off the water below.",
+   "start": 97.474,
+   "end": 100.163,
+   "words": [
+    {
+     "text": "Every",
+     "start": 97.474,
+     "end": 97.752
+    },
+    {
+     "text": "splash",
+     "start": 97.752,
+     "end": 98.075
+    },
+    {
+     "text": "takes",
+     "start": 98.075,
+     "end": 98.352
+    },
+    {
+     "text": "a",
+     "start": 98.352,
+     "end": 98.451
+    },
+    {
+     "text": "little",
+     "start": 98.451,
+     "end": 98.774
+    },
+    {
+     "text": "weight",
+     "start": 98.774,
+     "end": 99.096
+    },
+    {
+     "text": "off",
+     "start": 99.096,
+     "end": 99.285
+    },
+    {
+     "text": "the",
+     "start": 99.285,
+     "end": 99.473
+    },
+    {
+     "text": "water",
+     "start": 99.473,
+     "end": 99.751
+    },
+    {
+     "text": "below.",
+     "start": 99.751,
+     "end": 100.163
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "text": "With less pressing down, its boiling point drops, until it's below the temperature the water is already at.",
+   "start": 100.463,
+   "end": 106.569,
+   "words": [
+    {
+     "text": "With",
+     "start": 100.463,
+     "end": 100.729
+    },
+    {
+     "text": "less",
+     "start": 100.729,
+     "end": 100.995
+    },
+    {
+     "text": "pressing",
+     "start": 100.995,
+     "end": 101.467
+    },
+    {
+     "text": "down,",
+     "start": 101.467,
+     "end": 101.887
+    },
+    {
+     "text": "its",
+     "start": 101.887,
+     "end": 102.102
+    },
+    {
+     "text": "boiling",
+     "start": 102.102,
+     "end": 102.522
+    },
+    {
+     "text": "point",
+     "start": 102.522,
+     "end": 102.839
+    },
+    {
+     "text": "drops,",
+     "start": 102.839,
+     "end": 103.311
+    },
+    {
+     "text": "until",
+     "start": 103.461,
+     "end": 103.771
+    },
+    {
+     "text": "it's",
+     "start": 103.771,
+     "end": 104.032
+    },
+    {
+     "text": "below",
+     "start": 104.032,
+     "end": 104.343
+    },
+    {
+     "text": "the",
+     "start": 104.343,
+     "end": 104.554
+    },
+    {
+     "text": "temperature",
+     "start": 104.554,
+     "end": 105.165
+    },
+    {
+     "text": "the",
+     "start": 105.165,
+     "end": 105.376
+    },
+    {
+     "text": "water",
+     "start": 105.376,
+     "end": 105.687
+    },
+    {
+     "text": "is",
+     "start": 105.687,
+     "end": 105.847
+    },
+    {
+     "text": "already",
+     "start": 105.847,
+     "end": 106.258
+    },
+    {
+     "text": "at.",
+     "start": 106.258,
+     "end": 106.569
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "text": "And the whole column flashes into steam. Steam needs about sixteen hundred times more room than water, so it blasts the rest out of the vent.",
+   "start": 106.969,
+   "end": 114.629,
+   "words": [
+    {
+     "text": "And",
+     "start": 106.969,
+     "end": 107.172
+    },
+    {
+     "text": "the",
+     "start": 107.172,
+     "end": 107.374
+    },
+    {
+     "text": "whole",
+     "start": 107.374,
+     "end": 107.673
+    },
+    {
+     "text": "column",
+     "start": 107.673,
+     "end": 108.02
+    },
+    {
+     "text": "flashes",
+     "start": 108.02,
+     "end": 108.415
+    },
+    {
+     "text": "into",
+     "start": 108.415,
+     "end": 108.666
+    },
+    {
+     "text": "steam.",
+     "start": 108.666,
+     "end": 109.109
+    },
+    {
+     "text": "Steam",
+     "start": 109.359,
+     "end": 109.678
+    },
+    {
+     "text": "needs",
+     "start": 109.678,
+     "end": 109.997
+    },
+    {
+     "text": "about",
+     "start": 109.997,
+     "end": 110.316
+    },
+    {
+     "text": "sixteen",
+     "start": 110.316,
+     "end": 110.738
+    },
+    {
+     "text": "hundred",
+     "start": 110.738,
+     "end": 111.16
+    },
+    {
+     "text": "times",
+     "start": 111.16,
+     "end": 111.479
+    },
+    {
+     "text": "more",
+     "start": 111.479,
+     "end": 111.747
+    },
+    {
+     "text": "room",
+     "start": 111.747,
+     "end": 112.014
+    },
+    {
+     "text": "than",
+     "start": 112.014,
+     "end": 112.282
+    },
+    {
+     "text": "water,",
+     "start": 112.282,
+     "end": 112.755
+    },
+    {
+     "text": "so",
+     "start": 112.875,
+     "end": 113.006
+    },
+    {
+     "text": "it",
+     "start": 113.006,
+     "end": 113.137
+    },
+    {
+     "text": "blasts",
+     "start": 113.137,
+     "end": 113.433
+    },
+    {
+     "text": "the",
+     "start": 113.433,
+     "end": 113.605
+    },
+    {
+     "text": "rest",
+     "start": 113.605,
+     "end": 113.818
+    },
+    {
+     "text": "out",
+     "start": 113.818,
+     "end": 113.99
+    },
+    {
+     "text": "of",
+     "start": 113.99,
+     "end": 114.121
+    },
+    {
+     "text": "the",
+     "start": 114.121,
+     "end": 114.293
+    },
+    {
+     "text": "vent.",
+     "start": 114.293,
+     "end": 114.629
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "text": "One small spill, then a chain reaction. That's part three, the trigger.",
+   "start": 115.029,
+   "end": 118.885,
+   "words": [
+    {
+     "text": "One",
+     "start": 115.029,
+     "end": 115.241
+    },
+    {
+     "text": "small",
+     "start": 115.241,
+     "end": 115.554
+    },
+    {
+     "text": "spill,",
+     "start": 115.554,
+     "end": 116.017
+    },
+    {
+     "text": "then",
+     "start": 116.017,
+     "end": 116.279
+    },
+    {
+     "text": "a",
+     "start": 116.279,
+     "end": 116.39
+    },
+    {
+     "text": "chain",
+     "start": 116.39,
+     "end": 116.703
+    },
+    {
+     "text": "reaction.",
+     "start": 116.703,
+     "end": 117.318
+    },
+    {
+     "text": "That's",
+     "start": 117.468,
+     "end": 117.744
+    },
+    {
+     "text": "part",
+     "start": 117.744,
+     "end": 117.943
+    },
+    {
+     "text": "three,",
+     "start": 117.943,
+     "end": 118.295
+    },
+    {
+     "text": "the",
+     "start": 118.295,
+     "end": 118.456
+    },
+    {
+     "text": "trigger.",
+     "start": 118.456,
+     "end": 118.885
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "text": "So how do the rangers predict it?",
+   "start": 119.485,
+   "end": 121.233,
+   "words": [
+    {
+     "text": "So",
+     "start": 119.485,
+     "end": 119.634
+    },
+    {
+     "text": "how",
+     "start": 119.634,
+     "end": 119.831
+    },
+    {
+     "text": "do",
+     "start": 119.831,
+     "end": 119.98
+    },
+    {
+     "text": "the",
+     "start": 119.98,
+     "end": 120.176
+    },
+    {
+     "text": "rangers",
+     "start": 120.176,
+     "end": 120.56
+    },
+    {
+     "text": "predict",
+     "start": 120.56,
+     "end": 120.943
+    },
+    {
+     "text": "it?",
+     "start": 120.943,
+     "end": 121.233
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "text": "They time each eruption, from the first water to the last.",
+   "start": 121.733,
+   "end": 124.952,
+   "words": [
+    {
+     "text": "They",
+     "start": 121.733,
+     "end": 121.989
+    },
+    {
+     "text": "time",
+     "start": 121.989,
+     "end": 122.246
+    },
+    {
+     "text": "each",
+     "start": 122.246,
+     "end": 122.503
+    },
+    {
+     "text": "eruption,",
+     "start": 122.503,
+     "end": 123.105
+    },
+    {
+     "text": "from",
+     "start": 123.105,
+     "end": 123.362
+    },
+    {
+     "text": "the",
+     "start": 123.362,
+     "end": 123.569
+    },
+    {
+     "text": "first",
+     "start": 123.569,
+     "end": 123.875
+    },
+    {
+     "text": "water",
+     "start": 123.875,
+     "end": 124.182
+    },
+    {
+     "text": "to",
+     "start": 124.182,
+     "end": 124.34
+    },
+    {
+     "text": "the",
+     "start": 124.34,
+     "end": 124.547
+    },
+    {
+     "text": "last.",
+     "start": 124.547,
+     "end": 124.952
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "text": "A short eruption empties less water and heat, so the refill is quick.",
+   "start": 125.302,
+   "end": 129.01,
+   "words": [
+    {
+     "text": "A",
+     "start": 125.302,
+     "end": 125.408
+    },
+    {
+     "text": "short",
+     "start": 125.408,
+     "end": 125.709
+    },
+    {
+     "text": "eruption",
+     "start": 125.709,
+     "end": 126.154
+    },
+    {
+     "text": "empties",
+     "start": 126.154,
+     "end": 126.551
+    },
+    {
+     "text": "less",
+     "start": 126.551,
+     "end": 126.802
+    },
+    {
+     "text": "water",
+     "start": 126.802,
+     "end": 127.103
+    },
+    {
+     "text": "and",
+     "start": 127.103,
+     "end": 127.306
+    },
+    {
+     "text": "heat,",
+     "start": 127.306,
+     "end": 127.703
+    },
+    {
+     "text": "so",
+     "start": 127.703,
+     "end": 127.858
+    },
+    {
+     "text": "the",
+     "start": 127.858,
+     "end": 128.061
+    },
+    {
+     "text": "refill",
+     "start": 128.061,
+     "end": 128.409
+    },
+    {
+     "text": "is",
+     "start": 128.409,
+     "end": 128.564
+    },
+    {
+     "text": "quick.",
+     "start": 128.564,
+     "end": 129.01
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "text": "A long one drains more, so the wait is longer. The longer it lasts, the longer until the next.",
+   "start": 129.31,
+   "end": 134.775,
+   "words": [
+    {
+     "text": "A",
+     "start": 129.31,
+     "end": 129.419
+    },
+    {
+     "text": "long",
+     "start": 129.419,
+     "end": 129.678
+    },
+    {
+     "text": "one",
+     "start": 129.678,
+     "end": 129.887
+    },
+    {
+     "text": "drains",
+     "start": 129.887,
+     "end": 130.245
+    },
+    {
+     "text": "more,",
+     "start": 130.245,
+     "end": 130.653
+    },
+    {
+     "text": "so",
+     "start": 130.653,
+     "end": 130.812
+    },
+    {
+     "text": "the",
+     "start": 130.812,
+     "end": 131.021
+    },
+    {
+     "text": "wait",
+     "start": 131.021,
+     "end": 131.279
+    },
+    {
+     "text": "is",
+     "start": 131.279,
+     "end": 131.438
+    },
+    {
+     "text": "longer.",
+     "start": 131.438,
+     "end": 131.946
+    },
+    {
+     "text": "The",
+     "start": 132.096,
+     "end": 132.305
+    },
+    {
+     "text": "longer",
+     "start": 132.305,
+     "end": 132.663
+    },
+    {
+     "text": "it",
+     "start": 132.663,
+     "end": 132.823
+    },
+    {
+     "text": "lasts,",
+     "start": 132.823,
+     "end": 133.281
+    },
+    {
+     "text": "the",
+     "start": 133.281,
+     "end": 133.49
+    },
+    {
+     "text": "longer",
+     "start": 133.49,
+     "end": 133.849
+    },
+    {
+     "text": "until",
+     "start": 133.849,
+     "end": 134.158
+    },
+    {
+     "text": "the",
+     "start": 134.158,
+     "end": 134.367
+    },
+    {
+     "text": "next.",
+     "start": 134.367,
+     "end": 134.775
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "text": "These days, the gap is usually about a hundred minutes, give or take ten.",
+   "start": 135.175,
+   "end": 139.286,
+   "words": [
+    {
+     "text": "These",
+     "start": 135.175,
+     "end": 135.483
+    },
+    {
+     "text": "days,",
+     "start": 135.483,
+     "end": 135.89
+    },
+    {
+     "text": "the",
+     "start": 135.89,
+     "end": 136.099
+    },
+    {
+     "text": "gap",
+     "start": 136.099,
+     "end": 136.307
+    },
+    {
+     "text": "is",
+     "start": 136.307,
+     "end": 136.466
+    },
+    {
+     "text": "usually",
+     "start": 136.466,
+     "end": 136.873
+    },
+    {
+     "text": "about",
+     "start": 136.873,
+     "end": 137.181
+    },
+    {
+     "text": "a",
+     "start": 137.181,
+     "end": 137.29
+    },
+    {
+     "text": "hundred",
+     "start": 137.29,
+     "end": 137.697
+    },
+    {
+     "text": "minutes,",
+     "start": 137.697,
+     "end": 138.253
+    },
+    {
+     "text": "give",
+     "start": 138.253,
+     "end": 138.511
+    },
+    {
+     "text": "or",
+     "start": 138.511,
+     "end": 138.67
+    },
+    {
+     "text": "take",
+     "start": 138.67,
+     "end": 138.928
+    },
+    {
+     "text": "ten.",
+     "start": 138.928,
+     "end": 139.286
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "text": "So nobody sets the clock. The last eruption sets the next one.",
+   "start": 139.686,
+   "end": 143.25,
+   "words": [
+    {
+     "text": "So",
+     "start": 139.686,
+     "end": 139.843
+    },
+    {
+     "text": "nobody",
+     "start": 139.843,
+     "end": 140.195
+    },
+    {
+     "text": "sets",
+     "start": 140.195,
+     "end": 140.45
+    },
+    {
+     "text": "the",
+     "start": 140.45,
+     "end": 140.656
+    },
+    {
+     "text": "clock.",
+     "start": 140.656,
+     "end": 141.106
+    },
+    {
+     "text": "The",
+     "start": 141.256,
+     "end": 141.463
+    },
+    {
+     "text": "last",
+     "start": 141.463,
+     "end": 141.72
+    },
+    {
+     "text": "eruption",
+     "start": 141.72,
+     "end": 142.174
+    },
+    {
+     "text": "sets",
+     "start": 142.174,
+     "end": 142.43
+    },
+    {
+     "text": "the",
+     "start": 142.43,
+     "end": 142.638
+    },
+    {
+     "text": "next",
+     "start": 142.638,
+     "end": 142.894
+    },
+    {
+     "text": "one.",
+     "start": 142.894,
+     "end": 143.25
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "text": "But can the clock break?",
+   "start": 143.85,
+   "end": 145.089,
+   "words": [
+    {
+     "text": "But",
+     "start": 143.85,
+     "end": 144.035
+    },
+    {
+     "text": "can",
+     "start": 144.035,
+     "end": 144.221
+    },
+    {
+     "text": "the",
+     "start": 144.221,
+     "end": 144.407
+    },
+    {
+     "text": "clock",
+     "start": 144.407,
+     "end": 144.682
+    },
+    {
+     "text": "break?",
+     "start": 144.682,
+     "end": 145.089
+    }
+   ]
+  },
+  {
+   "id": "b1",
+   "text": "In August nineteen fifty nine, a magnitude seven point three earthquake struck just west of the park.",
+   "start": 145.589,
+   "end": 151.756,
+   "words": [
+    {
+     "text": "In",
+     "start": 145.589,
+     "end": 145.77
+    },
+    {
+     "text": "August",
+     "start": 145.77,
+     "end": 146.175
+    },
+    {
+     "text": "nineteen",
+     "start": 146.175,
+     "end": 146.694
+    },
+    {
+     "text": "fifty",
+     "start": 146.694,
+     "end": 147.043
+    },
+    {
+     "text": "nine,",
+     "start": 147.043,
+     "end": 147.506
+    },
+    {
+     "text": "a",
+     "start": 147.506,
+     "end": 147.63
+    },
+    {
+     "text": "magnitude",
+     "start": 147.63,
+     "end": 148.205
+    },
+    {
+     "text": "seven",
+     "start": 148.205,
+     "end": 148.554
+    },
+    {
+     "text": "point",
+     "start": 148.554,
+     "end": 148.904
+    },
+    {
+     "text": "three",
+     "start": 148.904,
+     "end": 149.253
+    },
+    {
+     "text": "earthquake",
+     "start": 149.253,
+     "end": 149.884
+    },
+    {
+     "text": "struck",
+     "start": 149.884,
+     "end": 150.29
+    },
+    {
+     "text": "just",
+     "start": 150.29,
+     "end": 150.583
+    },
+    {
+     "text": "west",
+     "start": 150.583,
+     "end": 150.877
+    },
+    {
+     "text": "of",
+     "start": 150.877,
+     "end": 151.057
+    },
+    {
+     "text": "the",
+     "start": 151.057,
+     "end": 151.294
+    },
+    {
+     "text": "park.",
+     "start": 151.294,
+     "end": 151.756
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "text": "By the next day, nearly three hundred springs had erupted as geysers. A hundred and sixty had no record of ever erupting.",
+   "start": 152.106,
+   "end": 159.427,
+   "words": [
+    {
+     "text": "By",
+     "start": 152.106,
+     "end": 152.272
+    },
+    {
+     "text": "the",
+     "start": 152.272,
+     "end": 152.49
+    },
+    {
+     "text": "next",
+     "start": 152.49,
+     "end": 152.76
+    },
+    {
+     "text": "day,",
+     "start": 152.76,
+     "end": 153.133
+    },
+    {
+     "text": "nearly",
+     "start": 153.133,
+     "end": 153.507
+    },
+    {
+     "text": "three",
+     "start": 153.507,
+     "end": 153.829
+    },
+    {
+     "text": "hundred",
+     "start": 153.829,
+     "end": 154.254
+    },
+    {
+     "text": "springs",
+     "start": 154.254,
+     "end": 154.68
+    },
+    {
+     "text": "had",
+     "start": 154.68,
+     "end": 154.898
+    },
+    {
+     "text": "erupted",
+     "start": 154.898,
+     "end": 155.323
+    },
+    {
+     "text": "as",
+     "start": 155.323,
+     "end": 155.489
+    },
+    {
+     "text": "geysers.",
+     "start": 155.489,
+     "end": 156.07
+    },
+    {
+     "text": "A",
+     "start": 156.22,
+     "end": 156.346
+    },
+    {
+     "text": "hundred",
+     "start": 156.346,
+     "end": 156.816
+    },
+    {
+     "text": "and",
+     "start": 156.816,
+     "end": 157.056
+    },
+    {
+     "text": "sixty",
+     "start": 157.056,
+     "end": 157.411
+    },
+    {
+     "text": "had",
+     "start": 157.411,
+     "end": 157.652
+    },
+    {
+     "text": "no",
+     "start": 157.652,
+     "end": 157.835
+    },
+    {
+     "text": "record",
+     "start": 157.835,
+     "end": 158.247
+    },
+    {
+     "text": "of",
+     "start": 158.247,
+     "end": 158.43
+    },
+    {
+     "text": "ever",
+     "start": 158.43,
+     "end": 158.728
+    },
+    {
+     "text": "erupting.",
+     "start": 158.728,
+     "end": 159.427
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "text": "Old Faithful's gaps had averaged about sixty two minutes. Since then they've kept growing longer, though nobody's sure the quake is why.",
+   "start": 159.827,
+   "end": 166.988,
+   "words": [
+    {
+     "text": "Old",
+     "start": 159.827,
+     "end": 160.04
+    },
+    {
+     "text": "Faithful's",
+     "start": 160.04,
+     "end": 160.608
+    },
+    {
+     "text": "gaps",
+     "start": 160.608,
+     "end": 160.872
+    },
+    {
+     "text": "had",
+     "start": 160.872,
+     "end": 161.085
+    },
+    {
+     "text": "averaged",
+     "start": 161.085,
+     "end": 161.552
+    },
+    {
+     "text": "about",
+     "start": 161.552,
+     "end": 161.866
+    },
+    {
+     "text": "sixty",
+     "start": 161.866,
+     "end": 162.181
+    },
+    {
+     "text": "two",
+     "start": 162.181,
+     "end": 162.394
+    },
+    {
+     "text": "minutes.",
+     "start": 162.394,
+     "end": 162.962
+    },
+    {
+     "text": "Since",
+     "start": 163.112,
+     "end": 163.393
+    },
+    {
+     "text": "then",
+     "start": 163.393,
+     "end": 163.628
+    },
+    {
+     "text": "they've",
+     "start": 163.628,
+     "end": 163.999
+    },
+    {
+     "text": "kept",
+     "start": 163.999,
+     "end": 164.235
+    },
+    {
+     "text": "growing",
+     "start": 164.235,
+     "end": 164.606
+    },
+    {
+     "text": "longer,",
+     "start": 164.606,
+     "end": 165.068
+    },
+    {
+     "text": "though",
+     "start": 165.068,
+     "end": 165.394
+    },
+    {
+     "text": "nobody's",
+     "start": 165.394,
+     "end": 165.81
+    },
+    {
+     "text": "sure",
+     "start": 165.81,
+     "end": 166.046
+    },
+    {
+     "text": "the",
+     "start": 166.046,
+     "end": 166.236
+    },
+    {
+     "text": "quake",
+     "start": 166.236,
+     "end": 166.517
+    },
+    {
+     "text": "is",
+     "start": 166.517,
+     "end": 166.662
+    },
+    {
+     "text": "why.",
+     "start": 166.662,
+     "end": 166.988
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "text": "And once, the clock stopped completely.",
+   "start": 167.438,
+   "end": 169.484,
+   "words": [
+    {
+     "text": "And",
+     "start": 167.438,
+     "end": 167.628
+    },
+    {
+     "text": "once,",
+     "start": 167.628,
+     "end": 167.999
+    },
+    {
+     "text": "the",
+     "start": 167.999,
+     "end": 168.189
+    },
+    {
+     "text": "clock",
+     "start": 168.189,
+     "end": 168.47
+    },
+    {
+     "text": "stopped",
+     "start": 168.47,
+     "end": 168.841
+    },
+    {
+     "text": "completely.",
+     "start": 168.841,
+     "end": 169.484
+    }
+   ]
+  },
+  {
+   "id": "b5",
+   "text": "Buried in Old Faithful's mound, scientists found old wood from trees. Trees can't grow on an active geyser.",
+   "start": 169.934,
+   "end": 176.299,
+   "words": [
+    {
+     "text": "Buried",
+     "start": 169.934,
+     "end": 170.328
+    },
+    {
+     "text": "in",
+     "start": 170.328,
+     "end": 170.503
+    },
+    {
+     "text": "Old",
+     "start": 170.503,
+     "end": 170.733
+    },
+    {
+     "text": "Faithful's",
+     "start": 170.733,
+     "end": 171.345
+    },
+    {
+     "text": "mound,",
+     "start": 171.345,
+     "end": 171.849
+    },
+    {
+     "text": "scientists",
+     "start": 171.849,
+     "end": 172.462
+    },
+    {
+     "text": "found",
+     "start": 172.462,
+     "end": 172.801
+    },
+    {
+     "text": "old",
+     "start": 172.801,
+     "end": 173.031
+    },
+    {
+     "text": "wood",
+     "start": 173.031,
+     "end": 173.315
+    },
+    {
+     "text": "from",
+     "start": 173.315,
+     "end": 173.6
+    },
+    {
+     "text": "trees.",
+     "start": 173.6,
+     "end": 174.103
+    },
+    {
+     "text": "Trees",
+     "start": 174.253,
+     "end": 174.559
+    },
+    {
+     "text": "can't",
+     "start": 174.559,
+     "end": 174.866
+    },
+    {
+     "text": "grow",
+     "start": 174.866,
+     "end": 175.123
+    },
+    {
+     "text": "on",
+     "start": 175.123,
+     "end": 175.281
+    },
+    {
+     "text": "an",
+     "start": 175.281,
+     "end": 175.439
+    },
+    {
+     "text": "active",
+     "start": 175.439,
+     "end": 175.795
+    },
+    {
+     "text": "geyser.",
+     "start": 175.795,
+     "end": 176.299
+    }
+   ]
+  },
+  {
+   "id": "b6",
+   "text": "The wood dates to between twelve thirty three and thirteen sixty two, a time of severe drought. Too little rain and snow, and the geyser went quiet for decades.",
+   "start": 176.699,
+   "end": 185.58,
+   "words": [
+    {
+     "text": "The",
+     "start": 176.699,
+     "end": 176.91
+    },
+    {
+     "text": "wood",
+     "start": 176.91,
+     "end": 177.171
+    },
+    {
+     "text": "dates",
+     "start": 177.171,
+     "end": 177.483
+    },
+    {
+     "text": "to",
+     "start": 177.483,
+     "end": 177.644
+    },
+    {
+     "text": "between",
+     "start": 177.644,
+     "end": 178.056
+    },
+    {
+     "text": "twelve",
+     "start": 178.056,
+     "end": 178.418
+    },
+    {
+     "text": "thirty",
+     "start": 178.418,
+     "end": 178.78
+    },
+    {
+     "text": "three",
+     "start": 178.78,
+     "end": 179.091
+    },
+    {
+     "text": "and",
+     "start": 179.091,
+     "end": 179.302
+    },
+    {
+     "text": "thirteen",
+     "start": 179.302,
+     "end": 179.764
+    },
+    {
+     "text": "sixty",
+     "start": 179.764,
+     "end": 180.076
+    },
+    {
+     "text": "two,",
+     "start": 180.076,
+     "end": 180.438
+    },
+    {
+     "text": "a",
+     "start": 180.438,
+     "end": 180.548
+    },
+    {
+     "text": "time",
+     "start": 180.548,
+     "end": 180.81
+    },
+    {
+     "text": "of",
+     "start": 180.81,
+     "end": 180.971
+    },
+    {
+     "text": "severe",
+     "start": 180.971,
+     "end": 181.332
+    },
+    {
+     "text": "drought.",
+     "start": 181.332,
+     "end": 181.895
+    },
+    {
+     "text": "Too",
+     "start": 182.045,
+     "end": 182.253
+    },
+    {
+     "text": "little",
+     "start": 182.253,
+     "end": 182.61
+    },
+    {
+     "text": "rain",
+     "start": 182.61,
+     "end": 182.867
+    },
+    {
+     "text": "and",
+     "start": 182.867,
+     "end": 183.075
+    },
+    {
+     "text": "snow,",
+     "start": 183.075,
+     "end": 183.481
+    },
+    {
+     "text": "and",
+     "start": 183.481,
+     "end": 183.689
+    },
+    {
+     "text": "the",
+     "start": 183.689,
+     "end": 183.897
+    },
+    {
+     "text": "geyser",
+     "start": 183.897,
+     "end": 184.253
+    },
+    {
+     "text": "went",
+     "start": 184.253,
+     "end": 184.51
+    },
+    {
+     "text": "quiet",
+     "start": 184.51,
+     "end": 184.817
+    },
+    {
+     "text": "for",
+     "start": 184.817,
+     "end": 185.025
+    },
+    {
+     "text": "decades.",
+     "start": 185.025,
+     "end": 185.58
+    }
+   ]
+  },
+  {
+   "id": "b7",
+   "text": "So that's part four. Water, falling as rain and snow, soaking down to refill the pipes.",
+   "start": 185.98,
+   "end": 191.287,
+   "words": [
+    {
+     "text": "So",
+     "start": 185.98,
+     "end": 186.138
+    },
+    {
+     "text": "that's",
+     "start": 186.138,
+     "end": 186.493
+    },
+    {
+     "text": "part",
+     "start": 186.493,
+     "end": 186.749
+    },
+    {
+     "text": "four.",
+     "start": 186.749,
+     "end": 187.153
+    },
+    {
+     "text": "Water,",
+     "start": 187.303,
+     "end": 187.789
+    },
+    {
+     "text": "falling",
+     "start": 187.789,
+     "end": 188.222
+    },
+    {
+     "text": "as",
+     "start": 188.222,
+     "end": 188.391
+    },
+    {
+     "text": "rain",
+     "start": 188.391,
+     "end": 188.666
+    },
+    {
+     "text": "and",
+     "start": 188.666,
+     "end": 188.888
+    },
+    {
+     "text": "snow,",
+     "start": 188.888,
+     "end": 189.321
+    },
+    {
+     "text": "soaking",
+     "start": 189.321,
+     "end": 189.754
+    },
+    {
+     "text": "down",
+     "start": 189.754,
+     "end": 190.029
+    },
+    {
+     "text": "to",
+     "start": 190.029,
+     "end": 190.198
+    },
+    {
+     "text": "refill",
+     "start": 190.198,
+     "end": 190.579
+    },
+    {
+     "text": "the",
+     "start": 190.579,
+     "end": 190.801
+    },
+    {
+     "text": "pipes.",
+     "start": 190.801,
+     "end": 191.287
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "text": "If it's that simple, why are geysers so rare?",
+   "start": 191.887,
+   "end": 194.313,
+   "words": [
+    {
+     "text": "If",
+     "start": 191.887,
+     "end": 192.036
+    },
+    {
+     "text": "it's",
+     "start": 192.036,
+     "end": 192.28
+    },
+    {
+     "text": "that",
+     "start": 192.28,
+     "end": 192.524
+    },
+    {
+     "text": "simple,",
+     "start": 192.524,
+     "end": 193.001
+    },
+    {
+     "text": "why",
+     "start": 193.001,
+     "end": 193.198
+    },
+    {
+     "text": "are",
+     "start": 193.198,
+     "end": 193.395
+    },
+    {
+     "text": "geysers",
+     "start": 193.395,
+     "end": 193.779
+    },
+    {
+     "text": "so",
+     "start": 193.779,
+     "end": 193.929
+    },
+    {
+     "text": "rare?",
+     "start": 193.929,
+     "end": 194.313
+    }
+   ]
+  },
+  {
+   "id": "r1",
+   "text": "You need all four parts, in the same spot, at the same time.",
+   "start": 194.813,
+   "end": 198.151,
+   "words": [
+    {
+     "text": "You",
+     "start": 194.813,
+     "end": 195.014
+    },
+    {
+     "text": "need",
+     "start": 195.014,
+     "end": 195.264
+    },
+    {
+     "text": "all",
+     "start": 195.264,
+     "end": 195.465
+    },
+    {
+     "text": "four",
+     "start": 195.465,
+     "end": 195.714
+    },
+    {
+     "text": "parts,",
+     "start": 195.714,
+     "end": 196.156
+    },
+    {
+     "text": "in",
+     "start": 196.156,
+     "end": 196.309
+    },
+    {
+     "text": "the",
+     "start": 196.309,
+     "end": 196.511
+    },
+    {
+     "text": "same",
+     "start": 196.511,
+     "end": 196.76
+    },
+    {
+     "text": "spot,",
+     "start": 196.76,
+     "end": 197.153
+    },
+    {
+     "text": "at",
+     "start": 197.153,
+     "end": 197.307
+    },
+    {
+     "text": "the",
+     "start": 197.307,
+     "end": 197.508
+    },
+    {
+     "text": "same",
+     "start": 197.508,
+     "end": 197.758
+    },
+    {
+     "text": "time.",
+     "start": 197.758,
+     "end": 198.151
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "text": "Yellowstone has more than five hundred geysers, the most anywhere on Earth.",
+   "start": 198.501,
+   "end": 202.533,
+   "words": [
+    {
+     "text": "Yellowstone",
+     "start": 198.501,
+     "end": 199.098
+    },
+    {
+     "text": "has",
+     "start": 199.098,
+     "end": 199.303
+    },
+    {
+     "text": "more",
+     "start": 199.303,
+     "end": 199.558
+    },
+    {
+     "text": "than",
+     "start": 199.558,
+     "end": 199.812
+    },
+    {
+     "text": "five",
+     "start": 199.812,
+     "end": 200.067
+    },
+    {
+     "text": "hundred",
+     "start": 200.067,
+     "end": 200.468
+    },
+    {
+     "text": "geysers,",
+     "start": 200.468,
+     "end": 201.016
+    },
+    {
+     "text": "the",
+     "start": 201.016,
+     "end": 201.221
+    },
+    {
+     "text": "most",
+     "start": 201.221,
+     "end": 201.476
+    },
+    {
+     "text": "anywhere",
+     "start": 201.476,
+     "end": 201.926
+    },
+    {
+     "text": "on",
+     "start": 201.926,
+     "end": 202.083
+    },
+    {
+     "text": "Earth.",
+     "start": 202.083,
+     "end": 202.533
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "text": "Its hot water dissolves silica from the rock, and lays it down again as a hard lining that seals the pipes. Without a seal, the pressure leaks away.",
+   "start": 202.883,
+   "end": 211.502,
+   "words": [
+    {
+     "text": "Its",
+     "start": 202.883,
+     "end": 203.112
+    },
+    {
+     "text": "hot",
+     "start": 203.112,
+     "end": 203.34
+    },
+    {
+     "text": "water",
+     "start": 203.34,
+     "end": 203.678
+    },
+    {
+     "text": "dissolves",
+     "start": 203.678,
+     "end": 204.234
+    },
+    {
+     "text": "silica",
+     "start": 204.234,
+     "end": 204.626
+    },
+    {
+     "text": "from",
+     "start": 204.626,
+     "end": 204.91
+    },
+    {
+     "text": "the",
+     "start": 204.91,
+     "end": 205.139
+    },
+    {
+     "text": "rock,",
+     "start": 205.139,
+     "end": 205.586
+    },
+    {
+     "text": "and",
+     "start": 205.586,
+     "end": 205.814
+    },
+    {
+     "text": "lays",
+     "start": 205.814,
+     "end": 206.098
+    },
+    {
+     "text": "it",
+     "start": 206.098,
+     "end": 206.272
+    },
+    {
+     "text": "down",
+     "start": 206.272,
+     "end": 206.556
+    },
+    {
+     "text": "again",
+     "start": 206.556,
+     "end": 206.893
+    },
+    {
+     "text": "as",
+     "start": 206.893,
+     "end": 207.068
+    },
+    {
+     "text": "a",
+     "start": 207.068,
+     "end": 207.188
+    },
+    {
+     "text": "hard",
+     "start": 207.188,
+     "end": 207.471
+    },
+    {
+     "text": "lining",
+     "start": 207.471,
+     "end": 207.863
+    },
+    {
+     "text": "that",
+     "start": 207.863,
+     "end": 208.147
+    },
+    {
+     "text": "seals",
+     "start": 208.147,
+     "end": 208.485
+    },
+    {
+     "text": "the",
+     "start": 208.485,
+     "end": 208.713
+    },
+    {
+     "text": "pipes.",
+     "start": 208.713,
+     "end": 209.215
+    },
+    {
+     "text": "Without",
+     "start": 209.365,
+     "end": 209.743
+    },
+    {
+     "text": "a",
+     "start": 209.743,
+     "end": 209.844
+    },
+    {
+     "text": "seal,",
+     "start": 209.844,
+     "end": 210.222
+    },
+    {
+     "text": "the",
+     "start": 210.222,
+     "end": 210.415
+    },
+    {
+     "text": "pressure",
+     "start": 210.415,
+     "end": 210.839
+    },
+    {
+     "text": "leaks",
+     "start": 210.839,
+     "end": 211.125
+    },
+    {
+     "text": "away.",
+     "start": 211.125,
+     "end": 211.502
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "text": "And not every geyser keeps good time. Steamboat, the tallest active geyser on Earth, can throw water more than ninety metres high. But its big eruptions can be three days apart, or fifty years.",
+   "start": 211.902,
+   "end": 222.95,
+   "words": [
+    {
+     "text": "And",
+     "start": 211.902,
+     "end": 212.097
+    },
+    {
+     "text": "not",
+     "start": 212.097,
+     "end": 212.291
+    },
+    {
+     "text": "every",
+     "start": 212.291,
+     "end": 212.578
+    },
+    {
+     "text": "geyser",
+     "start": 212.578,
+     "end": 212.911
+    },
+    {
+     "text": "keeps",
+     "start": 212.911,
+     "end": 213.198
+    },
+    {
+     "text": "good",
+     "start": 213.198,
+     "end": 213.439
+    },
+    {
+     "text": "time.",
+     "start": 213.439,
+     "end": 213.819
+    },
+    {
+     "text": "Steamboat,",
+     "start": 213.969,
+     "end": 214.65
+    },
+    {
+     "text": "the",
+     "start": 214.65,
+     "end": 214.867
+    },
+    {
+     "text": "tallest",
+     "start": 214.867,
+     "end": 215.29
+    },
+    {
+     "text": "active",
+     "start": 215.29,
+     "end": 215.661
+    },
+    {
+     "text": "geyser",
+     "start": 215.661,
+     "end": 216.033
+    },
+    {
+     "text": "on",
+     "start": 216.033,
+     "end": 216.198
+    },
+    {
+     "text": "Earth,",
+     "start": 216.198,
+     "end": 216.673
+    },
+    {
+     "text": "can",
+     "start": 216.673,
+     "end": 216.89
+    },
+    {
+     "text": "throw",
+     "start": 216.89,
+     "end": 217.21
+    },
+    {
+     "text": "water",
+     "start": 217.21,
+     "end": 217.53
+    },
+    {
+     "text": "more",
+     "start": 217.53,
+     "end": 217.798
+    },
+    {
+     "text": "than",
+     "start": 217.798,
+     "end": 218.066
+    },
+    {
+     "text": "ninety",
+     "start": 218.066,
+     "end": 218.438
+    },
+    {
+     "text": "metres",
+     "start": 218.438,
+     "end": 218.809
+    },
+    {
+     "text": "high.",
+     "start": 218.809,
+     "end": 219.233
+    },
+    {
+     "text": "But",
+     "start": 219.383,
+     "end": 219.598
+    },
+    {
+     "text": "its",
+     "start": 219.598,
+     "end": 219.814
+    },
+    {
+     "text": "big",
+     "start": 219.814,
+     "end": 220.03
+    },
+    {
+     "text": "eruptions",
+     "start": 220.03,
+     "end": 220.555
+    },
+    {
+     "text": "can",
+     "start": 220.555,
+     "end": 220.77
+    },
+    {
+     "text": "be",
+     "start": 220.77,
+     "end": 220.935
+    },
+    {
+     "text": "three",
+     "start": 220.935,
+     "end": 221.254
+    },
+    {
+     "text": "days",
+     "start": 221.254,
+     "end": 221.521
+    },
+    {
+     "text": "apart,",
+     "start": 221.521,
+     "end": 221.994
+    },
+    {
+     "text": "or",
+     "start": 221.994,
+     "end": 222.158
+    },
+    {
+     "text": "fifty",
+     "start": 222.158,
+     "end": 222.477
+    },
+    {
+     "text": "years.",
+     "start": 222.477,
+     "end": 222.95
+    }
+   ]
+  },
+  {
+   "id": "climax",
+   "text": "Still, the strangest geyser timer isn't on Earth.",
+   "start": 223.55,
+   "end": 226.455,
+   "words": [
+    {
+     "text": "Still,",
+     "start": 223.55,
+     "end": 224.031
+    },
+    {
+     "text": "the",
+     "start": 224.031,
+     "end": 224.25
+    },
+    {
+     "text": "strangest",
+     "start": 224.25,
+     "end": 224.783
+    },
+    {
+     "text": "geyser",
+     "start": 224.783,
+     "end": 225.159
+    },
+    {
+     "text": "timer",
+     "start": 225.159,
+     "end": 225.483
+    },
+    {
+     "text": "isn't",
+     "start": 225.483,
+     "end": 225.807
+    },
+    {
+     "text": "on",
+     "start": 225.807,
+     "end": 225.975
+    },
+    {
+     "text": "Earth.",
+     "start": 225.975,
+     "end": 226.455
+    }
+   ]
+  },
+  {
+   "id": "x1",
+   "text": "This is Enceladus, a small icy moon of Saturn, about five hundred kilometres across.",
+   "start": 226.955,
+   "end": 232.667,
+   "words": [
+    {
+     "text": "This",
+     "start": 226.955,
+     "end": 227.272
+    },
+    {
+     "text": "is",
+     "start": 227.272,
+     "end": 227.467
+    },
+    {
+     "text": "Enceladus,",
+     "start": 227.467,
+     "end": 228.271
+    },
+    {
+     "text": "a",
+     "start": 228.271,
+     "end": 228.405
+    },
+    {
+     "text": "small",
+     "start": 228.405,
+     "end": 228.782
+    },
+    {
+     "text": "icy",
+     "start": 228.782,
+     "end": 229.038
+    },
+    {
+     "text": "moon",
+     "start": 229.038,
+     "end": 229.355
+    },
+    {
+     "text": "of",
+     "start": 229.355,
+     "end": 229.55
+    },
+    {
+     "text": "Saturn,",
+     "start": 229.55,
+     "end": 230.171
+    },
+    {
+     "text": "about",
+     "start": 230.171,
+     "end": 230.548
+    },
+    {
+     "text": "five",
+     "start": 230.548,
+     "end": 230.865
+    },
+    {
+     "text": "hundred",
+     "start": 230.865,
+     "end": 231.364
+    },
+    {
+     "text": "kilometres",
+     "start": 231.364,
+     "end": 232.046
+    },
+    {
+     "text": "across.",
+     "start": 232.046,
+     "end": 232.667
+    }
+   ]
+  },
+  {
+   "id": "x2",
+   "text": "In two thousand five, the Cassini spacecraft saw jets of water vapor and ice shooting out of cracks near its south pole. Later it mapped a hundred and one of them.",
+   "start": 233.017,
+   "end": 242.308,
+   "words": [
+    {
+     "text": "In",
+     "start": 233.017,
+     "end": 233.191
+    },
+    {
+     "text": "two",
+     "start": 233.191,
+     "end": 233.419
+    },
+    {
+     "text": "thousand",
+     "start": 233.419,
+     "end": 233.918
+    },
+    {
+     "text": "five,",
+     "start": 233.918,
+     "end": 234.363
+    },
+    {
+     "text": "the",
+     "start": 234.363,
+     "end": 234.591
+    },
+    {
+     "text": "Cassini",
+     "start": 234.591,
+     "end": 235.036
+    },
+    {
+     "text": "spacecraft",
+     "start": 235.036,
+     "end": 235.644
+    },
+    {
+     "text": "saw",
+     "start": 235.644,
+     "end": 235.872
+    },
+    {
+     "text": "jets",
+     "start": 235.872,
+     "end": 236.154
+    },
+    {
+     "text": "of",
+     "start": 236.154,
+     "end": 236.328
+    },
+    {
+     "text": "water",
+     "start": 236.328,
+     "end": 236.665
+    },
+    {
+     "text": "vapor",
+     "start": 236.665,
+     "end": 237.001
+    },
+    {
+     "text": "and",
+     "start": 237.001,
+     "end": 237.229
+    },
+    {
+     "text": "ice",
+     "start": 237.229,
+     "end": 237.457
+    },
+    {
+     "text": "shooting",
+     "start": 237.457,
+     "end": 237.956
+    },
+    {
+     "text": "out",
+     "start": 237.956,
+     "end": 238.184
+    },
+    {
+     "text": "of",
+     "start": 238.184,
+     "end": 238.358
+    },
+    {
+     "text": "cracks",
+     "start": 238.358,
+     "end": 238.749
+    },
+    {
+     "text": "near",
+     "start": 238.749,
+     "end": 239.031
+    },
+    {
+     "text": "its",
+     "start": 239.031,
+     "end": 239.259
+    },
+    {
+     "text": "south",
+     "start": 239.259,
+     "end": 239.595
+    },
+    {
+     "text": "pole.",
+     "start": 239.595,
+     "end": 240.041
+    },
+    {
+     "text": "Later",
+     "start": 240.191,
+     "end": 240.471
+    },
+    {
+     "text": "it",
+     "start": 240.471,
+     "end": 240.616
+    },
+    {
+     "text": "mapped",
+     "start": 240.616,
+     "end": 240.941
+    },
+    {
+     "text": "a",
+     "start": 240.941,
+     "end": 241.041
+    },
+    {
+     "text": "hundred",
+     "start": 241.041,
+     "end": 241.412
+    },
+    {
+     "text": "and",
+     "start": 241.412,
+     "end": 241.602
+    },
+    {
+     "text": "one",
+     "start": 241.602,
+     "end": 241.792
+    },
+    {
+     "text": "of",
+     "start": 241.792,
+     "end": 241.937
+    },
+    {
+     "text": "them.",
+     "start": 241.937,
+     "end": 242.308
+    }
+   ]
+  },
+  {
+   "id": "x3",
+   "text": "The water comes from an ocean hidden under the ice.",
+   "start": 242.658,
+   "end": 245.268,
+   "words": [
+    {
+     "text": "The",
+     "start": 242.658,
+     "end": 242.853
+    },
+    {
+     "text": "water",
+     "start": 242.853,
+     "end": 243.142
+    },
+    {
+     "text": "comes",
+     "start": 243.142,
+     "end": 243.431
+    },
+    {
+     "text": "from",
+     "start": 243.431,
+     "end": 243.674
+    },
+    {
+     "text": "an",
+     "start": 243.674,
+     "end": 243.823
+    },
+    {
+     "text": "ocean",
+     "start": 243.823,
+     "end": 244.112
+    },
+    {
+     "text": "hidden",
+     "start": 244.112,
+     "end": 244.448
+    },
+    {
+     "text": "under",
+     "start": 244.448,
+     "end": 244.737
+    },
+    {
+     "text": "the",
+     "start": 244.737,
+     "end": 244.933
+    },
+    {
+     "text": "ice.",
+     "start": 244.933,
+     "end": 245.268
+    }
+   ]
+  },
+  {
+   "id": "x4",
+   "text": "And these geysers keep time too. Every thirty three hours, the moon goes once around Saturn.",
+   "start": 245.618,
+   "end": 250.838,
+   "words": [
+    {
+     "text": "And",
+     "start": 245.618,
+     "end": 245.821
+    },
+    {
+     "text": "these",
+     "start": 245.821,
+     "end": 246.119
+    },
+    {
+     "text": "geysers",
+     "start": 246.119,
+     "end": 246.514
+    },
+    {
+     "text": "keep",
+     "start": 246.514,
+     "end": 246.765
+    },
+    {
+     "text": "time",
+     "start": 246.765,
+     "end": 247.015
+    },
+    {
+     "text": "too.",
+     "start": 247.015,
+     "end": 247.362
+    },
+    {
+     "text": "Every",
+     "start": 247.512,
+     "end": 247.825
+    },
+    {
+     "text": "thirty",
+     "start": 247.825,
+     "end": 248.188
+    },
+    {
+     "text": "three",
+     "start": 248.188,
+     "end": 248.5
+    },
+    {
+     "text": "hours,",
+     "start": 248.5,
+     "end": 248.964
+    },
+    {
+     "text": "the",
+     "start": 248.964,
+     "end": 249.175
+    },
+    {
+     "text": "moon",
+     "start": 249.175,
+     "end": 249.437
+    },
+    {
+     "text": "goes",
+     "start": 249.437,
+     "end": 249.699
+    },
+    {
+     "text": "once",
+     "start": 249.699,
+     "end": 249.961
+    },
+    {
+     "text": "around",
+     "start": 249.961,
+     "end": 250.324
+    },
+    {
+     "text": "Saturn.",
+     "start": 250.324,
+     "end": 250.838
+    }
+   ]
+  },
+  {
+   "id": "x5",
+   "text": "Close to Saturn, its gravity squeezes the cracks narrower, and the spray dims. Farther out, the cracks open, and the plume shines three to four times brighter.",
+   "start": 251.188,
+   "end": 260.482,
+   "words": [
+    {
+     "text": "Close",
+     "start": 251.188,
+     "end": 251.517
+    },
+    {
+     "text": "to",
+     "start": 251.517,
+     "end": 251.687
+    },
+    {
+     "text": "Saturn,",
+     "start": 251.687,
+     "end": 252.228
+    },
+    {
+     "text": "its",
+     "start": 252.228,
+     "end": 252.451
+    },
+    {
+     "text": "gravity",
+     "start": 252.451,
+     "end": 252.886
+    },
+    {
+     "text": "squeezes",
+     "start": 252.886,
+     "end": 253.375
+    },
+    {
+     "text": "the",
+     "start": 253.375,
+     "end": 253.598
+    },
+    {
+     "text": "cracks",
+     "start": 253.598,
+     "end": 253.98
+    },
+    {
+     "text": "narrower,",
+     "start": 253.98,
+     "end": 254.627
+    },
+    {
+     "text": "and",
+     "start": 254.627,
+     "end": 254.85
+    },
+    {
+     "text": "the",
+     "start": 254.85,
+     "end": 255.073
+    },
+    {
+     "text": "spray",
+     "start": 255.073,
+     "end": 255.402
+    },
+    {
+     "text": "dims.",
+     "start": 255.402,
+     "end": 255.838
+    },
+    {
+     "text": "Farther",
+     "start": 255.988,
+     "end": 256.398
+    },
+    {
+     "text": "out,",
+     "start": 256.398,
+     "end": 256.758
+    },
+    {
+     "text": "the",
+     "start": 256.758,
+     "end": 256.968
+    },
+    {
+     "text": "cracks",
+     "start": 256.968,
+     "end": 257.329
+    },
+    {
+     "text": "open,",
+     "start": 257.329,
+     "end": 257.739
+    },
+    {
+     "text": "and",
+     "start": 257.739,
+     "end": 257.949
+    },
+    {
+     "text": "the",
+     "start": 257.949,
+     "end": 258.16
+    },
+    {
+     "text": "plume",
+     "start": 258.16,
+     "end": 258.47
+    },
+    {
+     "text": "shines",
+     "start": 258.47,
+     "end": 258.83
+    },
+    {
+     "text": "three",
+     "start": 258.83,
+     "end": 259.14
+    },
+    {
+     "text": "to",
+     "start": 259.14,
+     "end": 259.301
+    },
+    {
+     "text": "four",
+     "start": 259.301,
+     "end": 259.561
+    },
+    {
+     "text": "times",
+     "start": 259.561,
+     "end": 259.871
+    },
+    {
+     "text": "brighter.",
+     "start": 259.871,
+     "end": 260.482
+    }
+   ]
+  },
+  {
+   "id": "x6",
+   "text": "A geyser with its timer set by a planet.",
+   "start": 260.882,
+   "end": 263.179,
+   "words": [
+    {
+     "text": "A",
+     "start": 260.882,
+     "end": 260.995
+    },
+    {
+     "text": "geyser",
+     "start": 260.995,
+     "end": 261.364
+    },
+    {
+     "text": "with",
+     "start": 261.364,
+     "end": 261.63
+    },
+    {
+     "text": "its",
+     "start": 261.63,
+     "end": 261.846
+    },
+    {
+     "text": "timer",
+     "start": 261.846,
+     "end": 262.164
+    },
+    {
+     "text": "set",
+     "start": 262.164,
+     "end": 262.379
+    },
+    {
+     "text": "by",
+     "start": 262.379,
+     "end": 262.543
+    },
+    {
+     "text": "a",
+     "start": 262.543,
+     "end": 262.656
+    },
+    {
+     "text": "planet.",
+     "start": 262.656,
+     "end": 263.179
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "Back here, nobody sets Old Faithful's clock either. Rain refills it. Heat warms it. The pinch holds it. A spill sets it off. That's the timer.",
+   "start": 263.879,
+   "end": 272.898,
+   "words": [
+    {
+     "text": "Back",
+     "start": 263.879,
+     "end": 264.138
+    },
+    {
+     "text": "here,",
+     "start": 264.138,
+     "end": 264.546
+    },
+    {
+     "text": "nobody",
+     "start": 264.546,
+     "end": 264.905
+    },
+    {
+     "text": "sets",
+     "start": 264.905,
+     "end": 265.163
+    },
+    {
+     "text": "Old",
+     "start": 265.163,
+     "end": 265.373
+    },
+    {
+     "text": "Faithful's",
+     "start": 265.373,
+     "end": 265.93
+    },
+    {
+     "text": "clock",
+     "start": 265.93,
+     "end": 266.239
+    },
+    {
+     "text": "either.",
+     "start": 266.239,
+     "end": 266.747
+    },
+    {
+     "text": "Rain",
+     "start": 266.947,
+     "end": 267.245
+    },
+    {
+     "text": "refills",
+     "start": 267.245,
+     "end": 267.715
+    },
+    {
+     "text": "it.",
+     "start": 267.715,
+     "end": 268.071
+    },
+    {
+     "text": "Heat",
+     "start": 268.071,
+     "end": 268.369
+    },
+    {
+     "text": "warms",
+     "start": 268.369,
+     "end": 268.725
+    },
+    {
+     "text": "it.",
+     "start": 268.725,
+     "end": 269.08
+    },
+    {
+     "text": "The",
+     "start": 269.08,
+     "end": 269.321
+    },
+    {
+     "text": "pinch",
+     "start": 269.321,
+     "end": 269.676
+    },
+    {
+     "text": "holds",
+     "start": 269.676,
+     "end": 270.032
+    },
+    {
+     "text": "it.",
+     "start": 270.032,
+     "end": 270.387
+    },
+    {
+     "text": "A",
+     "start": 270.387,
+     "end": 270.514
+    },
+    {
+     "text": "spill",
+     "start": 270.514,
+     "end": 270.869
+    },
+    {
+     "text": "sets",
+     "start": 270.869,
+     "end": 271.167
+    },
+    {
+     "text": "it",
+     "start": 271.167,
+     "end": 271.351
+    },
+    {
+     "text": "off.",
+     "start": 271.351,
+     "end": 271.764
+    },
+    {
+     "text": "That's",
+     "start": 271.964,
+     "end": 272.29
+    },
+    {
+     "text": "the",
+     "start": 272.29,
+     "end": 272.481
+    },
+    {
+     "text": "timer.",
+     "start": 272.481,
+     "end": 272.898
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "text": "For the thirty second version of ideas like this, follow Why It Happens.",
+   "start": 273.498,
+   "end": 277.471,
+   "words": [
+    {
+     "text": "For",
+     "start": 273.498,
+     "end": 273.707
+    },
+    {
+     "text": "the",
+     "start": 273.707,
+     "end": 273.917
+    },
+    {
+     "text": "thirty",
+     "start": 273.917,
+     "end": 274.276
+    },
+    {
+     "text": "second",
+     "start": 274.276,
+     "end": 274.636
+    },
+    {
+     "text": "version",
+     "start": 274.636,
+     "end": 275.045
+    },
+    {
+     "text": "of",
+     "start": 275.045,
+     "end": 275.205
+    },
+    {
+     "text": "ideas",
+     "start": 275.205,
+     "end": 275.514
+    },
+    {
+     "text": "like",
+     "start": 275.514,
+     "end": 275.774
+    },
+    {
+     "text": "this,",
+     "start": 275.774,
+     "end": 276.183
+    },
+    {
+     "text": "follow",
+     "start": 276.183,
+     "end": 276.542
+    },
+    {
+     "text": "Why",
+     "start": 276.542,
+     "end": 276.752
+    },
+    {
+     "text": "It",
+     "start": 276.752,
+     "end": 276.912
+    },
+    {
+     "text": "Happens.",
+     "start": 276.912,
+     "end": 277.471
+    }
+   ]
+  }
+ ]
+}
