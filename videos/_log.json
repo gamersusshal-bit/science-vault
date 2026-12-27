@@ -102,7 +102,7 @@
    "series_no": 4,
    "format": "short",
    "note": "Studio export of 2026-11-19 lists this Short as L0TDYoAHhh0; the earlier id fD_tuDMX1BM shows Video unavailable.",
-   "title_live": "Why You Still Feel Like You\u2019re Spinning After You Stop?  #ear #humanbody #humanity #biology #science"
+   "title_live": "Why You Still Feel Like You’re Spinning After You Stop?  #ear #humanbody #humanity #biology #science"
   },
   {
    "date": "2026-11-18",
@@ -629,7 +629,7 @@
    "duration_s": 31.5,
    "hero_visual": "night-lagoon teal: a sand island market stall with a striped awning, a shelf of loaves and a hanging LOAF PRICE tag (EXAMPLE 1.00 -> 2.00); four buyers holding green cash stacks that double; flying bills bidding; second row of loaves for the 'double the bread too' case; rule panel with MONEY line outgrowing WHAT IT BUYS, 1 NOTE = 1/2 LOAF, INFLATION stamp",
    "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/money-doubled.mp4",
-   "note": "Rendered and passed the gates on 2026-11-30, but NOT scheduled: in this scheduled run the vidIQ server again exposed none of the upload/draft/schedule tools (only vidiq_media_upscale, vidiq_compose_update, vidiq_x_trending_post_search). Public MP4 on the renders branch; thumbnail on main. Two fix rounds used (island and rule-panel motion). Known small flaw left after the round limit: during 4-7 s the 'EXAMPLE \u00b7 $ OR \u20b9' label under the price tag wraps, and the \u20b9 sits on the dashed arrow.",
+   "note": "Rendered and passed the gates on 2026-11-30, but NOT scheduled: in this scheduled run the vidIQ server again exposed none of the upload/draft/schedule tools (only vidiq_media_upscale, vidiq_compose_update, vidiq_x_trending_post_search). Public MP4 on the renders branch; thumbnail on main. Two fix rounds used (island and rule-panel motion). Known small flaw left after the round limit: during 4-7 s the 'EXAMPLE · $ OR ₹' label under the price tag wraps, and the ₹ sits on the dashed arrow.",
    "date": "2026-11-30",
    "voice": "af_heart",
    "fizz": false,
@@ -740,7 +740,7 @@
    "duration_s": 31.2,
    "hero_visual": "navy space, orange/ocean-blue: top-down globe from above the North Pole halting with a jolt, orange figure skidding east along the equator with wind streaks, speed meter 0 -> 1,040 MPH, pole figure at 0 MPH with radial speed arrows; cross-section with rock bulge and ocean shell draining to polar oceans as a green equatorial land belt appears; orbit view with a non-spinning Earth and pin going light/dark once per orbit",
    "render_url": null,
-   "note": "DROPPED at the visual gate on 2026-12-03 after the two allowed fix rounds: in the final render the wind streaks cross the small km/h line under the speed meter (about 7-10 s, camera push-in) and the 'YOU \u00b7 EQUATOR' label sits over the polar ice cap. Automatic gate PASS (31.2 s, -14.2 LUFS; motion warn 16.5-19 s). Likely fix for a future run: remove the push-in in the top view (or move the km/h line) and anchor the label outside the globe. Script, sources, scene and audio are committed; not rendered to the renders branch, no thumbnail.",
+   "note": "DROPPED at the visual gate on 2026-12-03 after the two allowed fix rounds: in the final render the wind streaks cross the small km/h line under the speed meter (about 7-10 s, camera push-in) and the 'YOU · EQUATOR' label sits over the polar ice cap. Automatic gate PASS (31.2 s, -14.2 LUFS; motion warn 16.5-19 s). Likely fix for a future run: remove the push-in in the top view (or move the km/h line) and anchor the label outside the globe. Script, sources, scene and audio are committed; not rendered to the renders branch, no thumbnail.",
    "date": "2026-12-03",
    "voice": "af_heart",
    "fizz": false,
@@ -2264,7 +2264,7 @@
    "look": "3d",
    "hook_end_s": 1.93,
    "title": "This Seed Just Exploded. Why? | Why It Happens #34",
-   "description": "A popcorn kernel is a tiny pressure cooker. As it heats, the water inside boils, but the hard shell traps the steam; near 180 \u00b0C the pressure reaches roughly ten times normal air pressure, the shell rips, and the starch foams out, turning the kernel inside out. A kernel with a nicked shell leaks its steam and never pops. Simplified drawing, enlarged and not to scale.\n\nHow many unpopped kernels do you usually find at the bottom of the bowl?\n\n#shorts #popcorn #science #chemistry",
+   "description": "A popcorn kernel is a tiny pressure cooker. As it heats, the water inside boils, but the hard shell traps the steam; near 180 °C the pressure reaches roughly ten times normal air pressure, the shell rips, and the starch foams out, turning the kernel inside out. A kernel with a nicked shell leaks its steam and never pops. Simplified drawing, enlarged and not to scale.\n\nHow many unpopped kernels do you usually find at the bottom of the bowl?\n\n#shorts #popcorn #science #chemistry",
    "tags": [
     "why does popcorn pop",
     "how popcorn pops",
@@ -2333,6 +2333,34 @@
    "upload_via": "composio",
    "url": "https://www.youtube.com/shorts/deVOwfCvF6k",
    "thumbnail": "accepted (YOUTUBE_UPDATE_THUMBNAIL; sets the wide 16:9 image only)"
+  },
+  {
+   "slug": "geyser-timer-long",
+   "date": "2026-12-27",
+   "field": "science: earth and weather",
+   "series": "Why It Happens",
+   "series_no": null,
+   "format": "long",
+   "look": "flat",
+   "related_shorts": [
+    "geyser-timer"
+   ],
+   "voice": "af_heart",
+   "fizz": false,
+   "title": "Why Old Faithful Erupts on a Timer, and When It Stopped",
+   "duration_s": 279.4,
+   "category_id": 28,
+   "status": "scheduled",
+   "publish_at": "2026-12-27T18:00:00+05:30",
+   "postId": "M3PO09QR6no",
+   "revision": null,
+   "url": "https://www.youtube.com/watch?v=M3PO09QR6no",
+   "hero_visual": "16:9 strip of nine worlds: a cut-away Old Faithful erupting with four part icons (TIMER PARTS 0/4 meter); a water column beside a depth-vs-boiling-point graph with a drill probe to 237 C at 330 m; hot spring vs geyser and a camera dive to the pinch and car-sized cavern, lid-on-a-pot; splash trigger with a weight bar, two-needle gauge and 1:1600 steam cube; eruption timeline with a stopwatch and a ~100 min dial; the 1959 quake waking a field of springs, gap bars, a stopped clock, trees on the mound, drought bar and rain refilling; four parts converging, a globe with Yellowstone 500+, silica lining sealing leaks, Steamboat vs Old Faithful; Enceladus with jets, a cut-away ocean, and an eccentric orbit with a plume-brightness meter; back to Old Faithful",
+   "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders-long/geyser-timer-long.mp4",
+   "thumbnail_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/main/thumbs/geyser-timer-long.jpg",
+   "note": "check PASS 279.4 s, -14.1 LUFS, 1920x1080, 30 fps; rendered with chrome-headless-shell (per the candle-ball-long note); one fix round (probe readout overlapping the graph axis). motion.py warns on most stretches because it is calibrated for 9:16 Shorts; contact sheets and full-size stills show change every few seconds. vidIQ posting tools not exposed in this run, so uploaded through Composio (PLAYBOOK 5b) after the 13:30 India quota reset: uploaded PRIVATE 2026-12-27T08:07Z, publishAt set to 2026-12-27T12:30:00Z (YouTube echoed it). Scheduled with a veto window as the weekly task prompt says, although PLAYBOOK 5 now says publish directly. revision is null because Composio uploads have none.",
+   "upload_via": "composio",
+   "thumbnail": "accepted 2026-12-27T08:08Z"
   }
  ]
 }
