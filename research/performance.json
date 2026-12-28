@@ -142,7 +142,7 @@
     },
     {
      "id": "L0TDYoAHhh0",
-     "title": "Why You Still Feel Like You\u2019re Spinning After You Stop?  #ear #humanbody #humanity #biology #science",
+     "title": "Why You Still Feel Like You’re Spinning After You Stop?  #ear #humanbody #humanity #biology #science",
      "published": "Nov 17, 2026",
      "duration_s": 35,
      "views": 1205,
@@ -8364,6 +8364,168 @@
      0
     ]
    ]
+  },
+  {
+   "date": "2026-12-28",
+   "source": "composio YOUTUBE_QUERY_ANALYTICS 2026-12-20..2026-12-27 (dimension video), 2026-11-30..2026-12-27 (video, insightTrafficSourceType) and 2025-01-01..2026-12-27 totals, read about 04:00 UTC; data lags 1-2 days: cloud-float, phone-buzz (2026-12-26), popcorn-pop, disk-fly and geyser-timer-long (2026-12-27) have no rows yet. vidIQ snapshot tools not exposed; Data API reads (video details, channel statistics) refused with quotaExceeded, so no subscriber total this run.",
+   "channel_totals_analytics": {
+    "views": 91714,
+    "subscribersGained": 53,
+    "subscribersLost": 19,
+    "net_subscribers": 34
+   },
+   "change_since_2026_12_27": {
+    "views": 2086,
+    "net_subscribers": 0
+   },
+   "recent_shorts_7d": {
+    "cable-snap": {
+     "views": 1262,
+     "engagedViews": 646,
+     "stay_rate": 51.2,
+     "averageViewPercentage": 63.4,
+     "likes": 8,
+     "shares": 0,
+     "subscribersGained": 1,
+     "date": "2026-12-20",
+     "look": null
+    },
+    "propeller-bend": {
+     "views": 1108,
+     "engagedViews": 577,
+     "stay_rate": 52.1,
+     "averageViewPercentage": 63.73,
+     "likes": 6,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-21",
+     "look": null
+    },
+    "geyser-timer": {
+     "views": 1092,
+     "engagedViews": 517,
+     "stay_rate": 47.3,
+     "averageViewPercentage": 88.78,
+     "likes": 4,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-21",
+     "look": null
+    },
+    "barcode-beep": {
+     "views": 1084,
+     "engagedViews": 500,
+     "stay_rate": 46.1,
+     "averageViewPercentage": 69.89,
+     "likes": 8,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-25",
+     "look": "flat"
+    },
+    "key-almost": {
+     "views": 1080,
+     "engagedViews": 553,
+     "stay_rate": 51.2,
+     "averageViewPercentage": 79.18,
+     "likes": 1,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-24",
+     "look": "3d"
+    },
+    "loop-light": {
+     "views": 1031,
+     "engagedViews": 486,
+     "stay_rate": 47.1,
+     "averageViewPercentage": 64.91,
+     "likes": 3,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-22",
+     "look": null
+    },
+    "skater-spin": {
+     "views": 1019,
+     "engagedViews": 583,
+     "stay_rate": 57.2,
+     "averageViewPercentage": 67.64,
+     "likes": 7,
+     "shares": 0,
+     "subscribersGained": 1,
+     "date": "2026-12-22",
+     "look": null
+    },
+    "flamingo-leg": {
+     "views": 1012,
+     "engagedViews": 461,
+     "stay_rate": 45.6,
+     "averageViewPercentage": 106.52,
+     "likes": 10,
+     "shares": 0,
+     "subscribersGained": 1,
+     "date": "2026-12-20",
+     "look": null
+    },
+    "microwave-wifi": {
+     "views": 1007,
+     "engagedViews": 422,
+     "stay_rate": 41.9,
+     "averageViewPercentage": 134.83,
+     "likes": 8,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-23",
+     "look": "flat"
+    },
+    "jupiter-fall": {
+     "views": 988,
+     "engagedViews": 459,
+     "stay_rate": 46.5,
+     "averageViewPercentage": 76.61,
+     "likes": 11,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-23",
+     "look": "3d"
+    },
+    "gecko-glass": {
+     "views": 908,
+     "engagedViews": 398,
+     "stay_rate": 43.8,
+     "averageViewPercentage": 70.01,
+     "likes": 3,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-25",
+     "look": "3d"
+    },
+    "paperclip-float": {
+     "views": 764,
+     "engagedViews": 369,
+     "stay_rate": 48.3,
+     "averageViewPercentage": 176.39,
+     "likes": 1,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-24",
+     "look": "flat"
+    }
+   },
+   "traffic_sources_28d": {
+    "NO_LINK_OTHER": 4,
+    "SUBSCRIBER": 31,
+    "YT_CHANNEL": 79,
+    "YT_SEARCH": 2139,
+    "RELATED_VIDEO": 4,
+    "YT_OTHER_PAGE": 559,
+    "EXT_URL": 12,
+    "PLAYLIST": 4,
+    "SHORTS": 50282,
+    "HASHTAGS": 2,
+    "SOUND_PAGE": 1
+   },
+   "monday_note": "Weekly check (Monday). 28-day video rows saved in recent_shorts_7d for the last 7 days only; the 28-day table (50 rows) is in the session log. Stay rate of the 12 Shorts with rows: median about 47.2%, range 41.9-57.2% (skater-spin highest). 3D vs flat so far: key-almost 51.2, jupiter-fall 46.5, gecko-glass 43.8 (3D) vs barcode-beep 46.1, microwave-wifi 41.9, paperclip-float 48.3 (flat): no clear gap yet; the 2g decision is due 2027-01-04."
   }
  ]
 }
