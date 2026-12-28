@@ -1,0 +1,189 @@
+{
+ "slug": "spoon-bend",
+ "title": "This Spoon Just Broke. Or Did It? | Why It Happens #35",
+ "voice": "af_heart",
+ "series": "Why It Happens",
+ "series_no": 35,
+ "format": "short",
+ "date": "2026-12-28",
+ "look": "flat",
+ "field": "science: physics",
+ "simplified": "SIMPLIFIED: a side-on drawing of a glass, a spoon and light rays; the shift of the spoon's image is exaggerated so it is easy to see.",
+ "beats": {
+  "drop": {
+   "line": "hook",
+   "word": "broke"
+  },
+  "hit": {
+   "line": "strange",
+   "word": "isn't"
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "parts": [
+    {
+     "text": "This spoon just broke.",
+     "speed": 1.05,
+     "pause": 0.05
+    },
+    {
+     "text": "Or did it?",
+     "speed": 1.0,
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "fill",
+   "parts": [
+    {
+     "text": "Fill the glass, and the break climbs with the water.",
+     "speed": 1.04,
+     "pause": 0.3,
+     "tts": "Fill the glass... and the break climbs with the water."
+    }
+   ]
+  },
+  {
+   "id": "pour",
+   "parts": [
+    {
+     "text": "Pour it out, and the spoon is straight again.",
+     "speed": 1.02,
+     "pause": 0.35,
+     "tts": "Pour it out, and the spoon is straight again."
+    }
+   ]
+  },
+  {
+   "id": "light",
+   "parts": [
+    {
+     "text": "Light from the spoon slows in water and bends at the surface.",
+     "speed": 1.03,
+     "pause": 0.3,
+     "tts": "Light from the spoon slows in water, and bends at the surface."
+    }
+   ]
+  },
+  {
+   "id": "strange",
+   "parts": [
+    {
+     "text": "Here's the strange part.",
+     "speed": 0.95,
+     "pause": 0.18
+    },
+    {
+     "text": "Your eye traces it straight back, to a spoon that isn't there.",
+     "speed": 0.98,
+     "pause": 0.35,
+     "tts": "Your eye traces it straight back... to a spoon that isn't there."
+    }
+   ]
+  },
+  {
+   "id": "fish",
+   "parts": [
+    {
+     "text": "So a fish sits deeper than it looks.",
+     "speed": 0.98,
+     "pause": 0.35
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "parts": [
+    {
+     "text": "The spoon never broke. The light did.",
+     "speed": 0.9,
+     "pause": 0,
+     "tts": "The spoon never broke. The light did."
+    }
+   ]
+  }
+ ],
+ "hook_candidates": [
+  {
+   "text": "This spoon just broke. Or did it?",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 2,
+    "about_this": 2,
+    "concrete_start": 2,
+    "true_as_worded": 2
+   },
+   "total": 12,
+   "note": "7 words; the spoon drops into the water and visibly snaps at the surface by 0.5 s; 'Or did it?' keeps it true and open"
+  },
+  {
+   "text": "Same spoon. Why is half of it somewhere else?",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 1,
+    "question_open": 2,
+    "about_this": 2,
+    "concrete_start": 2,
+    "true_as_worded": 2
+   },
+   "total": 11,
+   "note": "9 words, too long for 2.2 s"
+  },
+  {
+   "text": "You've seen this at dinner. Why does it happen?",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 1,
+    "question_open": 2,
+    "about_this": 1,
+    "concrete_start": 1,
+    "true_as_worded": 2
+   },
+   "total": 9,
+   "note": "'you' format; vague"
+  },
+  {
+   "text": "Watch the water line. The spoon breaks there.",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 1,
+    "about_this": 2,
+    "concrete_start": 2,
+    "true_as_worded": 1
+   },
+   "total": 10,
+   "note": "dare format, new; 'breaks' is false as worded"
+  },
+  {
+   "text": "Water bends light, so spoons look broken.",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 1,
+    "question_open": 0,
+    "about_this": 1,
+    "concrete_start": 1,
+    "true_as_worded": 2
+   },
+   "total": 7,
+   "note": "states the answer (2c rule 1)"
+  }
+ ],
+ "sources": [
+  "A straight rod in water looks bent at the surface because light bends (refracts) as it crosses the water-air boundary; water's refractive index is about 1.33 and air's about 1.00: University of Colorado Boulder Physics Lecture Demonstrations, 'Ruler in Water', https://physicslabs.colorado.edu/demos/optics/geometrical-optics/refraction-from-flat-surfaces/ruler-in-water/",
+  "Light travels more slowly in water than in air (n = c/v; n = 1.33 for water), and changes direction at the boundary (Snell's law); an object under water is seen where the refracted rays appear to come from when traced back, so it appears closer to the surface than it is; a fish appears at about three quarters of its real depth seen from above: OpenStax University Physics Volume 3, 1.2 'The Law of Refraction' and 2.3 'Images Formed by Refraction', https://openstax.org/books/university-physics-volume-3/pages/2-3-images-formed-by-refraction",
+  "With no water there is no water-air boundary to bend the light, so the spoon looks straight (the effect exists only where the light crosses the surface): same sources"
+ ],
+ "thumb": {
+  "at": 2.4,
+  "text": [
+   "THIS SPOON",
+   "ISN'T BROKEN"
+  ],
+  "accent": "#ff8a3d"
+ }
+}

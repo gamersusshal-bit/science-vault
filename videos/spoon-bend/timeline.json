@@ -1,0 +1,412 @@
+{
+ "slug": "spoon-bend",
+ "fps": 30,
+ "duration": 22.713,
+ "beats": {
+  "drop": 0.964,
+  "hit": 15.479
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "This spoon just broke. Or did it?",
+   "start": 0.2,
+   "end": 2.163,
+   "words": [
+    {
+     "text": "This",
+     "start": 0.2,
+     "end": 0.439
+    },
+    {
+     "text": "spoon",
+     "start": 0.439,
+     "end": 0.725
+    },
+    {
+     "text": "just",
+     "start": 0.725,
+     "end": 0.964
+    },
+    {
+     "text": "broke.",
+     "start": 0.964,
+     "end": 1.388
+    },
+    {
+     "text": "Or",
+     "start": 1.438,
+     "end": 1.609
+    },
+    {
+     "text": "did",
+     "start": 1.609,
+     "end": 1.833
+    },
+    {
+     "text": "it?",
+     "start": 1.833,
+     "end": 2.163
+    }
+   ]
+  },
+  {
+   "id": "fill",
+   "text": "Fill the glass, and the break climbs with the water.",
+   "start": 2.463,
+   "end": 4.989,
+   "words": [
+    {
+     "text": "Fill",
+     "start": 2.463,
+     "end": 2.686
+    },
+    {
+     "text": "the",
+     "start": 2.686,
+     "end": 2.866
+    },
+    {
+     "text": "glass,",
+     "start": 2.866,
+     "end": 3.26
+    },
+    {
+     "text": "and",
+     "start": 3.26,
+     "end": 3.44
+    },
+    {
+     "text": "the",
+     "start": 3.44,
+     "end": 3.619
+    },
+    {
+     "text": "break",
+     "start": 3.619,
+     "end": 3.885
+    },
+    {
+     "text": "climbs",
+     "start": 3.885,
+     "end": 4.193
+    },
+    {
+     "text": "with",
+     "start": 4.193,
+     "end": 4.416
+    },
+    {
+     "text": "the",
+     "start": 4.416,
+     "end": 4.596
+    },
+    {
+     "text": "water.",
+     "start": 4.596,
+     "end": 4.989
+    }
+   ]
+  },
+  {
+   "id": "pour",
+   "text": "Pour it out, and the spoon is straight again.",
+   "start": 5.289,
+   "end": 7.389,
+   "words": [
+    {
+     "text": "Pour",
+     "start": 5.289,
+     "end": 5.5
+    },
+    {
+     "text": "it",
+     "start": 5.5,
+     "end": 5.63
+    },
+    {
+     "text": "out,",
+     "start": 5.63,
+     "end": 5.922
+    },
+    {
+     "text": "and",
+     "start": 5.922,
+     "end": 6.092
+    },
+    {
+     "text": "the",
+     "start": 6.092,
+     "end": 6.262
+    },
+    {
+     "text": "spoon",
+     "start": 6.262,
+     "end": 6.513
+    },
+    {
+     "text": "is",
+     "start": 6.513,
+     "end": 6.643
+    },
+    {
+     "text": "straight",
+     "start": 6.643,
+     "end": 7.016
+    },
+    {
+     "text": "again.",
+     "start": 7.016,
+     "end": 7.389
+    }
+   ]
+  },
+  {
+   "id": "light",
+   "text": "Light from the spoon slows in water and bends at the surface.",
+   "start": 7.739,
+   "end": 11.057,
+   "words": [
+    {
+     "text": "Light",
+     "start": 7.739,
+     "end": 8.049
+    },
+    {
+     "text": "from",
+     "start": 8.049,
+     "end": 8.309
+    },
+    {
+     "text": "the",
+     "start": 8.309,
+     "end": 8.519
+    },
+    {
+     "text": "spoon",
+     "start": 8.519,
+     "end": 8.828
+    },
+    {
+     "text": "slows",
+     "start": 8.828,
+     "end": 9.138
+    },
+    {
+     "text": "in",
+     "start": 9.138,
+     "end": 9.298
+    },
+    {
+     "text": "water",
+     "start": 9.298,
+     "end": 9.608
+    },
+    {
+     "text": "and",
+     "start": 9.608,
+     "end": 9.818
+    },
+    {
+     "text": "bends",
+     "start": 9.818,
+     "end": 10.128
+    },
+    {
+     "text": "at",
+     "start": 10.128,
+     "end": 10.288
+    },
+    {
+     "text": "the",
+     "start": 10.288,
+     "end": 10.498
+    },
+    {
+     "text": "surface.",
+     "start": 10.498,
+     "end": 11.057
+    }
+   ]
+  },
+  {
+   "id": "strange",
+   "text": "Here's the strange part. Your eye traces it straight back, to a spoon that isn't there.",
+   "start": 11.357,
+   "end": 16.212,
+   "words": [
+    {
+     "text": "Here's",
+     "start": 11.357,
+     "end": 11.713
+    },
+    {
+     "text": "the",
+     "start": 11.713,
+     "end": 11.92
+    },
+    {
+     "text": "strange",
+     "start": 11.92,
+     "end": 12.325
+    },
+    {
+     "text": "part.",
+     "start": 12.325,
+     "end": 12.73
+    },
+    {
+     "text": "Your",
+     "start": 12.91,
+     "end": 13.157
+    },
+    {
+     "text": "eye",
+     "start": 13.157,
+     "end": 13.357
+    },
+    {
+     "text": "traces",
+     "start": 13.357,
+     "end": 13.7
+    },
+    {
+     "text": "it",
+     "start": 13.7,
+     "end": 13.852
+    },
+    {
+     "text": "straight",
+     "start": 13.852,
+     "end": 14.29
+    },
+    {
+     "text": "back,",
+     "start": 14.29,
+     "end": 14.68
+    },
+    {
+     "text": "to",
+     "start": 14.68,
+     "end": 14.832
+    },
+    {
+     "text": "a",
+     "start": 14.832,
+     "end": 14.937
+    },
+    {
+     "text": "spoon",
+     "start": 14.937,
+     "end": 15.232
+    },
+    {
+     "text": "that",
+     "start": 15.232,
+     "end": 15.479
+    },
+    {
+     "text": "isn't",
+     "start": 15.479,
+     "end": 15.774
+    },
+    {
+     "text": "there.",
+     "start": 15.774,
+     "end": 16.212
+    }
+   ]
+  },
+  {
+   "id": "fish",
+   "text": "So a fish sits deeper than it looks.",
+   "start": 16.562,
+   "end": 18.384,
+   "words": [
+    {
+     "text": "So",
+     "start": 16.562,
+     "end": 16.706
+    },
+    {
+     "text": "a",
+     "start": 16.706,
+     "end": 16.804
+    },
+    {
+     "text": "fish",
+     "start": 16.804,
+     "end": 17.038
+    },
+    {
+     "text": "sits",
+     "start": 17.038,
+     "end": 17.271
+    },
+    {
+     "text": "deeper",
+     "start": 17.271,
+     "end": 17.594
+    },
+    {
+     "text": "than",
+     "start": 17.594,
+     "end": 17.828
+    },
+    {
+     "text": "it",
+     "start": 17.828,
+     "end": 17.971
+    },
+    {
+     "text": "looks.",
+     "start": 17.971,
+     "end": 18.384
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "The spoon never broke. The light did.",
+   "start": 18.734,
+   "end": 20.913,
+   "words": [
+    {
+     "text": "The",
+     "start": 18.734,
+     "end": 18.945
+    },
+    {
+     "text": "spoon",
+     "start": 18.945,
+     "end": 19.256
+    },
+    {
+     "text": "never",
+     "start": 19.256,
+     "end": 19.568
+    },
+    {
+     "text": "broke.",
+     "start": 19.568,
+     "end": 20.029
+    },
+    {
+     "text": "The",
+     "start": 20.029,
+     "end": 20.24
+    },
+    {
+     "text": "light",
+     "start": 20.24,
+     "end": 20.551
+    },
+    {
+     "text": "did.",
+     "start": 20.551,
+     "end": 20.913
+    }
+   ]
+  }
+ ]
+}

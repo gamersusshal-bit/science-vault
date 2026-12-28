@@ -1,0 +1,387 @@
+{
+ "slug": "zipper-lock",
+ "fps": 30,
+ "duration": 23.202,
+ "beats": {
+  "drop": 0.791,
+  "hit": 17.715
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Every tooth locked. How?",
+   "start": 0.2,
+   "end": 1.808,
+   "words": [
+    {
+     "text": "Every",
+     "start": 0.2,
+     "end": 0.495
+    },
+    {
+     "text": "tooth",
+     "start": 0.495,
+     "end": 0.791
+    },
+    {
+     "text": "locked.",
+     "start": 0.791,
+     "end": 1.277
+    },
+    {
+     "text": "How?",
+     "start": 1.357,
+     "end": 1.808
+    }
+   ]
+  },
+  {
+   "id": "top",
+   "text": "Every tooth must lock before the slider hits the top.",
+   "start": 2.108,
+   "end": 5.039,
+   "words": [
+    {
+     "text": "Every",
+     "start": 2.108,
+     "end": 2.421
+    },
+    {
+     "text": "tooth",
+     "start": 2.421,
+     "end": 2.735
+    },
+    {
+     "text": "must",
+     "start": 2.735,
+     "end": 2.997
+    },
+    {
+     "text": "lock",
+     "start": 2.997,
+     "end": 3.26
+    },
+    {
+     "text": "before",
+     "start": 3.26,
+     "end": 3.624
+    },
+    {
+     "text": "the",
+     "start": 3.624,
+     "end": 3.836
+    },
+    {
+     "text": "slider",
+     "start": 3.836,
+     "end": 4.2
+    },
+    {
+     "text": "hits",
+     "start": 4.2,
+     "end": 4.463
+    },
+    {
+     "text": "the",
+     "start": 4.463,
+     "end": 4.675
+    },
+    {
+     "text": "top.",
+     "start": 4.675,
+     "end": 5.039
+    }
+   ]
+  },
+  {
+   "id": "down",
+   "text": "Slide it down, and the Y forks them apart again.",
+   "start": 5.339,
+   "end": 8.082,
+   "words": [
+    {
+     "text": "Slide",
+     "start": 5.339,
+     "end": 5.648
+    },
+    {
+     "text": "it",
+     "start": 5.648,
+     "end": 5.808
+    },
+    {
+     "text": "down,",
+     "start": 5.808,
+     "end": 6.217
+    },
+    {
+     "text": "and",
+     "start": 6.217,
+     "end": 6.426
+    },
+    {
+     "text": "the",
+     "start": 6.426,
+     "end": 6.636
+    },
+    {
+     "text": "Y",
+     "start": 6.636,
+     "end": 6.745
+    },
+    {
+     "text": "forks",
+     "start": 6.745,
+     "end": 7.055
+    },
+    {
+     "text": "them",
+     "start": 7.055,
+     "end": 7.314
+    },
+    {
+     "text": "apart",
+     "start": 7.314,
+     "end": 7.623
+    },
+    {
+     "text": "again.",
+     "start": 7.623,
+     "end": 8.082
+    }
+   ]
+  },
+  {
+   "id": "bump",
+   "text": "Going up, the Y squeezes each tooth's bump into the hollow of the next.",
+   "start": 8.432,
+   "end": 12.26,
+   "words": [
+    {
+     "text": "Going",
+     "start": 8.432,
+     "end": 8.734
+    },
+    {
+     "text": "up,",
+     "start": 8.734,
+     "end": 9.035
+    },
+    {
+     "text": "the",
+     "start": 9.035,
+     "end": 9.239
+    },
+    {
+     "text": "Y",
+     "start": 9.239,
+     "end": 9.346
+    },
+    {
+     "text": "squeezes",
+     "start": 9.346,
+     "end": 9.792
+    },
+    {
+     "text": "each",
+     "start": 9.792,
+     "end": 10.045
+    },
+    {
+     "text": "tooth's",
+     "start": 10.045,
+     "end": 10.443
+    },
+    {
+     "text": "bump",
+     "start": 10.443,
+     "end": 10.696
+    },
+    {
+     "text": "into",
+     "start": 10.696,
+     "end": 10.949
+    },
+    {
+     "text": "the",
+     "start": 10.949,
+     "end": 11.153
+    },
+    {
+     "text": "hollow",
+     "start": 11.153,
+     "end": 11.502
+    },
+    {
+     "text": "of",
+     "start": 11.502,
+     "end": 11.658
+    },
+    {
+     "text": "the",
+     "start": 11.658,
+     "end": 11.862
+    },
+    {
+     "text": "next.",
+     "start": 11.862,
+     "end": 12.26
+    }
+   ]
+  },
+  {
+   "id": "strange",
+   "text": "Here's the strange part. The slider holds nothing.",
+   "start": 12.56,
+   "end": 15.488,
+   "words": [
+    {
+     "text": "Here's",
+     "start": 12.56,
+     "end": 12.915
+    },
+    {
+     "text": "the",
+     "start": 12.915,
+     "end": 13.123
+    },
+    {
+     "text": "strange",
+     "start": 13.123,
+     "end": 13.528
+    },
+    {
+     "text": "part.",
+     "start": 13.528,
+     "end": 13.932
+    },
+    {
+     "text": "The",
+     "start": 14.112,
+     "end": 14.313
+    },
+    {
+     "text": "slider",
+     "start": 14.313,
+     "end": 14.657
+    },
+    {
+     "text": "holds",
+     "start": 14.657,
+     "end": 14.953
+    },
+    {
+     "text": "nothing.",
+     "start": 14.953,
+     "end": 15.488
+    }
+   ]
+  },
+  {
+   "id": "hold",
+   "text": "Pull the sides apart, and the teeth hold each other.",
+   "start": 15.788,
+   "end": 18.674,
+   "words": [
+    {
+     "text": "Pull",
+     "start": 15.788,
+     "end": 16.043
+    },
+    {
+     "text": "the",
+     "start": 16.043,
+     "end": 16.248
+    },
+    {
+     "text": "sides",
+     "start": 16.248,
+     "end": 16.551
+    },
+    {
+     "text": "apart,",
+     "start": 16.551,
+     "end": 17.001
+    },
+    {
+     "text": "and",
+     "start": 17.001,
+     "end": 17.207
+    },
+    {
+     "text": "the",
+     "start": 17.207,
+     "end": 17.412
+    },
+    {
+     "text": "teeth",
+     "start": 17.412,
+     "end": 17.715
+    },
+    {
+     "text": "hold",
+     "start": 17.715,
+     "end": 17.969
+    },
+    {
+     "text": "each",
+     "start": 17.969,
+     "end": 18.224
+    },
+    {
+     "text": "other.",
+     "start": 18.224,
+     "end": 18.674
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "The slider doesn't lock it. The teeth do.",
+   "start": 19.024,
+   "end": 21.402,
+   "words": [
+    {
+     "text": "The",
+     "start": 19.024,
+     "end": 19.234
+    },
+    {
+     "text": "slider",
+     "start": 19.234,
+     "end": 19.593
+    },
+    {
+     "text": "doesn't",
+     "start": 19.593,
+     "end": 20.003
+    },
+    {
+     "text": "lock",
+     "start": 20.003,
+     "end": 20.263
+    },
+    {
+     "text": "it.",
+     "start": 20.263,
+     "end": 20.573
+    },
+    {
+     "text": "The",
+     "start": 20.573,
+     "end": 20.783
+    },
+    {
+     "text": "teeth",
+     "start": 20.783,
+     "end": 21.093
+    },
+    {
+     "text": "do.",
+     "start": 21.093,
+     "end": 21.402
+    }
+   ]
+  }
+ ]
+}

@@ -1,6 +1,12 @@
 import { DiskFly } from "./diskFly/DiskFly";
 import diskFlyTimeline from "../../videos/disk-fly/timeline.json";
 import diskFlyScript from "../../videos/disk-fly/script.json";
+import { SpoonBend } from "./spoonBend/SpoonBend";
+import spoonBendTimeline from "../../videos/spoon-bend/timeline.json";
+import spoonBendScript from "../../videos/spoon-bend/script.json";
+import { ZipperLock } from "./zipperLock/ZipperLock";
+import zipperLockTimeline from "../../videos/zipper-lock/timeline.json";
+import zipperLockScript from "../../videos/zipper-lock/script.json";
 import { PopcornPop } from "./popcornPop/PopcornPop";
 import popcornPopTimeline from "../../videos/popcorn-pop/timeline.json";
 import popcornPopScript from "../../videos/popcorn-pop/script.json";
@@ -375,4 +381,6 @@ export const VIDEOS: { id: string; component: React.FC; duration: number; timeli
   { id: "geyser-timer-long", component: GeyserTimerLong, duration: geyserTimerLongTimeline.duration, thumb: geyserTimerLongScript.thumb, width: 1920, height: 1080 },
   { id: "disk-fly", component: DiskFly, duration: diskFlyTimeline.duration, thumb: diskFlyScript.thumb },
   { id: "popcorn-pop", component: PopcornPop, duration: popcornPopTimeline.duration, thumb: popcornPopScript.thumb },
+  { id: "spoon-bend", component: SpoonBend, duration: spoonBendTimeline.duration, thumb: spoonBendScript.thumb },
+  { id: "zipper-lock", component: ZipperLock, duration: zipperLockTimeline.duration, thumb: zipperLockScript.thumb },
 ];

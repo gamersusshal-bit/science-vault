@@ -1,0 +1,201 @@
+{
+ "slug": "zipper-lock",
+ "title": "One Pull. Every Tooth Locked. How? | How It Works #38",
+ "voice": "af_heart",
+ "series": "How It Works",
+ "series_no": 38,
+ "format": "short",
+ "date": "2026-12-28",
+ "look": "3d",
+ "field": "tech: engineering of everyday tech",
+ "simplified": "SIMPLIFIED: a generic metal zipper drawn from simple shapes, enlarged; not any brand's product.",
+ "beats": {
+  "drop": {
+   "line": "hook",
+   "word": "locked"
+  },
+  "hit": {
+   "line": "hold",
+   "word": "hold"
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "parts": [
+    {
+     "text": "Every tooth locked.",
+     "speed": 1.05,
+     "pause": 0.08
+    },
+    {
+     "text": "How?",
+     "speed": 1.0,
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "top",
+   "parts": [
+    {
+     "text": "Every tooth must lock before the slider hits the top.",
+     "speed": 1.04,
+     "pause": 0.3,
+     "tts": "Every tooth must lock, before the slider hits the top."
+    }
+   ]
+  },
+  {
+   "id": "down",
+   "parts": [
+    {
+     "text": "Slide it down, and the Y forks them apart again.",
+     "speed": 1.02,
+     "pause": 0.35,
+     "tts": "Slide it down... and the Y forks them apart again."
+    }
+   ]
+  },
+  {
+   "id": "bump",
+   "parts": [
+    {
+     "text": "Going up, the Y squeezes each tooth's bump into the hollow of the next.",
+     "speed": 1.04,
+     "pause": 0.3,
+     "tts": "Going up, the Y squeezes each tooth's bump, into the hollow of the next."
+    }
+   ]
+  },
+  {
+   "id": "strange",
+   "parts": [
+    {
+     "text": "Here's the strange part.",
+     "speed": 0.95,
+     "pause": 0.18
+    },
+    {
+     "text": "The slider holds nothing.",
+     "speed": 0.95,
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "hold",
+   "parts": [
+    {
+     "text": "Pull the sides apart, and the teeth hold each other.",
+     "speed": 0.98,
+     "pause": 0.35,
+     "tts": "Pull the sides apart... and the teeth hold each other."
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "parts": [
+    {
+     "text": "The slider doesn't lock it. The teeth do.",
+     "speed": 0.9,
+     "pause": 0
+    }
+   ]
+  }
+ ],
+ "hook_candidates": [
+  {
+   "text": "Every tooth locked. How?",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 2,
+    "about_this": 2,
+    "concrete_start": 2,
+    "true_as_worded": 2
+   },
+   "total": 12,
+   "note": "4 words; chosen after 'One pull locked every tooth. How?' (2.31 s) and 'Zip. Every tooth locked. How?' (2.35 s) ran over the 2.2 s limit; the slider shoots up and the teeth snap shut by 1 s; on-screen title adds ONE PULL."
+  },
+  {
+   "text": "One pull locked every tooth. How?",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 2,
+    "about_this": 2,
+    "concrete_start": 2,
+    "true_as_worded": 2
+   },
+   "total": 12,
+   "note": "6 words; the slider shoots up and the teeth snap shut behind it by 1 s; spoken 2.31 s, over the 2g limit, cut to the 5-word version"
+  },
+  {
+   "text": "Two rows of teeth. Zip. Locked. How?",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 2,
+    "about_this": 2,
+    "concrete_start": 2,
+    "true_as_worded": 2
+   },
+   "total": 12,
+   "note": "7 words, tie; the answer arrives at the same point, chose the one with one clear verb"
+  },
+  {
+   "text": "You zip your jacket daily. What's actually happening?",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 1,
+    "question_open": 2,
+    "about_this": 1,
+    "concrete_start": 1,
+    "true_as_worded": 2
+   },
+   "total": 9,
+   "note": "'you' format, new; abstract"
+  },
+  {
+   "text": "Watch this slider. It never touches the lock.",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 2,
+    "about_this": 2,
+    "concrete_start": 2,
+    "true_as_worded": 1
+   },
+   "total": 11,
+   "note": "dare format, new; 'never touches' is loose"
+  },
+  {
+   "text": "Zipper teeth lock themselves.",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 1,
+    "question_open": 0,
+    "about_this": 1,
+    "concrete_start": 1,
+    "true_as_worded": 2
+   },
+   "total": 7,
+   "note": "states the answer (2c rule 1)"
+  }
+ ],
+ "sources": [
+  "The slider contains a Y-shaped channel that, moving along the rows of teeth, meshes or separates them one by one; locking is done by moving it one way and unlocking by the opposite movement: Gideon Sundback, US Patent 1,219,881 'Separable Fastener' (20 March 1917), https://patents.google.com/patent/US1219881A/en ; YKK Fastening Products Group, 'Structure of Zipper' (cited in https://en.wikipedia.org/wiki/Zipper)",
+  "The teeth (members) on the two sides alternate, and the outside (bump) of one member nests within the recess (hollow) of the adjoining member in the locked state: Sundback, US Patent 1,219,881",
+  "Once locked, the two sides have 'practically no movement of separation'; the teeth are shaped so the ordinary forces on the closed zipper cannot unlock them, so the slider is not what holds it shut: Sundback, US Patent 1,219,881; Zipper (Mechanism section, quoting the patent), https://en.wikipedia.org/wiki/Zipper"
+ ],
+ "thumb": {
+  "at": 17.3,
+  "text": [
+   "NO SLIDER.",
+   "STILL LOCKED"
+  ],
+  "accent": "#3ee6a0"
+ }
+}
