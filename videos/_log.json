@@ -102,7 +102,7 @@
    "series_no": 4,
    "format": "short",
    "note": "Studio export of 2026-11-19 lists this Short as L0TDYoAHhh0; the earlier id fD_tuDMX1BM shows Video unavailable.",
-   "title_live": "Why You Still Feel Like You’re Spinning After You Stop?  #ear #humanbody #humanity #biology #science"
+   "title_live": "Why You Still Feel Like You\u2019re Spinning After You Stop?  #ear #humanbody #humanity #biology #science"
   },
   {
    "date": "2026-11-18",
@@ -629,7 +629,7 @@
    "duration_s": 31.5,
    "hero_visual": "night-lagoon teal: a sand island market stall with a striped awning, a shelf of loaves and a hanging LOAF PRICE tag (EXAMPLE 1.00 -> 2.00); four buyers holding green cash stacks that double; flying bills bidding; second row of loaves for the 'double the bread too' case; rule panel with MONEY line outgrowing WHAT IT BUYS, 1 NOTE = 1/2 LOAF, INFLATION stamp",
    "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/money-doubled.mp4",
-   "note": "Rendered and passed the gates on 2026-11-30, but NOT scheduled: in this scheduled run the vidIQ server again exposed none of the upload/draft/schedule tools (only vidiq_media_upscale, vidiq_compose_update, vidiq_x_trending_post_search). Public MP4 on the renders branch; thumbnail on main. Two fix rounds used (island and rule-panel motion). Known small flaw left after the round limit: during 4-7 s the 'EXAMPLE · $ OR ₹' label under the price tag wraps, and the ₹ sits on the dashed arrow.",
+   "note": "Rendered and passed the gates on 2026-11-30, but NOT scheduled: in this scheduled run the vidIQ server again exposed none of the upload/draft/schedule tools (only vidiq_media_upscale, vidiq_compose_update, vidiq_x_trending_post_search). Public MP4 on the renders branch; thumbnail on main. Two fix rounds used (island and rule-panel motion). Known small flaw left after the round limit: during 4-7 s the 'EXAMPLE \u00b7 $ OR \u20b9' label under the price tag wraps, and the \u20b9 sits on the dashed arrow.",
    "date": "2026-11-30",
    "voice": "af_heart",
    "fizz": false,
@@ -740,7 +740,7 @@
    "duration_s": 31.2,
    "hero_visual": "navy space, orange/ocean-blue: top-down globe from above the North Pole halting with a jolt, orange figure skidding east along the equator with wind streaks, speed meter 0 -> 1,040 MPH, pole figure at 0 MPH with radial speed arrows; cross-section with rock bulge and ocean shell draining to polar oceans as a green equatorial land belt appears; orbit view with a non-spinning Earth and pin going light/dark once per orbit",
    "render_url": null,
-   "note": "DROPPED at the visual gate on 2026-12-03 after the two allowed fix rounds: in the final render the wind streaks cross the small km/h line under the speed meter (about 7-10 s, camera push-in) and the 'YOU · EQUATOR' label sits over the polar ice cap. Automatic gate PASS (31.2 s, -14.2 LUFS; motion warn 16.5-19 s). Likely fix for a future run: remove the push-in in the top view (or move the km/h line) and anchor the label outside the globe. Script, sources, scene and audio are committed; not rendered to the renders branch, no thumbnail.",
+   "note": "DROPPED at the visual gate on 2026-12-03 after the two allowed fix rounds: in the final render the wind streaks cross the small km/h line under the speed meter (about 7-10 s, camera push-in) and the 'YOU \u00b7 EQUATOR' label sits over the polar ice cap. Automatic gate PASS (31.2 s, -14.2 LUFS; motion warn 16.5-19 s). Likely fix for a future run: remove the push-in in the top view (or move the km/h line) and anchor the label outside the globe. Script, sources, scene and audio are committed; not rendered to the renders branch, no thumbnail.",
    "date": "2026-12-03",
    "voice": "af_heart",
    "fizz": false,
@@ -2264,7 +2264,7 @@
    "look": "3d",
    "hook_end_s": 1.93,
    "title": "This Seed Just Exploded. Why? | Why It Happens #34",
-   "description": "A popcorn kernel is a tiny pressure cooker. As it heats, the water inside boils, but the hard shell traps the steam; near 180 °C the pressure reaches roughly ten times normal air pressure, the shell rips, and the starch foams out, turning the kernel inside out. A kernel with a nicked shell leaks its steam and never pops. Simplified drawing, enlarged and not to scale.\n\nHow many unpopped kernels do you usually find at the bottom of the bowl?\n\n#shorts #popcorn #science #chemistry",
+   "description": "A popcorn kernel is a tiny pressure cooker. As it heats, the water inside boils, but the hard shell traps the steam; near 180 \u00b0C the pressure reaches roughly ten times normal air pressure, the shell rips, and the starch foams out, turning the kernel inside out. A kernel with a nicked shell leaks its steam and never pops. Simplified drawing, enlarged and not to scale.\n\nHow many unpopped kernels do you usually find at the bottom of the bowl?\n\n#shorts #popcorn #science #chemistry",
    "tags": [
     "why does popcorn pop",
     "how popcorn pops",
@@ -2446,6 +2446,71 @@
    "upload_via": "composio",
    "url": "https://www.youtube.com/shorts/ETfCxSXEju8",
    "thumbnail": "accepted 2026-12-28T08:02Z (YOUTUBE_UPDATE_THUMBNAIL; sets the wide 16:9 image only)"
+  },
+  {
+   "date": "2026-12-29",
+   "format": "short",
+   "voice": "af_heart",
+   "fizz": false,
+   "category_id": 28,
+   "viral_evidence": "none: vidIQ outliers and posting tools not exposed in this run (research/viral_topics.json last refreshed 2026-11-16, 1 unused, not a fit); picked by field rotation, the 2g 3D test (odd date: science 3D) and 2f rule 1 (one strange concrete picture)",
+   "slug": "saturn-float",
+   "field": "science: space",
+   "series": "Why It Happens",
+   "series_no": 36,
+   "look": "3d",
+   "hook_end_s": 1.4,
+   "title": "Saturn Floats. Earth Sinks. Why? | Why It Happens #36",
+   "description": "Saturn is 95 times heavier than Earth, yet in an imaginary tub of water big enough to hold it, Saturn would float while Earth sinks. The reason is density: Saturn's mass is spread through room for about 764 Earths, mostly light hydrogen, so on average it is less dense than water. This is a thought experiment: Saturn has no solid surface, and the sizes shown are not to scale.\n\nWhat's the heaviest thing you've ever seen float?\n\n#shorts #saturn #space #physics",
+   "tags": [
+    "saturn",
+    "saturn floats in water",
+    "density",
+    "planets",
+    "space facts",
+    "why it happens",
+    "science shorts",
+    "archimedes principle"
+   ],
+   "duration_s": 24.8,
+   "hero_visual": "3D: an impossible tub of water in space; butterscotch Saturn with rings bobbing in it while a small blue Earth splashes in and sinks (frame 0); waterline target ring; Earth plunging to the tub floor with bubbles; a balance with Saturn against a heap of 95 Earths; see-through Saturn filling with Earths; two equal buckets (gold Saturn stuff vs water) where the water side drops",
+   "rules_2f": "1 picture (Saturn floating, Earth sinking), 2g hook 4 words ends 1.40 s with HookTitle (SATURN FLOATS. EARTH SINKS. WHY?), splash by 0.4 s, 3 physical meter (water climbing Saturn to a glowing waterline target named by 5 s), 4 big change at 8.4 s (tub to balance in space), 5 one label at a time, 6 loop (last frame matches frame 0), 7 thumbnail shows the floating planet",
+   "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/saturn-float.mp4",
+   "thumbnail_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/main/thumbs/saturn-float.jpg",
+   "note": "make.sh PASS 24.8 s -14.3 LUFS, motion OK; two fix rounds (Earth moved off the hook title and its shadow removed, wider balance shots, bucket tilt sign fixed so the water side drops, Earth reappears above the water for the loop)",
+   "status": "ready",
+   "upload_attempts": [],
+   "comment_question": "What's the heaviest thing you've ever seen float?"
+  },
+  {
+   "date": "2026-12-29",
+   "format": "short",
+   "voice": "af_heart",
+   "fizz": false,
+   "category_id": 28,
+   "viral_evidence": "none: vidIQ outliers and posting tools not exposed in this run (research/viral_topics.json last refreshed 2026-11-16, 1 unused, not a fit); picked by field rotation, the 2g 3D test (odd date: science 3D) and 2f rule 1 (one strange concrete picture)",
+   "slug": "speaker-sing",
+   "field": "tech: everyday gadgets",
+   "series": "How It Works",
+   "series_no": 39,
+   "look": "flat",
+   "hook_end_s": 1.49,
+   "title": "Magnet, Wire, Paper. Who's Singing? | How It Works #39",
+   "description": "There is no music inside a speaker: just a magnet, a coil of wire and a paper cone. Current turns the coil into a magnet that the big magnet pushes, and flipping the current flips the push. Flip it hundreds of times a second and the cone shakes the air into sound. The animation is simplified and slowed down.\n\nHave you ever touched a speaker and felt it buzz?\n\n#shorts #howitworks #speakers #technology",
+   "tags": [
+    "how speakers work",
+    "loudspeaker",
+    "voice coil",
+    "electromagnet",
+    "sound waves",
+    "how it works",
+    "tech explained",
+    "science shorts"
+   ],
+   "duration_s": 26.1,
+   "status": "failed_gate",
+   "drop_reason": "After the second (last allowed) fix round, the zoom toward the ear at about 3-6 s pushes the air dots and the signal box behind the captions (captions collide with the scene, PLAYBOOK section 4). make.sh PASS 26.1 s, motion OK. Not published; the owner can override by asking.",
+   "note": "series number 39 not used on YouTube; reuse it for the next How It Works Short"
   }
  ]
 }

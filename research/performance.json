@@ -142,7 +142,7 @@
     },
     {
      "id": "L0TDYoAHhh0",
-     "title": "Why You Still Feel Like You’re Spinning After You Stop?  #ear #humanbody #humanity #biology #science",
+     "title": "Why You Still Feel Like You\u2019re Spinning After You Stop?  #ear #humanbody #humanity #biology #science",
      "published": "Nov 17, 2026",
      "duration_s": 35,
      "views": 1205,
@@ -8526,6 +8526,132 @@
     "SOUND_PAGE": 1
    },
    "monday_note": "Weekly check (Monday). 28-day video rows saved in recent_shorts_7d for the last 7 days only; the 28-day table (50 rows) is in the session log. Stay rate of the 12 Shorts with rows: median about 47.2%, range 41.9-57.2% (skater-spin highest). 3D vs flat so far: key-almost 51.2, jupiter-fall 46.5, gecko-glass 43.8 (3D) vs barcode-beep 46.1, microwave-wifi 41.9, paperclip-float 48.3 (flat): no clear gap yet; the 2g decision is due 2027-01-04."
+  },
+  {
+   "date": "2026-12-29",
+   "source": "composio YOUTUBE_QUERY_ANALYTICS 2026-12-21..2026-12-28 (dimension video) and 2025-01-01..2026-12-28 totals, read about 04:15 UTC; data lags 1-2 days: popcorn-pop, disk-fly, geyser-timer-long (2026-12-27), spoon-bend and zipper-lock (2026-12-28) have no rows yet. vidIQ snapshot tools not exposed; Data API channel statistics refused with quotaExceeded (the 2026-12-28 08:00 UTC uploads spent the quota day), so no subscriber total this run.",
+   "channel_totals_analytics": {
+    "views": 94988,
+    "subscribersGained": 53,
+    "subscribersLost": 19,
+    "net_subscribers": 34
+   },
+   "change_since_2026_12_28": {
+    "views": 3274,
+    "net_subscribers": 0
+   },
+   "recent_shorts_7d": {
+    "phone-buzz": {
+     "views": 2201,
+     "engagedViews": 1094,
+     "stay_rate": 49.7,
+     "averageViewPercentage": 67.03,
+     "likes": 6,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-26",
+     "look": "3d"
+    },
+    "barcode-beep": {
+     "views": 1094,
+     "engagedViews": 505,
+     "stay_rate": 46.2,
+     "averageViewPercentage": 70.07,
+     "likes": 8,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-25",
+     "look": "flat"
+    },
+    "key-almost": {
+     "views": 1079,
+     "engagedViews": 553,
+     "stay_rate": 51.3,
+     "averageViewPercentage": 79.28,
+     "likes": 1,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-24",
+     "look": "3d"
+    },
+    "microwave-wifi": {
+     "views": 1007,
+     "engagedViews": 422,
+     "stay_rate": 41.9,
+     "averageViewPercentage": 134.68,
+     "likes": 8,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-23",
+     "look": "flat"
+    },
+    "gecko-glass": {
+     "views": 1002,
+     "engagedViews": 438,
+     "stay_rate": 43.7,
+     "averageViewPercentage": 68.24,
+     "likes": 4,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-25",
+     "look": "3d"
+    },
+    "jupiter-fall": {
+     "views": 986,
+     "engagedViews": 459,
+     "stay_rate": 46.6,
+     "averageViewPercentage": 76.64,
+     "likes": 11,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-23",
+     "look": "3d"
+    },
+    "cloud-float": {
+     "views": 957,
+     "engagedViews": 423,
+     "stay_rate": 44.2,
+     "averageViewPercentage": 62.91,
+     "likes": 6,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-26",
+     "look": "flat"
+    },
+    "paperclip-float": {
+     "views": 761,
+     "engagedViews": 366,
+     "stay_rate": 48.1,
+     "averageViewPercentage": 177.42,
+     "likes": 1,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-24",
+     "look": "flat"
+    },
+    "skater-spin": {
+     "views": 1019,
+     "engagedViews": 583,
+     "stay_rate": 57.2,
+     "averageViewPercentage": 67.64,
+     "likes": 7,
+     "shares": 0,
+     "subscribersGained": 1,
+     "date": "2026-12-22",
+     "look": null
+    },
+    "loop-light": {
+     "views": 1028,
+     "engagedViews": 486,
+     "stay_rate": 47.3,
+     "averageViewPercentage": 64.91,
+     "likes": 3,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-22",
+     "look": null
+    }
+   }
   }
  ]
 }

@@ -1,0 +1,442 @@
+{
+ "slug": "speaker-sing",
+ "fps": 30,
+ "duration": 26.048,
+ "beats": {
+  "drop": 0.466,
+  "hit": 21.303
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Who's singing in this box?",
+   "start": 0.2,
+   "end": 1.485,
+   "words": [
+    {
+     "text": "Who's",
+     "start": 0.2,
+     "end": 0.466
+    },
+    {
+     "text": "singing",
+     "start": 0.466,
+     "end": 0.817
+    },
+    {
+     "text": "in",
+     "start": 0.817,
+     "end": 0.954
+    },
+    {
+     "text": "this",
+     "start": 0.954,
+     "end": 1.177
+    },
+    {
+     "text": "box?",
+     "start": 1.177,
+     "end": 1.485
+    }
+   ]
+  },
+  {
+   "id": "ear",
+   "text": "Every note must travel from this paper to your ear as a push of air.",
+   "start": 1.785,
+   "end": 5.653,
+   "words": [
+    {
+     "text": "Every",
+     "start": 1.785,
+     "end": 2.109
+    },
+    {
+     "text": "note",
+     "start": 2.109,
+     "end": 2.381
+    },
+    {
+     "text": "must",
+     "start": 2.381,
+     "end": 2.653
+    },
+    {
+     "text": "travel",
+     "start": 2.653,
+     "end": 3.029
+    },
+    {
+     "text": "from",
+     "start": 3.029,
+     "end": 3.301
+    },
+    {
+     "text": "this",
+     "start": 3.301,
+     "end": 3.573
+    },
+    {
+     "text": "paper",
+     "start": 3.573,
+     "end": 3.897
+    },
+    {
+     "text": "to",
+     "start": 3.897,
+     "end": 4.064
+    },
+    {
+     "text": "your",
+     "start": 4.064,
+     "end": 4.336
+    },
+    {
+     "text": "ear",
+     "start": 4.336,
+     "end": 4.555
+    },
+    {
+     "text": "as",
+     "start": 4.555,
+     "end": 4.722
+    },
+    {
+     "text": "a",
+     "start": 4.722,
+     "end": 4.837
+    },
+    {
+     "text": "push",
+     "start": 4.837,
+     "end": 5.109
+    },
+    {
+     "text": "of",
+     "start": 5.109,
+     "end": 5.276
+    },
+    {
+     "text": "air.",
+     "start": 5.276,
+     "end": 5.653
+    }
+   ]
+  },
+  {
+   "id": "steady",
+   "text": "Send a steady current, and the cone jumps once, then holds. Silence.",
+   "start": 5.953,
+   "end": 10.249,
+   "words": [
+    {
+     "text": "Send",
+     "start": 5.953,
+     "end": 6.21
+    },
+    {
+     "text": "a",
+     "start": 6.21,
+     "end": 6.319
+    },
+    {
+     "text": "steady",
+     "start": 6.319,
+     "end": 6.675
+    },
+    {
+     "text": "current,",
+     "start": 6.675,
+     "end": 7.228
+    },
+    {
+     "text": "and",
+     "start": 7.228,
+     "end": 7.436
+    },
+    {
+     "text": "the",
+     "start": 7.436,
+     "end": 7.644
+    },
+    {
+     "text": "cone",
+     "start": 7.644,
+     "end": 7.901
+    },
+    {
+     "text": "jumps",
+     "start": 7.901,
+     "end": 8.207
+    },
+    {
+     "text": "once,",
+     "start": 8.207,
+     "end": 8.613
+    },
+    {
+     "text": "then",
+     "start": 8.613,
+     "end": 8.87
+    },
+    {
+     "text": "holds.",
+     "start": 8.87,
+     "end": 9.325
+    },
+    {
+     "text": "Silence.",
+     "start": 9.525,
+     "end": 10.249
+    }
+   ]
+  },
+  {
+   "id": "coil",
+   "text": "Current turns the coil into a magnet, pushed by the big one.",
+   "start": 10.599,
+   "end": 13.688,
+   "words": [
+    {
+     "text": "Current",
+     "start": 10.599,
+     "end": 10.975
+    },
+    {
+     "text": "turns",
+     "start": 10.975,
+     "end": 11.259
+    },
+    {
+     "text": "the",
+     "start": 11.259,
+     "end": 11.452
+    },
+    {
+     "text": "coil",
+     "start": 11.452,
+     "end": 11.69
+    },
+    {
+     "text": "into",
+     "start": 11.69,
+     "end": 11.928
+    },
+    {
+     "text": "a",
+     "start": 11.928,
+     "end": 12.029
+    },
+    {
+     "text": "magnet,",
+     "start": 12.029,
+     "end": 12.497
+    },
+    {
+     "text": "pushed",
+     "start": 12.497,
+     "end": 12.827
+    },
+    {
+     "text": "by",
+     "start": 12.827,
+     "end": 12.973
+    },
+    {
+     "text": "the",
+     "start": 12.973,
+     "end": 13.166
+    },
+    {
+     "text": "big",
+     "start": 13.166,
+     "end": 13.358
+    },
+    {
+     "text": "one.",
+     "start": 13.358,
+     "end": 13.688
+    }
+   ]
+  },
+  {
+   "id": "flip",
+   "text": "Here's the trick. Flip the current, and the push flips too.",
+   "start": 13.988,
+   "end": 17.145,
+   "words": [
+    {
+     "text": "Here's",
+     "start": 13.988,
+     "end": 14.301
+    },
+    {
+     "text": "the",
+     "start": 14.301,
+     "end": 14.483
+    },
+    {
+     "text": "trick.",
+     "start": 14.483,
+     "end": 14.882
+    },
+    {
+     "text": "Flip",
+     "start": 15.032,
+     "end": 15.263
+    },
+    {
+     "text": "the",
+     "start": 15.263,
+     "end": 15.449
+    },
+    {
+     "text": "current,",
+     "start": 15.449,
+     "end": 15.946
+    },
+    {
+     "text": "and",
+     "start": 15.946,
+     "end": 16.133
+    },
+    {
+     "text": "the",
+     "start": 16.133,
+     "end": 16.319
+    },
+    {
+     "text": "push",
+     "start": 16.319,
+     "end": 16.55
+    },
+    {
+     "text": "flips",
+     "start": 16.55,
+     "end": 16.826
+    },
+    {
+     "text": "too.",
+     "start": 16.826,
+     "end": 17.145
+    }
+   ]
+  },
+  {
+   "id": "music",
+   "text": "Flip it hundreds of times a second, and the paper shakes the air into music.",
+   "start": 17.445,
+   "end": 21.778,
+   "words": [
+    {
+     "text": "Flip",
+     "start": 17.445,
+     "end": 17.713
+    },
+    {
+     "text": "it",
+     "start": 17.713,
+     "end": 17.879
+    },
+    {
+     "text": "hundreds",
+     "start": 17.879,
+     "end": 18.353
+    },
+    {
+     "text": "of",
+     "start": 18.353,
+     "end": 18.518
+    },
+    {
+     "text": "times",
+     "start": 18.518,
+     "end": 18.838
+    },
+    {
+     "text": "a",
+     "start": 18.838,
+     "end": 18.951
+    },
+    {
+     "text": "second,",
+     "start": 18.951,
+     "end": 19.478
+    },
+    {
+     "text": "and",
+     "start": 19.478,
+     "end": 19.694
+    },
+    {
+     "text": "the",
+     "start": 19.694,
+     "end": 19.911
+    },
+    {
+     "text": "paper",
+     "start": 19.911,
+     "end": 20.231
+    },
+    {
+     "text": "shakes",
+     "start": 20.231,
+     "end": 20.602
+    },
+    {
+     "text": "the",
+     "start": 20.602,
+     "end": 20.819
+    },
+    {
+     "text": "air",
+     "start": 20.819,
+     "end": 21.035
+    },
+    {
+     "text": "into",
+     "start": 21.035,
+     "end": 21.303
+    },
+    {
+     "text": "music.",
+     "start": 21.303,
+     "end": 21.778
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "No singer. Just shaking paper.",
+   "start": 22.128,
+   "end": 24.248,
+   "words": [
+    {
+     "text": "No",
+     "start": 22.128,
+     "end": 22.316
+    },
+    {
+     "text": "singer.",
+     "start": 22.316,
+     "end": 22.917
+    },
+    {
+     "text": "Just",
+     "start": 22.917,
+     "end": 23.223
+    },
+    {
+     "text": "shaking",
+     "start": 23.223,
+     "end": 23.706
+    },
+    {
+     "text": "paper.",
+     "start": 23.706,
+     "end": 24.248
+    }
+   ]
+  }
+ ]
+}
