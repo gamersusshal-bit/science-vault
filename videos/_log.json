@@ -2478,11 +2478,18 @@
    "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/saturn-float.mp4",
    "thumbnail_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/main/thumbs/saturn-float.jpg",
    "note": "make.sh PASS 24.8 s -14.3 LUFS, motion OK; two fix rounds (Earth moved off the hook title and its shadow removed, wider balance shots, bucket tilt sign fixed so the water side drops, Earth reappears above the water for the loop)",
-   "status": "ready",
+   "status": "published",
    "upload_attempts": [
-    "2026-12-29T04:44Z YOUTUBE_MULTIPART_UPLOAD_VIDEO refused 429 'Video Uploads per day' (quota day began 08:00 UTC 2026-12-28 and was spent by the 08:01 UTC uploads); retry after 08:00 UTC"
+    "2026-12-29T04:44Z YOUTUBE_MULTIPART_UPLOAD_VIDEO refused 429 'Video Uploads per day' (quota day began 08:00 UTC 2026-12-28 and was spent by the 08:01 UTC uploads); retry after 08:00 UTC",
+    "2026-12-29T08:02:39Z YOUTUBE_MULTIPART_UPLOAD_VIDEO succeeded after the 08:00 UTC reset; response privacyStatus public"
    ],
-   "comment_question": "What's the heaviest thing you've ever seen float?"
+   "comment_question": "What's the heaviest thing you've ever seen float?",
+   "published_at": "2026-12-29T08:02:39Z",
+   "postId": "wtSfWnYo7A8",
+   "upload_via": "composio",
+   "url": "https://www.youtube.com/shorts/wtSfWnYo7A8",
+   "thumbnail": "accepted 2026-12-29T08:03Z (YOUTUBE_UPDATE_THUMBNAIL; sets the wide 16:9 image only)",
+   "late": "published at 13:32 IST, after the 12:00 target: the daily upload quota was spent until 08:00 UTC"
   },
   {
    "date": "2026-12-29",
