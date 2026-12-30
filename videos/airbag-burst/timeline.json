@@ -1,0 +1,417 @@
+{
+ "slug": "airbag-burst",
+ "fps": 30,
+ "duration": 24.418,
+ "beats": {
+  "drop": 0.357,
+  "hit": 18.956
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "It fills before you blink. How?",
+   "start": 0.2,
+   "end": 2.021,
+   "words": [
+    {
+     "text": "It",
+     "start": 0.2,
+     "end": 0.357
+    },
+    {
+     "text": "fills",
+     "start": 0.357,
+     "end": 0.66
+    },
+    {
+     "text": "before",
+     "start": 0.66,
+     "end": 1.013
+    },
+    {
+     "text": "you",
+     "start": 1.013,
+     "end": 1.218
+    },
+    {
+     "text": "blink.",
+     "start": 1.218,
+     "end": 1.669
+    },
+    {
+     "text": "How?",
+     "start": 1.669,
+     "end": 2.021
+    }
+   ]
+  },
+  {
+   "id": "target",
+   "text": "The head is coming. The bag fills in under a twentieth of a second.",
+   "start": 2.321,
+   "end": 5.972,
+   "words": [
+    {
+     "text": "The",
+     "start": 2.321,
+     "end": 2.483
+    },
+    {
+     "text": "head",
+     "start": 2.483,
+     "end": 2.685
+    },
+    {
+     "text": "is",
+     "start": 2.685,
+     "end": 2.808
+    },
+    {
+     "text": "coming.",
+     "start": 2.808,
+     "end": 3.203
+    },
+    {
+     "text": "The",
+     "start": 3.403,
+     "end": 3.611
+    },
+    {
+     "text": "bag",
+     "start": 3.611,
+     "end": 3.818
+    },
+    {
+     "text": "fills",
+     "start": 3.818,
+     "end": 4.124
+    },
+    {
+     "text": "in",
+     "start": 4.124,
+     "end": 4.283
+    },
+    {
+     "text": "under",
+     "start": 4.283,
+     "end": 4.589
+    },
+    {
+     "text": "a",
+     "start": 4.589,
+     "end": 4.698
+    },
+    {
+     "text": "twentieth",
+     "start": 4.698,
+     "end": 5.201
+    },
+    {
+     "text": "of",
+     "start": 5.201,
+     "end": 5.36
+    },
+    {
+     "text": "a",
+     "start": 5.36,
+     "end": 5.468
+    },
+    {
+     "text": "second.",
+     "start": 5.468,
+     "end": 5.972
+    }
+   ]
+  },
+  {
+   "id": "nobag",
+   "text": "Without it, the head keeps going, straight into the wheel.",
+   "start": 6.272,
+   "end": 9.026,
+   "words": [
+    {
+     "text": "Without",
+     "start": 6.272,
+     "end": 6.609
+    },
+    {
+     "text": "it,",
+     "start": 6.609,
+     "end": 6.864
+    },
+    {
+     "text": "the",
+     "start": 6.864,
+     "end": 7.037
+    },
+    {
+     "text": "head",
+     "start": 7.037,
+     "end": 7.25
+    },
+    {
+     "text": "keeps",
+     "start": 7.25,
+     "end": 7.505
+    },
+    {
+     "text": "going,",
+     "start": 7.505,
+     "end": 7.883
+    },
+    {
+     "text": "straight",
+     "start": 7.883,
+     "end": 8.261
+    },
+    {
+     "text": "into",
+     "start": 8.261,
+     "end": 8.475
+    },
+    {
+     "text": "the",
+     "start": 8.475,
+     "end": 8.648
+    },
+    {
+     "text": "wheel.",
+     "start": 8.648,
+     "end": 9.026
+    }
+   ]
+  },
+  {
+   "id": "sensor",
+   "text": "A sensor feels the crash and fires an igniter.",
+   "start": 9.376,
+   "end": 11.997,
+   "words": [
+    {
+     "text": "A",
+     "start": 9.376,
+     "end": 9.489
+    },
+    {
+     "text": "sensor",
+     "start": 9.489,
+     "end": 9.861
+    },
+    {
+     "text": "feels",
+     "start": 9.861,
+     "end": 10.181
+    },
+    {
+     "text": "the",
+     "start": 10.181,
+     "end": 10.397
+    },
+    {
+     "text": "crash",
+     "start": 10.397,
+     "end": 10.717
+    },
+    {
+     "text": "and",
+     "start": 10.717,
+     "end": 10.934
+    },
+    {
+     "text": "fires",
+     "start": 10.934,
+     "end": 11.254
+    },
+    {
+     "text": "an",
+     "start": 11.254,
+     "end": 11.419
+    },
+    {
+     "text": "igniter.",
+     "start": 11.419,
+     "end": 11.997
+    }
+   ]
+  },
+  {
+   "id": "strange",
+   "text": "But here's the strange part. No air tank. A chemical turns into gas.",
+   "start": 12.297,
+   "end": 16.654,
+   "words": [
+    {
+     "text": "But",
+     "start": 12.297,
+     "end": 12.486
+    },
+    {
+     "text": "here's",
+     "start": 12.486,
+     "end": 12.811
+    },
+    {
+     "text": "the",
+     "start": 12.811,
+     "end": 13.001
+    },
+    {
+     "text": "strange",
+     "start": 13.001,
+     "end": 13.371
+    },
+    {
+     "text": "part.",
+     "start": 13.371,
+     "end": 13.741
+    },
+    {
+     "text": "No",
+     "start": 13.921,
+     "end": 14.112
+    },
+    {
+     "text": "air",
+     "start": 14.112,
+     "end": 14.364
+    },
+    {
+     "text": "tank.",
+     "start": 14.364,
+     "end": 14.856
+    },
+    {
+     "text": "A",
+     "start": 14.856,
+     "end": 14.988
+    },
+    {
+     "text": "chemical",
+     "start": 14.988,
+     "end": 15.539
+    },
+    {
+     "text": "turns",
+     "start": 15.539,
+     "end": 15.911
+    },
+    {
+     "text": "into",
+     "start": 15.911,
+     "end": 16.222
+    },
+    {
+     "text": "gas.",
+     "start": 16.222,
+     "end": 16.654
+    }
+   ]
+  },
+  {
+   "id": "holes",
+   "text": "Tiny holes let it out, so the bag catches softly.",
+   "start": 16.954,
+   "end": 19.936,
+   "words": [
+    {
+     "text": "Tiny",
+     "start": 16.954,
+     "end": 17.231
+    },
+    {
+     "text": "holes",
+     "start": 17.231,
+     "end": 17.561
+    },
+    {
+     "text": "let",
+     "start": 17.561,
+     "end": 17.785
+    },
+    {
+     "text": "it",
+     "start": 17.785,
+     "end": 17.955
+    },
+    {
+     "text": "out,",
+     "start": 17.955,
+     "end": 18.339
+    },
+    {
+     "text": "so",
+     "start": 18.339,
+     "end": 18.509
+    },
+    {
+     "text": "the",
+     "start": 18.509,
+     "end": 18.733
+    },
+    {
+     "text": "bag",
+     "start": 18.733,
+     "end": 18.956
+    },
+    {
+     "text": "catches",
+     "start": 18.956,
+     "end": 19.393
+    },
+    {
+     "text": "softly.",
+     "start": 19.393,
+     "end": 19.936
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "Not air. A chemical, caught in a bag.",
+   "start": 20.336,
+   "end": 22.618,
+   "words": [
+    {
+     "text": "Not",
+     "start": 20.336,
+     "end": 20.546
+    },
+    {
+     "text": "air.",
+     "start": 20.546,
+     "end": 20.907
+    },
+    {
+     "text": "A",
+     "start": 20.907,
+     "end": 21.017
+    },
+    {
+     "text": "chemical,",
+     "start": 21.017,
+     "end": 21.627
+    },
+    {
+     "text": "caught",
+     "start": 21.627,
+     "end": 21.987
+    },
+    {
+     "text": "in",
+     "start": 21.987,
+     "end": 22.147
+    },
+    {
+     "text": "a",
+     "start": 22.147,
+     "end": 22.258
+    },
+    {
+     "text": "bag.",
+     "start": 22.258,
+     "end": 22.618
+    }
+   ]
+  }
+ ]
+}

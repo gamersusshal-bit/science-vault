@@ -1,0 +1,189 @@
+{
+ "slug": "airbag-burst",
+ "title": "It Fills Before You Blink. How? | How It Works #39",
+ "voice": "af_heart",
+ "series": "How It Works",
+ "series_no": 39,
+ "format": "short",
+ "date": "2026-12-30",
+ "look": "3d",
+ "field": "tech: engineering of everyday tech",
+ "simplified": "SIMPLIFIED: slow motion; a generic crash-test dummy and car interior; inflator chemistry shown as glowing pellets; holes enlarged so they can be seen.",
+ "beats": {
+  "drop": {
+   "line": "hook",
+   "word": "fills"
+  },
+  "hit": {
+   "line": "holes",
+   "word": "catches"
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "parts": [
+    {
+     "text": "It fills before you blink. How?",
+     "speed": 1.02,
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "target",
+   "parts": [
+    {
+     "text": "The head is coming.",
+     "speed": 1.0,
+     "pause": 0.2
+    },
+    {
+     "text": "The bag fills in under a twentieth of a second.",
+     "tts": "The bag fills, in under a twentieth of a second.",
+     "speed": 1.0,
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "nobag",
+   "parts": [
+    {
+     "text": "Without it, the head keeps going, straight into the wheel.",
+     "tts": "Without it, the head keeps going... straight into the wheel.",
+     "speed": 1.02,
+     "pause": 0.35
+    }
+   ]
+  },
+  {
+   "id": "sensor",
+   "parts": [
+    {
+     "text": "A sensor feels the crash and fires an igniter.",
+     "speed": 1.03,
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "strange",
+   "parts": [
+    {
+     "text": "But here's the strange part.",
+     "speed": 0.95,
+     "pause": 0.18
+    },
+    {
+     "text": "No air tank. A chemical turns into gas.",
+     "tts": "No air tank. A chemical, turns into gas.",
+     "speed": 0.98,
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "holes",
+   "parts": [
+    {
+     "text": "Tiny holes let it out, so the bag catches softly.",
+     "tts": "Tiny holes let it out... so the bag catches softly.",
+     "speed": 1.0,
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "parts": [
+    {
+     "text": "Not air. A chemical, caught in a bag.",
+     "speed": 0.9,
+     "pause": 0
+    }
+   ]
+  }
+ ],
+ "hook_candidates": [
+  {
+   "text": "It fills before you blink. How?",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 2,
+    "about_this": 2,
+    "concrete_start": 1,
+    "true_as_worded": 2
+   },
+   "total": 11,
+   "note": "chosen: 6 words; the bag bursts out of the wheel at frame 0 (NHTSA: 'within the blink of an eye')"
+  },
+  {
+   "text": "This bag inflated faster than a blink.",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 1,
+    "about_this": 2,
+    "concrete_start": 2,
+    "true_as_worded": 2
+   },
+   "total": 11,
+   "note": "question only implied; answer comes later, tie broken by the open 'How?'"
+  },
+  {
+   "text": "No air tank. So what filled this bag?",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 2,
+    "about_this": 2,
+    "concrete_start": 2,
+    "true_as_worded": 2
+   },
+   "total": 12,
+   "note": "top score but 8 words would run past the 2.2 s limit; kept as the re-hook line instead"
+  },
+  {
+   "text": "You'd hit the wheel. This bag says no.",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 1,
+    "about_this": 2,
+    "concrete_start": 1,
+    "true_as_worded": 2
+   },
+   "total": 10,
+   "note": "'you' format, new"
+  },
+  {
+   "text": "Airbags use a chemical reaction.",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 1,
+    "question_open": 0,
+    "about_this": 1,
+    "concrete_start": 1,
+    "true_as_worded": 2
+   },
+   "total": 7,
+   "note": "states the answer"
+  }
+ ],
+ "sources": [
+  "In a moderate to severe crash the air bag control unit sends a signal to an inflator; an igniter starts a chemical reaction that produces a harmless gas which inflates the bag 'within the blink of an eye - or less than 1/20th of a second': NHTSA, Air Bags, https://www.nhtsa.gov/airbags",
+  "When a crash is sensed the control unit sends an electrical signal to the inflator; 'The chemical reaction is initiated by the igniter, generating primarily nitrogen gas'; 'the entire deployment process is about 50 milliseconds'; 'Tiny holes in the bag allow the gas to disperse, absorbing the force of the impact on the occupant': Clemson University CVEL, Automotive Electronics: Airbags, https://cecas.clemson.edu/cvel/auto/actuators/airbag.html",
+  "Airbags are not filled from compressed gas (a cylinder would itself be a hazard); sodium azide 'when ignited by a spark releases nitrogen gas which can instantly inflate an airbag'; the bag 'is designed to release some of the gas just after it deploys to help cushion the impact': McGill Office for Science and Society, The fascinating chemistry of airbags, https://www.mcgill.ca/oss/article/technology/fascinating-chemistry-airbags",
+  "An unrestrained body keeps moving at the car's speed when the car stops (Newton's first law): standard physics, e.g. OpenStax College Physics, Newton's First Law, https://openstax.org/books/college-physics-2e/pages/4-2-newtons-first-law-of-motion-inertia"
+ ],
+ "thumb": {
+  "at": 18.6,
+  "text": [
+   "FULL BEFORE",
+   "YOU BLINK"
+  ],
+  "accent": "#ffb21f"
+ }
+}
