@@ -102,7 +102,7 @@
    "series_no": 4,
    "format": "short",
    "note": "Studio export of 2026-11-19 lists this Short as L0TDYoAHhh0; the earlier id fD_tuDMX1BM shows Video unavailable.",
-   "title_live": "Why You Still Feel Like You\u2019re Spinning After You Stop?  #ear #humanbody #humanity #biology #science"
+   "title_live": "Why You Still Feel Like You’re Spinning After You Stop?  #ear #humanbody #humanity #biology #science"
   },
   {
    "date": "2026-11-18",
@@ -629,7 +629,7 @@
    "duration_s": 31.5,
    "hero_visual": "night-lagoon teal: a sand island market stall with a striped awning, a shelf of loaves and a hanging LOAF PRICE tag (EXAMPLE 1.00 -> 2.00); four buyers holding green cash stacks that double; flying bills bidding; second row of loaves for the 'double the bread too' case; rule panel with MONEY line outgrowing WHAT IT BUYS, 1 NOTE = 1/2 LOAF, INFLATION stamp",
    "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/money-doubled.mp4",
-   "note": "Rendered and passed the gates on 2026-11-30, but NOT scheduled: in this scheduled run the vidIQ server again exposed none of the upload/draft/schedule tools (only vidiq_media_upscale, vidiq_compose_update, vidiq_x_trending_post_search). Public MP4 on the renders branch; thumbnail on main. Two fix rounds used (island and rule-panel motion). Known small flaw left after the round limit: during 4-7 s the 'EXAMPLE \u00b7 $ OR \u20b9' label under the price tag wraps, and the \u20b9 sits on the dashed arrow.",
+   "note": "Rendered and passed the gates on 2026-11-30, but NOT scheduled: in this scheduled run the vidIQ server again exposed none of the upload/draft/schedule tools (only vidiq_media_upscale, vidiq_compose_update, vidiq_x_trending_post_search). Public MP4 on the renders branch; thumbnail on main. Two fix rounds used (island and rule-panel motion). Known small flaw left after the round limit: during 4-7 s the 'EXAMPLE · $ OR ₹' label under the price tag wraps, and the ₹ sits on the dashed arrow.",
    "date": "2026-11-30",
    "voice": "af_heart",
    "fizz": false,
@@ -740,7 +740,7 @@
    "duration_s": 31.2,
    "hero_visual": "navy space, orange/ocean-blue: top-down globe from above the North Pole halting with a jolt, orange figure skidding east along the equator with wind streaks, speed meter 0 -> 1,040 MPH, pole figure at 0 MPH with radial speed arrows; cross-section with rock bulge and ocean shell draining to polar oceans as a green equatorial land belt appears; orbit view with a non-spinning Earth and pin going light/dark once per orbit",
    "render_url": null,
-   "note": "DROPPED at the visual gate on 2026-12-03 after the two allowed fix rounds: in the final render the wind streaks cross the small km/h line under the speed meter (about 7-10 s, camera push-in) and the 'YOU \u00b7 EQUATOR' label sits over the polar ice cap. Automatic gate PASS (31.2 s, -14.2 LUFS; motion warn 16.5-19 s). Likely fix for a future run: remove the push-in in the top view (or move the km/h line) and anchor the label outside the globe. Script, sources, scene and audio are committed; not rendered to the renders branch, no thumbnail.",
+   "note": "DROPPED at the visual gate on 2026-12-03 after the two allowed fix rounds: in the final render the wind streaks cross the small km/h line under the speed meter (about 7-10 s, camera push-in) and the 'YOU · EQUATOR' label sits over the polar ice cap. Automatic gate PASS (31.2 s, -14.2 LUFS; motion warn 16.5-19 s). Likely fix for a future run: remove the push-in in the top view (or move the km/h line) and anchor the label outside the globe. Script, sources, scene and audio are committed; not rendered to the renders branch, no thumbnail.",
    "date": "2026-12-03",
    "voice": "af_heart",
    "fizz": false,
@@ -2264,7 +2264,7 @@
    "look": "3d",
    "hook_end_s": 1.93,
    "title": "This Seed Just Exploded. Why? | Why It Happens #34",
-   "description": "A popcorn kernel is a tiny pressure cooker. As it heats, the water inside boils, but the hard shell traps the steam; near 180 \u00b0C the pressure reaches roughly ten times normal air pressure, the shell rips, and the starch foams out, turning the kernel inside out. A kernel with a nicked shell leaks its steam and never pops. Simplified drawing, enlarged and not to scale.\n\nHow many unpopped kernels do you usually find at the bottom of the bowl?\n\n#shorts #popcorn #science #chemistry",
+   "description": "A popcorn kernel is a tiny pressure cooker. As it heats, the water inside boils, but the hard shell traps the steam; near 180 °C the pressure reaches roughly ten times normal air pressure, the shell rips, and the starch foams out, turning the kernel inside out. A kernel with a nicked shell leaks its steam and never pops. Simplified drawing, enlarged and not to scale.\n\nHow many unpopped kernels do you usually find at the bottom of the bowl?\n\n#shorts #popcorn #science #chemistry",
    "tags": [
     "why does popcorn pop",
     "how popcorn pops",
@@ -2520,6 +2520,81 @@
    "status": "failed_gate",
    "drop_reason": "After the second (last allowed) fix round, the zoom toward the ear at about 3-6 s pushes the air dots and the signal box behind the captions (captions collide with the scene, PLAYBOOK section 4). make.sh PASS 26.1 s, motion OK. Not published; the owner can override by asking.",
    "note": "series number 39 not used on YouTube; reuse it for the next How It Works Short"
+  },
+  {
+   "date": "2026-12-30",
+   "format": "short",
+   "voice": "af_heart",
+   "fizz": false,
+   "category_id": 28,
+   "viral_evidence": "none: vidIQ outliers and posting tools not exposed in this run; picked by field rotation (last two: space, everyday gadgets), the 2g 3D test (even date: technology 3D) and 2f rule 1 (one strange concrete picture)",
+   "slug": "fly-swat",
+   "field": "science: biology",
+   "series": "Why It Happens",
+   "series_no": 37,
+   "look": "flat",
+   "hook_end_s": 1.62,
+   "title": "Why Can't You Swat This Fly? | Why It Happens #37",
+   "description": "A fly gets away from a swatter in about a fifth of a second. Its eyes resolve motion in finer slices of time than ours, and before it jumps it shifts its legs and leans so the push carries it away from the threat: swing from the front and it launches backward. Researchers' tip: aim a little ahead of where the fly is sitting. The animation is simplified and slowed down.\n\nWhat's your record for flies swatted in one go?\n\n#shorts #flies #biology #science",
+   "tags": [
+    "why flies are hard to swat",
+    "fly escape",
+    "fly vision",
+    "insects",
+    "biology",
+    "why it happens",
+    "science shorts",
+    "slow motion"
+   ],
+   "duration_s": 24.0,
+   "hero_visual": "flat: a magenta swatter slamming beside a big stylised fly that is already lifting off (frame 0); shadow meter as the swatter closes; two panels, choppy vs smooth snapshots; time paused with the planned escape arrow; legs stepping and centre-of-mass dot leaning back; backward launch; crosshair on the escape path",
+   "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/fly-swat.mp4",
+   "thumbnail_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/main/thumbs/fly-swat.jpg",
+   "comment_question": "What's your record for flies swatted in one go?",
+   "status": "failed_gate",
+   "published_at": null,
+   "url": null,
+   "drop_reason": "After the second (last allowed) fix round, the fly jumping away during the hook (about 0.5-1.6 s) flew behind the hook title text (text overlaps the main visual, PLAYBOOK section 4). make.sh PASS 24.0 s, motion OK. A third render with the fly kept below the title is clean and is on the renders branch, but it is outside the two-round limit, so it was not published; the owner can override by asking.",
+   "note": "series number 37 not used on YouTube unless the owner overrides; reuse it for the next Why It Happens Short otherwise"
+  },
+  {
+   "date": "2026-12-30",
+   "format": "short",
+   "voice": "af_heart",
+   "fizz": false,
+   "category_id": 28,
+   "viral_evidence": "none: vidIQ outliers and posting tools not exposed in this run; picked by field rotation (last two: space, everyday gadgets), the 2g 3D test (even date: technology 3D) and 2f rule 1 (one strange concrete picture)",
+   "slug": "airbag-burst",
+   "field": "tech: engineering of everyday tech",
+   "series": "How It Works",
+   "series_no": 39,
+   "look": "3d",
+   "hook_end_s": 2.02,
+   "title": "It Fills Before You Blink. How? | How It Works #39",
+   "description": "A car airbag fills in under a twentieth of a second, faster than a blink. A crash sensor signals an igniter, and a chemical inside the steering wheel turns almost instantly into nitrogen gas; there is no tank of air. Tiny holes then let the gas out, so the bag catches the head softly instead of bouncing it back. The animation is simplified and slowed down, with a crash-test dummy.\n\nHave you ever seen an airbag go off, or smelled one after?\n\n#shorts #airbag #howitworks #engineering",
+   "tags": [
+    "how airbags work",
+    "airbag",
+    "car safety",
+    "nitrogen gas",
+    "crash test dummy",
+    "how it works",
+    "engineering",
+    "science shorts"
+   ],
+   "duration_s": 24.5,
+   "hero_visual": "3D: a mustard crash-test dummy lurching into a bursting airbag (frame 0); slow-motion rewind with the head closing on the wheel; no-bag hit; crash sensor pulse along a wire to the igniter; see-through hub with glowing pellets turning into gas; vent holes puffing as the bag softens",
+   "rules_2f": "1 picture (dummy into bursting bag), 2g hook 6 words ends 2.02 s with HookTitle, bag bursts by 0.3 s, 3 physical meter (head closing on the wheel, target named by 5 s), 4 big change at 8.5-9.4 s (head hits wheel, camera dives to the sensor), 5 one label at a time, 6 loop (last frame returns to the lurch and burst), 7 thumbnail shows the dummy in the bag",
+   "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/airbag-burst.mp4",
+   "thumbnail_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/main/thumbs/airbag-burst.jpg",
+   "note": "make.sh PASS 24.5 s -14.1 LUFS, motion OK; two fix rounds (sensor moved into view, hub cutaway made see-through with a slow orbit, wire pulse hidden after firing, bag bigger at frame 0 and at the loop)",
+   "comment_question": "Have you ever seen an airbag go off, or smelled one after?",
+   "status": "passed_awaiting_upload",
+   "published_at": null,
+   "url": null,
+   "upload_attempts": [
+    "2026-12-30T04:23Z YOUTUBE_MULTIPART_UPLOAD_VIDEO refused 429 'Video Uploads per day' (quota window began 08:00 UTC 2026-12-29); retry after 08:00 UTC"
+   ]
   }
  ]
 }

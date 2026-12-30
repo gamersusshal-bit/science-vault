@@ -8652,6 +8652,132 @@
      "look": null
     }
    }
+  },
+  {
+   "date": "2026-12-30",
+   "source": "composio YOUTUBE_QUERY_ANALYTICS 2026-12-02..2026-12-29 (dimension video) and 2020-01-01..2026-12-29 totals, read about 03:55 UTC; data lags 1-2 days: spoon-bend, zipper-lock (12-28) and saturn-float (12-29) have no rows yet. vidIQ snapshot tools not exposed; no Data API channel read (quota kept for uploads), so no subscriber total.",
+   "channel_totals_analytics": {
+    "views": 97051,
+    "subscribersGained": 54,
+    "subscribersLost": 19,
+    "net_subscribers": 35
+   },
+   "change_since_2026_12_29": {
+    "views": 2063,
+    "net_subscribers": 1
+   },
+   "recent_shorts_7d": {
+    "phone-buzz": {
+     "views": 2245,
+     "engagedViews": 1117,
+     "stay_rate": 49.8,
+     "averageViewPercentage": 66.56,
+     "likes": 6,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-26",
+     "look": "3d"
+    },
+    "popcorn-pop": {
+     "views": 1123,
+     "engagedViews": 599,
+     "stay_rate": 53.3,
+     "averageViewPercentage": 63.58,
+     "likes": 14,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-27",
+     "look": "3d"
+    },
+    "barcode-beep": {
+     "views": 1093,
+     "engagedViews": 500,
+     "stay_rate": 45.7,
+     "averageViewPercentage": 70.04,
+     "likes": 8,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-25",
+     "look": "flat"
+    },
+    "key-almost": {
+     "views": 1081,
+     "engagedViews": 552,
+     "stay_rate": 51.1,
+     "averageViewPercentage": 79.32,
+     "likes": 1,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-24",
+     "look": "3d"
+    },
+    "microwave-wifi": {
+     "views": 1006,
+     "engagedViews": 422,
+     "stay_rate": 41.9,
+     "averageViewPercentage": 134.68,
+     "likes": 8,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-23",
+     "look": "flat"
+    },
+    "gecko-glass": {
+     "views": 997,
+     "engagedViews": 436,
+     "stay_rate": 43.7,
+     "averageViewPercentage": 68.24,
+     "likes": 4,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-25",
+     "look": "3d"
+    },
+    "jupiter-fall": {
+     "views": 985,
+     "engagedViews": 459,
+     "stay_rate": 46.6,
+     "averageViewPercentage": 76.64,
+     "likes": 11,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-23",
+     "look": "3d"
+    },
+    "cloud-float": {
+     "views": 967,
+     "engagedViews": 429,
+     "stay_rate": 44.4,
+     "averageViewPercentage": 62.7,
+     "likes": 7,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-26",
+     "look": "flat"
+    },
+    "disk-fly": {
+     "views": 873,
+     "engagedViews": 324,
+     "stay_rate": 37.1,
+     "averageViewPercentage": 58.7,
+     "likes": 6,
+     "shares": 0,
+     "subscribersGained": 1,
+     "date": "2026-12-27",
+     "look": "flat"
+    },
+    "paperclip-float": {
+     "views": 760,
+     "engagedViews": 366,
+     "stay_rate": 48.2,
+     "averageViewPercentage": 177.42,
+     "likes": 1,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-24",
+     "look": "flat"
+    }
+   }
   }
  ]
 }
