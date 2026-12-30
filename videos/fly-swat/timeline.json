@@ -1,0 +1,427 @@
+{
+ "slug": "fly-swat",
+ "fps": 30,
+ "duration": 23.964,
+ "beats": {
+  "drop": 0.844,
+  "hit": 18.79
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Why can't you swat this fly?",
+   "start": 0.2,
+   "end": 1.62,
+   "words": [
+    {
+     "text": "Why",
+     "start": 0.2,
+     "end": 0.385
+    },
+    {
+     "text": "can't",
+     "start": 0.385,
+     "end": 0.659
+    },
+    {
+     "text": "you",
+     "start": 0.659,
+     "end": 0.844
+    },
+    {
+     "text": "swat",
+     "start": 0.844,
+     "end": 1.073
+    },
+    {
+     "text": "this",
+     "start": 1.073,
+     "end": 1.302
+    },
+    {
+     "text": "fly?",
+     "start": 1.302,
+     "end": 1.62
+    }
+   ]
+  },
+  {
+   "id": "target",
+   "text": "Your hand is coming. It escapes in about a fifth of a second.",
+   "start": 1.92,
+   "end": 5.403,
+   "words": [
+    {
+     "text": "Your",
+     "start": 1.92,
+     "end": 2.16
+    },
+    {
+     "text": "hand",
+     "start": 2.16,
+     "end": 2.4
+    },
+    {
+     "text": "is",
+     "start": 2.4,
+     "end": 2.547
+    },
+    {
+     "text": "coming.",
+     "start": 2.547,
+     "end": 3.018
+    },
+    {
+     "text": "It",
+     "start": 3.218,
+     "end": 3.374
+    },
+    {
+     "text": "escapes",
+     "start": 3.374,
+     "end": 3.774
+    },
+    {
+     "text": "in",
+     "start": 3.774,
+     "end": 3.93
+    },
+    {
+     "text": "about",
+     "start": 3.93,
+     "end": 4.232
+    },
+    {
+     "text": "a",
+     "start": 4.232,
+     "end": 4.34
+    },
+    {
+     "text": "fifth",
+     "start": 4.34,
+     "end": 4.642
+    },
+    {
+     "text": "of",
+     "start": 4.642,
+     "end": 4.798
+    },
+    {
+     "text": "a",
+     "start": 4.798,
+     "end": 4.905
+    },
+    {
+     "text": "second.",
+     "start": 4.905,
+     "end": 5.403
+    }
+   ]
+  },
+  {
+   "id": "eyes",
+   "text": "Its eyes see your swing in more snapshots per second than yours do.",
+   "start": 5.703,
+   "end": 9.38,
+   "words": [
+    {
+     "text": "Its",
+     "start": 5.703,
+     "end": 5.916
+    },
+    {
+     "text": "eyes",
+     "start": 5.916,
+     "end": 6.179
+    },
+    {
+     "text": "see",
+     "start": 6.179,
+     "end": 6.392
+    },
+    {
+     "text": "your",
+     "start": 6.392,
+     "end": 6.655
+    },
+    {
+     "text": "swing",
+     "start": 6.655,
+     "end": 6.969
+    },
+    {
+     "text": "in",
+     "start": 6.969,
+     "end": 7.131
+    },
+    {
+     "text": "more",
+     "start": 7.131,
+     "end": 7.395
+    },
+    {
+     "text": "snapshots",
+     "start": 7.395,
+     "end": 7.911
+    },
+    {
+     "text": "per",
+     "start": 7.911,
+     "end": 8.124
+    },
+    {
+     "text": "second",
+     "start": 8.124,
+     "end": 8.489
+    },
+    {
+     "text": "than",
+     "start": 8.489,
+     "end": 8.752
+    },
+    {
+     "text": "yours",
+     "start": 8.752,
+     "end": 9.066
+    },
+    {
+     "text": "do.",
+     "start": 9.066,
+     "end": 9.38
+    }
+   ]
+  },
+  {
+   "id": "strange",
+   "text": "But here's the strange part. Before it jumps, it picks a direction.",
+   "start": 9.73,
+   "end": 13.611,
+   "words": [
+    {
+     "text": "But",
+     "start": 9.73,
+     "end": 9.92
+    },
+    {
+     "text": "here's",
+     "start": 9.92,
+     "end": 10.245
+    },
+    {
+     "text": "the",
+     "start": 10.245,
+     "end": 10.434
+    },
+    {
+     "text": "strange",
+     "start": 10.434,
+     "end": 10.804
+    },
+    {
+     "text": "part.",
+     "start": 10.804,
+     "end": 11.174
+    },
+    {
+     "text": "Before",
+     "start": 11.354,
+     "end": 11.72
+    },
+    {
+     "text": "it",
+     "start": 11.72,
+     "end": 11.883
+    },
+    {
+     "text": "jumps,",
+     "start": 11.883,
+     "end": 12.35
+    },
+    {
+     "text": "it",
+     "start": 12.35,
+     "end": 12.513
+    },
+    {
+     "text": "picks",
+     "start": 12.513,
+     "end": 12.828
+    },
+    {
+     "text": "a",
+     "start": 12.828,
+     "end": 12.94
+    },
+    {
+     "text": "direction.",
+     "start": 12.94,
+     "end": 13.611
+    }
+   ]
+  },
+  {
+   "id": "legs",
+   "text": "It shifts its legs and leans, so the push carries it away.",
+   "start": 13.911,
+   "end": 17.047,
+   "words": [
+    {
+     "text": "It",
+     "start": 13.911,
+     "end": 14.064
+    },
+    {
+     "text": "shifts",
+     "start": 14.064,
+     "end": 14.41
+    },
+    {
+     "text": "its",
+     "start": 14.41,
+     "end": 14.611
+    },
+    {
+     "text": "legs",
+     "start": 14.611,
+     "end": 14.861
+    },
+    {
+     "text": "and",
+     "start": 14.861,
+     "end": 15.062
+    },
+    {
+     "text": "leans,",
+     "start": 15.062,
+     "end": 15.503
+    },
+    {
+     "text": "so",
+     "start": 15.503,
+     "end": 15.657
+    },
+    {
+     "text": "the",
+     "start": 15.657,
+     "end": 15.858
+    },
+    {
+     "text": "push",
+     "start": 15.858,
+     "end": 16.107
+    },
+    {
+     "text": "carries",
+     "start": 16.107,
+     "end": 16.501
+    },
+    {
+     "text": "it",
+     "start": 16.501,
+     "end": 16.654
+    },
+    {
+     "text": "away.",
+     "start": 16.654,
+     "end": 17.047
+    }
+   ]
+  },
+  {
+   "id": "front",
+   "text": "Swing from the front, and it launches backward.",
+   "start": 17.347,
+   "end": 19.749,
+   "words": [
+    {
+     "text": "Swing",
+     "start": 17.347,
+     "end": 17.625
+    },
+    {
+     "text": "from",
+     "start": 17.625,
+     "end": 17.858
+    },
+    {
+     "text": "the",
+     "start": 17.858,
+     "end": 18.046
+    },
+    {
+     "text": "front,",
+     "start": 18.046,
+     "end": 18.459
+    },
+    {
+     "text": "and",
+     "start": 18.459,
+     "end": 18.647
+    },
+    {
+     "text": "it",
+     "start": 18.647,
+     "end": 18.79
+    },
+    {
+     "text": "launches",
+     "start": 18.79,
+     "end": 19.202
+    },
+    {
+     "text": "backward.",
+     "start": 19.202,
+     "end": 19.749
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "Aim where it's going, not where it is.",
+   "start": 20.149,
+   "end": 22.164,
+   "words": [
+    {
+     "text": "Aim",
+     "start": 20.149,
+     "end": 20.339
+    },
+    {
+     "text": "where",
+     "start": 20.339,
+     "end": 20.619
+    },
+    {
+     "text": "it's",
+     "start": 20.619,
+     "end": 20.854
+    },
+    {
+     "text": "going,",
+     "start": 20.854,
+     "end": 21.269
+    },
+    {
+     "text": "not",
+     "start": 21.269,
+     "end": 21.459
+    },
+    {
+     "text": "where",
+     "start": 21.459,
+     "end": 21.739
+    },
+    {
+     "text": "it",
+     "start": 21.739,
+     "end": 21.884
+    },
+    {
+     "text": "is.",
+     "start": 21.884,
+     "end": 22.164
+    }
+   ]
+  }
+ ]
+}

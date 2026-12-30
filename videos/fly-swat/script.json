@@ -1,0 +1,190 @@
+{
+ "slug": "fly-swat",
+ "title": "Why Can't You Swat This Fly? | Why It Happens #37",
+ "voice": "af_heart",
+ "series": "Why It Happens",
+ "series_no": 37,
+ "format": "short",
+ "date": "2026-12-30",
+ "look": "flat",
+ "field": "science: biology",
+ "simplified": "SIMPLIFIED: slow motion; the 'snapshots' comparison is a picture of finer time resolution, not a frame count; fly drawn large and stylised.",
+ "beats": {
+  "drop": {
+   "line": "hook",
+   "word": "swat"
+  },
+  "hit": {
+   "line": "front",
+   "word": "launches"
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "parts": [
+    {
+     "text": "Why can't you swat this fly?",
+     "speed": 1.0,
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "target",
+   "parts": [
+    {
+     "text": "Your hand is coming.",
+     "speed": 1.0,
+     "pause": 0.2
+    },
+    {
+     "text": "It escapes in about a fifth of a second.",
+     "tts": "It escapes, in about a fifth of a second.",
+     "speed": 1.0,
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "eyes",
+   "parts": [
+    {
+     "text": "Its eyes see your swing in more snapshots per second than yours do.",
+     "tts": "Its eyes see your swing in more snapshots per second, than yours do.",
+     "speed": 1.04,
+     "pause": 0.35
+    }
+   ]
+  },
+  {
+   "id": "strange",
+   "parts": [
+    {
+     "text": "But here's the strange part.",
+     "speed": 0.95,
+     "pause": 0.18
+    },
+    {
+     "text": "Before it jumps, it picks a direction.",
+     "tts": "Before it jumps... it picks a direction.",
+     "speed": 0.97,
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "legs",
+   "parts": [
+    {
+     "text": "It shifts its legs and leans, so the push carries it away.",
+     "tts": "It shifts its legs, and leans, so the push carries it away.",
+     "speed": 1.03,
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "front",
+   "parts": [
+    {
+     "text": "Swing from the front, and it launches backward.",
+     "tts": "Swing from the front, and it launches backward!",
+     "speed": 1.0,
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "parts": [
+    {
+     "text": "Aim where it's going, not where it is.",
+     "speed": 0.9,
+     "pause": 0
+    }
+   ]
+  }
+ ],
+ "hook_candidates": [
+  {
+   "text": "Why can't you swat this fly?",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 2,
+    "about_this": 2,
+    "concrete_start": 1,
+    "true_as_worded": 2
+   },
+   "total": 11,
+   "note": "chosen: 6 words, swatter slams beside the fly at frame 0 while it is already lifting off"
+  },
+  {
+   "text": "You missed again. Why?",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 2,
+    "about_this": 2,
+    "concrete_start": 2,
+    "true_as_worded": 1
+   },
+   "total": 11,
+   "note": "'again' assumes; answer comes later but less specific"
+  },
+  {
+   "text": "This fly saw you coming. How?",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 2,
+    "about_this": 2,
+    "concrete_start": 2,
+    "true_as_worded": 2
+   },
+   "total": 12,
+   "note": "new format; ties on score but gives away 'saw' (the eyes half of the answer) in the hook"
+  },
+  {
+   "text": "Watch the swatter. The fly leaves first.",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 1,
+    "about_this": 2,
+    "concrete_start": 2,
+    "true_as_worded": 2
+   },
+   "total": 11,
+   "note": "dare format; question implicit"
+  },
+  {
+   "text": "A fly plans its escape before jumping.",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 1,
+    "question_open": 0,
+    "about_this": 1,
+    "concrete_start": 1,
+    "true_as_worded": 2
+   },
+   "total": 7,
+   "note": "states the answer (2c rule 1)"
+  }
+ ],
+ "hook_note": "Tie at 12 vs 11: the top scorer 'This fly saw you coming. How?' states half the answer (2c rule 1 spirit), so the next one, whose answer comes latest, was used.",
+ "sources": [
+  "Stimulus onset to flight onset averaged 215 ms (about a fifth of a second); about 200 ms before takeoff flies begin postural adjustments that place the centre of mass so leg extension pushes them away from the threat; frontal threats -> jump backward, rear threats -> forward: Card G, Dickinson MH (2008) Visually mediated motor planning in the escape response of Drosophila, Current Biology 18(17):1300-1307, https://resolver.caltech.edu/CaltechAUTHORS:CARcb08 (PDF https://faculty.fiu.edu/~theobald/wp-content/uploads/2016/01/Card-and-Dickinson-2008-Visually-Mediated-Motor-Planning-in-the-Escape-Res.pdf)",
+  "For a frontal threat 'the fly moves its middle legs forward and leans back, then raises and extends its legs to push off backward'; side threat: leans its whole body the opposite way; 'It is best not to swat at the fly's starting position, but rather to aim a bit forward of that': Caltech press release, EurekAlert 2008, https://www.eurekalert.org/news-releases/531917 (it also says 'about 100 milliseconds', which differs from the paper's 215 ms; the script uses the paper)",
+  "Flies 'owe their skill at avoiding rolled up newspapers to their ability to observe motion on finer timescales' (critical flicker fusion): Trinity College Dublin news on Healy et al. 2013, Animal Behaviour 86(4):685-696, https://www.tcd.ie/news_events/articles/time-is-in-the-eye-of-the-beholder/ ; paper https://pmc.ncbi.nlm.nih.gov/articles/PMC3791410 (humans 60 Hz in its Table 1)"
+ ],
+ "thumb": {
+  "at": 19.3,
+  "text": [
+   "YOU MISSED.",
+   "WHY?"
+  ],
+  "accent": "#ff4f8b"
+ }
+}

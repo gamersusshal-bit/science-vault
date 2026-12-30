@@ -8,6 +8,12 @@ import { ZipperLock } from "./zipperLock/ZipperLock";
 import { SaturnFloat } from "./saturnFloat/SaturnFloat";
 import saturnFloatTimeline from "../../videos/saturn-float/timeline.json";
 import saturnFloatScript from "../../videos/saturn-float/script.json";
+import { FlySwat } from "./flySwat/FlySwat";
+import flySwatTimeline from "../../videos/fly-swat/timeline.json";
+import flySwatScript from "../../videos/fly-swat/script.json";
+import { AirbagBurst } from "./airbagBurst/AirbagBurst";
+import airbagBurstTimeline from "../../videos/airbag-burst/timeline.json";
+import airbagBurstScript from "../../videos/airbag-burst/script.json";
 import { SpeakerSing } from "./speakerSing/SpeakerSing";
 import speakerSingTimeline from "../../videos/speaker-sing/timeline.json";
 import speakerSingScript from "../../videos/speaker-sing/script.json";
@@ -391,4 +397,6 @@ export const VIDEOS: { id: string; component: React.FC; duration: number; timeli
   { id: "zipper-lock", component: ZipperLock, duration: zipperLockTimeline.duration, thumb: zipperLockScript.thumb },
   { id: "saturn-float", component: SaturnFloat, duration: saturnFloatTimeline.duration, thumb: saturnFloatScript.thumb },
   { id: "speaker-sing", component: SpeakerSing, duration: speakerSingTimeline.duration, thumb: speakerSingScript.thumb },
+  { id: "fly-swat", component: FlySwat, duration: flySwatTimeline.duration, thumb: flySwatScript.thumb },
+  { id: "airbag-burst", component: AirbagBurst, duration: airbagBurstTimeline.duration, thumb: airbagBurstScript.thumb },
 ];
