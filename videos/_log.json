@@ -2589,12 +2589,17 @@
    "thumbnail_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/main/thumbs/airbag-burst.jpg",
    "note": "make.sh PASS 24.5 s -14.1 LUFS, motion OK; two fix rounds (sensor moved into view, hub cutaway made see-through with a slow orbit, wire pulse hidden after firing, bag bigger at frame 0 and at the loop)",
    "comment_question": "Have you ever seen an airbag go off, or smelled one after?",
-   "status": "passed_awaiting_upload",
-   "published_at": null,
-   "url": null,
+   "status": "published",
+   "published_at": "2026-12-30T08:03:51Z",
+   "url": "https://www.youtube.com/shorts/a8RmU7be0m4",
    "upload_attempts": [
-    "2026-12-30T04:23Z YOUTUBE_MULTIPART_UPLOAD_VIDEO refused 429 'Video Uploads per day' (quota window began 08:00 UTC 2026-12-29); retry after 08:00 UTC"
-   ]
+    "2026-12-30T04:23Z YOUTUBE_MULTIPART_UPLOAD_VIDEO refused 429 'Video Uploads per day' (quota window began 08:00 UTC 2026-12-29); retry after 08:00 UTC",
+    "2026-12-30T08:03:51Z YOUTUBE_MULTIPART_UPLOAD_VIDEO succeeded after the 08:00 UTC reset; response privacyStatus public"
+   ],
+   "postId": "a8RmU7be0m4",
+   "upload_via": "composio",
+   "thumbnail": "accepted 2026-12-30T08:04Z (YOUTUBE_UPDATE_THUMBNAIL; sets the wide 16:9 image only)",
+   "late": "published at 13:33 IST, after the 12:00 target: the daily upload limit was spent until 08:00 UTC"
   }
  ]
 }
