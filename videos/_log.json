@@ -2636,7 +2636,9 @@
    "status": "ready",
    "published_at": null,
    "url": null,
-   "upload_attempts": []
+   "upload_attempts": [
+    "2026-12-31T04:18Z YOUTUBE_MULTIPART_UPLOAD_VIDEO refused 429 'Video Uploads per day' (quota window began 08:00 UTC 2026-12-30); retry after 08:00 UTC (13:30 IST)"
+   ]
   },
   {
    "date": "2026-12-31",
@@ -2673,7 +2675,9 @@
    "status": "ready",
    "published_at": null,
    "url": null,
-   "upload_attempts": []
+   "upload_attempts": [
+    "2026-12-31T04:18Z not attempted: the same daily upload limit refused ear-pop a moment earlier; retry after 08:00 UTC (13:30 IST)"
+   ]
   }
  ]
 }
