@@ -2633,12 +2633,17 @@
    "thumbnail_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/main/thumbs/ear-pop.jpg",
    "note": "make.sh PASS 25.3 s -14.2 LUFS, motion OK; one fix round (camera push-in during the hook, brighter pop ring, loop camera matched); pre-check stills fixed the drum geometry and shot",
    "comment_question": "When do your ears pop worst for you, taking off or landing?",
-   "status": "ready",
-   "published_at": null,
-   "url": null,
+   "status": "published",
+   "published_at": "2026-12-31T08:02:03Z",
+   "url": "https://www.youtube.com/shorts/877a1LPJp3o",
    "upload_attempts": [
-    "2026-12-31T04:18Z YOUTUBE_MULTIPART_UPLOAD_VIDEO refused 429 'Video Uploads per day' (quota window began 08:00 UTC 2026-12-30); retry after 08:00 UTC (13:30 IST)"
-   ]
+    "2026-12-31T04:18Z YOUTUBE_MULTIPART_UPLOAD_VIDEO refused 429 'Video Uploads per day' (quota window began 08:00 UTC 2026-12-30); retry after 08:00 UTC (13:30 IST)",
+    "2026-12-31T08:02:03Z YOUTUBE_MULTIPART_UPLOAD_VIDEO succeeded after the 08:00 UTC reset; response privacyStatus public"
+   ],
+   "postId": "877a1LPJp3o",
+   "upload_via": "composio",
+   "thumbnail": "accepted 2026-12-31T08:02Z (YOUTUBE_UPDATE_THUMBNAIL; sets the wide 16:9 image only)",
+   "late": "published at 13:32 IST, after the 12:00 target: the daily upload limit was spent until 08:00 UTC"
   },
   {
    "date": "2026-12-31",
@@ -2672,12 +2677,17 @@
    "thumbnail_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/main/thumbs/finger-scan.jpg",
    "note": "make.sh PASS 24.0 s -14.4 LUFS; first render motion WARN 6.2-8.8 s fixed in one fix round (camera drift, field lines and charge dots filling on the ridge plate, push-in during the hook, chip lower in frame); motion OK after",
    "comment_question": "Which finger do you use to unlock your phone?",
-   "status": "ready",
-   "published_at": null,
-   "url": null,
+   "status": "published",
+   "published_at": "2026-12-31T08:02:16Z",
+   "url": "https://www.youtube.com/shorts/4OC424YOCWI",
    "upload_attempts": [
-    "2026-12-31T04:18Z not attempted: the same daily upload limit refused ear-pop a moment earlier; retry after 08:00 UTC (13:30 IST)"
-   ]
+    "2026-12-31T04:18Z not attempted: the same daily upload limit refused ear-pop a moment earlier; retry after 08:00 UTC (13:30 IST)",
+    "2026-12-31T08:02:16Z YOUTUBE_MULTIPART_UPLOAD_VIDEO succeeded after the 08:00 UTC reset; response privacyStatus public"
+   ],
+   "postId": "4OC424YOCWI",
+   "upload_via": "composio",
+   "thumbnail": "accepted 2026-12-31T08:02Z (YOUTUBE_UPDATE_THUMBNAIL; sets the wide 16:9 image only)",
+   "late": "published at 13:32 IST, after the 12:00 target: the daily upload limit was spent until 08:00 UTC"
   }
  ]
 }
