@@ -323,7 +323,7 @@ Review these rules on each Monday check (1f): compare average view % of Shorts m
 the earlier ones and keep, change or drop rules by the numbers. Say in the owner message which
 rules each new Short followed.
 
-### 2g. The first second, and the 3D test (owner's decision, 2026-12-22)
+### 2g. The first second, and 3D for every video (owner's decisions, 2026-12-22 and 2027-01-01)
 
 **This section wins wherever it conflicts with 2a-2f, 3 or 4**, and over "in the style of the existing
 videos" in the scheduled task's prompt.
@@ -348,25 +348,31 @@ Why: 95% of views come from the Shorts feed, and nearly every Short stops at abo
 6. `stills.sh` also writes `out/<slug>.open.png` (0 to 2 s). Open it. Ask: with no sound, would a stranger
    stop scrolling for frame 0? If the six tiles look alike, or it looks like a slide, use a fix round on it.
 
-**The 3D test (2026-12-23 to 2027-01-01, 10 days)**
-- Each day one Short is 3D and one is in the usual flat style. Alternate which: science is 3D on odd dates,
-  technology on even dates, so the look isn't mixed up with the subject.
-- Build the 3D one with `src/primitives/three/Stage3D.tsx` (`@remotion/three`, checked in this
-  environment; no `--gl` flag needed). Move everything from `useCurrentFrame()`, never `useFrame()`.
-  Use a moving camera, real shadows, rounded solid objects and close-ups. Text stays in normal HTML on top.
-- 3D subjects should be a "what happens if / inside this" with one solid object to look at. Draw everything
-  ourselves: no downloaded models, and no other channel's characters, shots or look.
-- Everything else (sources, gates, two fix rounds) is unchanged. If the 3D one can't pass, publish a flat
-  version only if there is time, and log it as flat.
-- Script: add `"date"` and `"look": "3d"` or `"flat"`. Log: `"look"` and `"hook_end_s"`.
+**Every video is 3D with three.js (owner's decision, 2027-01-01; ends the 3D-vs-flat test)**
+- From 2027-01-01 every video, both daily Shorts and the weekly long video, is built in 3D with three.js. No more
+  flat SVG/HTML scenes. This replaces the alternating 3D test (2026-12-23 to 2026-12-31) and wins over
+  "the usual flat style", "the style of the existing videos" and any other look rule in this playbook.
+- Build each scene on `src/primitives/three/Stage3D.tsx` (`@remotion/three` with three.js and
+  `@react-three/fiber`, checked in this environment; no `--gl` flag needed). Long videos pass the 1920x1080
+  composition size; Stage3D reads it from `useVideoConfig()`. Move everything from `useCurrentFrame()`, never
+  `useFrame()`. Use a moving camera, real shadows, rounded solid objects and close-ups. Text (HookTitle, captions,
+  labels, small HUD panels) stays in normal HTML on top; the main visual itself must be the 3D scene.
+- 3D subjects work best as a "what happens if / inside this" with one solid object to look at. Draw everything
+  ourselves from three.js geometry: no downloaded models, and no other channel's characters, shots or look.
+- The two daily Shorts must still differ in palette and world (1-NICHE "Look").
+- Everything else (sources, gates, two fix rounds) is unchanged. If a video cannot pass in 3D, drop it and say
+  why; do not fall back to a flat version unless the owner asks.
+- Rendering: 3D renders take about 5-7 minutes per Short here. Render single checking stills one at a time
+  (several `remotion still` processes at once ran out of memory on 2026-12-31), and do not run two renders at once.
+- Script: add `"date"` and `"look": "3d"`. Log: `"look": "3d"` and `"hook_end_s"`.
 
 **Measuring it (replaces average view % as the main number)**
 - Every run: `YOUTUBE_QUERY_ANALYTICS`, dimension `video`, metrics
   `views,engagedViews,averageViewPercentage,likes,shares,subscribersGained`. Save the stay rate of each Short of
   the last 7 days in `research/performance.json`, and list stay rate and views first in the owner message.
-- On 2027-01-04 (data lags 1-2 days) compare 3D with flat, and both with the 45-49% baseline. A gap of
-  5 points or more in stay rate, with higher median views, decides the look. Less than that means no clear
-  winner: say so. Then ask the owner what to keep. Do not change the rules without them.
+- On 2027-01-04 (data lags 1-2 days) report how the 3D and flat Shorts of the test compared in stay rate and
+  median views, against the 45-49% baseline, as information only: the owner already chose 3D for every video
+  (2027-01-01). Do not switch back to flat unless the owner asks.
 - If the owner gives Studio's "Viewed vs swiped away", use that over the stand-in.
 
 **Shorts thumbnails.** `YOUTUBE_UPDATE_THUMBNAIL` sets the wide 16:9 image only. The tall one on the Shorts tab
@@ -434,7 +440,8 @@ Rules from this, until the next Monday check (1f) says otherwise:
 ## 3. Build the scene: `src/videos/<camelSlug>/<Name>.tsx`
 
 Read `src/videos/sunVanishes/SunVanishes.tsx` first; it is the reference for quality
-and structure. Then write a NEW scene for this topic. Do not copy its visuals.
+and structure. Since 2027-01-01 every scene is 3D with three.js on `Stage3D` (2g); read a recent 3D scene
+such as `src/videos/earPop/EarPop.tsx` or `src/videos/airbagBurst/AirbagBurst.tsx` for the 3D structure. Then write a NEW scene for this topic. Do not copy its visuals.
 
 Rules:
 - 1080 x 1920, 30 fps. Read all timing from `videos/<slug>/timeline.json`
@@ -604,6 +611,7 @@ expands on.
 - Same sourcing rules: every claim checked and listed in `sources`.
 
 **Scene.**
+- 3D with three.js on `Stage3D`, as 2g "Every video is 3D" says.
 - 1920 x 1080, 30 fps. Register it with `width: 1920, height: 1080`; the composition and
   thumbnail follow from that.
 - One world per chapter, and the camera should move between them rather than cut where it
