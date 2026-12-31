@@ -1,3 +1,9 @@
+import { EarPop } from "./earPop/EarPop";
+import earPopTimeline from "../../videos/ear-pop/timeline.json";
+import earPopScript from "../../videos/ear-pop/script.json";
+import { FingerScan } from "./fingerScan/FingerScan";
+import fingerScanTimeline from "../../videos/finger-scan/timeline.json";
+import fingerScanScript from "../../videos/finger-scan/script.json";
 import { DiskFly } from "./diskFly/DiskFly";
 import diskFlyTimeline from "../../videos/disk-fly/timeline.json";
 import diskFlyScript from "../../videos/disk-fly/script.json";
@@ -399,4 +405,6 @@ export const VIDEOS: { id: string; component: React.FC; duration: number; timeli
   { id: "speaker-sing", component: SpeakerSing, duration: speakerSingTimeline.duration, thumb: speakerSingScript.thumb },
   { id: "fly-swat", component: FlySwat, duration: flySwatTimeline.duration, thumb: flySwatScript.thumb },
   { id: "airbag-burst", component: AirbagBurst, duration: airbagBurstTimeline.duration, thumb: airbagBurstScript.thumb },
+  { id: "ear-pop", component: EarPop, duration: earPopTimeline.duration, thumb: earPopScript.thumb },
+  { id: "finger-scan", component: FingerScan, duration: fingerScanTimeline.duration, thumb: fingerScanScript.thumb },
 ];

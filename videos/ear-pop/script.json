@@ -1,0 +1,46 @@
+{
+ "slug": "ear-pop",
+ "title": "Your Ear Just Popped. What Moved? | Why It Happens #38",
+ "voice": "af_heart",
+ "series": "Why It Happens",
+ "series_no": 38,
+ "format": "short",
+ "date": "2026-12-31",
+ "look": "3d",
+ "field": "science: the human body",
+ "simplified": "SIMPLIFIED: a cut-away model ear (canal, eardrum, middle-ear chamber, tube to the throat); air shown as dots; the eardrum's bulge is exaggerated so it can be seen.",
+ "beats": {
+  "drop": { "line": "hook", "word": "popped" },
+  "hit": { "line": "swallow", "word": "pop" }
+ },
+ "lines": [
+  { "id": "hook", "parts": [ { "text": "Your ear just popped. What moved?", "speed": 1.04, "pause": 0.3 } ] },
+  { "id": "climb", "parts": [
+    { "text": "The plane climbs.", "speed": 1.0, "pause": 0.15 },
+    { "text": "Cabin air thins, like on a mountain.", "tts": "Cabin air thins... like on a mountain.", "speed": 1.0, "pause": 0.3 } ] },
+  { "id": "push", "parts": [ { "text": "Air trapped behind your eardrum spreads out, and bulges it outward.", "tts": "Air trapped behind your eardrum spreads out... and bulges it outward.", "speed": 1.03, "pause": 0.3 } ] },
+  { "id": "shut", "parts": [ { "text": "Its only exit, a tube to your throat, stays shut.", "tts": "Its only exit, a tube to your throat... stays shut.", "speed": 1.02, "pause": 0.35 } ] },
+  { "id": "swallow", "parts": [
+    { "text": "Then you swallow.", "speed": 0.96, "pause": 0.15 },
+    { "text": "The tube opens, air slips out. Pop.", "tts": "The tube opens, air slips out... Pop!", "speed": 1.0, "pause": 0.4 } ] },
+  { "id": "strange", "parts": [
+    { "text": "But landing is harder.", "speed": 0.95, "pause": 0.15 },
+    { "text": "Outside air shoves the drum inward.", "speed": 1.0, "pause": 0.35 } ] },
+  { "id": "payoff", "parts": [ { "text": "Your eardrum moved. A swallow set it free.", "speed": 0.9, "pause": 0 } ] }
+ ],
+ "hook_candidates": [
+  { "text": "Your ear just popped. What moved?", "scores": { "under_12_words": 2, "visible_event": 2, "question_open": 2, "about_this": 2, "concrete_start": 2, "true_as_worded": 2 }, "total": 12, "note": "chosen: 6 words, 'you' format; the drum snaps back with a pop ring at frame 0; answer comes in the payoff" },
+  { "text": "Nothing touched your ear. So what popped?", "scores": { "under_12_words": 2, "visible_event": 1, "question_open": 2, "about_this": 2, "concrete_start": 1, "true_as_worded": 2 }, "total": 10, "note": "contradiction format, new" },
+  { "text": "Watch this drum. It has to snap back.", "scores": { "under_12_words": 2, "visible_event": 2, "question_open": 1, "about_this": 2, "concrete_start": 1, "true_as_worded": 2 }, "total": 10, "note": "dare format" },
+  { "text": "Your eardrum is bulging right now.", "scores": { "under_12_words": 2, "visible_event": 2, "question_open": 1, "about_this": 2, "concrete_start": 2, "true_as_worded": 1 }, "total": 10, "note": "only true on a climbing plane" },
+  { "text": "Planes pop ears because of air pressure.", "scores": { "under_12_words": 2, "visible_event": 1, "question_open": 0, "about_this": 1, "concrete_start": 1, "true_as_worded": 2 }, "total": 7, "note": "states the answer" }
+ ],
+ "sources": [
+  "The eustachian tube connects the middle ear to the back of the nose and throat and keeps air pressure even; airplane ear happens when middle-ear and outside air pressure are out of balance as the plane climbs or descends; 'Swallowing or yawning opens the eustachian tube': Mayo Clinic, Airplane ear, https://www.mayoclinic.org/diseases-conditions/airplane-ear/symptoms-causes/syc-20351701",
+  "The eustachian tube is normally closed and opens with swallowing or yawning (tensor and levator veli palatini), letting middle-ear pressure match the atmosphere: StatPearls (NCBI Bookshelf), Eustachian tube, https://www.ncbi.nlm.nih.gov/books/NBK532284/",
+  "As the plane rises the air within the middle ear expands with the lower cabin pressure; on descent a vacuum forms in the middle ear and the eardrum is pulled toward it, and descent is the harder phase: University of Alaska Fairbanks Geophysical Institute, Alaska Science Forum, Ailing ears aloft, https://www.gi.alaska.edu/alaska-science-forum/ailing-ears-aloft",
+  "Gas volume is inversely proportional to pressure (Boyle's law); there is seldom difficulty on ascent and most difficulty with the ears is on descent; swallowing or yawning equalizes pressure: FAA Airman Education, Trapped gas, https://www.faa.gov/pilots/training/airman_education/topics_of_interest/trapped_gas/",
+  "Airliner cabins are pressurized to a cabin pressure altitude of not more than 8,000 feet (about 2.4 km) under normal operation, i.e. thinner air like a mountain: 14 CFR 25.841(a), https://www.law.cornell.edu/cfr/text/14/25.841"
+ ],
+ "thumb": { "at": 9.4, "text": ["YOUR EARDRUM", "PUSHED OUT"], "accent": "#ff7a59" }
+}

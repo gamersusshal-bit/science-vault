@@ -1,0 +1,40 @@
+{
+ "slug": "finger-scan",
+ "title": "No Camera. How Does It See Your Finger? | How It Works #40",
+ "voice": "af_heart",
+ "series": "How It Works",
+ "series_no": 40,
+ "format": "short",
+ "date": "2026-12-31",
+ "look": "flat",
+ "field": "tech: internet and phones",
+ "simplified": "SIMPLIFIED: a capacitive fingerprint sensor drawn as a grid of large plates (real ones are about 50 micrometres each); charge shown as glow; the protective coating is drawn thin.",
+ "beats": {
+  "drop": { "line": "hook", "word": "camera" },
+  "hit": { "line": "lift", "word": "fades" }
+ },
+ "lines": [
+  { "id": "hook", "parts": [ { "text": "No camera. So how does it see?", "tts": "No camera. So how does it see?", "speed": 1.04, "pause": 0.3 } ] },
+  { "id": "plates", "parts": [ { "text": "Thousands of tiny metal plates sit under your fingertip.", "speed": 1.0, "pause": 0.3 } ] },
+  { "id": "ridge", "parts": [ { "text": "Where a ridge presses close, its plate holds more charge.", "tts": "Where a ridge presses close... its plate holds more charge.", "speed": 1.02, "pause": 0.3 } ] },
+  { "id": "valley", "parts": [ { "text": "Over a valley, there's a gap of air. Less charge.", "tts": "Over a valley, there's a gap of air. Less charge.", "speed": 1.02, "pause": 0.35 } ] },
+  { "id": "lift", "parts": [ { "text": "Lift your finger slightly, and the print fades away.", "tts": "Lift your finger slightly... and the print fades away.", "speed": 1.0, "pause": 0.4 } ] },
+  { "id": "strange", "parts": [
+    { "text": "But here's the strange part.", "speed": 0.95, "pause": 0.15 },
+    { "text": "It never saw light. It measured how close your skin is.", "tts": "It never saw light. It measured, how close your skin is.", "speed": 1.0, "pause": 0.35 } ] },
+  { "id": "payoff", "parts": [ { "text": "No camera. It felt your print.", "speed": 0.9, "pause": 0 } ] }
+ ],
+ "hook_candidates": [
+  { "text": "No camera. So how does it see?", "scores": { "under_12_words": 2, "visible_event": 2, "question_open": 2, "about_this": 2, "concrete_start": 2, "true_as_worded": 2 }, "total": 12, "note": "chosen: 7 words; a fingertip slams onto the chip and a glowing print flashes up at frame 0" },
+  { "text": "This chip just drew your fingerprint. In the dark.", "scores": { "under_12_words": 2, "visible_event": 2, "question_open": 1, "about_this": 2, "concrete_start": 2, "true_as_worded": 2 }, "total": 11, "note": "new format; too long for 2.2 s" },
+  { "text": "You touched it once. It mapped every ridge.", "scores": { "under_12_words": 2, "visible_event": 2, "question_open": 1, "about_this": 2, "concrete_start": 2, "true_as_worded": 2 }, "total": 11, "note": "'you' format" },
+  { "text": "Lift your finger a hair and it goes blind.", "scores": { "under_12_words": 2, "visible_event": 2, "question_open": 2, "about_this": 2, "concrete_start": 1, "true_as_worded": 1 }, "total": 10, "note": "dare format; kept as the break-it line" },
+  { "text": "Fingerprint sensors measure capacitance.", "scores": { "under_12_words": 2, "visible_event": 0, "question_open": 0, "about_this": 1, "concrete_start": 1, "true_as_worded": 2 }, "total": 6, "note": "states the answer" }
+ ],
+ "sources": [
+  "A capacitive fingerprint sensor is an array of sensing plates (here 144 x 40 pixels at a 50 micrometre pitch, about 508 dpi); the effective capacitance between the sensor plate and the finger depends on the local distance and dielectric environment; 'ridge regions are closer to the sensor electrodes and therefore form a larger effective capacitance', 'valley regions include a larger air gap and form a smaller effective capacitance': K. Kim, A CMOS Capacitive Fingerprint Sensor Chip with Column-Shared Charge-Accumulation Readout for Ridge-Valley Contrast Enhancement, Sensors 26(19):6335 (2026), doi:10.3390/s26196335, https://pmc.ncbi.nlm.nih.gov/articles/PMC13667730/",
+  "Capacitance of a parallel-plate capacitor C = kS/d: smaller spacing d gives larger capacitance, so at the same voltage a closer plate holds more charge (Q = CV); fingerprint capacitances change locally with the ridges and valleys: C. Tsikos (Siemens), Capacitive fingerprint sensor, US patent 4,353,056 (1982), https://patents.google.com/patent/US4353056A ; and OpenStax University Physics Vol. 2, 8.1 Capacitors and Capacitance, https://openstax.org/books/university-physics-volume-2/pages/8-1-capacitors-and-capacitance",
+  "Lifting the finger increases the distance to every plate, so all capacitances fall and the ridge/valley contrast fades (same distance dependence as above; the 'fades' is simplified, not a measured threshold)"
+ ],
+ "thumb": { "at": 10.8, "text": ["NO CAMERA.", "IT FEELS YOU"], "accent": "#c6ff3d" }
+}

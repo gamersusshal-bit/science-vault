@@ -1,0 +1,402 @@
+{
+ "slug": "finger-scan",
+ "fps": 30,
+ "duration": 23.871,
+ "beats": {
+  "drop": 0.346,
+  "hit": 14.116
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "No camera. So how does it see?",
+   "start": 0.2,
+   "end": 1.858,
+   "words": [
+    {
+     "text": "No",
+     "start": 0.2,
+     "end": 0.346
+    },
+    {
+     "text": "camera.",
+     "start": 0.346,
+     "end": 0.81
+    },
+    {
+     "text": "So",
+     "start": 0.81,
+     "end": 0.956
+    },
+    {
+     "text": "how",
+     "start": 0.956,
+     "end": 1.147
+    },
+    {
+     "text": "does",
+     "start": 1.147,
+     "end": 1.384
+    },
+    {
+     "text": "it",
+     "start": 1.384,
+     "end": 1.53
+    },
+    {
+     "text": "see?",
+     "start": 1.53,
+     "end": 1.858
+    }
+   ]
+  },
+  {
+   "id": "plates",
+   "text": "Thousands of tiny metal plates sit under your fingertip.",
+   "start": 2.158,
+   "end": 5.164,
+   "words": [
+    {
+     "text": "Thousands",
+     "start": 2.158,
+     "end": 2.662
+    },
+    {
+     "text": "of",
+     "start": 2.662,
+     "end": 2.82
+    },
+    {
+     "text": "tiny",
+     "start": 2.82,
+     "end": 3.077
+    },
+    {
+     "text": "metal",
+     "start": 3.077,
+     "end": 3.384
+    },
+    {
+     "text": "plates",
+     "start": 3.384,
+     "end": 3.74
+    },
+    {
+     "text": "sit",
+     "start": 3.74,
+     "end": 3.948
+    },
+    {
+     "text": "under",
+     "start": 3.948,
+     "end": 4.254
+    },
+    {
+     "text": "your",
+     "start": 4.254,
+     "end": 4.511
+    },
+    {
+     "text": "fingertip.",
+     "start": 4.511,
+     "end": 5.164
+    }
+   ]
+  },
+  {
+   "id": "ridge",
+   "text": "Where a ridge presses close, its plate holds more charge.",
+   "start": 5.464,
+   "end": 8.789,
+   "words": [
+    {
+     "text": "Where",
+     "start": 5.464,
+     "end": 5.786
+    },
+    {
+     "text": "a",
+     "start": 5.786,
+     "end": 5.9
+    },
+    {
+     "text": "ridge",
+     "start": 5.9,
+     "end": 6.223
+    },
+    {
+     "text": "presses",
+     "start": 6.223,
+     "end": 6.648
+    },
+    {
+     "text": "close,",
+     "start": 6.648,
+     "end": 7.126
+    },
+    {
+     "text": "its",
+     "start": 7.126,
+     "end": 7.345
+    },
+    {
+     "text": "plate",
+     "start": 7.345,
+     "end": 7.667
+    },
+    {
+     "text": "holds",
+     "start": 7.667,
+     "end": 7.989
+    },
+    {
+     "text": "more",
+     "start": 7.989,
+     "end": 8.259
+    },
+    {
+     "text": "charge.",
+     "start": 8.259,
+     "end": 8.789
+    }
+   ]
+  },
+  {
+   "id": "valley",
+   "text": "Over a valley, there's a gap of air. Less charge.",
+   "start": 9.089,
+   "end": 11.673,
+   "words": [
+    {
+     "text": "Over",
+     "start": 9.089,
+     "end": 9.32
+    },
+    {
+     "text": "a",
+     "start": 9.32,
+     "end": 9.418
+    },
+    {
+     "text": "valley,",
+     "start": 9.418,
+     "end": 9.873
+    },
+    {
+     "text": "there's",
+     "start": 9.873,
+     "end": 10.238
+    },
+    {
+     "text": "a",
+     "start": 10.238,
+     "end": 10.336
+    },
+    {
+     "text": "gap",
+     "start": 10.336,
+     "end": 10.524
+    },
+    {
+     "text": "of",
+     "start": 10.524,
+     "end": 10.666
+    },
+    {
+     "text": "air.",
+     "start": 10.666,
+     "end": 10.987
+    },
+    {
+     "text": "Less",
+     "start": 10.987,
+     "end": 11.219
+    },
+    {
+     "text": "charge.",
+     "start": 11.219,
+     "end": 11.673
+    }
+   ]
+  },
+  {
+   "id": "lift",
+   "text": "Lift your finger slightly, and the print fades away.",
+   "start": 12.023,
+   "end": 14.795,
+   "words": [
+    {
+     "text": "Lift",
+     "start": 12.023,
+     "end": 12.268
+    },
+    {
+     "text": "your",
+     "start": 12.268,
+     "end": 12.514
+    },
+    {
+     "text": "finger",
+     "start": 12.514,
+     "end": 12.853
+    },
+    {
+     "text": "slightly,",
+     "start": 12.853,
+     "end": 13.428
+    },
+    {
+     "text": "and",
+     "start": 13.428,
+     "end": 13.626
+    },
+    {
+     "text": "the",
+     "start": 13.626,
+     "end": 13.824
+    },
+    {
+     "text": "print",
+     "start": 13.824,
+     "end": 14.116
+    },
+    {
+     "text": "fades",
+     "start": 14.116,
+     "end": 14.409
+    },
+    {
+     "text": "away.",
+     "start": 14.409,
+     "end": 14.795
+    }
+   ]
+  },
+  {
+   "id": "strange",
+   "text": "But here's the strange part. It never saw light. It measured how close your skin is.",
+   "start": 15.195,
+   "end": 19.888,
+   "words": [
+    {
+     "text": "But",
+     "start": 15.195,
+     "end": 15.385
+    },
+    {
+     "text": "here's",
+     "start": 15.385,
+     "end": 15.71
+    },
+    {
+     "text": "the",
+     "start": 15.71,
+     "end": 15.899
+    },
+    {
+     "text": "strange",
+     "start": 15.899,
+     "end": 16.269
+    },
+    {
+     "text": "part.",
+     "start": 16.269,
+     "end": 16.639
+    },
+    {
+     "text": "It",
+     "start": 16.789,
+     "end": 16.949
+    },
+    {
+     "text": "never",
+     "start": 16.949,
+     "end": 17.257
+    },
+    {
+     "text": "saw",
+     "start": 17.257,
+     "end": 17.467
+    },
+    {
+     "text": "light.",
+     "start": 17.467,
+     "end": 17.925
+    },
+    {
+     "text": "It",
+     "start": 17.925,
+     "end": 18.084
+    },
+    {
+     "text": "measured",
+     "start": 18.084,
+     "end": 18.543
+    },
+    {
+     "text": "how",
+     "start": 18.543,
+     "end": 18.752
+    },
+    {
+     "text": "close",
+     "start": 18.752,
+     "end": 19.061
+    },
+    {
+     "text": "your",
+     "start": 19.061,
+     "end": 19.32
+    },
+    {
+     "text": "skin",
+     "start": 19.32,
+     "end": 19.579
+    },
+    {
+     "text": "is.",
+     "start": 19.579,
+     "end": 19.888
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "No camera. It felt your print.",
+   "start": 20.238,
+   "end": 22.071,
+   "words": [
+    {
+     "text": "No",
+     "start": 20.238,
+     "end": 20.4
+    },
+    {
+     "text": "camera.",
+     "start": 20.4,
+     "end": 20.916
+    },
+    {
+     "text": "It",
+     "start": 20.916,
+     "end": 21.078
+    },
+    {
+     "text": "felt",
+     "start": 21.078,
+     "end": 21.342
+    },
+    {
+     "text": "your",
+     "start": 21.342,
+     "end": 21.605
+    },
+    {
+     "text": "print.",
+     "start": 21.605,
+     "end": 22.071
+    }
+   ]
+  }
+ ]
+}

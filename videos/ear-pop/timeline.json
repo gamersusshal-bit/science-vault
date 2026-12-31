@@ -1,0 +1,392 @@
+{
+ "slug": "ear-pop",
+ "fps": 30,
+ "duration": 25.254,
+ "beats": {
+  "drop": 0.86,
+  "hit": 16.399
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Your ear just popped. What moved?",
+   "start": 0.2,
+   "end": 1.971,
+   "words": [
+    {
+     "text": "Your",
+     "start": 0.2,
+     "end": 0.435
+    },
+    {
+     "text": "ear",
+     "start": 0.435,
+     "end": 0.625
+    },
+    {
+     "text": "just",
+     "start": 0.625,
+     "end": 0.86
+    },
+    {
+     "text": "popped.",
+     "start": 0.86,
+     "end": 1.321
+    },
+    {
+     "text": "What",
+     "start": 1.321,
+     "end": 1.556
+    },
+    {
+     "text": "moved?",
+     "start": 1.556,
+     "end": 1.971
+    }
+   ]
+  },
+  {
+   "id": "climb",
+   "text": "The plane climbs. Cabin air thins, like on a mountain.",
+   "start": 2.271,
+   "end": 5.733,
+   "words": [
+    {
+     "text": "The",
+     "start": 2.271,
+     "end": 2.479
+    },
+    {
+     "text": "plane",
+     "start": 2.479,
+     "end": 2.786
+    },
+    {
+     "text": "climbs.",
+     "start": 2.786,
+     "end": 3.29
+    },
+    {
+     "text": "Cabin",
+     "start": 3.44,
+     "end": 3.776
+    },
+    {
+     "text": "air",
+     "start": 3.776,
+     "end": 4.003
+    },
+    {
+     "text": "thins,",
+     "start": 4.003,
+     "end": 4.5
+    },
+    {
+     "text": "like",
+     "start": 4.5,
+     "end": 4.781
+    },
+    {
+     "text": "on",
+     "start": 4.781,
+     "end": 4.954
+    },
+    {
+     "text": "a",
+     "start": 4.954,
+     "end": 5.073
+    },
+    {
+     "text": "mountain.",
+     "start": 5.073,
+     "end": 5.733
+    }
+   ]
+  },
+  {
+   "id": "push",
+   "text": "Air trapped behind your eardrum spreads out, and bulges it outward.",
+   "start": 6.033,
+   "end": 9.717,
+   "words": [
+    {
+     "text": "Air",
+     "start": 6.033,
+     "end": 6.242
+    },
+    {
+     "text": "trapped",
+     "start": 6.242,
+     "end": 6.649
+    },
+    {
+     "text": "behind",
+     "start": 6.649,
+     "end": 7.006
+    },
+    {
+     "text": "your",
+     "start": 7.006,
+     "end": 7.264
+    },
+    {
+     "text": "eardrum",
+     "start": 7.264,
+     "end": 7.671
+    },
+    {
+     "text": "spreads",
+     "start": 7.671,
+     "end": 8.079
+    },
+    {
+     "text": "out,",
+     "start": 8.079,
+     "end": 8.436
+    },
+    {
+     "text": "and",
+     "start": 8.436,
+     "end": 8.645
+    },
+    {
+     "text": "bulges",
+     "start": 8.645,
+     "end": 9.002
+    },
+    {
+     "text": "it",
+     "start": 9.002,
+     "end": 9.161
+    },
+    {
+     "text": "outward.",
+     "start": 9.161,
+     "end": 9.717
+    }
+   ]
+  },
+  {
+   "id": "shut",
+   "text": "Its only exit, a tube to your throat, stays shut.",
+   "start": 10.017,
+   "end": 12.998,
+   "words": [
+    {
+     "text": "Its",
+     "start": 10.017,
+     "end": 10.233
+    },
+    {
+     "text": "only",
+     "start": 10.233,
+     "end": 10.5
+    },
+    {
+     "text": "exit,",
+     "start": 10.5,
+     "end": 10.922
+    },
+    {
+     "text": "a",
+     "start": 10.922,
+     "end": 11.035
+    },
+    {
+     "text": "tube",
+     "start": 11.035,
+     "end": 11.302
+    },
+    {
+     "text": "to",
+     "start": 11.302,
+     "end": 11.466
+    },
+    {
+     "text": "your",
+     "start": 11.466,
+     "end": 11.734
+    },
+    {
+     "text": "throat,",
+     "start": 11.734,
+     "end": 12.258
+    },
+    {
+     "text": "stays",
+     "start": 12.258,
+     "end": 12.577
+    },
+    {
+     "text": "shut.",
+     "start": 12.577,
+     "end": 12.998
+    }
+   ]
+  },
+  {
+   "id": "swallow",
+   "text": "Then you swallow. The tube opens, air slips out. Pop.",
+   "start": 13.348,
+   "end": 16.79,
+   "words": [
+    {
+     "text": "Then",
+     "start": 13.348,
+     "end": 13.584
+    },
+    {
+     "text": "you",
+     "start": 13.584,
+     "end": 13.774
+    },
+    {
+     "text": "swallow.",
+     "start": 13.774,
+     "end": 14.282
+    },
+    {
+     "text": "The",
+     "start": 14.432,
+     "end": 14.66
+    },
+    {
+     "text": "tube",
+     "start": 14.66,
+     "end": 14.943
+    },
+    {
+     "text": "opens,",
+     "start": 14.943,
+     "end": 15.443
+    },
+    {
+     "text": "air",
+     "start": 15.443,
+     "end": 15.671
+    },
+    {
+     "text": "slips",
+     "start": 15.671,
+     "end": 16.008
+    },
+    {
+     "text": "out.",
+     "start": 16.008,
+     "end": 16.399
+    },
+    {
+     "text": "Pop.",
+     "start": 16.399,
+     "end": 16.79
+    }
+   ]
+  },
+  {
+   "id": "strange",
+   "text": "But landing is harder. Outside air shoves the drum inward.",
+   "start": 17.19,
+   "end": 20.55,
+   "words": [
+    {
+     "text": "But",
+     "start": 17.19,
+     "end": 17.387
+    },
+    {
+     "text": "landing",
+     "start": 17.387,
+     "end": 17.771
+    },
+    {
+     "text": "is",
+     "start": 17.771,
+     "end": 17.921
+    },
+    {
+     "text": "harder.",
+     "start": 17.921,
+     "end": 18.399
+    },
+    {
+     "text": "Outside",
+     "start": 18.549,
+     "end": 18.968
+    },
+    {
+     "text": "air",
+     "start": 18.968,
+     "end": 19.182
+    },
+    {
+     "text": "shoves",
+     "start": 19.182,
+     "end": 19.55
+    },
+    {
+     "text": "the",
+     "start": 19.55,
+     "end": 19.764
+    },
+    {
+     "text": "drum",
+     "start": 19.764,
+     "end": 20.029
+    },
+    {
+     "text": "inward.",
+     "start": 20.029,
+     "end": 20.55
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "Your eardrum moved. A swallow set it free.",
+   "start": 20.9,
+   "end": 23.454,
+   "words": [
+    {
+     "text": "Your",
+     "start": 20.9,
+     "end": 21.173
+    },
+    {
+     "text": "eardrum",
+     "start": 21.173,
+     "end": 21.604
+    },
+    {
+     "text": "moved.",
+     "start": 21.604,
+     "end": 22.087
+    },
+    {
+     "text": "A",
+     "start": 22.087,
+     "end": 22.203
+    },
+    {
+     "text": "swallow",
+     "start": 22.203,
+     "end": 22.634
+    },
+    {
+     "text": "set",
+     "start": 22.634,
+     "end": 22.855
+    },
+    {
+     "text": "it",
+     "start": 22.855,
+     "end": 23.023
+    },
+    {
+     "text": "free.",
+     "start": 23.023,
+     "end": 23.454
+    }
+   ]
+  }
+ ]
+}
