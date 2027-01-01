@@ -312,7 +312,7 @@ export const CoinBeep: React.FC = () => {
   const kick = (t0: number, a: number) => (t > t0 ? a * Math.exp(-(t - t0) * 7) : 0);
   const shakeAmt = kick(BEEP0, 0.05) + kick(T_BEEPS, 0.06);
   const camPos = [shot.pos[0] + Math.sin(t * 71) * shakeAmt, shot.pos[1] + Math.cos(t * 67) * shakeAmt, shot.pos[2]];
-  const sigVis = ramp(t, PEBBLE.start, PEBBLE.start + 0.4) * (1 - ramp(t, SWIRL.start, SWIRL.start + 0.3)) + ramp(t, ECHOL.start - 0.3, ECHOL.start) * (1 - ramp(t, PAYOFF.start, PAYOFF.start + 0.4));
+  const sigVis = ramp(t, PEBBLE.start, PEBBLE.start + 0.4) * (1 - ramp(t, SWIRL.start, SWIRL.start + 0.3));
 
   return (
     <AbsoluteFill style={{ background: BG }}>
