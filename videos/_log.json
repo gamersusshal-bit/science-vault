@@ -2719,12 +2719,13 @@
    "rules_2f": "1 picture (a water drop floating on a hot pan), 2g hook 7 words ends 2.04 s with HookTitle, landing by 0.2 s, 3 physical meter (pan thermometer to the 200 C line with the next drop hanging, target named by about 8 s), 4 big change 5-10 s (hiss cloud, empty cooling pan, dropper, low close-up), 5 one label at a time, 6 loop (drop springs back up to its frame-0 position), 7 thumbnail shows the floating drop on its steam cushion",
    "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/hot-pan-drop.mp4",
    "thumbnail_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/main/thumbs/hot-pan-drop.jpg",
-   "status": "upload_pending_quota",
-   "published_at": null,
-   "postId": null,
+   "status": "published",
+   "published_at": "2027-01-01T08:06:09Z",
+   "postId": "a1TsvTHn06c",
    "upload_via": "composio",
-   "url": null,
-   "note": "make.sh PASS 25.4 s -14.3 LUFS, motion OK; one fix round (darker pan for caption contrast, cameras kept inside the rim) and a second (a drop hanging from a dropper fills the empty heating stretch). Composio YOUTUBE_MULTIPART_UPLOAD_VIDEO at about 04:22 UTC refused: 429 quota 'Video Uploads per day' (window began 2026-12-31 08:00 UTC); retry scheduled for 08:05 UTC, after the reset."
+   "url": "https://www.youtube.com/shorts/a1TsvTHn06c",
+   "note": "make.sh PASS 25.4 s -14.3 LUFS, motion OK; one fix round (darker pan for caption contrast, cameras kept inside the rim) and a second (a drop hanging from a dropper fills the empty heating stretch). Composio YOUTUBE_MULTIPART_UPLOAD_VIDEO at about 04:22 UTC refused: 429 quota 'Video Uploads per day' (window began 2026-12-31 08:00 UTC); retry scheduled for 08:05 UTC, after the reset. Retry at 08:06 UTC succeeded: public (late, after 12:00 India time); YOUTUBE_UPDATE_THUMBNAIL accepted (wide image).",
+   "thumbnail_accepted": true
   },
   {
    "format": "short",
