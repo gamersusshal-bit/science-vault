@@ -1,0 +1,39 @@
+{
+ "slug": "coin-beep",
+ "title": "The Coin Is Buried. So What Beeped? | How It Works #41",
+ "voice": "af_heart",
+ "series": "How It Works",
+ "series_no": 41,
+ "format": "short",
+ "date": "2027-01-01",
+ "look": "3d",
+ "field": "tech: everyday gadgets",
+ "simplified": "SIMPLIFIED: a model detector coil over cut-away sand; magnetic fields drawn as glowing rings (blue going down, red coming back), swirling currents drawn as light in the coin.",
+ "beats": {
+  "drop": { "line": "hook", "word": "buried" },
+  "hit": { "line": "echo", "word": "beeps" }
+ },
+ "lines": [
+  { "id": "hook", "parts": [ { "text": "The coin is buried. So what beeped?", "speed": 1.04, "pause": 0.3 } ] },
+  { "id": "pebble", "parts": [ { "text": "Sweep over a pebble, and the detector stays silent.", "tts": "Sweep over a pebble... and the detector stays silent.", "speed": 1.02, "pause": 0.3 } ] },
+  { "id": "pulse", "parts": [ { "text": "Its coil fires pulses of magnetism down into the sand.", "tts": "Its coil fires pulses of magnetism... down into the sand.", "speed": 1.02, "pause": 0.3 } ] },
+  { "id": "swirl", "parts": [ { "text": "When a pulse hits metal, it sets currents swirling inside the coin.", "tts": "When a pulse hits metal... it sets currents swirling inside the coin.", "speed": 1.02, "pause": 0.35 } ] },
+  { "id": "strange", "parts": [
+    { "text": "But here's the strange part.", "speed": 0.95, "pause": 0.15 },
+    { "text": "Those currents make a magnet of their own.", "speed": 0.98, "pause": 0.3 } ] },
+  { "id": "echo", "parts": [ { "text": "That echo reaches the coil, and the detector beeps.", "tts": "That echo reaches the coil... and the detector beeps!", "speed": 1.0, "pause": 0.35 } ] },
+  { "id": "payoff", "parts": [ { "text": "The coin answered. The pebble couldn't.", "tts": "The coin answered... The pebble couldn't.", "speed": 0.9, "pause": 0 } ] }
+ ],
+ "hook_candidates": [
+  { "text": "The coin is buried. So what beeped?", "scores": { "under_12_words": 2, "visible_event": 2, "question_open": 2, "about_this": 2, "concrete_start": 2, "true_as_worded": 2 }, "total": 12, "note": "chosen: 7 words, contradiction format; the coil sweeps in, a beep ring bursts and the coin glows under the sand at frame 0; answer in the echo line" },
+  { "text": "Nobody can see this coin. Something found it.", "scores": { "under_12_words": 2, "visible_event": 1, "question_open": 2, "about_this": 2, "concrete_start": 1, "true_as_worded": 2 }, "total": 10, "note": "new format" },
+  { "text": "Watch the coil. The sand hides a coin.", "scores": { "under_12_words": 2, "visible_event": 2, "question_open": 1, "about_this": 2, "concrete_start": 1, "true_as_worded": 2 }, "total": 10, "note": "dare format" },
+  { "text": "You've seen a detector beep on the beach.", "scores": { "under_12_words": 2, "visible_event": 1, "question_open": 1, "about_this": 2, "concrete_start": 1, "true_as_worded": 2 }, "total": 9, "note": "you format" },
+  { "text": "Metal detectors use magnetism to find coins.", "scores": { "under_12_words": 2, "visible_event": 1, "question_open": 0, "about_this": 1, "concrete_start": 1, "true_as_worded": 2 }, "total": 7, "note": "states the answer" }
+ ],
+ "sources": [
+  "A pulsing current in the detector's coil makes a magnetic field; the field induces eddy currents in the coin; the eddy currents make their own magnetic field, which generates an opposite current in the coil, a signal that metal is present: National High Magnetic Field Laboratory (Florida State University), Metal Detector interactive tutorial, https://micro.magnet.fsu.edu/electromag/java/detector/",
+  "An eddy current is induced in a piece of metal close to a portable metal detector, changing the current in its coil and triggering a signal such as a shrill noise; eddy-current effects on an insulator are negligible ('no discernible effect on a bob made of an insulator'): OpenStax, University Physics Volume 2, section 13.5 Eddy Currents, https://openstax.org/books/university-physics-volume-2/pages/13-5-eddy-currents"
+ ],
+ "thumb": { "at": 14.5, "text": ["THE COIN", "ANSWERED"], "accent": "#38e1ff" }
+}

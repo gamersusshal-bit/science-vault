@@ -1,0 +1,397 @@
+{
+ "slug": "coin-beep",
+ "fps": 30,
+ "duration": 24.572,
+ "beats": {
+  "drop": 0.771,
+  "hit": 19.689
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "The coin is buried. So what beeped?",
+   "start": 0.2,
+   "end": 2.076,
+   "words": [
+    {
+     "text": "The",
+     "start": 0.2,
+     "end": 0.39
+    },
+    {
+     "text": "coin",
+     "start": 0.39,
+     "end": 0.626
+    },
+    {
+     "text": "is",
+     "start": 0.626,
+     "end": 0.771
+    },
+    {
+     "text": "buried.",
+     "start": 0.771,
+     "end": 1.233
+    },
+    {
+     "text": "So",
+     "start": 1.233,
+     "end": 1.378
+    },
+    {
+     "text": "what",
+     "start": 1.378,
+     "end": 1.614
+    },
+    {
+     "text": "beeped?",
+     "start": 1.614,
+     "end": 2.076
+    }
+   ]
+  },
+  {
+   "id": "pebble",
+   "text": "Sweep over a pebble, and the detector stays silent.",
+   "start": 2.376,
+   "end": 5.186,
+   "words": [
+    {
+     "text": "Sweep",
+     "start": 2.376,
+     "end": 2.677
+    },
+    {
+     "text": "over",
+     "start": 2.677,
+     "end": 2.93
+    },
+    {
+     "text": "a",
+     "start": 2.93,
+     "end": 3.037
+    },
+    {
+     "text": "pebble,",
+     "start": 3.037,
+     "end": 3.533
+    },
+    {
+     "text": "and",
+     "start": 3.533,
+     "end": 3.737
+    },
+    {
+     "text": "the",
+     "start": 3.737,
+     "end": 3.941
+    },
+    {
+     "text": "detector",
+     "start": 3.941,
+     "end": 4.389
+    },
+    {
+     "text": "stays",
+     "start": 4.389,
+     "end": 4.69
+    },
+    {
+     "text": "silent.",
+     "start": 4.69,
+     "end": 5.186
+    }
+   ]
+  },
+  {
+   "id": "pulse",
+   "text": "Its coil fires pulses of magnetism down into the sand.",
+   "start": 5.486,
+   "end": 9.129,
+   "words": [
+    {
+     "text": "Its",
+     "start": 5.486,
+     "end": 5.745
+    },
+    {
+     "text": "coil",
+     "start": 5.745,
+     "end": 6.066
+    },
+    {
+     "text": "fires",
+     "start": 6.066,
+     "end": 6.449
+    },
+    {
+     "text": "pulses",
+     "start": 6.449,
+     "end": 6.894
+    },
+    {
+     "text": "of",
+     "start": 6.894,
+     "end": 7.091
+    },
+    {
+     "text": "magnetism",
+     "start": 7.091,
+     "end": 7.721
+    },
+    {
+     "text": "down",
+     "start": 7.721,
+     "end": 8.043
+    },
+    {
+     "text": "into",
+     "start": 8.043,
+     "end": 8.364
+    },
+    {
+     "text": "the",
+     "start": 8.364,
+     "end": 8.623
+    },
+    {
+     "text": "sand.",
+     "start": 8.623,
+     "end": 9.129
+    }
+   ]
+  },
+  {
+   "id": "swirl",
+   "text": "When a pulse hits metal, it sets currents swirling inside the coin.",
+   "start": 9.429,
+   "end": 13.128,
+   "words": [
+    {
+     "text": "When",
+     "start": 9.429,
+     "end": 9.688
+    },
+    {
+     "text": "a",
+     "start": 9.688,
+     "end": 9.797
+    },
+    {
+     "text": "pulse",
+     "start": 9.797,
+     "end": 10.106
+    },
+    {
+     "text": "hits",
+     "start": 10.106,
+     "end": 10.364
+    },
+    {
+     "text": "metal,",
+     "start": 10.364,
+     "end": 10.822
+    },
+    {
+     "text": "it",
+     "start": 10.822,
+     "end": 10.981
+    },
+    {
+     "text": "sets",
+     "start": 10.981,
+     "end": 11.239
+    },
+    {
+     "text": "currents",
+     "start": 11.239,
+     "end": 11.697
+    },
+    {
+     "text": "swirling",
+     "start": 11.697,
+     "end": 12.154
+    },
+    {
+     "text": "inside",
+     "start": 12.154,
+     "end": 12.512
+    },
+    {
+     "text": "the",
+     "start": 12.512,
+     "end": 12.721
+    },
+    {
+     "text": "coin.",
+     "start": 12.721,
+     "end": 13.128
+    }
+   ]
+  },
+  {
+   "id": "strange",
+   "text": "But here's the strange part. Those currents make a magnet of their own.",
+   "start": 13.478,
+   "end": 17.107,
+   "words": [
+    {
+     "text": "But",
+     "start": 13.478,
+     "end": 13.668
+    },
+    {
+     "text": "here's",
+     "start": 13.668,
+     "end": 13.993
+    },
+    {
+     "text": "the",
+     "start": 13.993,
+     "end": 14.182
+    },
+    {
+     "text": "strange",
+     "start": 14.182,
+     "end": 14.552
+    },
+    {
+     "text": "part.",
+     "start": 14.552,
+     "end": 14.922
+    },
+    {
+     "text": "Those",
+     "start": 15.072,
+     "end": 15.343
+    },
+    {
+     "text": "currents",
+     "start": 15.343,
+     "end": 15.745
+    },
+    {
+     "text": "make",
+     "start": 15.745,
+     "end": 15.972
+    },
+    {
+     "text": "a",
+     "start": 15.972,
+     "end": 16.068
+    },
+    {
+     "text": "magnet",
+     "start": 16.068,
+     "end": 16.382
+    },
+    {
+     "text": "of",
+     "start": 16.382,
+     "end": 16.522
+    },
+    {
+     "text": "their",
+     "start": 16.522,
+     "end": 16.793
+    },
+    {
+     "text": "own.",
+     "start": 16.793,
+     "end": 17.107
+    }
+   ]
+  },
+  {
+   "id": "echo",
+   "text": "That echo reaches the coil, and the detector beeps.",
+   "start": 17.407,
+   "end": 20.121,
+   "words": [
+    {
+     "text": "That",
+     "start": 17.407,
+     "end": 17.651
+    },
+    {
+     "text": "echo",
+     "start": 17.651,
+     "end": 17.895
+    },
+    {
+     "text": "reaches",
+     "start": 17.895,
+     "end": 18.28
+    },
+    {
+     "text": "the",
+     "start": 18.28,
+     "end": 18.477
+    },
+    {
+     "text": "coil,",
+     "start": 18.477,
+     "end": 18.862
+    },
+    {
+     "text": "and",
+     "start": 18.862,
+     "end": 19.06
+    },
+    {
+     "text": "the",
+     "start": 19.06,
+     "end": 19.257
+    },
+    {
+     "text": "detector",
+     "start": 19.257,
+     "end": 19.689
+    },
+    {
+     "text": "beeps.",
+     "start": 19.689,
+     "end": 20.121
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "The coin answered. The pebble couldn't.",
+   "start": 20.471,
+   "end": 22.772,
+   "words": [
+    {
+     "text": "The",
+     "start": 20.471,
+     "end": 20.685
+    },
+    {
+     "text": "coin",
+     "start": 20.685,
+     "end": 20.949
+    },
+    {
+     "text": "answered.",
+     "start": 20.949,
+     "end": 21.57
+    },
+    {
+     "text": "The",
+     "start": 21.57,
+     "end": 21.784
+    },
+    {
+     "text": "pebble",
+     "start": 21.784,
+     "end": 22.151
+    },
+    {
+     "text": "couldn't.",
+     "start": 22.151,
+     "end": 22.772
+    }
+   ]
+  }
+ ]
+}

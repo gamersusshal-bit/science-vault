@@ -1,0 +1,40 @@
+{
+ "slug": "hot-pan-drop",
+ "title": "Hotter Pan. So Why Won't the Water Boil? | Why It Happens #39",
+ "voice": "af_heart",
+ "series": "Why It Happens",
+ "series_no": 39,
+ "format": "short",
+ "date": "2027-01-01",
+ "look": "3d",
+ "field": "science: physics",
+ "simplified": "SIMPLIFIED: a model pan and one drop; the steam cushion under the drop is drawn far thicker than its real width (tens of micrometres) so it can be seen.",
+ "beats": {
+  "drop": { "line": "hook", "word": "hotter" },
+  "hit": { "line": "lift", "word": "lifts" }
+ },
+ "lines": [
+  { "id": "hook", "parts": [ { "text": "Hotter pan. So why won't it boil?", "speed": 1.04, "pause": 0.3 } ] },
+  { "id": "warm", "parts": [ { "text": "On a cooler pan, the drop hisses and vanishes almost at once.", "tts": "On a cooler pan... the drop hisses, and vanishes almost at once.", "speed": 1.03, "pause": 0.3 } ] },
+  { "id": "heat", "parts": [ { "text": "Now heat the pan past about two hundred degrees.", "tts": "Now heat the pan... past about two hundred degrees.", "speed": 1.0, "pause": 0.3 } ] },
+  { "id": "lift", "parts": [ { "text": "The drop's underside boils instantly, and that steam lifts it up.", "tts": "The drop's underside boils instantly... and that steam lifts it up.", "speed": 1.02, "pause": 0.35 } ] },
+  { "id": "strange", "parts": [
+    { "text": "But here's the strange part.", "speed": 0.95, "pause": 0.15 },
+    { "text": "That steam blocks the heat.", "speed": 0.98, "pause": 0.3 } ] },
+  { "id": "skate", "parts": [ { "text": "So the drop skates around, lasting far longer than on the cooler pan.", "tts": "So the drop skates around... lasting far longer than on the cooler pan.", "speed": 1.02, "pause": 0.35 } ] },
+  { "id": "payoff", "parts": [ { "text": "Too hot to boil. It floats instead.", "tts": "Too hot to boil... It floats instead.", "speed": 0.9, "pause": 0 } ] }
+ ],
+ "hook_candidates": [
+  { "text": "Hotter pan. So why won't it boil?", "scores": { "under_12_words": 2, "visible_event": 2, "question_open": 2, "about_this": 2, "concrete_start": 2, "true_as_worded": 2 }, "total": 12, "note": "chosen: 7 words, contradiction format; a drop lands on a glowing pan and bounces up instead of sizzling at frame 0; answer in the payoff" },
+  { "text": "This pan is too hot for water to touch.", "scores": { "under_12_words": 2, "visible_event": 2, "question_open": 1, "about_this": 2, "concrete_start": 2, "true_as_worded": 2 }, "total": 11, "note": "states the answer" },
+  { "text": "Watch this drop. It should be gone.", "scores": { "under_12_words": 2, "visible_event": 2, "question_open": 2, "about_this": 2, "concrete_start": 1, "true_as_worded": 1 }, "total": 10, "note": "dare format, new" },
+  { "text": "You've seen water dance on a pan.", "scores": { "under_12_words": 2, "visible_event": 2, "question_open": 1, "about_this": 2, "concrete_start": 1, "true_as_worded": 2 }, "total": 10, "note": "you format" },
+  { "text": "Water levitates above two hundred degrees.", "scores": { "under_12_words": 2, "visible_event": 1, "question_open": 0, "about_this": 1, "concrete_start": 1, "true_as_worded": 1 }, "total": 6, "note": "states the answer; the point varies by surface" }
+ ],
+ "sources": [
+  "Above the Leidenfrost point the bottom of the drop vaporizes at once and the vapor lifts the drop off the surface; steam conducts heat much worse than metal, so heat transfer into the drop slows sharply; the point for water is about 193 degrees C but depends on the surface; Fairbairn (1851) saw a drop vanish almost immediately at 168 C but last 152 s at 202 C: Wikipedia, Leidenfrost effect (citing Incropera et al., Fundamentals of Heat and Mass Transfer, 6th ed., pp. 325-330; Bernardin & Mudawar 2002), https://en.wikipedia.org/wiki/Leidenfrost_effect",
+  "Water drop evaporation time is shortest in nucleate boiling (near critical heat flux) and reaches a maximum at the Leidenfrost point, where a thin vapor layer separates drop and surface; measured Leidenfrost temperature of water about 170 C on polished aluminium, higher (about 225-280 C) on rough or contaminated surfaces: J. D. Bernardin and I. Mudawar, The Leidenfrost Point: Experimental Study and Assessment of Existing Models, Journal of Heat Transfer 121 (1999) 894-903, https://engineering.purdue.edu/mudawar/files/articles-all/1999/1999_10.pdf",
+  "Leidenfrost drops levitate and slide on a vapor layer; a water drop levitated about 80 microns above a heated surface; the layer formed near 240 C and failed below about 140 C in their setup: Emory University news, New method reveals minimum heat for levitating drops (Harvey, Burton et al., 2021), https://news.emory.edu/features/2021/09/new-method-reveals-minimum-heat-levitating-drops"
+ ],
+ "thumb": { "at": 14.5, "text": ["WATER FLOATS", "ON HOT METAL"], "accent": "#ff8a2a" }
+}

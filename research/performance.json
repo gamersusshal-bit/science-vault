@@ -142,7 +142,7 @@
     },
     {
      "id": "L0TDYoAHhh0",
-     "title": "Why You Still Feel Like You’re Spinning After You Stop?  #ear #humanbody #humanity #biology #science",
+     "title": "Why You Still Feel Like You\u2019re Spinning After You Stop?  #ear #humanbody #humanity #biology #science",
      "published": "Nov 17, 2026",
      "duration_s": 35,
      "views": 1205,
@@ -8928,6 +8928,143 @@
    "published_today": {
     "ear-pop": "https://www.youtube.com/shorts/877a1LPJp3o",
     "finger-scan": "https://www.youtube.com/shorts/4OC424YOCWI"
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "source": "composio YOUTUBE_QUERY_ANALYTICS 2026-12-04..2026-12-31 (dimension video) and 2020-01-01..2026-12-31 totals, read about 04:00 UTC; data lags 1-2 days (ear-pop, finger-scan of 12-31 and possibly airbag-burst have no rows yet). vidIQ snapshot tools not exposed in this run; no Data API channel read (quota kept for uploads), so no subscriber total.",
+   "channel_totals_analytics": {
+    "views": 100333,
+    "subscribersGained": 55,
+    "subscribersLost": 20,
+    "net_subscribers": 35
+   },
+   "change_since_2026_12_31": {
+    "views": 1201,
+    "net_subscribers": 0
+   },
+   "recent_shorts_7d": {
+    "key-almost": {
+     "views": 1088,
+     "engagedViews": 552,
+     "stay_rate": 50.7,
+     "averageViewPercentage": 79.32,
+     "likes": 1,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-24",
+     "look": "3d"
+    },
+    "paperclip-float": {
+     "views": 760,
+     "engagedViews": 366,
+     "stay_rate": 48.2,
+     "averageViewPercentage": 177.42,
+     "likes": 1,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-24",
+     "look": "flat"
+    },
+    "barcode-beep": {
+     "views": 1093,
+     "engagedViews": 500,
+     "stay_rate": 45.7,
+     "averageViewPercentage": 70.04,
+     "likes": 8,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-25",
+     "look": "flat"
+    },
+    "gecko-glass": {
+     "views": 997,
+     "engagedViews": 436,
+     "stay_rate": 43.7,
+     "averageViewPercentage": 68.24,
+     "likes": 4,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-25",
+     "look": "3d"
+    },
+    "phone-buzz": {
+     "views": 2254,
+     "engagedViews": 1122,
+     "stay_rate": 49.8,
+     "averageViewPercentage": 66.4,
+     "likes": 6,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-26",
+     "look": "3d"
+    },
+    "cloud-float": {
+     "views": 969,
+     "engagedViews": 431,
+     "stay_rate": 44.5,
+     "averageViewPercentage": 62.47,
+     "likes": 7,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-26",
+     "look": "flat"
+    },
+    "popcorn-pop": {
+     "views": 1143,
+     "engagedViews": 606,
+     "stay_rate": 53.0,
+     "averageViewPercentage": 63.96,
+     "likes": 14,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-27",
+     "look": "3d"
+    },
+    "disk-fly": {
+     "views": 1009,
+     "engagedViews": 386,
+     "stay_rate": 38.3,
+     "averageViewPercentage": 61.97,
+     "likes": 6,
+     "shares": 0,
+     "subscribersGained": 1,
+     "date": "2026-12-27",
+     "look": "flat"
+    },
+    "spoon-bend": {
+     "views": 1046,
+     "engagedViews": 592,
+     "stay_rate": 56.6,
+     "averageViewPercentage": 74.02,
+     "likes": 6,
+     "shares": 0,
+     "subscribersGained": 1,
+     "date": "2026-12-28",
+     "look": "flat"
+    },
+    "zipper-lock": {
+     "views": 1037,
+     "engagedViews": 455,
+     "stay_rate": 43.9,
+     "averageViewPercentage": 94.53,
+     "likes": 6,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-28",
+     "look": "3d"
+    },
+    "saturn-float": {
+     "views": 995,
+     "engagedViews": 494,
+     "stay_rate": 49.6,
+     "averageViewPercentage": 89.77,
+     "likes": 18,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-29",
+     "look": "3d"
+    }
    }
   }
  ]

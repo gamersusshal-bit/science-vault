@@ -1,0 +1,412 @@
+{
+ "slug": "hot-pan-drop",
+ "fps": 30,
+ "duration": 25.268,
+ "beats": {
+  "drop": 0.2,
+  "hit": 12.504
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Hotter pan. So why won't it boil?",
+   "start": 0.2,
+   "end": 2.041,
+   "words": [
+    {
+     "text": "Hotter",
+     "start": 0.2,
+     "end": 0.536
+    },
+    {
+     "text": "pan.",
+     "start": 0.536,
+     "end": 0.873
+    },
+    {
+     "text": "So",
+     "start": 0.873,
+     "end": 1.022
+    },
+    {
+     "text": "why",
+     "start": 1.022,
+     "end": 1.219
+    },
+    {
+     "text": "won't",
+     "start": 1.219,
+     "end": 1.508
+    },
+    {
+     "text": "it",
+     "start": 1.508,
+     "end": 1.658
+    },
+    {
+     "text": "boil?",
+     "start": 1.658,
+     "end": 2.041
+    }
+   ]
+  },
+  {
+   "id": "warm",
+   "text": "On a cooler pan, the drop hisses and vanishes almost at once.",
+   "start": 2.341,
+   "end": 6.192,
+   "words": [
+    {
+     "text": "On",
+     "start": 2.341,
+     "end": 2.521
+    },
+    {
+     "text": "a",
+     "start": 2.521,
+     "end": 2.645
+    },
+    {
+     "text": "cooler",
+     "start": 2.645,
+     "end": 3.05
+    },
+    {
+     "text": "pan,",
+     "start": 3.05,
+     "end": 3.456
+    },
+    {
+     "text": "the",
+     "start": 3.456,
+     "end": 3.692
+    },
+    {
+     "text": "drop",
+     "start": 3.692,
+     "end": 3.985
+    },
+    {
+     "text": "hisses",
+     "start": 3.985,
+     "end": 4.39
+    },
+    {
+     "text": "and",
+     "start": 4.39,
+     "end": 4.627
+    },
+    {
+     "text": "vanishes",
+     "start": 4.627,
+     "end": 5.145
+    },
+    {
+     "text": "almost",
+     "start": 5.145,
+     "end": 5.55
+    },
+    {
+     "text": "at",
+     "start": 5.55,
+     "end": 5.73
+    },
+    {
+     "text": "once.",
+     "start": 5.73,
+     "end": 6.192
+    }
+   ]
+  },
+  {
+   "id": "heat",
+   "text": "Now heat the pan past about two hundred degrees.",
+   "start": 6.492,
+   "end": 9.328,
+   "words": [
+    {
+     "text": "Now",
+     "start": 6.492,
+     "end": 6.717
+    },
+    {
+     "text": "heat",
+     "start": 6.717,
+     "end": 6.997
+    },
+    {
+     "text": "the",
+     "start": 6.997,
+     "end": 7.222
+    },
+    {
+     "text": "pan",
+     "start": 7.222,
+     "end": 7.448
+    },
+    {
+     "text": "past",
+     "start": 7.448,
+     "end": 7.727
+    },
+    {
+     "text": "about",
+     "start": 7.727,
+     "end": 8.06
+    },
+    {
+     "text": "two",
+     "start": 8.06,
+     "end": 8.286
+    },
+    {
+     "text": "hundred",
+     "start": 8.286,
+     "end": 8.727
+    },
+    {
+     "text": "degrees.",
+     "start": 8.727,
+     "end": 9.328
+    }
+   ]
+  },
+  {
+   "id": "lift",
+   "text": "The drop's underside boils instantly, and that steam lifts it up.",
+   "start": 9.628,
+   "end": 13.297,
+   "words": [
+    {
+     "text": "The",
+     "start": 9.628,
+     "end": 9.842
+    },
+    {
+     "text": "drop's",
+     "start": 9.842,
+     "end": 10.207
+    },
+    {
+     "text": "underside",
+     "start": 10.207,
+     "end": 10.726
+    },
+    {
+     "text": "boils",
+     "start": 10.726,
+     "end": 11.041
+    },
+    {
+     "text": "instantly,",
+     "start": 11.041,
+     "end": 11.711
+    },
+    {
+     "text": "and",
+     "start": 11.711,
+     "end": 11.925
+    },
+    {
+     "text": "that",
+     "start": 11.925,
+     "end": 12.189
+    },
+    {
+     "text": "steam",
+     "start": 12.189,
+     "end": 12.504
+    },
+    {
+     "text": "lifts",
+     "start": 12.504,
+     "end": 12.819
+    },
+    {
+     "text": "it",
+     "start": 12.819,
+     "end": 12.982
+    },
+    {
+     "text": "up.",
+     "start": 12.982,
+     "end": 13.297
+    }
+   ]
+  },
+  {
+   "id": "strange",
+   "text": "But here's the strange part. That steam blocks the heat.",
+   "start": 13.647,
+   "end": 16.628,
+   "words": [
+    {
+     "text": "But",
+     "start": 13.647,
+     "end": 13.836
+    },
+    {
+     "text": "here's",
+     "start": 13.836,
+     "end": 14.161
+    },
+    {
+     "text": "the",
+     "start": 14.161,
+     "end": 14.351
+    },
+    {
+     "text": "strange",
+     "start": 14.351,
+     "end": 14.721
+    },
+    {
+     "text": "part.",
+     "start": 14.721,
+     "end": 15.091
+    },
+    {
+     "text": "That",
+     "start": 15.241,
+     "end": 15.473
+    },
+    {
+     "text": "steam",
+     "start": 15.473,
+     "end": 15.751
+    },
+    {
+     "text": "blocks",
+     "start": 15.751,
+     "end": 16.073
+    },
+    {
+     "text": "the",
+     "start": 16.073,
+     "end": 16.261
+    },
+    {
+     "text": "heat.",
+     "start": 16.261,
+     "end": 16.628
+    }
+   ]
+  },
+  {
+   "id": "skate",
+   "text": "So the drop skates around, lasting far longer than on the cooler pan.",
+   "start": 16.928,
+   "end": 20.812,
+   "words": [
+    {
+     "text": "So",
+     "start": 16.928,
+     "end": 17.09
+    },
+    {
+     "text": "the",
+     "start": 17.09,
+     "end": 17.303
+    },
+    {
+     "text": "drop",
+     "start": 17.303,
+     "end": 17.567
+    },
+    {
+     "text": "skates",
+     "start": 17.567,
+     "end": 17.932
+    },
+    {
+     "text": "around,",
+     "start": 17.932,
+     "end": 18.449
+    },
+    {
+     "text": "lasting",
+     "start": 18.449,
+     "end": 18.865
+    },
+    {
+     "text": "far",
+     "start": 18.865,
+     "end": 19.078
+    },
+    {
+     "text": "longer",
+     "start": 19.078,
+     "end": 19.443
+    },
+    {
+     "text": "than",
+     "start": 19.443,
+     "end": 19.706
+    },
+    {
+     "text": "on",
+     "start": 19.706,
+     "end": 19.869
+    },
+    {
+     "text": "the",
+     "start": 19.869,
+     "end": 20.082
+    },
+    {
+     "text": "cooler",
+     "start": 20.082,
+     "end": 20.447
+    },
+    {
+     "text": "pan.",
+     "start": 20.447,
+     "end": 20.812
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "Too hot to boil. It floats instead.",
+   "start": 21.162,
+   "end": 23.468,
+   "words": [
+    {
+     "text": "Too",
+     "start": 21.162,
+     "end": 21.396
+    },
+    {
+     "text": "hot",
+     "start": 21.396,
+     "end": 21.63
+    },
+    {
+     "text": "to",
+     "start": 21.63,
+     "end": 21.808
+    },
+    {
+     "text": "boil.",
+     "start": 21.808,
+     "end": 22.265
+    },
+    {
+     "text": "It",
+     "start": 22.265,
+     "end": 22.443
+    },
+    {
+     "text": "floats",
+     "start": 22.443,
+     "end": 22.844
+    },
+    {
+     "text": "instead.",
+     "start": 22.844,
+     "end": 23.468
+    }
+   ]
+  }
+ ]
+}

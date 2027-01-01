@@ -1,6 +1,12 @@
 import { EarPop } from "./earPop/EarPop";
 import earPopTimeline from "../../videos/ear-pop/timeline.json";
 import earPopScript from "../../videos/ear-pop/script.json";
+import { HotPanDrop } from "./hotPanDrop/HotPanDrop";
+import hotPanDropTimeline from "../../videos/hot-pan-drop/timeline.json";
+import hotPanDropScript from "../../videos/hot-pan-drop/script.json";
+import { CoinBeep } from "./coinBeep/CoinBeep";
+import coinBeepTimeline from "../../videos/coin-beep/timeline.json";
+import coinBeepScript from "../../videos/coin-beep/script.json";
 import { FingerScan } from "./fingerScan/FingerScan";
 import fingerScanTimeline from "../../videos/finger-scan/timeline.json";
 import fingerScanScript from "../../videos/finger-scan/script.json";
@@ -407,4 +413,6 @@ export const VIDEOS: { id: string; component: React.FC; duration: number; timeli
   { id: "airbag-burst", component: AirbagBurst, duration: airbagBurstTimeline.duration, thumb: airbagBurstScript.thumb },
   { id: "ear-pop", component: EarPop, duration: earPopTimeline.duration, thumb: earPopScript.thumb },
   { id: "finger-scan", component: FingerScan, duration: fingerScanTimeline.duration, thumb: fingerScanScript.thumb },
+  { id: "hot-pan-drop", component: HotPanDrop, duration: hotPanDropTimeline.duration, thumb: hotPanDropScript.thumb },
+  { id: "coin-beep", component: CoinBeep, duration: coinBeepTimeline.duration, thumb: coinBeepScript.thumb },
 ];
