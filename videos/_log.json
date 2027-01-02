@@ -2782,12 +2782,13 @@
    "rules_2f": "1 picture (a soda bottle erupting), 2g hook 6 words ends 1.76 s with HookTitle, fountain launch and camera pull-back by 1 s, 3 physical meter (the mint lowering over the open neck, then the falling soda level), 4 big change 8-10 s (mint plunges in, slow motion, zoom inside), 5 one label at a time, 6 loop (ends on the frame-0 neck close-up), 7 thumbnail shows the fountain",
    "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/mint-soda.mp4",
    "thumbnail_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/main/thumbs/mint-soda.jpg",
-   "status": "pending_upload_quota",
-   "published_at": null,
-   "postId": null,
-   "upload_via": null,
-   "url": null,
-   "note": "make.sh PASS 27.3 s -14.2 LUFS. Fix round 1: opening tiles looked alike (now a close-up launch with spray and pull-back), 3.2-6.5 s static (push-in, visible gas), captions sat on the label band (band lowered); motion OK. Upload at 04:42 UTC refused: YouTube 'Video Uploads per day' quota (429), retry after the 08:00 UTC reset."
+   "status": "published",
+   "published_at": "2027-01-02T08:03:46Z",
+   "postId": "pD6bQK9vZok",
+   "upload_via": "composio",
+   "url": "https://www.youtube.com/shorts/pD6bQK9vZok",
+   "note": "make.sh PASS 27.3 s -14.2 LUFS. Fix round 1: opening tiles looked alike (now a close-up launch with spray and pull-back), 3.2-6.5 s static (push-in, visible gas), captions sat on the label band (band lowered); motion OK. Upload at 04:42 UTC refused: YouTube 'Video Uploads per day' quota (429), retry after the 08:00 UTC reset. Retried after the quota reset: uploaded public 2027-01-02T08:03:46Z (late: after 12:00 India time because of the quota); thumbnail accepted (wide image).",
+   "thumbnail_accepted": true
   },
   {
    "format": "short",
@@ -2819,12 +2820,13 @@
    "rules_2f": "1 picture (eyes in the dark, then a fox in a green scope view), 2g hook 7 words ends 1.78 s with HookTitle, scope snaps on at 0.4 s, 3 meter (light specks into the lens, then the electron counter to thousands, target said in line 5), 4 big change 8-10 s (the sky blocked, view goes black, then the tube cut open), 5 one label at a time, 6 loop (ends black with the eyes, as frame 0), 7 thumbnail shows the fox in the scope view",
    "render_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/renders/night-vision.mp4",
    "thumbnail_url": "https://raw.githubusercontent.com/gamersusshal-bit/science-vault/main/thumbs/night-vision.jpg",
-   "status": "pending_upload_quota",
-   "published_at": null,
-   "postId": null,
-   "upload_via": null,
-   "url": null,
-   "note": "make.sh PASS 26.9 s -14.2 LUFS. Fix round 1: opening tiles looked alike (now black with eyes, scope snaps on at 0.4 s with a head turn), fox looked like a bird (longer head, bushy tail), 10.5-13.5 s static (dolly and photocathode flashes); motion OK. Upload waits for the 08:00 UTC quota reset."
+   "status": "published",
+   "published_at": "2027-01-02T08:03:56Z",
+   "postId": "fos5x762zJg",
+   "upload_via": "composio",
+   "url": "https://www.youtube.com/shorts/fos5x762zJg",
+   "note": "make.sh PASS 26.9 s -14.2 LUFS. Fix round 1: opening tiles looked alike (now black with eyes, scope snaps on at 0.4 s with a head turn), fox looked like a bird (longer head, bushy tail), 10.5-13.5 s static (dolly and photocathode flashes); motion OK. Upload waits for the 08:00 UTC quota reset. Retried after the quota reset: uploaded public 2027-01-02T08:03:56Z (late: after 12:00 India time because of the quota); thumbnail accepted (wide image).",
+   "thumbnail_accepted": true
   }
  ]
 }
