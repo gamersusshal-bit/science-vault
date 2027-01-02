@@ -1,0 +1,186 @@
+{
+ "slug": "mint-soda",
+ "title": "One Mint. Why Did the Soda Erupt? | Why It Happens #40",
+ "voice": "af_heart",
+ "series": "Why It Happens",
+ "series_no": 40,
+ "format": "short",
+ "date": "2027-01-02",
+ "look": "3d",
+ "field": "science: chemistry",
+ "simplified": "SIMPLIFIED: a model bottle and mint; the pits on the mint are drawn millions of times bigger than their real size (about one to three micrometres).",
+ "beats": {
+  "drop": {
+   "line": "hook",
+   "word": "one"
+  },
+  "hit": {
+   "line": "burst",
+   "word": "rushes"
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "parts": [
+    {
+     "text": "One mint. Why did it erupt?",
+     "tts": "One mint. Why did it erupt?",
+     "speed": 1.02,
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "fizz",
+   "parts": [
+    {
+     "text": "Rewind. Open the bottle alone, and it only fizzes slowly.",
+     "tts": "Rewind. Open the bottle alone... and it only fizzes, slowly.",
+     "speed": 1.02,
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "gas",
+   "parts": [
+    {
+     "text": "The soda is full of dissolved gas, but bubbles need somewhere to start.",
+     "tts": "The soda is full of dissolved gas... but bubbles need somewhere to start.",
+     "speed": 1.03,
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "pits",
+   "parts": [
+    {
+     "text": "Zoom into the mint. Its surface is covered in millions of tiny pits.",
+     "tts": "Zoom into the mint. Its surface is covered in millions of tiny pits.",
+     "speed": 1.0,
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "strange",
+   "parts": [
+    {
+     "text": "But here's the strange part.",
+     "speed": 0.95,
+     "pause": 0.15
+    },
+    {
+     "text": "It isn't a chemical reaction.",
+     "speed": 0.98,
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "burst",
+   "parts": [
+    {
+     "text": "Every pit starts bubbles at once, and the gas rushes out together.",
+     "tts": "Every pit starts bubbles at once... and the gas rushes out, together.",
+     "speed": 1.02,
+     "pause": 0.35
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "parts": [
+    {
+     "text": "No reaction. Just millions of starting points.",
+     "tts": "No reaction... Just millions of starting points.",
+     "speed": 0.92,
+     "pause": 0
+    }
+   ]
+  }
+ ],
+ "hook_candidates": [
+  {
+   "text": "One mint. Why did it erupt?",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 2,
+    "about_this": 2,
+    "concrete_start": 2,
+    "true_as_worded": 2
+   },
+   "total": 12,
+   "note": "chosen: 6 words; the fountain is already bursting out of the bottle at frame 0; answer held to the payoff"
+  },
+  {
+   "text": "Drop this in, and the bottle explodes.",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 1,
+    "about_this": 2,
+    "concrete_start": 1,
+    "true_as_worded": 1
+   },
+   "total": 9,
+   "note": "dare format; 'explodes' overstates"
+  },
+  {
+   "text": "You've seen this fountain. It's not chemistry.",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 1,
+    "about_this": 2,
+    "concrete_start": 1,
+    "true_as_worded": 2
+   },
+   "total": 10,
+   "note": "you format; gives away the twist"
+  },
+  {
+   "text": "A candy made this soda jump ten metres.",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 1,
+    "about_this": 1,
+    "concrete_start": 1,
+    "true_as_worded": 0
+   },
+   "total": 7,
+   "note": "height not sourced for this setup"
+  },
+  {
+   "text": "Same soda. Only one bottle erupts.",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 2,
+    "about_this": 2,
+    "concrete_start": 2,
+    "true_as_worded": 2
+   },
+   "total": 12,
+   "note": "tie; new contradiction format, but the answer comes earlier (line 2 shows the plain bottle), so the chosen one wins the tie"
+  }
+ ],
+ "sources": [
+  "The soda geyser is a physical process, not a chemical reaction; Mentos candies have millions of cavities about 1-3 micrometres across that stay unwetted in the soda and lower the energy needed for bubbles to form; Coffey (2008) cited: Wikipedia, Soda geyser, citing T. S. Coffey, Diet Coke and Mentos: What is really behind this physical reaction?, American Journal of Physics 76(6) 551-557 (2008), doi:10.1119/1.2888546, https://en.wikipedia.org/wiki/Soda_geyser",
+  "The candy's rough surface provides growth sites for the gas, making it easier for the carbonation to escape; the reaction is physical; other objects (Wint-O-Green Lifesavers, rock salt, table salt, sand) also start a geyser but much smaller: ScienceDaily, Science Of Mentos-Diet Coke Explosions Explained (Appalachian State University, 12 June 2008, on Coffey's AJP paper), https://www.sciencedaily.com/releases/2008/06/080612173622.htm",
+  "Coffey's AJP paper and related Physics Teacher article (author's page, Appalachian State University): https://www.appstate.edu/~coffeyts/dcm.htm",
+  "Carbonated drinks hold dissolved carbon dioxide under pressure; bubbles form at nucleation sites (scratches, particles), which is why an opened bottle alone fizzes slowly: standard nucleation picture, as in Coffey (2008) and Wikipedia, Soda geyser"
+ ],
+ "thumb": {
+  "at": 24.9,
+  "text": [
+   "ONE MINT",
+   "WHY ERUPT?"
+  ],
+  "accent": "#ffd23a"
+ }
+}

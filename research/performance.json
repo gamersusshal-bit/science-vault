@@ -9066,6 +9066,115 @@
      "look": "3d"
     }
    }
+  },
+  {
+   "date": "2027-01-02",
+   "source": "composio YOUTUBE_QUERY_ANALYTICS 2026-12-05..2027-01-01 (dimension video, plus a filtered read of the last 7 days' Shorts) and 2025-01-01..2027-01-01 totals, read about 04:15 UTC; data lags 1-2 days (ear-pop, finger-scan of 12-31 and hot-pan-drop of 01-01 have no rows yet). vidIQ snapshot tools not exposed; no Data API channel read (quota kept for uploads), so no subscriber total.",
+   "channel_totals_analytics": {
+    "views": 101261,
+    "subscribersGained": 56,
+    "subscribersLost": 20,
+    "net_subscribers": 36
+   },
+   "change_since_2027_01_01": {
+    "views": 928,
+    "net_subscribers": 1
+   },
+   "recent_shorts_7d": {
+    "cloud-float": {
+     "views": 969,
+     "engagedViews": 431,
+     "stay_rate": 44.5,
+     "averageViewPercentage": 62.47,
+     "likes": 7,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-26",
+     "look": "flat"
+    },
+    "zipper-lock": {
+     "views": 1026,
+     "engagedViews": 451,
+     "stay_rate": 44.0,
+     "averageViewPercentage": 93.17,
+     "likes": 6,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-28",
+     "look": "3d"
+    },
+    "popcorn-pop": {
+     "views": 1152,
+     "engagedViews": 611,
+     "stay_rate": 53.0,
+     "averageViewPercentage": 64.21,
+     "likes": 14,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-27",
+     "look": "3d"
+    },
+    "airbag-burst": {
+     "views": 871,
+     "engagedViews": 378,
+     "stay_rate": 43.4,
+     "averageViewPercentage": 144.19,
+     "likes": 8,
+     "shares": 0,
+     "subscribersGained": 1,
+     "date": "2026-12-30",
+     "look": "3d"
+    },
+    "disk-fly": {
+     "views": 1009,
+     "engagedViews": 388,
+     "stay_rate": 38.5,
+     "averageViewPercentage": 61.94,
+     "likes": 6,
+     "shares": 0,
+     "subscribersGained": 1,
+     "date": "2026-12-27",
+     "look": "flat"
+    },
+    "spoon-bend": {
+     "views": 1046,
+     "engagedViews": 591,
+     "stay_rate": 56.5,
+     "averageViewPercentage": 74.21,
+     "likes": 6,
+     "shares": 0,
+     "subscribersGained": 1,
+     "date": "2026-12-28",
+     "look": "flat"
+    },
+    "phone-buzz": {
+     "views": 2261,
+     "engagedViews": 1124,
+     "stay_rate": 49.7,
+     "averageViewPercentage": 66.31,
+     "likes": 6,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-26",
+     "look": "3d"
+    },
+    "saturn-float": {
+     "views": 1029,
+     "engagedViews": 510,
+     "stay_rate": 49.6,
+     "averageViewPercentage": 88.47,
+     "likes": 18,
+     "shares": 0,
+     "subscribersGained": 0,
+     "date": "2026-12-29",
+     "look": "3d"
+    }
+   },
+   "no_rows_yet": [
+    "ear-pop",
+    "finger-scan",
+    "hot-pan-drop"
+   ]
   }
  ]
 }

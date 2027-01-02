@@ -1,3 +1,9 @@
+import { NightVision } from "./nightVision/NightVision";
+import nightVisionTimeline from "../../videos/night-vision/timeline.json";
+import nightVisionScript from "../../videos/night-vision/script.json";
+import { MintSoda } from "./mintSoda/MintSoda";
+import mintSodaTimeline from "../../videos/mint-soda/timeline.json";
+import mintSodaScript from "../../videos/mint-soda/script.json";
 import { EarPop } from "./earPop/EarPop";
 import earPopTimeline from "../../videos/ear-pop/timeline.json";
 import earPopScript from "../../videos/ear-pop/script.json";
@@ -415,4 +421,6 @@ export const VIDEOS: { id: string; component: React.FC; duration: number; timeli
   { id: "finger-scan", component: FingerScan, duration: fingerScanTimeline.duration, thumb: fingerScanScript.thumb },
   { id: "hot-pan-drop", component: HotPanDrop, duration: hotPanDropTimeline.duration, thumb: hotPanDropScript.thumb },
   { id: "coin-beep", component: CoinBeep, duration: coinBeepTimeline.duration, thumb: coinBeepScript.thumb },
+  { id: "night-vision", component: NightVision, duration: nightVisionTimeline.duration, thumb: nightVisionScript.thumb },
+  { id: "mint-soda", component: MintSoda, duration: mintSodaTimeline.duration, thumb: mintSodaScript.thumb },
 ];

@@ -1,0 +1,186 @@
+{
+ "slug": "night-vision",
+ "title": "Pitch Dark. So How Does Night Vision See? | How It Works #42",
+ "voice": "af_heart",
+ "series": "How It Works",
+ "series_no": 42,
+ "format": "short",
+ "date": "2027-01-02",
+ "look": "3d",
+ "field": "tech: engineering of everyday tech",
+ "simplified": "SIMPLIFIED: an image intensifier tube drawn cut open and far larger than life; a real microchannel plate has millions of channels a few micrometres wide.",
+ "beats": {
+  "drop": {
+   "line": "hook",
+   "word": "pitch"
+  },
+  "hit": {
+   "line": "screen",
+   "word": "lights"
+  }
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "parts": [
+    {
+     "text": "Pitch dark. So how does it see?",
+     "tts": "Pitch dark. So how does it see?",
+     "speed": 1.04,
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "faint",
+   "parts": [
+    {
+     "text": "It doesn't see in the dark. It catches faint light that's already there.",
+     "tts": "It doesn't see in the dark. It catches faint light... that's already there.",
+     "speed": 1.03,
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "cover",
+   "parts": [
+    {
+     "text": "Block out the sky completely, and it sees nothing at all.",
+     "tts": "Block out the sky completely... and it sees nothing at all.",
+     "speed": 1.0,
+     "pause": 0.35
+    }
+   ]
+  },
+  {
+   "id": "plate",
+   "parts": [
+    {
+     "text": "Inside, each speck of light hits a plate and knocks out an electron.",
+     "tts": "Inside, each speck of light hits a plate... and knocks out an electron.",
+     "speed": 1.02,
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "trick",
+   "parts": [
+    {
+     "text": "But here's the trick.",
+     "speed": 0.95,
+     "pause": 0.15
+    },
+    {
+     "text": "Tiny glass channels turn each electron into thousands.",
+     "speed": 0.98,
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "id": "screen",
+   "parts": [
+    {
+     "text": "They slam into a glowing screen, and the scene lights up green.",
+     "tts": "They slam into a glowing screen... and the scene lights up, green.",
+     "speed": 1.02,
+     "pause": 0.35
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "parts": [
+    {
+     "text": "It never saw the dark. It multiplied the light.",
+     "tts": "It never saw the dark... It multiplied the light.",
+     "speed": 0.92,
+     "pause": 0
+    }
+   ]
+  }
+ ],
+ "hook_candidates": [
+  {
+   "text": "Pitch dark. So how does it see?",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 2,
+    "about_this": 2,
+    "concrete_start": 2,
+    "true_as_worded": 2
+   },
+   "total": 12,
+   "note": "chosen: 7 words; a green night-vision circle snaps on over a black forest and a fox at frame 0"
+  },
+  {
+   "text": "No light here. This fox is still visible.",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 2,
+    "about_this": 2,
+    "concrete_start": 2,
+    "true_as_worded": 0
+   },
+   "total": 10,
+   "note": "false as worded: there is faint light"
+  },
+  {
+   "text": "You can't see this fox. These goggles can.",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 2,
+    "question_open": 1,
+    "about_this": 2,
+    "concrete_start": 1,
+    "true_as_worded": 2
+   },
+   "total": 10,
+   "note": "you format"
+  },
+  {
+   "text": "Watch the screen. It has to light up.",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 1,
+    "question_open": 1,
+    "about_this": 2,
+    "concrete_start": 1,
+    "true_as_worded": 2
+   },
+   "total": 9,
+   "note": "dare format, new"
+  },
+  {
+   "text": "Night vision makes light out of nothing.",
+   "scores": {
+    "under_12_words": 2,
+    "visible_event": 1,
+    "question_open": 1,
+    "about_this": 1,
+    "concrete_start": 1,
+    "true_as_worded": 0
+   },
+   "total": 6,
+   "note": "false: it amplifies existing light"
+  }
+ ],
+ "sources": [
+  "How an image intensifier tube works: light enters the objective and is imaged onto the photocathode, which converts photons into electrons; a microchannel plate close to the photocathode amplifies the electrons; high voltage accelerates them into a phosphor screen that produces visible light again, viewed through an eyepiece; moonlight and skyglow provide the illumination night vision devices use in dark areas: L3Harris (maker), Unrivaled unfilmed Gen III image intensification tube technology, https://www.l3harris.com/all-capabilities/unrivaled-unfilmed-gen-iii-image-intensification-tube-technology",
+  "The photocathode releases electrons by the photoelectric effect as photons hit it; one microchannel plate allowed amplification of up to about 30,000 times; the phosphor screen emits light when electrons hit it; green phosphor, as the eye is more sensitive to green: Wikipedia, Image intensifier (citing M. Lampton, The Microchannel Image Intensifier, Scientific American 245(5) 62-71, 1981), https://en.wikipedia.org/wiki/Image_intensifier",
+  "Each microchannel is a continuous electron multiplier: an electron hitting the channel wall starts a cascade of secondary electrons; a single plate gives gain up to about 10,000; channels are typically 5-20 micrometres across: Wikipedia, Microchannel plate detector, https://en.wikipedia.org/wiki/Microchannel_plate_detector",
+  "With no light at all there is nothing for the photocathode to convert, so a passive image intensifier shows nothing (this is why such devices may add an infrared illuminator): follows from the L3Harris and Lampton descriptions above; infrared illuminators noted in Wikipedia, Night-vision device, https://en.wikipedia.org/wiki/Night-vision_device"
+ ],
+ "thumb": {
+  "at": 23.5,
+  "text": [
+   "PITCH DARK",
+   "YET IT SEES"
+  ],
+  "accent": "#7dff6a"
+ }
+}

@@ -1,0 +1,452 @@
+{
+ "slug": "night-vision",
+ "fps": 30,
+ "duration": 26.833,
+ "beats": {
+  "drop": 0.2,
+  "hit": 20.996
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Pitch dark. So how does it see?",
+   "start": 0.2,
+   "end": 1.777,
+   "words": [
+    {
+     "text": "Pitch",
+     "start": 0.2,
+     "end": 0.461
+    },
+    {
+     "text": "dark.",
+     "start": 0.461,
+     "end": 0.807
+    },
+    {
+     "text": "So",
+     "start": 0.807,
+     "end": 0.942
+    },
+    {
+     "text": "how",
+     "start": 0.942,
+     "end": 1.119
+    },
+    {
+     "text": "does",
+     "start": 1.119,
+     "end": 1.338
+    },
+    {
+     "text": "it",
+     "start": 1.338,
+     "end": 1.473
+    },
+    {
+     "text": "see?",
+     "start": 1.473,
+     "end": 1.777
+    }
+   ]
+  },
+  {
+   "id": "faint",
+   "text": "It doesn't see in the dark. It catches faint light that's already there.",
+   "start": 2.077,
+   "end": 5.745,
+   "words": [
+    {
+     "text": "It",
+     "start": 2.077,
+     "end": 2.224
+    },
+    {
+     "text": "doesn't",
+     "start": 2.224,
+     "end": 2.602
+    },
+    {
+     "text": "see",
+     "start": 2.602,
+     "end": 2.796
+    },
+    {
+     "text": "in",
+     "start": 2.796,
+     "end": 2.943
+    },
+    {
+     "text": "the",
+     "start": 2.943,
+     "end": 3.137
+    },
+    {
+     "text": "dark.",
+     "start": 3.137,
+     "end": 3.515
+    },
+    {
+     "text": "It",
+     "start": 3.515,
+     "end": 3.662
+    },
+    {
+     "text": "catches",
+     "start": 3.662,
+     "end": 4.04
+    },
+    {
+     "text": "faint",
+     "start": 4.04,
+     "end": 4.326
+    },
+    {
+     "text": "light",
+     "start": 4.326,
+     "end": 4.612
+    },
+    {
+     "text": "that's",
+     "start": 4.612,
+     "end": 4.944
+    },
+    {
+     "text": "already",
+     "start": 4.944,
+     "end": 5.321
+    },
+    {
+     "text": "there.",
+     "start": 5.321,
+     "end": 5.745
+    }
+   ]
+  },
+  {
+   "id": "cover",
+   "text": "Block out the sky completely, and it sees nothing at all.",
+   "start": 6.045,
+   "end": 9.134,
+   "words": [
+    {
+     "text": "Block",
+     "start": 6.045,
+     "end": 6.344
+    },
+    {
+     "text": "out",
+     "start": 6.344,
+     "end": 6.546
+    },
+    {
+     "text": "the",
+     "start": 6.546,
+     "end": 6.748
+    },
+    {
+     "text": "sky",
+     "start": 6.748,
+     "end": 6.95
+    },
+    {
+     "text": "completely,",
+     "start": 6.95,
+     "end": 7.633
+    },
+    {
+     "text": "and",
+     "start": 7.633,
+     "end": 7.835
+    },
+    {
+     "text": "it",
+     "start": 7.835,
+     "end": 7.989
+    },
+    {
+     "text": "sees",
+     "start": 7.989,
+     "end": 8.239
+    },
+    {
+     "text": "nothing",
+     "start": 8.239,
+     "end": 8.633
+    },
+    {
+     "text": "at",
+     "start": 8.633,
+     "end": 8.787
+    },
+    {
+     "text": "all.",
+     "start": 8.787,
+     "end": 9.134
+    }
+   ]
+  },
+  {
+   "id": "plate",
+   "text": "Inside, each speck of light hits a plate and knocks out an electron.",
+   "start": 9.484,
+   "end": 13.37,
+   "words": [
+    {
+     "text": "Inside,",
+     "start": 9.484,
+     "end": 10.008
+    },
+    {
+     "text": "each",
+     "start": 10.008,
+     "end": 10.275
+    },
+    {
+     "text": "speck",
+     "start": 10.275,
+     "end": 10.594
+    },
+    {
+     "text": "of",
+     "start": 10.594,
+     "end": 10.759
+    },
+    {
+     "text": "light",
+     "start": 10.759,
+     "end": 11.077
+    },
+    {
+     "text": "hits",
+     "start": 11.077,
+     "end": 11.345
+    },
+    {
+     "text": "a",
+     "start": 11.345,
+     "end": 11.458
+    },
+    {
+     "text": "plate",
+     "start": 11.458,
+     "end": 11.777
+    },
+    {
+     "text": "and",
+     "start": 11.777,
+     "end": 11.993
+    },
+    {
+     "text": "knocks",
+     "start": 11.993,
+     "end": 12.363
+    },
+    {
+     "text": "out",
+     "start": 12.363,
+     "end": 12.579
+    },
+    {
+     "text": "an",
+     "start": 12.579,
+     "end": 12.743
+    },
+    {
+     "text": "electron.",
+     "start": 12.743,
+     "end": 13.37
+    }
+   ]
+  },
+  {
+   "id": "trick",
+   "text": "But here's the trick. Tiny glass channels turn each electron into thousands.",
+   "start": 13.67,
+   "end": 18.266,
+   "words": [
+    {
+     "text": "But",
+     "start": 13.67,
+     "end": 13.855
+    },
+    {
+     "text": "here's",
+     "start": 13.855,
+     "end": 14.172
+    },
+    {
+     "text": "the",
+     "start": 14.172,
+     "end": 14.356
+    },
+    {
+     "text": "trick.",
+     "start": 14.356,
+     "end": 14.761
+    },
+    {
+     "text": "Tiny",
+     "start": 14.911,
+     "end": 15.209
+    },
+    {
+     "text": "glass",
+     "start": 15.209,
+     "end": 15.564
+    },
+    {
+     "text": "channels",
+     "start": 15.564,
+     "end": 16.09
+    },
+    {
+     "text": "turn",
+     "start": 16.09,
+     "end": 16.388
+    },
+    {
+     "text": "each",
+     "start": 16.388,
+     "end": 16.686
+    },
+    {
+     "text": "electron",
+     "start": 16.686,
+     "end": 17.213
+    },
+    {
+     "text": "into",
+     "start": 17.213,
+     "end": 17.51
+    },
+    {
+     "text": "thousands.",
+     "start": 17.51,
+     "end": 18.266
+    }
+   ]
+  },
+  {
+   "id": "screen",
+   "text": "They slam into a glowing screen, and the scene lights up green.",
+   "start": 18.566,
+   "end": 21.934,
+   "words": [
+    {
+     "text": "They",
+     "start": 18.566,
+     "end": 18.815
+    },
+    {
+     "text": "slam",
+     "start": 18.815,
+     "end": 19.064
+    },
+    {
+     "text": "into",
+     "start": 19.064,
+     "end": 19.313
+    },
+    {
+     "text": "a",
+     "start": 19.313,
+     "end": 19.418
+    },
+    {
+     "text": "glowing",
+     "start": 19.418,
+     "end": 19.81
+    },
+    {
+     "text": "screen,",
+     "start": 19.81,
+     "end": 20.298
+    },
+    {
+     "text": "and",
+     "start": 20.298,
+     "end": 20.499
+    },
+    {
+     "text": "the",
+     "start": 20.499,
+     "end": 20.7
+    },
+    {
+     "text": "scene",
+     "start": 20.7,
+     "end": 20.996
+    },
+    {
+     "text": "lights",
+     "start": 20.996,
+     "end": 21.341
+    },
+    {
+     "text": "up",
+     "start": 21.341,
+     "end": 21.494
+    },
+    {
+     "text": "green.",
+     "start": 21.494,
+     "end": 21.934
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "text": "It never saw the dark. It multiplied the light.",
+   "start": 22.284,
+   "end": 25.033,
+   "words": [
+    {
+     "text": "It",
+     "start": 22.284,
+     "end": 22.448
+    },
+    {
+     "text": "never",
+     "start": 22.448,
+     "end": 22.764
+    },
+    {
+     "text": "saw",
+     "start": 22.764,
+     "end": 22.979
+    },
+    {
+     "text": "the",
+     "start": 22.979,
+     "end": 23.194
+    },
+    {
+     "text": "dark.",
+     "start": 23.194,
+     "end": 23.613
+    },
+    {
+     "text": "It",
+     "start": 23.613,
+     "end": 23.776
+    },
+    {
+     "text": "multiplied",
+     "start": 23.776,
+     "end": 24.348
+    },
+    {
+     "text": "the",
+     "start": 24.348,
+     "end": 24.563
+    },
+    {
+     "text": "light.",
+     "start": 24.563,
+     "end": 25.033
+    }
+   ]
+  }
+ ]
+}
